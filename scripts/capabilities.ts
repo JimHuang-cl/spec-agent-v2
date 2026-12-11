@@ -8,6 +8,7 @@
 // What each capability needs from the person (files, decisions, sign-ins) is in .claude/skills/capabilities/SKILL.md;
 // this script only answers "is this computer ready".
 import { STATE_HOME } from './lib/legacy-names.ts';
+import { PYTHON } from './lib/python.ts';
 import { spawnSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { homedir, platform } from 'node:os';
@@ -22,9 +23,10 @@ const checks: Record<string, () => Check> = {
   node: () => { const [a, b] = process.versions.node.split('.').map(Number); const ok = a > 22 || (a === 22 && b >= 18);
     return { id: 'node', label: 'Node 22.18 or newer', ok, detail: process.versions.node, fix: 'Install Node LTS 22.18+ (README › Setup 2)' }; },
   deps: () => ({ id: 'deps', label: 'npm packages installed', ok: file(ROOT, 'node_modules', 'mupdf'), detail: file(ROOT, 'node_modules') ? 'node_modules present' : 'no node_modules', fix: 'npm install' }),
-  python: () => { const py = [join(ROOT, '.venv', 'bin', 'python'), join(ROOT, '.venv', 'Scripts', 'python.exe')].find(p => existsSync(p)) ?? 'python3';
-    const pil = has(py, ['-c', 'import PIL; print(PIL.__version__)']);
-    return { id: 'python', label: 'Python 3 with Pillow', ok: !!pil, detail: pil ? `${py === 'python3' ? 'python3' : '.venv'}, Pillow ${pil}` : `${py}: Pillow not importable`, fix: 'python3 -m venv .venv && .venv/bin/pip install -r requirements.txt' }; },
+  python: () => { const result = spawnSync(PYTHON, ['-I', '-c', 'import PIL; print(PIL.__version__)'], { encoding: 'utf8', timeout: 15_000 });
+    const pil = result.status === 0 ? result.stdout.trim() : null;
+    return { id: 'python', label: 'Python 3 with Pillow', ok: !!pil, detail: pil ? `${PYTHON}, Pillow ${pil}` : `${PYTHON}: Pillow not importable`,
+      fix: platform() === 'win32' ? 'py -3 -m venv .venv; .venv\\Scripts\\pip install -r requirements.txt' : 'python3 -m venv .venv && .venv/bin/pip install -r requirements.txt' }; },
   macos: () => ({ id: 'macos', label: 'macOS (spec PDF OCR, iPhone runs)', ok: mac, detail: platform(), fix: 'Run this step on a Mac and pull its committed output' }),
   swift: () => { const v = mac ? has('swift', ['--version']) : null; return { id: 'swift', label: 'swift (Vision OCR of spec boards)', ok: !!v, detail: v ? v.split('\n')[0].slice(0, 60) : 'not found', fix: 'xcode-select --install' }; },
   ecl: () => { const ok = !!process.env.ECL_TOKEN || file(HOME, '.ecl_token');

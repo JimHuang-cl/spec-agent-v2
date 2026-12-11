@@ -36,7 +36,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { PYTHON } from './lib/python.ts';
-import { basename, join } from 'node:path';
+import { basename, join, relative, sep } from 'node:path';
 import { arg, assertIds, featureDir, ROOT, writeJson } from './lib/library.ts';
 import { listSpecSets } from './lib/specs.ts';
 import { sharedDesign } from './lib/design-home.ts';
@@ -95,7 +95,7 @@ if (!file) { console.error(`figma-frames.json has no files.design (fileKey, page
 const server = 'figma-design';
 const dir = join(ex, 'figma-source', role), callsDir = join(dir, 'calls'), respDir = join(dir, 'responses'), outDir = join(dir, 'out');
 const hashesPath = join(dir, 'hashes.json');
-const rel = (p: string) => p.slice(ROOT.length + 1);
+const rel = (p: string) => relative(ROOT, p).split(sep).join('/');
 const dash = (id: string) => id.replace(/[:;/]/g, '-');
 
 // ---- calls ------------------------------------------------------------------------------------------------------------
@@ -719,7 +719,7 @@ function crop() {
     const asked = cov ? Math.max(cov.box[2], cov.box[3]) : own && png === join(ROOT, call.save_to) ? call.maxDimension : Math.ceil(Math.max(...(b0.render ?? b0.box).slice(2)));
     if (Math.abs(Math.max(...size) - asked) > 1) { report.push({ board: id, size, asked, error: 'screenshot is not the size asked for: take it again' }); continue; }
     // a new image (this read's call, or an older local copy) goes into the shared folder for every other computer
-    if (own ? png === join(ROOT, call.save_to) : !png.startsWith(shotDir + '/')) {
+    if (own ? png === join(ROOT, call.save_to) : !png.startsWith(shotDir + sep)) {
       const name = shotName(id, b0.name), dest = join(shotDir, name);
       if (png !== dest) { mkdirSync(shotDir, { recursive: true }); writeFileSync(dest, readFileSync(png)); }
       shrink(dest);

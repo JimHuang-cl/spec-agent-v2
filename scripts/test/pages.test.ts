@@ -1,14 +1,15 @@
 // The pages server's own upkeep: what it clears from disk, and which drafts the navigation page offers.
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, utimesSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { listBoards } from '../lib/boards.ts';
+import { PYTHON } from '../lib/python.ts';
 import { housekeeping } from '../lib/housekeeping.ts';
 import { attempts, hasSession, makePasscode, passcodeMatches, safeNext, sessionOf } from '../lib/passcode.ts';
-import { cloneGroup, duplicates, logPulls, removeUnzipped, unpack } from '../lib/runs-storage.ts';
+import { cloneGroup, duplicates, logPulls, removeUnzipped, runUse, unpack } from '../lib/runs-storage.ts';
 
 test('housekeeping clears only old page files', () => {
   const temp = mkdtempSync(join(tmpdir(), 'pages-temp-')), thumbs = mkdtempSync(join(tmpdir(), 'pages-thumbs-')), now = Date.now();
@@ -48,7 +49,9 @@ test('run storage: an unzipped copy goes only when the zips hold all of it, and 
   const run = mkdtempSync(join(tmpdir(), 'pages-run-')), pull = join(run, 'logs', 'p1'), un = join(pull, 'unzipped');
   mkdirSync(un, { recursive: true });
   writeFileSync(join(un, 'a.txt'), 'hello log');
-  execFileSync('zip', ['-q', '-j', join(pull, 'Logs.zip'), join(un, 'a.txt')]);
+  mkdirSync(join(un, 'nested folder'));
+  writeFileSync(join(un, 'nested folder', '紀錄.txt'), 'nested log');
+  execFileSync(PYTHON, ['-I', '-c', 'import sys,zipfile\nwith zipfile.ZipFile(sys.argv[1],"w") as z:\n z.write(sys.argv[2],"a.txt")\n z.write(sys.argv[3],"nested folder/\\u7d00\\u9304.txt")', join(pull, 'Logs.zip'), join(un, 'a.txt'), join(un, 'nested folder', '紀錄.txt')]);
   assert.deepEqual(logPulls(run).map(p => p.safe), [true]);
   writeFileSync(join(un, 'b.txt'), 'only here');
   assert.deepEqual(logPulls(run).map(p => p.safe), [false], 'a file the zips lack keeps the folder');
@@ -59,16 +62,32 @@ test('run storage: an unzipped copy goes only when the zips hold all of it, and 
   assert.ok(!existsSync(un));
   assert.equal(unpack(run), 1);
   assert.equal(readFileSync(join(un, 'a.txt'), 'utf8'), 'hello log');
+  assert.equal(readFileSync(join(un, 'nested folder', '紀錄.txt'), 'utf8'), 'nested log');
   rmSync(run, { recursive: true });
 });
 
-test('run storage: identical files become clones with their bytes and times', () => {
+test('run storage counts native log paths and portable screenshot references', t => {
+  const root = mkdtempSync(join(tmpdir(), 'run-usage-'));
+  t.after(() => rmSync(root, { recursive: true, force: true }));
+  mkdirSync(join(root, 'screenshots'));
+  mkdirSync(join(root, 'logs', 'p1', 'unzipped'), { recursive: true });
+  writeFileSync(join(root, 'screenshots', 'shot.png'), '12345');
+  writeFileSync(join(root, 'logs', 'p1', 'unzipped', 'log.png'), '1234567');
+  writeFileSync(join(root, 'results.csv'), 'Screenshot\nscreenshots/shot.png\n');
+  const usage = runUse(root);
+  assert.deepEqual([usage.logs, usage.shots, usage.named], [7, 5, 5]);
+});
+
+test('run storage: APFS clones keep bytes and times; other platforms leave files intact', () => {
   const dir = mkdtempSync(join(tmpdir(), 'pages-dup-')), body = 'x'.repeat(70_000), a = join(dir, 'a.png'), b = join(dir, 'b.png'), c = join(dir, 'c.png');
   writeFileSync(a, body); writeFileSync(b, body); writeFileSync(c, 'y'.repeat(70_000));
   const t = new Date(1_700_000_000_000); utimesSync(b, t, t);
   const groups = duplicates(dir);
   assert.deepEqual(groups.map(g => g.files), [[a, b]]);
-  assert.equal(cloneGroup(groups[0]), 70_000);
+  assert.equal(cloneGroup(groups[0]), process.platform === 'darwin' ? 70_000 : 0);
   assert.equal(readFileSync(b, 'utf8'), body);
+  assert.equal(statSync(b).mtimeMs, t.getTime());
+  writeFileSync(b, 'changed');
+  assert.equal(readFileSync(a, 'utf8'), body, 'duplicates stay independent files');
   rmSync(dir, { recursive: true });
 });

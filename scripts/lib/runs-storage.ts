@@ -8,21 +8,23 @@
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { closeSync, existsSync, lstatSync, openSync, readdirSync, readFileSync, readSync, renameSync, rmSync, statSync, utimesSync } from 'node:fs';
-import { dirname, join } from 'node:path';
+import { basename, dirname, join, relative, sep } from 'node:path';
+import { PYTHON } from './python.ts';
 
 const walk = (d: string): string[] => readdirSync(d, { withFileTypes: true }).flatMap(e => { const p = join(d, e.name); return e.isDirectory() ? walk(p) : e.isFile() ? [p] : []; });
 const dirs = (d: string) => existsSync(d) ? readdirSync(d, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => join(d, e.name)) : [];
 const bytes = (files: string[]) => files.reduce((n, f) => n + lstatSync(f).size, 0);
 
-export const logZips = (pull: string) => walk(pull).filter(f => /\/Logs\d*\.zip$/.test(f) && !f.includes('/unzipped/'));
+const portable = (p: string) => p.split(sep).join('/');
+export const logZips = (pull: string) => walk(pull).filter(f => /^Logs\d*\.zip$/.test(basename(f)) && !portable(relative(pull, f)).split('/').includes('unzipped'));
 
-// name → sizes, from `unzip -l`: "  4796  10-17-2026 01:26   name"
+// Python's standard library works on Windows too; no zip/unzip/ditto installation is needed.
 export function zipEntries(zip: string): Map<string, Set<number>> {
   const out = new Map<string, Set<number>>();
-  for (const l of execFileSync('unzip', ['-l', zip], { encoding: 'utf8', maxBuffer: 1 << 26 }).split('\n')) {
-    const m = l.match(/^\s*(\d+)\s+\S+\s+\S+\s+(.+)$/);
-    if (m && !m[2].endsWith('/')) (out.get(m[2]) ?? out.set(m[2], new Set()).get(m[2])!).add(+m[1]);
-  }
+  const entries: [string, number][] = JSON.parse(execFileSync(PYTHON, ['-I', '-c',
+    'import json,sys,zipfile\nwith zipfile.ZipFile(sys.argv[1]) as z: print(json.dumps([(i.filename,i.file_size) for i in z.infolist() if not i.is_dir()]))', zip],
+    { encoding: 'utf8', maxBuffer: 1 << 26 }));
+  for (const [name, size] of entries) (out.get(name) ?? out.set(name, new Set()).get(name)!).add(size);
   return out;
 }
 
@@ -33,7 +35,7 @@ export function logPulls(run: string): Pull[] {
   return dirs(join(run, 'logs')).filter(d => existsSync(join(d, 'unzipped'))).map(dir => {
     const unzipped = join(dir, 'unzipped'), files = walk(unzipped), zips = logZips(dir), have = new Map<string, Set<number>>();
     for (const z of zips) for (const [n, s] of zipEntries(z)) for (const v of s) (have.get(n) ?? have.set(n, new Set()).get(n)!).add(v);
-    const lost = files.find(f => !have.get(f.slice(unzipped.length + 1))?.has(lstatSync(f).size));
+    const lost = files.find(f => !have.get(portable(relative(unzipped, f)))?.has(lstatSync(f).size));
     return { dir, unzipped, bytes: bytes(files), safe: !!zips.length && !lost, why: !zips.length ? 'no Logs zip beside it' : lost ? `not in the zips: ${lost.slice(unzipped.length + 1)}` : undefined };
   });
 }
@@ -46,7 +48,8 @@ export function unpack(run: string): number {
   for (const dir of dirs(join(run, 'logs'))) {
     if (existsSync(join(dir, 'unzipped'))) continue;
     const zips = logZips(dir);
-    for (const z of zips) execFileSync('ditto', ['-x', '-k', z, join(dir, 'unzipped')]);
+    for (const z of zips) execFileSync(PYTHON, ['-I', '-c',
+      'import sys,zipfile\nwith zipfile.ZipFile(sys.argv[1]) as z: z.extractall(sys.argv[2])', z, join(dir, 'unzipped')]);
     if (zips.length) n++;
   }
   return n;
@@ -71,6 +74,8 @@ export function duplicates(root: string, minBytes = 65_536) {
 
 /** Make the rest of a group clones of its first file; each keeps its own time. Gives the bytes cloned; none off APFS. */
 export function cloneGroup(g: { size: number; files: string[] }): number {
+  // APFS cloning has no equivalent on Windows; keep independent files and report no savings.
+  if (process.platform !== 'darwin') return 0;
   let saved = 0;
   const [keep, ...rest] = g.files;
   for (const f of rest) {
@@ -88,9 +93,9 @@ export type RunUse = { run: string; total: number; logs: number; shots: number; 
 
 /** A run folder's use: all of it, the log copies, its images, and how much of those a results.csv names. */
 export function runUse(run: string): RunUse {
-  const files = walk(run), shots = files.filter(f => /\.(png|jpe?g|webp)$/i.test(f) && !f.includes('/logs/'));
+  const files = walk(run), shots = files.filter(f => /\.(png|jpe?g|webp)$/i.test(f) && !portable(relative(run, f)).startsWith('logs/'));
   const csv = join(run, 'results.csv'), text = existsSync(csv) ? readFileSync(csv, 'utf8') : '';
-  return { run, total: bytes(files), logs: bytes(files.filter(f => f.includes('/unzipped/'))), shots: bytes(shots), named: bytes(shots.filter(f => text.includes(f.slice(run.length + 1)))) };
+  return { run, total: bytes(files), logs: bytes(files.filter(f => portable(relative(run, f)).includes('/unzipped/'))), shots: bytes(shots), named: bytes(shots.filter(f => text.includes(portable(relative(run, f))) || text.includes(relative(run, f)))) };
 }
 
 export const runFolders = (table: string) => dirs(join(table, 'runs')).filter(d => !dirname(d).endsWith('_')).sort();

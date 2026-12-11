@@ -7,7 +7,7 @@ import { after, before, test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
 import { PYTHON } from '../lib/python.ts';
-import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, utimesSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { appElements, figmaScreen, keyboardInSource } from '../lib/design-match.ts';
@@ -499,7 +499,7 @@ test('page: statuses, the newest capture per screen, and the app image', () => {
   const out = join(tmpdir(), `design-test-${process.pid}.html`);
   const r = run('design-page.ts', [F, 'ios', '--out', out]);
   assert.equal(r.status, 0, r.out);
-  const data = JSON.parse(readFileSync(out, 'utf8').match(/(?:const|let) D = (\{.*\});\n/)![1]);
+  const data = JSON.parse(readFileSync(out, 'utf8').match(/(?:const|let) D = (\{.*\});\r?\n/)![1]);
   const by = (id: string) => data.screens.find((s: any) => s.id === id);
   assert.equal(by('1:10').run, 'r2', 'the newest run that captured it');
   assert.equal(by('1:10').status, 'unreviewed');
@@ -557,7 +557,7 @@ test('watch: `case` arms the row\'s screens, a matching page source is captured,
   assert.ok(readFileSync(join(dir, 'design', 'activity.log'), 'utf8').includes(' status'), 'design.ts logs its work on the run');
   const out = join(tmpdir(), `design-usage-${process.pid}.html`);
   assert.equal(run('design-page.ts', [F, 'ios', '--out', out]).status, 0);
-  const u = JSON.parse(readFileSync(out, 'utf8').match(/(?:const|let) D = (\{.*\});\n/)![1]).usage, r9 = u.runs.find((r: any) => r.id === 'r9');
+  const u = JSON.parse(readFileSync(out, 'utf8').match(/(?:const|let) D = (\{.*\});\r?\n/)![1]).usage, r9 = u.runs.find((r: any) => r.id === 'r9');
   assert.deepEqual([r9.kind, r9.auto, r9.hand, r9.run], ['pass', 1, 0, null]);
   assert.equal(r9.design.tokens.messages, 0);
   rmSync(out); rmSync(dir, { recursive: true, force: true });
@@ -706,10 +706,14 @@ test('figma-source merge: a later plan finding a board unchanged keeps its chunk
 test('status without any run makes no runs/design folder', () => {
   const tmp = join(RUNS, '..', 'runs-hold');
   rmSync(tmp, { recursive: true, force: true });
-  spawnSync('mv', [RUNS, tmp]); mkdirSync(RUNS);
-  design('status');
-  assert.ok(!existsSync(join(RUNS, 'design')));
-  rmSync(RUNS, { recursive: true, force: true }); spawnSync('mv', [tmp, RUNS]);
+  renameSync(RUNS, tmp);
+  try {
+    mkdirSync(RUNS);
+    assert.equal(design('status').status, 0);
+    assert.ok(!existsSync(join(RUNS, 'design')));
+  } finally {
+    rmSync(RUNS, { recursive: true, force: true }); renameSync(tmp, RUNS);
+  }
 });
 
 test('figma-source: board images live in the shared folder, are size-checked and reused', () => {

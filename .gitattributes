@@ -1,0 +1,9 @@
+# Keep source and templates stable in Windows checkouts, even with core.autocrlf=true.
+# Approved tables and binary exports keep their existing formats.
+*.ts text eol=lf
+*.js text eol=lf
+*.py text eol=lf
+*.swift text eol=lf
+*.md text eol=lf
+*.tpl text eol=lf
+*.json text eol=lf

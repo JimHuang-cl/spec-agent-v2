@@ -1,6 +1,6 @@
 // The skills are written once under .claude/skills/ and mirrored to .codex/skills/ (Codex reads that folder).
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { join, relative } from 'node:path';
+import { join, relative, sep } from 'node:path';
 
 export const CLAUDE_SKILLS = '.claude/skills';
 export const CODEX_SKILLS = '.codex/skills';
@@ -12,8 +12,9 @@ export function listFiles(root: string): string[] {
   const walk = (dir: string) => {
     for (const name of readdirSync(dir)) {
       const p = join(dir, name);
-      if (IGNORED.test(relative(root, p))) continue;
-      if (statSync(p).isDirectory()) walk(p); else out.push(relative(root, p));
+      const rel = relative(root, p).split(sep).join('/');
+      if (IGNORED.test(rel)) continue;
+      if (statSync(p).isDirectory()) walk(p); else out.push(rel);
     }
   };
   walk(root);
@@ -48,7 +49,7 @@ const isSpecific = (line: string) => SPECIFIC.some(re => re.test(line));
 
 /** The product-specific lines of one skill Markdown text; the frontmatter (name, trigger description) is exempt. */
 export function specificLines(text: string): { line: number; text: string }[] {
-  const lines = text.split('\n');
+  const lines = text.replace(/\r\n/g, '\n').split('\n');
   let start = 0;
   if (lines[0] === '---') { const end = lines.indexOf('---', 1); if (end > 0) start = end + 1; }
   const out: { line: number; text: string }[] = [];
@@ -85,7 +86,7 @@ const PLATFORM_ONLY = [
 ];
 export const isPlatformFile = (file: string) => PLATFORM_FILE.test(file);
 export function platformLines(text: string): { line: number; text: string }[] {
-  const lines = text.split('\n'); let start = 0;
+  const lines = text.replace(/\r\n/g, '\n').split('\n'); let start = 0;
   if (lines[0] === '---') { const end = lines.indexOf('---', 1); if (end > 0) start = end + 1; }
   const out: { line: number; text: string }[] = [];
   for (let i = start; i < lines.length; i++) if (PLATFORM_ONLY.some(re => re.test(lines[i]))) out.push({ line: i + 1, text: lines[i] });

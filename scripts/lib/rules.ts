@@ -20,6 +20,7 @@ export type RuleGroup = { id: string; title: string; when?: string; file: string
 
 /** The one-line rules of a Markdown text: `- **Title (2026-12-08).** what to do (where the full rule is)`. */
 export function parseRules(md: string): Rule[] {
+  md = md.replace(/\r\n/g, '\n');
   const out: Rule[] = [];
   for (const b of md.split(/^(?=- \*\*)/m)) {
     const m = /^- \*\*([\s\S]+?)\*\*\s*([\s\S]*)$/.exec(b.trimEnd()); if (!m) continue;
@@ -30,7 +31,7 @@ export function parseRules(md: string): Rule[] {
   }
   return out;
 }
-const read = (p: string) => { try { return readFileSync(p, 'utf8'); } catch { return ''; } };
+const read = (p: string) => { try { return readFileSync(p, 'utf8').replace(/\r\n/g, '\n'); } catch { return ''; } };
 const section = (md: string, heading: string) => { const i = md.indexOf(`\n### ${heading}\n`); if (i < 0) return ''; const rest = md.slice(i + heading.length + 6), j = rest.search(/\n##+ /); return j < 0 ? rest : rest.slice(0, j); };
 
 /** The rules every session reads, then one group per kind of work. */

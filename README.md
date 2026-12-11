@@ -175,7 +175,7 @@ npm install
 ```
 
 Python scripts (eBug evidence sheets, Figma and design-check scripts, `npm test`) need Pillow. Install it in a local
-venv (git-ignored); the Node scripts use `.venv` when it exists, else `python3` on PATH (`SPEC_AGENT_V2_PYTHON`
+venv (git-ignored); the Node scripts use `.venv` when it exists, else `python` on Windows or `python3` elsewhere (`SPEC_AGENT_V2_PYTHON`
 overrides):
 
 ```bash
@@ -212,6 +212,14 @@ runs:
 - Run commands from the repo root in PowerShell or Git Bash; `node scripts\status.ts` and `node scripts/status.ts`
   both work.
 - Python is usually `python` or `py -3`; use that wherever the skills write `python3`.
+- The scripts and readiness check use the same Python interpreter. `SPEC_AGENT_V2_PYTHON` can point to an executable
+  (including a path with spaces); do not include command arguments such as `-3` in its value.
+- Source files and templates use LF via `.gitattributes`; parsers also accept existing CRLF checkouts. Approved CSV
+  tables retain their existing format. No whole-checkout line-ending conversion is needed.
+- Basic tables, exports, pages and `npm test` need no ADB or Appium. Those tools are only for mobile runs. PC tables
+  are supported, but a Windows app driver/run workflow is not implemented yet.
+- Log ZIP listing and extraction use Python's standard library, without `zip`, `unzip` or macOS `ditto`. APFS
+  deduplication remains macOS-only; on Windows it leaves files unchanged and reports that limitation.
 - `~` in these docs is your user folder (`%USERPROFILE%`).
 - Set a variable for the session with `$env:NAME = "value"` (PowerShell) or `export NAME=value` (Git Bash).
 
