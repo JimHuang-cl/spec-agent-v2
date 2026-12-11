@@ -69,7 +69,7 @@ HTML 分成四張卡片：這是什麼問題、怎麼看到問題、看圖對照
 
 ## 1.5.0 RD 附件補強
 
-新 QA 草稿套用 [RD evidence rules](rd-evidence.md)：來源專案 `[Source]`、user log／crash dump／Iris Log `[RD Log]`、HTML 主要 Result 紅框；Agentic Editor 額外核對相同重現時段的 Iris Log。原始檔保留，收集時不關閉 PDR。舊格式僅供歷史驗收，不表示已滿足新規則；RD 原文轉送保留原文與原附件。
+新 QA 草稿套用 [RD evidence rules](rd-evidence.md)：來源專案 `[Source]`、user log／crash dump／Iris Log `[RD Log]`、HTML 主要 Result 紅框；Agentic Editor 額外核對相同重現時段的 Iris Log。原始檔保留，收集時不關閉 產品。舊格式僅供歷史驗收，不表示已滿足新規則；RD 原文轉送保留原文與原附件。
 
 
 ## 1.5.1 草稿與完整性

@@ -40,6 +40,6 @@ private-visual CLI：0=selected、2=pending、1=無效輸入／不能寫入新�
 
 驗收頁面包含 Quick Guide、當版新增規則及當次明列的其他頁面。記錄實際 URL、版本／manifest digest、access receipts、browser route、桌面／手機 viewport、截圖、互動與觀察到的問題；修正後部署新 digest 並重新核對存取及畫面，不能以更新 hash 取代重新觀察。只記已實際套用／擷取的尺寸；未執行列 pending，不捏造螢幕或溢出結果。
 
-保留過去拒絕與失敗 append-only；新收據追加到目前 index／本地記錄，不覆寫歷史批准、Evidence、原圖或 release ZIP。舊版 compatibility 不宣稱符合 private-site-first-v1。網站發布與 eBug 發單是不同授權範圍，視覺驗收不修改遠端 eBug、不啟動 PDR。
+保留過去拒絕與失敗 append-only；新收據追加到目前 index／本地記錄，不覆寫歷史批准、Evidence、原圖或 release ZIP。舊版 compatibility 不宣稱符合 private-site-first-v1。網站發布與 eBug 發單是不同授權範圍，視覺驗收不修改遠端 eBug、不啟動 產品。
 
 1.11.0 本次只做合成離線檢查及文件更新，沒有發布私人站或進行真實視覺驗收；desktop/mobile 均 pending，歷史 1.10.1 denial 保留。

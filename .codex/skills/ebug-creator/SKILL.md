@@ -5,16 +5,20 @@ description: Prepare, review, file and maintain CyberLink eBugs from Spec Agent 
 
 # eBug 發單
 
+In this checkout, read `preferences/ebugs.md` and the repository's spec-agent overlay before eBug work. For a feature, read its knowledge brief with `--for ebug`. Repository prohibitions and current authorization take precedence over imported maintenance/publication instructions.
+
+**Repository product profile (2026-12-11).** Before using a task branch in this checkout, resolve its product and platform and run `node scripts/profile.ts <product> ebug-creator --platform <platform>` from the repo root. Follow only that product's applicable profile branch for title formats, remote-field mappings, diagnostics and optional verifier contracts. Missing product-specific configuration stays unresolved; never borrow another product's defaults. Commands in the procedures remain relative to this skill's root.
+
 目前版本 **1.18.2**。先判斷來源、階段與既有核准，再讀下表對應 procedure 及其中適用的 reference。不要預讀所有連結、歷史驗收、範例或工具原始碼。Procedure 中的命令以 skill 根目錄為基準。
 
 | 當前任務 | 必讀入口與適用範圍 |
 |---|---|
 | 收到 ZIP／首次安裝／環境異動 | [分享與設定](references/sharing.md)。Quick-Guide.html 供人以瀏覽器閱讀，不預設讀取 HTML 原始碼。 |
-| 新建或實質修訂 QA 草稿與 review | [草稿程序](references/draft-procedure.md)：current-v1、profiles/schema、來源對帳／去重、標題、Severity、語意與發單完整性、Source、replay、交付及 review。PDR 診斷、Agentic、Figma、Before/After 只在來源適用時讀取；所有適用 gate 必須保留。 |
+| 新建或實質修訂 QA 草稿與 review | [草稿程序](references/draft-procedure.md)：current-v1、profiles/schema、來源對帳／去重、標題、Severity、語意與發單完整性、Source、replay、交付及 review。產品診斷、Agentic、Figma、Before/After 只在來源適用時讀取；所有適用 gate 必須保留。 |
 | 核准、發布或已核准案件續作 | [執行與續作程序](references/execution-procedure.md)。先依 [收據與完成規則](references/admission-audit-1.14.4.md) 判定既有狀態；只有新建／實質修訂 QA 使用新件 admission。發布前讀 publication 及 browser routing。 |
 | RD 原文轉 PM | [RD 程序](references/rd-procedure.md) 與 rd-transfer；保留原文、附件與 PM routing。QA replay／標註／診斷收集不成為 RD 轉單前提。 |
 | 附件清理／替換、guide sync 或診斷維護 | [維護程序](references/maintenance-procedure.md)，再讀該項 maintenance／cleanup／guide／diagnostics reference；保留原附件與不可變建立收據。 |
-| 明確要求唯讀 API、PDR verifier 交接或另行授權 Windows 測試 | [選用程序](references/optional-procedure.md) 的對應項目；只載入需要的分支。純草稿不啟動產品或錄影。 |
+| 明確要求唯讀 API、產品 verifier 交接或另行授權 Windows 測試 | [選用程序](references/optional-procedure.md) 的對應項目；只載入需要的分支。純草稿不啟動產品或錄影。 |
 
 當次 Create 欄位與 API 準備另讀 [動態欄位／API 規則](references/live-fields-api.md)，區分已觀測 UI、template metadata 與歷史讀回。
 

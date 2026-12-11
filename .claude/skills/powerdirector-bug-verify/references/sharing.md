@@ -26,7 +26,7 @@ python -X utf8 -B scripts/verification_result.py check examples/result-gate.samp
 
 ## 實際驗證前提
 
-獨立使用指不依賴作者的本機檔案或另一個 repo verifier。實際驗證仍需要接收端的 PowerDirector、可用舊／新版、指定素材、ECL 登入及可用的 Windows／瀏覽器操作工具；操作 PDR 時按 SKILL.md 載入接收端 computer-use skill。這些產品、登入與工具不包含在 ZIP。
+獨立使用指不依賴作者的本機檔案或另一個 repo verifier。實際驗證仍需要接收端的 目標產品、可用舊／新版、指定素材、ECL 登入及可用的 Windows／瀏覽器操作工具；操作 產品 時按 SKILL.md 載入接收端 computer-use skill。這些產品、登入與工具不包含在 ZIP。
 
 沒有 ebug-creator 也能依原流程處理外部 eBug；只有要匯入 Creator 已發布資料時，才需要使用者自己的 manifest／batch／原始素材與遠端快照。範例不提供真實資料。解壓、安裝、格式／離線測試通過均不授權測試、開單、留言或 QR 正式提交。工作紀錄與發布狀態保存在使用者工作目錄，不寫回安裝包。
 

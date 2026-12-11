@@ -4,7 +4,7 @@
 
 # 1.10.0 — 附件維護、來源標籤與精簡文字
 
-本版僅提供離線檢查及工作規則，不操作遠端、不讀憑證、不啟動 PDR。歷史已核准的 batch、MD、HTML、Evidence 與 receipts 不覆寫；新內容改動須綁新的精確核准。
+本版僅提供離線檢查及工作規則，不操作遠端、不讀憑證、不啟動 產品。歷史已核准的 batch、MD、HTML、Evidence 與 receipts 不覆寫；新內容改動須綁新的精確核准。
 
 ## 新準備必用政策
 
@@ -91,7 +91,7 @@ current-status.ts 在既有事件追加 `uploaded → download-verified → clea
 
 舊 schemaVersion、未標記 title／附件及既有 1.9 receipts-v1 仍可讀／驗證；新增政策採明確 opt-in，所有新準備必依本節設定，不把舊相容路徑當新版符合證明。保留獨立 diagnostic/recording，不把它們硬塞入 Source ZIP；100 MB 原始／成品雙預檢仍用 1.9 source-zip-v1。
 
-1.10 新 Quick Guide／頁面尚未瀏覽器視覺驗收，維持 pending。歷史 1.9.0 視覺收據不代表本版通過。驗證範圍為離線合成 fixtures，不操作真實 eBug、不測 PDR、不讀取 token。
+1.10 新 Quick Guide／頁面尚未瀏覽器視覺驗收，維持 pending。歷史 1.9.0 視覺收據不代表本版通過。驗證範圍為離線合成 fixtures，不操作真實 eBug、不測 產品、不讀取 token。
 
 
 1.12.0 離線草稿補充：未執行測試時，Scope 可使用 `- Not measured; build unverified; synthetic wording only.`，不補造 N/M。已測範圍仍保留真實次數與build；同一主要項目同時聲稱未測及列N/M會被拒絕。舊 concise-v1 的規則保持不變。

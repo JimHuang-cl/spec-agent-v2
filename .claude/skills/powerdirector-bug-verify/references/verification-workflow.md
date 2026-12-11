@@ -8,7 +8,7 @@
 - 此 skill 的完整流程包含證據上傳、comment 與 QR 草稿；使用者若只要求查詢、測試或特定步驟，就依該範圍執行。
 - **QR 預設只存草稿，使用者明確要求才送出。** 已取得本次送出授權時不重複詢問；送出後回到 TR 確認指定 bug 的結果。
 - 新 TR 驗證只需確認實際執行中的版號（完整版本號／build）與 TR 指定版號一致，不要求安裝包來源 TR 或 TR 編號相同。SR、版本別照實記錄，不因 TR、SR 或 365／Essential 等版本類型不同而阻擋版號一致的驗證；版本類型欄位仍保留供追溯，不要求與 TR 相同。實測前主動回報目標 TR、bug code、TR 要求 build 與新版 About 實際 build。未確認或不符時暫停該 TR 的新版驗證，等正確版本或使用者改指定對應的 TR，再重新核對。
-- 若無法操作 PDR 或取得證據，記為未完成／受阻；不能只憑使用者說「應該沒問題」或 RD 已修正而宣稱實測通過。
+- 若無法操作 產品 或取得證據，記為未完成／受阻；不能只憑使用者說「應該沒問題」或 RD 已修正而宣稱實測通過。
 - 可在已授權的驗證範圍內填寫本次 QR 結果；QR 正式提交仍需明確授權。新增 bug、手動 Close／Reopen、改指派及其他額外狀態操作不自行執行。已授權 QR 提交的正常連帶狀態更新屬該提交流程，提交後核對；不另行手動補改狀態。遇新異常先分類、比對及整理草稿。
 - 保存或修改前先辨識按鈕作用與可能連帶的通知、comment、驗證結果及狀態變動。若超出本次授權範圍，先保留可審閱內容並確認，不能只看 Save／Submit 標籤決定。
 
@@ -46,7 +46,7 @@
 |---|---|
 | 操作 eBug／TR／QR 前 | [ecl-workflow.md](ecl-workflow.md)：網站操作限制及頁面核對。 |
 | 建立批次或中斷接續 | [batch-record.md](batch-record.md)：統一紀錄、進度與接續。 |
-| 準備版本／素材、舊版重現或新版原始驗證前 | [original-verification.md](original-verification.md)：版本選擇、必要條件、實測與受阻停止。操作 PDR 前另載入 computer-use skill 及必要文件。 |
+| 準備版本／素材、舊版重現或新版原始驗證前 | [original-verification.md](original-verification.md)：版本選擇、必要條件、實測與受阻停止。操作 產品 前另載入 computer-use skill 及必要文件。 |
 | 評估延伸範圍前，或途中首次看到非主要異常時 | [side-effects.md](side-effects.md)：風險選案、異常分流與累計預算。異常提早出現時，先讀再決定是否展開確認。 |
 | 查已知問題、追蹤新異常或準備／執行新單、重開處理前 | [new-issue.md](new-issue.md)：比對、分類、草稿與確認後處理。非主要異常先依 side-effects.md 分流。 |
 | 整理／上傳證據或保存、修改 comment／QR 前 | [evidence-qr.md](evidence-qr.md)：保存與核對流程；撰寫／修改文字時再讀 [comments-zh-tw.md](comments-zh-tw.md)。僅本機取證不預載對外文字範本。 |

@@ -35,26 +35,9 @@ user log／dump／Iris Log 是獨立 diagnostic 交付，不標 embeddedIn／arc
 
 草稿設定 `attachmentPolicy: "rd-evidence-v1"`。human-delivery 的新政策也會自動啟用相同檢查，不能只漏寫 flag 迴避。檢查器核對標籤、角色與原檔雜湊；所有既有精確重播、build、severity、TR／MasterSR、查重、對話核准、遠端讀回及本地回寫門檻維持。
 
-## Agentic Editor：依 Bug Logger v1.6 選取相同時段
+## Product-specific diagnostic collection
 
-參考使用者提供的 `Bug Logger v1.6.zip` 中 20260611_bug_logger.ps1 的 **Iris collect Flow4**，僅移植本地唯讀複製方法，不執行附檔、不移植 Registry、HTTP 上傳或關閉程式流程：
-
-1. 先核對本次執行檔與版本資料夾，明確指定 `%ProgramFiles%/CyberLink/PowerDirector/<版本>`、`%APPDATA%/CyberLink/PowerDirector/<主版本>`，不掃描其他版本、不自動選最新 logger。
-2. 指定一個 `dmp/logger-yyMMdd-HHmmss.txt`。檔名為啟動時間，內文時間為最後活動；結束範圍為最後內文活動後 2 分鐘。開啟中的檔案 mtime 可能不更新，不能拿來代替 logger 內文時間。plan 指定時區及含時區的實際重現區間，必須完全落在該啟動範圍內。
-3. 複製這組 logger、同時間 logger_MO／logger_CES、時段內 CLFileDLer；Iris/data/sessions 以每個 session 子檔的最新修改時間判斷，匹配時保留整個對話，即使它是重新開啟的舊對話。Iris/data/llm_dump 選範圍內檔案。
-4. 加入必要 UserConfigure 的 ini/json/cfg/xml（排除 AIAnchorCustomImageProfile／CacheDBFiles）及 InplaceEditMenu_MDinput；設定檔是目前快照，不聲稱是歷史快照。每檔最多 32 MiB、總計最多 256 MiB，超限明列缺口，不刪減原檔或靜默丟棄。
-5. logger 首行 ver 與執行檔 build 比對；不同時保留原值、對應理由與使用者接受憑據。來源複製前後檢查，寫入中的不一致快照標 uncertain。檢查對話 turns、LLM dump、Iris／Agentic log 記錄；缺件或狀態不明不算 matched。PDR 正在執行是正常狀態，不要求關閉或產生 End 行。
-6. ZIP 包含 collect_info.json/txt 與每個來源快照的雜湊／時間。receipt 綁 issue ID、精確區間、build、ZIP SHA256 與每個成員 bytes；工具不刪來源、不關閉 PDR、不改 Registry、不上傳。
-
-```text
-node --import tsx scripts/iris-log.ts examples/iris-log-plan.sample.json NEW-iris-output
-```
-
-以上**只檢查計畫**，不收集。只有使用者在目前對話授權實際收集後，才可在同一指令加 `--collect`；JSON、CLI flag、skill 安裝或離線驗收都不是授權。本次開發未實際收集任何 PDR log。
-
-新 PDR 診斷 metadata 加 `agentic: {applicable, reason, sourceRefs, irisLog?}`。Agentic Editor／聊天／Iris 行為要 applicable=true，不因標題沒寫 Agentic 就跳過。非相關問題填 false 並說明依據。irisLog 沿用 DiagnosticItem（status/path/sha256/build/observedBuild/startedAt/endedAt/sourceRefs/buildAssociation），另加 receiptPath；時間與 build 須與 replay 匹配。Iris receipt 的 buildAssociation 不能取代 DiagnosticItem 的來源與接受欄位。
-
-缺檔填 status=missing、reason、sourceRefs；診斷區直接顯示缺件原因。適用 Agentic 卻沒有 matched receipt，或區間／build／雜湊不一致，保持 hold，不自動收集、不拿別次資料替代。離線報告的 diagnosticGaps 保留這些缺口；HTML 結構通過不等於可發單。RD 原文轉送不受這項 QA 強制收集規則影響。
+Collector selection, installation/log directories, incident windows and any feature-specific diagnostic receipts come from the selected product profile's diagnostics branch. Read that branch only when applicable. The original bounded collector procedure remains there, including no-close/no-delete rules, snapshot limits, missing-evidence holds and authorization boundaries. Preparing attachments does not authorize collection. Shared delivery roles and all replay, hash, review and publication gates above remain in force.
 
 ## 最後核對
 

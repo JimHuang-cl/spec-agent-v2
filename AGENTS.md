@@ -8,6 +8,11 @@ into an AT checklist and AT code with the `at-conversion` skill. Edit skills onl
 `.claude/skills/`, then run `node scripts/sync-skills.ts` to copy them to `.codex/skills/` (`check.ts` warns when the
 two differ).
 
+**Skill provenance (2026-12-11).** Unchanged historical receipts, corpus examples and source snapshots explicitly
+catalogued by canonical-text SHA-256 in `scripts/skill-provenance.json` are data, not current instructions. The lint
+checks all new instruction files and rejects changed/missing provenance. Never catalogue an active rule or a
+`SKILL.md` entrypoint as provenance to bypass neutrality; current product rules still belong in product profiles.
+
 **Products.** The skills are product-neutral: they name no product, feature or ticket (`node scripts/skill-lint.ts`;
 `check.ts` warns). What one product's team does differently lives in `library/<product>/`: `product.json` (app ids,
 eCL names, ticket prefixes, QR template, languages) and `profile/` (`preferences.md` for its standing rules,

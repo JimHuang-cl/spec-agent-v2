@@ -5,6 +5,8 @@ description: Prepare bounded eBug reproduction recordings and evidence-first cra
 
 # Spec Agent Recording Guard
 
+In this checkout, read `preferences/runs.md`, the selected product's profile (`node scripts/profile.ts <product> spec-agent-recording-guard --platform <platform>`), and the feature's `--for run` knowledge brief before collection. Product-specific app state and recording constraints come from that profile; loading this companion does not authorize collection.
+
 Use this companion alongside the selected existing Windows Spec Agent skill. Read [recording and incident handling](references/recording-and-incidents.md) before product operation. Issue-reproduction recording is the default; full-session capture is for designated cases. Repository AGENTS.md activates this companion alongside original workflows; outside such a rule, invoking an original skill alone retains its original behavior.
 
 ## Recording policy (2026-10-20)

@@ -1,6 +1,6 @@
 # Official severity policy
 
-Authority: user-supplied **Bug Severity Definitions / UI/UX Severity Definitions** image, adopted 2026-10-21. Original pixels are retained in [severity-definitions.png](../assets/severity-definitions.png). Policy ID: `severity-definitions-2026-10-21`. This policy supersedes generic impact guidance and the old fixed PDR 2 Major rule. It is a grading rubric, not permission to test or publish. Source SHA256: 4482008D6984762CB151277AE8FC3F990C008CF5388ABE0756DB5971A71BDDB9.
+Authority: user-supplied **Bug Severity Definitions / UI/UX Severity Definitions** image, adopted 2026-10-21. Original pixels are retained in [severity-definitions.png](../assets/severity-definitions.png). Policy ID: `severity-definitions-2026-10-21`. This policy supersedes generic impact guidance and the old fixed-severity default. It is a grading rubric, not permission to test or publish. Source SHA256: 4482008D6984762CB151277AE8FC3F990C008CF5388ABE0756DB5971A71BDDB9.
 
 ## Functional bugs
 
@@ -30,7 +30,7 @@ Evidence sufficiency is independent of severity. The image's S3 wording about un
 
 Each new draft records `severityAssessment`: policy, category, level, criteria, rationale, evidence.status/refs/limitations, and remote.field/value/label/templateId/confirmed/observedRefs/rationale. The existing issue.severity remains the exact remote display label for compatibility. The JSON structure and CLI are in scripts/severity.ts and examples/severity.sample.json. Mapping reasons must explain semantic grade → observed template option; do not infer a backend option value from its display ordinal.
 
-For PDR the observed remote field is Severity(QA). Map S1→the live option numbered 1, S2→2, S3→3, S4→4. Common historical labels are 1 Critical/Blocking, 2 Major, 3 Normal, 4 Minor (Other); these are **remote labels**, not replacements for the rubric names (functional S3 Minor/S4 Trivial; UI/UX S4 Suggestion). Observe the current exact value/label/template and keep both. A differing template must be reconciled; never force 2 Major. For MyEdit/other products, labels such as Must Fix belong to their own scale: require an explicitly reviewed, live-option-supported mapping and rationale, never apply PDR ordinal semantics. Priority(RD) remains separate from severity.
+Read the selected product profile's severity mapping and observe the current exact field/value/label/template. Rubric levels and remote display ordinals are different concepts; never inherit another product's numeric semantics or force a fixed default. A differing template needs explicit reviewed mapping and rationale. Priority(RD) remains separate.
 
 ## Compatibility and approval
 

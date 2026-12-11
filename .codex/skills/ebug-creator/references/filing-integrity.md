@@ -46,4 +46,4 @@ readonly-api 已支援合法 text/html：必須是目前附件清單中的 .html
 
 ## 離線驗證範圍
 
-合成 fixtures、schema／hash 檢查與測試都不代表產品重播、遠端發布或 UI 驗收。1.8.0 沒有操作遠端 eBug 或 PDR；2026-10-30 已完成 Quick Guide 與英文合成範例的本機 Chrome 桌面／手機尺寸視覺驗收，見 [本版紀錄](browser-visual-acceptance-1.8.0.md)。其他未涵蓋範圍仍保留原狀態，歷史 1.7.2 驗收只適用原版本範圍。
+合成 fixtures、schema／hash 檢查與測試都不代表產品重播、遠端發布或 UI 驗收。1.8.0 沒有操作遠端 eBug 或 產品；2026-10-30 已完成 Quick Guide 與英文合成範例的本機 Chrome 桌面／手機尺寸視覺驗收，見 [本版紀錄](browser-visual-acceptance-1.8.0.md)。其他未涵蓋範圍仍保留原狀態，歷史 1.7.2 驗收只適用原版本範圍。

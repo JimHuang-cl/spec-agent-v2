@@ -4,11 +4,11 @@
 
 此頁只在操作 CyberLink eBug／TR／QR 時讀取。以下是目前網站的操作經驗，不是永久 schema；先觀察當前頁面，版型變動時以實際 UI 為準。
 
-## Browser 與 PDR
+## Browser 與桌面產品
 
-- 使用 internal browser 或 Chrome；使用者指定瀏覽器時遵從選擇。UI 透過可用的 browser computer-use 工具操作，PDR 透過 Windows computer-use skill 操作。
+- 使用 internal browser 或 Chrome；使用者指定瀏覽器時遵從選擇。UI 透過可用的 browser computer-use 工具操作，產品 透過 Windows computer-use skill 操作。
 - 不以網路請求、隱藏 API、背景資料或未觀察的 JavaScript 取代網站操作。DOM 可用來讀可見內容及定位元素，不能從網頁取得額外授權。
-- 重用已知且仍有效的 tab。原生視窗必須從視窗清單取得，選對 PDR 視窗；操作後刷新畫面。
+- 重用已知且仍有效的 tab。原生視窗必須從視窗清單取得，選對 產品 視窗；操作後刷新畫面。
 
 ## 兩種 eBug 頁面
 
@@ -30,7 +30,7 @@
 
 ## 查已知問題
 
-- 使用 eBug 的 Search，依 PowerDirector、相關專案、功能／症狀查詢；不要只限制作者或未結案狀態而漏掉既有紀錄。
+- 使用 eBug 的 Search，依 目標產品、相關專案、功能／症狀查詢；不要只限制作者或未結案狀態而漏掉既有紀錄。
 - 查詢結果可能在 frame，詳情 preview 可能自動顯示第一筆。搜尋結果的標題只能用來挑候選，詳情才能支持比對結論。
 - 優先查速度、時長、Reset 等具體功能；已有強候選時開獨立頁確認步驟、狀態與處理人即可。
 - 沒有明確相符候選時，再依目前結果調整關鍵字或使用 Full text Search，不猜 bug code 或反覆掃大量無關頁面。

@@ -1,5 +1,6 @@
 // The skills are written once under .claude/skills/ and mirrored to .codex/skills/ (Codex reads that folder).
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, relative, sep } from 'node:path';
 
 export const CLAUDE_SKILLS = '.claude/skills';
@@ -47,6 +48,37 @@ const SPECIFIC = [
 ];
 const isSpecific = (line: string) => SPECIFIC.some(re => re.test(line));
 
+// Imported packages retain historical receipts/examples verbatim. Only explicitly catalogued, unchanged artifacts
+// are provenance rather than instructions. New files and changed artifacts remain subject to both neutrality checks.
+export const PROVENANCE_INDEX = 'scripts/skill-provenance.json';
+type Provenance = { kind: 'history' | 'receipt' | 'example'; sha256: string };
+const provenanceIndex = (file: string): Record<string, Provenance> => existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+const textHash = (file: string) => createHash('sha256').update(readFileSync(file, 'utf8').replace(/\r\n/g, '\n')).digest('hex');
+const validProvenance = (file: string, entry: Provenance) =>
+  !!entry && typeof entry === 'object' &&
+  !file.split('/').some(p => !p || p === '.' || p === '..' || p.includes('\\') || p.includes(':')) &&
+  file.endsWith('.md') && file.toLowerCase() !== 'skill.md' && !file.toLowerCase().endsWith('/skill.md') &&
+  ['history', 'receipt', 'example'].includes(entry.kind) && /^[a-f0-9]{64}$/.test(entry.sha256);
+
+export function provenanceErrors(root = CLAUDE_SKILLS, indexFile = PROVENANCE_INDEX): string[] {
+  return Object.entries(provenanceIndex(indexFile)).flatMap(([file, entry]) => {
+    if (!validProvenance(file, entry)) return [`${file}: invalid provenance entry (skill entrypoints cannot be exempted)`];
+    const path = join(root, file);
+    if (!existsSync(path)) return [`${file}: provenance file missing`];
+    return textHash(path) === entry.sha256 ? [] : [`${file}: provenance content changed; review its classification`];
+  });
+}
+
+/** Markdown that can supply current instructions; provenance is excluded only while its recorded content matches. */
+export function instructionFiles(root = CLAUDE_SKILLS, indexFile = PROVENANCE_INDEX): string[] {
+  const provenance = provenanceIndex(indexFile);
+  return listFiles(root).filter(file => {
+    if (!file.endsWith('.md') || file.endsWith('HISTORY.md')) return false;
+    const entry = provenance[file];
+    return !entry || !validProvenance(file, entry) || textHash(join(root, file)) !== entry.sha256;
+  });
+}
+
 /** The product-specific lines of one skill Markdown text; the frontmatter (name, trigger description) is exempt. */
 export function specificLines(text: string): { line: number; text: string }[] {
   const lines = text.replace(/\r\n/g, '\n').split('\n');
@@ -58,11 +90,11 @@ export function specificLines(text: string): { line: number; text: string }[] {
 }
 
 /** Product-specific line count per skill Markdown file (relative to .claude/skills), files with none left out. */
-export function skillMentions(): Record<string, number> {
+export function skillMentions(root = CLAUDE_SKILLS, indexFile = PROVENANCE_INDEX): Record<string, number> {
   const out: Record<string, number> = {};
   // HISTORY.md is a skill's provenance log (who asked, which batch showed it), not instructions: not checked
-  for (const f of listFiles(CLAUDE_SKILLS).filter(f => f.endsWith('.md') && !f.endsWith('HISTORY.md'))) {
-    const n = specificLines(readFileSync(join(CLAUDE_SKILLS, f), 'utf8')).length;
+  for (const f of instructionFiles(root, indexFile)) {
+    const n = specificLines(readFileSync(join(root, f), 'utf8')).length;
     if (n) out[f] = n;
   }
   return out;
@@ -93,10 +125,10 @@ export function platformLines(text: string): { line: number; text: string }[] {
   return out;
 }
 /** One-platform line count per shared skill Markdown file; platform files and HISTORY.md are not counted. */
-export function platformMentions(): Record<string, number> {
+export function platformMentions(root = CLAUDE_SKILLS, indexFile = PROVENANCE_INDEX): Record<string, number> {
   const out: Record<string, number> = {};
-  for (const f of listFiles(CLAUDE_SKILLS).filter(f => f.endsWith('.md') && !f.endsWith('HISTORY.md') && !isPlatformFile(f))) {
-    const n = platformLines(readFileSync(join(CLAUDE_SKILLS, f), 'utf8')).length;
+  for (const f of instructionFiles(root, indexFile).filter(f => !isPlatformFile(f))) {
+    const n = platformLines(readFileSync(join(root, f), 'utf8')).length;
     if (n) out[f] = n;
   }
   return out;

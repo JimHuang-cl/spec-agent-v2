@@ -20,7 +20,7 @@ npm run review -- examples/batch.sample.json NEW-review-demo.html
 
 ## 任務與環境邊界
 
-草稿與 review 只需 Creator。另行授權 Windows／PDR 產品測試才讀同層 guard 的 SKILL.md 與 recording-and-incidents.md，並使用接收端既有 collector／FFmpeg；不自動啟動測試。影片導覽另需 FFmpeg／libx264／drawtext，缺少時仍可準備草稿與原片。
+草稿與 review 只需 Creator。另行授權 Windows／產品 產品測試才讀同層 guard 的 SKILL.md 與 recording-and-incidents.md，並使用接收端既有 collector／FFmpeg；不自動啟動測試。影片導覽另需 FFmpeg／libx264／drawtext，缺少時仍可準備草稿與原片。
 
 瀏覽器由接收端工具提供，不綁作者帳號；使用者自行完成 ECL 登入，token 不放進 ZIP、HTML 或 log。唯讀 API 只在明確選用時依 readonly-api.md 執行。一般 Creator 不依賴三個舊 skill，也不自動啟動 downstream verifier。八技能共用 runtime 包與獨立 Creator 不同，只有使用該包才讀其 RUNTIME-SETUP.md。
 

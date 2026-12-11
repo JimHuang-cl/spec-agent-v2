@@ -47,7 +47,7 @@ The batch digest binds all ticket fields, target/account/method, dispositions, s
 
 ## Draft issue
 
-New publication also requires optional-on-read `severityAssessment`, defined in [severity.md](severity.md) and `examples/severity.sample.json`. The existing severity string is the exact selected remote label. Missing legacy assessments render as gaps; no schema migration/recollection is required. Functional/UI-UX criteria, rationale, evidence sufficiency, remote option value/label/template and mapping rationale are independently checked. `scripts/severity.ts <config.json>` accepts severityAssessment, severity and ebugTarget.product/templateId. It is an offline consistency checker, not a native evidence judge. See the policy for label differences such as S3 Minor versus PDR 3 Normal.
+New publication also requires optional-on-read `severityAssessment`, defined in [severity.md](severity.md) and `examples/severity.sample.json`. The existing severity string is the exact selected remote label. Missing legacy assessments render as gaps; no schema migration/recollection is required. Functional/UI-UX criteria, rationale, evidence sufficiency, remote option value/label/template and mapping rationale are independently checked. `scripts/severity.ts <config.json>` accepts severityAssessment, severity and ebugTarget.product/templateId. It is an offline consistency checker, not a native evidence judge. See the policy for label differences such as S3 Minor versus the target app 3 Normal.
 
 Required: id, findingIds, source (spec/exploration/regression/ad-hoc/rd-pm), disposition draft, reason, exact title/description, feature, fullBuild, severity, owner, problemType, bugSource, previousBuild, generatedTestCase boolean. `reproduce` is `{observed, attempts}` with actual integers, attempts >0. `target` is `{product, productId, project, templateId, version, buildNo, trCode, releaseLabel?, qt?}`. Avoid an empty title/body as a substitute for hold.
 
@@ -140,7 +140,7 @@ HTML-contained delivery: see human-delivery.md. Only verified images / AI MD may
 
 ## 1.5.0 RD 附件補強
 
-新 QA 草稿套用 [RD evidence rules](rd-evidence.md)：來源專案 `[Source]`、user log／crash dump／Iris Log `[RD Log]`、HTML 主要 Result 紅框；Agentic Editor 額外核對相同重現時段的 Iris Log。原始檔保留，收集時不關閉 PDR。舊格式僅供歷史驗收，不表示已滿足新規則；RD 原文轉送保留原文與原附件。
+新 QA 草稿套用 [RD evidence rules](rd-evidence.md)：來源專案 `[Source]`、user log／crash dump／Iris Log `[RD Log]`、HTML 主要 Result 紅框；Agentic Editor 額外核對相同重現時段的 Iris Log。原始檔保留，收集時不關閉 產品。舊格式僅供歷史驗收，不表示已滿足新規則；RD 原文轉送保留原文與原附件。
 
 
 ### 1.5.1 新版紅框與內容審閱

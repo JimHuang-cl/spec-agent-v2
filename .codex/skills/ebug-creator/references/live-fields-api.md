@@ -12,9 +12,9 @@
 
 ## 未提交 UI 模擬觀測
 
-2026-12-02：PDR 25.0.11 / template 23147，Product PowerDirector、Creator BILL_KUO。版本／build 欄位存在，BugSource QA、BugBelongs RD；DueDate 空白且無必填星號；N/M 有必填標記，初值 0/0（不是實際重現結果）；previousBuild 必填、Yes/No/Unknown；ShortDescription 必填；Description 無星號，但原語意／證據 gate 仍要求完整內容；Severity 必填且初始空白；Priority 必填、預設 5 N/A。ProblemType 不存在；IssueReproducer 無獨立欄位。這次沒有提交、建立票、Save、Profile 寫入或上傳附件，不能聲稱發布／建立驗證通過。
+產品特定的過往表單觀測保留在該產品 profile 的 form history 分支。這些不是當前欄位預設值，也不是提交或建立驗收通過的證據。
 
-PDR 25.0.10 與 Qt template 的 metadata 顯示 ProblemType hidden，尚無對應 Create UI 模擬；QtUpgrade metadata 顯示 visible。不得把 23147 UI 結果推廣至這些 template，或把 metadata 等同 UI 實測。
+不得把歷史 UI 結果推廣到其他 template，或把 metadata 等同當次 UI 實測。
 
 ## DueDate 已接受的 API 限制（2026-12-02）
 

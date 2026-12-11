@@ -16,7 +16,7 @@
 在實際解壓的 ebug-creator 根目錄安裝鎖定依賴，執行 runtime check、合成 review 與 Sites 離線 planner，讀回實際輸出。
 依目前 Codex 實際辨識的位置安裝；如需連結，分別建立所需 skill 的入口並核對 realpath，不建立整個 skills 父目錄鏡像。
 檔案與命令測試不代表 Codex 已辨識；另在接收端技能清單確認名稱與路徑，尚未觀察到則保留 pending。
-不讀取或建立 token、不發布網站、不修改遠端 eBug、不啟動 PDR 或錄影。
+不讀取或建立 token、不發布網站、不修改遠端 eBug、不啟動 產品 或錄影。
 ```
 
 安裝後可執行 `npm test` 驗證包內合成回歸；不需從主專案複製 node_modules。FFmpeg、Sites、internal browser 與接收端 Codex 技能辨識仍是各自的外部能力，單包離線檢查不會認證它們。

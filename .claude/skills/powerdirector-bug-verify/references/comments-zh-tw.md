@@ -87,11 +87,11 @@
 | Short Description | 可編輯時寫「功能／範圍＋驗證報告」，例如「Effect／Overlay Room－3 筆 bug 驗證」。不照貼長篇 TR 標題或未測的語言清單。 |
 | Test Result | 固定格式「Bug Verify [OK=4 & NG=1] (25.0.1014.1)」，結果在前，實測完整版號放最後的括號。計數為 0 時省略該項，例如「Bug Verify [OK=5] (25.0.1109.0)」或「Bug Verify [NG=2] (25.0.1109.0)」。兩項皆為 0 時省略整組方括號。OK＝本份 QR 原始驗證通過；NG＝本份 QR 原始驗證失敗。只計已完成判定的項目，不把未完成算成 NG，也不將加測異常算成原始 NG。未完成項目、適用範圍與加測異常仍在 Details 說明；未完成可由後續新 QR 接續驗證，但不因此自行建新 QR 或省略目前限制。數字依本份實際結果填寫，不沿用其他 QR 統計。 |
 | Testing Date | 填實際測試日期，不以建單或送出日期代替；跨日測試在 Details 補實際日期範圍。 |
-| Product Version | 寫產品、版本別、實測完整版號，例如「PowerDirector 365 25.0.1014.0」，作為整份 QR 的主要版本依據。 |
+| Product Version | 寫產品、版本別、實測完整版號，例如「<產品> <版本別> <實測完整 build>」，作為整份 QR 的主要版本依據。 |
 | Build Day | 依欄位實際定義與 build 資料填寫；若是日期碼可填「1014」，不從測試日期推算。 |
 | Build NO | 填實測 build；沒有獨立 SR 欄位時可用「25.0.1014.0；SR：VDE260916-03」。 |
-| Software Environment | 集中記錄已確認的 OS、PDR 介面語言及相關服務環境，例如「Windows 11 Pro 64-bit；PDR 英文介面；Stage」。有獨立欄位就使用它，只有缺少對應欄位時才補到 Details。 |
-| OS Language | 填實際 OS 語言；不以 PDR 介面語言或 system locale 推定。沒有正確 OS 選項時不亂選，在環境文字或 Details 註明實際 OS 與選項缺漏。 |
+| Software Environment | 集中記錄已確認的 OS、產品 介面語言及相關服務環境，例如「Windows 11 Pro 64-bit；產品 英文介面；Stage」。有獨立欄位就使用它，只有缺少對應欄位時才補到 Details。 |
+| OS Language | 填實際 OS 語言；不以 產品 介面語言或 system locale 推定。沒有正確 OS 選項時不亂選，在環境文字或 Details 註明實際 OS 與選項缺漏。 |
 | Test Result Details | 先寫整體結果與共用條件，再依下方範本一筆 bug 一個完整區塊，集中該筆結果、限制、時間與證據。區塊以編號、完整 bug code、短主題、空行及分隔線區分；證據逐項條列，區塊內不重複 bug code 與共用版本。 |
 | 每筆 State | 依原始問題實測結果及網站實際選項填寫。加測新異常另記，不直接混成原始問題失敗；選項不足時在 Details 說明，不硬套狀態。 |
 | 每筆 Reason | 繁中 1–2 句，寫「測了什麼＋具體結果＋次數」。共用版本與前提不逐筆重複；該筆條件不同才補充。 |

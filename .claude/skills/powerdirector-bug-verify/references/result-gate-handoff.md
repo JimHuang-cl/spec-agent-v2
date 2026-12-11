@@ -45,7 +45,7 @@ QR begin 還核對同批已準備／已發布 comment 的內容 hash，不允許
 
 既有未宣告 result_gate 的歷史狀態可原樣 reconcile／接續，不重新初始化、不添加重試或清除既有身份。工具不能防止操作者刻意建立 legacy context；新工作必須依本規則啟用 gate，亦不能宣稱本機防呆可限制直接手動網站操作。
 
-## 2. Creator → PDR verifier
+## 2. Creator → product verifier
 
 Creator v1.12.x 沿用相同 schema／發布收據；直接讀既有 manifest，必要時指定原 batch.json＋issue_id 補精確 reproduction/expectedSourceRefs。不解析 Markdown 推測步驟、不要求 repo verifier 的 Test Case 路徑可執行。
 
@@ -73,9 +73,9 @@ python -B scripts/verification_result.py handoff <config.json> <交接-r1.json>
 
 `python -B -m unittest discover -s scripts -p "test_*.py" -v`
 
-合成測試覆蓋原案／加測分離、缺步驟／證據／版號錯誤、對外內容漂移、未完成排除、重複 BugCode、歷史與本次分離、遠端差異、素材換檔、legacy 缺口及 CLI 不覆寫。測試不接觸 PDR／eBug，也不代表網站實測。
+合成測試覆蓋原案／加測分離、缺步驟／證據／版號錯誤、對外內容漂移、未完成排除、重複 BugCode、歷史與本次分離、遠端差異、素材換檔、legacy 缺口及 CLI 不覆寫。測試不接觸 產品／eBug，也不代表網站實測。
 
-Windows 格式驗收：先在目前 Python 安裝 PyYAML，再用 `python -X utf8 -B <skill-creator>/scripts/quick_validate.py <skill-folder>`；UTF-8 旗標避免系統 cp950 誤讀繁中。PyYAML 僅格式驗收使用，PDR 產生器與發布狀態工具仍只需 Python 標準函式庫。
+Windows 格式驗收：先在目前 Python 安裝 PyYAML，再用 `python -X utf8 -B <skill-creator>/scripts/quick_validate.py <skill-folder>`；UTF-8 旗標避免系統 cp950 誤讀繁中。PyYAML 僅格式驗收使用，產品 產生器與發布狀態工具仍只需 Python 標準函式庫。
 
 
 ## 1.25.1 可攜路徑修正

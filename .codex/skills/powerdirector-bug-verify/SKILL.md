@@ -3,15 +3,19 @@ name: powerdirector-bug-verify
 description: 驗證 CyberLink eBug／TR 中的 PowerDirector PC 修復，先用原 bug 舊版重現，再用待驗證版本驗證，依修正資訊安排每筆最多 30 分鐘的高影響延伸測試、附證據與繁中 comment，並準備 QR 草稿。適用於 bug verify、修復回歸、side effect check；不適用於 PM 規格測試案例產生。
 ---
 
-# PowerDirector bug 驗證
+# 桌面產品 bug 驗證
 
-現行版本 **1.33.9**。版本一致性只核對完整版號／build；365、Essential 等版本類型及 SR 照實記錄，差異不作為阻擋條件。唯讀實例驗收見 [QR261112-0010](references/qr261112-0010-readonly-acceptance-1.33.9.md)。
+In this checkout, read `preferences/qa-reports.md`, `preferences/ebugs.md` and, before actual testing, the applicable run preferences. Read the feature's knowledge brief with `--for verify`. Repository prohibitions and current authorization take precedence over imported comment/publication instructions.
+
+**Repository product profile (2026-12-11).** Resolve the task's product/platform and run `node scripts/profile.ts <product> powerdirector-bug-verify --platform <platform>` from the repo root. Apply that profile's installation discovery, product identity and environment examples. A missing product configuration is a gap; do not borrow another product's paths or assume a build.
+
+現行版本 **1.33.9**。版本一致性只核對完整版號／build；365、Essential 等版本類型及 SR 照實記錄，差異不作為阻擋條件。唯讀實例驗收見 [唯讀實例](references/qr261112-0010-readonly-acceptance-1.33.9.md)。
 
 版本 **1.33.8**。QR 保存回查及最終稽核重新核對標準摘要，接續舊發布紀錄亦適用。
 
 版本 **1.33.7**。新建與修改 QR 的對外摘要一律省略零計數，歷史唯讀回查接受原格式。
 
-版本 **1.33.6**。實測前必須主動提醒並核對目標 TR 與新版 PDR About 的完整 build。
+版本 **1.33.6**。實測前必須主動提醒並核對目標 TR 與新版 產品 About 的完整 build。
 
 版本 **1.33.5**。eBug 上傳前逐檔檢查 100 MB 上限，見 [上傳證據](references/ecl-workflow.md#上傳證據)。
 
@@ -19,7 +23,7 @@ description: 驗證 CyberLink eBug／TR 中的 PowerDirector PC 修復，先用�
 
 版本 **1.33.3**。按任務載入規則，瀏覽器只回傳當前驗證所需欄位。詳見 [版本紀錄](references/release-history.md)。
 
-實測前先向使用者列出目標 TR、bug code、TR 要求的完整 build 與新版 PDR About 實際 build。兩者一致才執行新版驗證，未確認或不符時暫停受影響案件的新版驗證。每次切版或接續重新核對。舊版重現依原案版本獨立記錄。先核對現有紀錄及使用者授權。依指定範圍執行，沿用有效授權。QR 正式提交需明確授權，結果不明先回查。缺關鍵步驟、判定或證據時記未完成。用繁中台灣用語，保留 bug code、build、SR 與素材原名。
+實測前先向使用者列出目標 TR、bug code、TR 要求的完整 build 與新版 產品 About 實際 build。兩者一致才執行新版驗證，未確認或不符時暫停受影響案件的新版驗證。每次切版或接續重新核對。舊版重現依原案版本獨立記錄。先核對現有紀錄及使用者授權。依指定範圍執行，沿用有效授權。QR 正式提交需明確授權，結果不明先回查。缺關鍵步驟、判定或證據時記未完成。用繁中台灣用語，保留 bug code、build、SR 與素材原名。
 
 ## 按任務載入
 

@@ -16,7 +16,7 @@ import { CHANGES, COLUMNS, ROOT, arg, assertIds, draftsDir, featureDir, readMani
 import { parseCsv } from './lib/csv.ts';
 import { parseQuestions, readAnswers, readSettled } from './lib/questions.ts';
 import { linkBlocks } from './lib/links.ts';
-import { lintRegressions, skillDiffs, platformRegressions } from './lib/skills.ts';
+import { lintRegressions, skillDiffs, platformRegressions, provenanceErrors } from './lib/skills.ts';
 import { KB_ID, applicable, knowledgeHash, loadKnowledge } from './lib/knowledge.ts';
 
 const [feature, platform] = process.argv.slice(2);
@@ -344,6 +344,7 @@ if (draft && reqText) {
 }
 
 const skillDrift = skillDiffs();
+for (const error of provenanceErrors()) warnings.push(`Skill provenance: ${error}`);
 if (skillDrift.length) warnings.push(`.codex/skills differs from .claude/skills (${skillDrift.length} file(s), e.g. ${skillDrift[0]}): run node scripts/sync-skills.ts`);
 // Product-neutral skills (user, 2026-12-01): a skill file gained product, feature or ticket mentions
 const skillSpecific = lintRegressions();

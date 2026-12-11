@@ -6,7 +6,7 @@
 
 1.14.2 更新：[反向驗證](reverse-audit-1.14.2.md)。以下歷史介面敘述以此更新為準。新 QA 核准一律套 current-policy；既有真實 approval 仍按原身分續作。resume 的 gaps 是當前動作缺口，creationGaps 是另列的建立前缺口；readback-existing／reconcile-before-create 不因建立前收據過期而要求重審或重查。record 仍驗證實際建立當時的 creationGaps。無 direct upload 不要求容量收據。complete 事件的 receiptRef 須指向 batch base 下（絕對路徑亦支援）實際 workflow record JSON，且 issue/digest/review/BugCode/status/文字及附件驗證一致，才返回 complete；缺少時保持 readback-existing，先找回本地既有收據，必要時才重讀遠端，不重建。
 
-本版是本地實作；不授權遠端 Create／Save／upload／comment、憑證讀取或 PDR 測試。交接 ZIP 內「已核准全部項目」是歷史敘述，不當成其他任務的操作授權。以下 fixtures 都是合成，不可拿來對真實案件發單。
+本版是本地實作；不授權遠端 Create／Save／upload／comment、憑證讀取或 產品 測試。交接 ZIP 內「已核准全部項目」是歷史敘述，不當成其他任務的操作授權。以下 fixtures 都是合成，不可拿來對真實案件發單。
 
 ## Source 預設一包 ZIP（source-zip-v1）
 
@@ -17,9 +17,9 @@ node --import tsx scripts/source-bundle.ts examples/source-bundle.sample.json NE
 node --import tsx scripts/source-bundle.ts verify NEW-source-directory/source-bundle.json ACTUAL-downloaded-source.zip
 ```
 
-輸入只列明確檔案及 member 安全相對路徑／sourceRefs。工具不讀 token、不自動發現媒體或關閉 PDR。預設輸出 `[Source] <id>-Repro.zip`、`README-REPRO.txt`、`SHA256SUMS`、`source-bundle.json` 與 `issue-patch.json`。patch 的 attachments 要**合併**其他附件；同一來源列改為 ZIP member，不能再上傳一份 direct Source，也不能以替換整份 attachments 省略證據／log。
+輸入只列明確檔案及 member 安全相對路徑／sourceRefs。工具不讀 token、不自動發現媒體或關閉 產品。預設輸出 `[Source] <id>-Repro.zip`、`README-REPRO.txt`、`SHA256SUMS`、`source-bundle.json` 與 `issue-patch.json`。patch 的 attachments 要**合併**其他附件；同一來源列改為 ZIP member，不能再上傳一份 direct Source，也不能以替換整份 attachments 省略證據／log。
 
-新 QA Issue 設 `sourcePolicy: "source-zip-v1"`、`sourceBundle` 為生成的 receipt；保留其附件列／archivedIn，及原有 reproduction.requiredFiles／requiredFixturePaths。不要把 member 路徑假稱已在 PDR 打開；專案相依關係未驗證就保留缺口。packaging 不等於 native replay。完成 Source 包裝後才定稿引用、Description／MD／HTML、核准及 exact receipt；不靠補 hash 生成執行證據。
+新 QA Issue 設 `sourcePolicy: "source-zip-v1"`、`sourceBundle` 為生成的 receipt；保留其附件列／archivedIn，及原有 reproduction.requiredFiles／requiredFixturePaths。不要把 member 路徑假稱已在 產品 打開；專案相依關係未驗證就保留缺口。packaging 不等於 native replay。完成 Source 包裝後才定稿引用、Description／MD／HTML、核准及 exact receipt；不靠補 hash 生成執行證據。
 
 **100 MB = 100,000,000 bytes**，來源總量及最終 ZIP 均須嚴格小於此值。先 stat 來源總量，再讀取／壓縮，壓縮後再檢查。這是本地 Source 包裝政策，不是伺服器最大值、不涵蓋全部 diagnostic／recording 大小。超出時報具體缺口；不得默默刪檔、拆包、轉碼或增加上傳測試。可提出新的明確交付方案並依變更範圍審核。
 

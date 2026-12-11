@@ -7,6 +7,7 @@
 //   node scripts/capabilities.ts --json        the same as JSON (for the skill)
 // What each capability needs from the person (files, decisions, sign-ins) is in .claude/skills/capabilities/SKILL.md;
 // this script only answers "is this computer ready".
+// Imported workflows separately list checks that only the current agent session can establish.
 import { STATE_HOME } from './lib/legacy-names.ts';
 import { PYTHON } from './lib/python.ts';
 import { spawnSync } from 'node:child_process';
@@ -20,6 +21,15 @@ const file = (...p: string[]) => existsSync(join(...p));
 
 type Check = { id: string; label: string; ok: boolean; detail: string; fix: string };
 const checks: Record<string, () => Check> = {
+  windows: () => ({ id: 'windows', label: 'Windows desktop host', ok: platform() === 'win32', detail: platform(), fix: 'Use an interactive Windows desktop for this workflow' }),
+  creatorDeps: () => { const roots = [ROOT, join(ROOT, '.claude', 'skills', 'ebug-creator')];
+    const ok = ['tsx', 'yaml'].every(name => roots.some(root => file(root, 'node_modules', name)));
+    return { id: 'creatorDeps', label: 'Creator Node runtime (tsx, yaml)', ok, detail: ok ? 'packages present' : 'skill runtime packages not installed', fix: 'Follow the imported skill sharing guide to set up its package runtime when needed' }; },
+  pythonStdlib: () => { const r = spawnSync(PYTHON, ['-I', '-c', 'import sys; print(sys.version_info.major)'], { encoding: 'utf8', timeout: 15_000 });
+    const ok = r.status === 0 && r.stdout.trim() === '3';
+    return { id: 'pythonStdlib', label: 'Python 3 standard-library runtime', ok, detail: ok ? PYTHON : 'not available', fix: 'Set up Python 3 or SPEC_AGENT_V2_PYTHON (README › Setup 2)' }; },
+  ffmpeg: () => { const ok = !!has('ffmpeg', ['-version']) && !!has('ffprobe', ['-version']);
+    return { id: 'ffmpeg', label: 'FFmpeg and ffprobe for actual recording', ok, detail: ok ? 'on PATH; capture still needs a live check' : 'not both on PATH', fix: 'Supply a verified local recorder runtime per the recording skill; screenshot-only testing does not need recording' }; },
   node: () => { const [a, b] = process.versions.node.split('.').map(Number); const ok = a > 22 || (a === 22 && b >= 18);
     return { id: 'node', label: 'Node 22.18 or newer', ok, detail: process.versions.node, fix: 'Install Node LTS 22.18+ (README › Setup 2)' }; },
   deps: () => ({ id: 'deps', label: 'npm packages installed', ok: file(ROOT, 'node_modules', 'mupdf'), detail: file(ROOT, 'node_modules') ? 'node_modules present' : 'no node_modules', fix: 'npm install' }),
@@ -51,12 +61,15 @@ const checks: Record<string, () => Check> = {
 };
 
 // capability → the checks it needs (required) and those that only help (optional)
-const CAPS: { id: string; name: string; need: string[]; optional?: string[] }[] = [
+const CAPS: { id: string; name: string; need: string[]; optional?: string[]; manual?: string[] }[] = [
   { id: 'table', name: 'Test-case table from a spec (spec-agent-v2)', need: ['node', 'deps'], optional: ['macos', 'swift', 'figmaMcp', 'atlassianMcp'] },
   { id: 'run-android', name: 'Run a table on an Android phone', need: ['node', 'deps', 'adb', 'appium'], optional: ['seat', 'python'] },
   { id: 'run-ios', name: 'Run a table on the QA iPhone', need: ['node', 'deps', 'macos', 'xcode', 'appium'], optional: ['seat', 'python'] },
   { id: 'ebugs', name: 'Draft and file eBugs (ebug-draft-generator, ebug-tr-filer)', need: ['node', 'python', 'ecl'] },
   { id: 'qr', name: 'Verify a TR\'s bugs and file its QA Report (qa-report)', need: ['node', 'python', 'ecl', 'adb', 'appium'] },
+  { id: 'creator', name: 'Imported drafting and publication workflow (ebug-creator)', need: ['node', 'creatorDeps'], manual: ['Verify current agent browser tools and scoped live access needed by the task; load its product profile'] },
+  { id: 'desktop-verify', name: 'Imported desktop fix verification (product-profile verifier)', need: ['windows', 'pythonStdlib'], manual: ['Verify current agent desktop/browser tools, selected app/builds and fixtures; this is not a generic PC table driver'] },
+  { id: 'desktop-recording', name: 'Bounded desktop reproduction recording (recording companion)', need: ['node', 'windows', 'ffmpeg'], manual: ['Verify the authorized interactive desktop and actual capture/probe health; installation does not prove recording works'] },
   { id: 'design', name: 'Design check: app against the Design Figma (figma, conformance)', need: ['node', 'python', 'figmaMcp', 'adb', 'appium'], optional: ['figmaToken'] },
   { id: 'figma-data', name: 'Full Design Figma data (figma, source)', need: ['node', 'figmaMcp'], optional: ['figmaToken'] },
   { id: 'mui', name: 'MUI (translation and truncation) phase', need: ['node', 'deps', 'adb', 'appium'], optional: ['ecl'] },
@@ -74,13 +87,14 @@ const caps = want ? CAPS.filter(c => c.id === want) : CAPS;
 if (want && !caps.length) { console.error(`No capability "${want}". Ids: ${CAPS.map(c => c.id).join(', ')}`); process.exit(2); }
 const cache = new Map<string, Check>(), run = (id: string) => { if (!cache.has(id)) cache.set(id, checks[id]()); return cache.get(id)!; };
 const out = caps.map(c => { const need = c.need.map(run), opt = (c.optional ?? []).map(run);
-  return { id: c.id, name: c.name, ready: need.every(x => x.ok), missing: need.filter(x => !x.ok), optional_missing: opt.filter(x => !x.ok) }; });
+  return { id: c.id, name: c.name, ready: need.every(x => x.ok) && !c.manual?.length, missing: need.filter(x => !x.ok), optional_missing: opt.filter(x => !x.ok), verification_needed: c.manual ?? [] }; });
 const products = (() => { try { return readdirSync(join(ROOT, 'library'), { withFileTypes: true }).filter(d => d.isDirectory() && existsSync(join(ROOT, 'library', d.name, 'product.json'))).map(d => d.name); } catch { return []; } })();
 
 if (json) { console.log(JSON.stringify({ products, capabilities: out }, null, 1)); process.exit(0); }
 console.log(`Products in this checkout: ${products.join(', ') || 'none'}\n`);
 for (const c of out) {
-  console.log(`${c.ready ? '✓ Ready  ' : '✗ Missing'}  ${c.name}  [${c.id}]`);
+  console.log(`${c.ready ? '✓ Ready  ' : c.missing.length ? '✗ Missing' : '? Verify '}  ${c.name}  [${c.id}]`);
   for (const m of c.missing) console.log(`             needs ${m.label} (${m.detail}) → ${m.fix}`);
   for (const m of c.optional_missing) console.log(`             optional: ${m.label} (${m.detail}) → ${m.fix}`);
+  for (const task of c.verification_needed) console.log(`             agent check: ${task}`);
 }

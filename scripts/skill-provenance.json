@@ -1,0 +1,142 @@
+{
+  "ebug-creator/CHANGELOG.md": {
+    "kind": "history",
+    "sha256": "01799defb04d902d3f7a402bd7142d1dccc87cd7c019053e7fe5430fb06944ae"
+  },
+  "ebug-creator/assets/final-audit-1.12.0/scenario/human/[For AI] PORTABLE-1120-Reproduction.md": {
+    "kind": "example",
+    "sha256": "cef8071ea1a03a8ab3af942e9749b1421d6e3cc4636ebd2473d5626d1606fe2b"
+  },
+  "ebug-creator/examples/bf045-guide-sync.md": {
+    "kind": "example",
+    "sha256": "443ca9d9b7675c24293f3e4d7bf96cac02918192e39c93ee5868307d903bca85"
+  },
+  "ebug-creator/examples/bf045-publication.md": {
+    "kind": "example",
+    "sha256": "0ef4f51be6167c8046e8652f861fccee06e679c5ba1e226f7a0cf6194f32802c"
+  },
+  "ebug-creator/examples/bf045-userlog-maintenance.md": {
+    "kind": "example",
+    "sha256": "0d0dbbc509c4ab4f0d0459585e6bddc2ad74342e3e3247b039555288749fa80a"
+  },
+  "ebug-creator/examples/readonly-api-live-0057-0058.md": {
+    "kind": "example",
+    "sha256": "2779afee10215a9ef760ed1da177a204c9ce12f39230c152eadc1f91ef17e3a2"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.10.1.md": {
+    "kind": "receipt",
+    "sha256": "8ad0098adade5927df949b60fab7f8195d89f78269c18e043d05d689c6ca1de5"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.11.0.md": {
+    "kind": "receipt",
+    "sha256": "7c6b4d2450d0feaa0031c5b653abd97a22bd3493fb58d0da68ee449db0bee4e1"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.11.1.md": {
+    "kind": "receipt",
+    "sha256": "537aa03aff991b59e72bc34b3cc1e0a6978548d9c54cab78fccd9dc61a263d57"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "5b4b8cb6da0c38d0c50e116bd2555ca7473a8a64c79f9460d05ae54efa443b16"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.7.2.md": {
+    "kind": "receipt",
+    "sha256": "99ff3bf730efd7bb2ff923e2693bb2a1e71d5e1e25b60b3bb60976696ecc2f8a"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.8.0.md": {
+    "kind": "receipt",
+    "sha256": "8f4a92d74aa98c1c65c796a8f9fb46f014cd2418a7b48071b2b88c9319277264"
+  },
+  "ebug-creator/references/browser-visual-acceptance-1.9.0.md": {
+    "kind": "receipt",
+    "sha256": "1237fdef5084c97b76ce4151dcd6a26e58a959387f594904911ab0e991ab9acd"
+  },
+  "ebug-creator/references/codex-recognition-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "a71d933ac4a77f29cbcbd00e25ebefe5cd0ca1571b036ac3a0f50a5a7c42bf2e"
+  },
+  "ebug-creator/references/delivery-audit-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "365e2a28750fa08ebaad36117e72f244e700e0f05b2ef1991fbeb7ff1859303c"
+  },
+  "ebug-creator/references/figma-audit-1.15.1.md": {
+    "kind": "receipt",
+    "sha256": "e2da77dd42acde115ee5a5830b0aca345241b0d35ba44659c59ab99b36c450f3"
+  },
+  "ebug-creator/references/figma-audit-1.15.2.md": {
+    "kind": "receipt",
+    "sha256": "088cf789b9d9abd663169c3864116380a8e92ed68fdde32a6d2e1f5020e3a199"
+  },
+  "ebug-creator/references/final-audit-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "65b114a8db021de7377b7ffb560555d923c8a0c1f2e1b7c9754d7b7d3303d61a"
+  },
+  "ebug-creator/references/gate-audit-1.14.1.md": {
+    "kind": "receipt",
+    "sha256": "4769e38b1ab33ceee36b06c2f3cc6d1c12d765321e01f42ea84e495d0c483132"
+  },
+  "ebug-creator/references/offline-invocation-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "b1a62d3eade448ac4525c2dc09b135227722a05a71a7186e131d23178e7bd2bf"
+  },
+  "ebug-creator/references/performance-1.17.60.md": {
+    "kind": "history",
+    "sha256": "c501f2a8bb0d4e3623058519ac94243b3f87519cd6ef9d3c07de657f182def51"
+  },
+  "ebug-creator/references/repository-rules-1.12.0.md": {
+    "kind": "history",
+    "sha256": "5873caed935d5dbe9d928fabfd243fc4ad7af7239ddf01387a35d7c817a46b43"
+  },
+  "ebug-creator/references/sharing-history-1.17.59.md": {
+    "kind": "history",
+    "sha256": "ead1ff982c91a8da90159165ba001c187459c8c80c2af37a38d147c035e13f6c"
+  },
+  "ebug-creator/references/sites-live-auth-1.11.1.md": {
+    "kind": "receipt",
+    "sha256": "959e0a95ce78b44ddc70dd2d4c3d094deede4850b1383129c78c3c1fadb426e5"
+  },
+  "ebug-creator/references/standalone-acceptance-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "bb07427c66812ce490e4e49f97024e1beaff3ad63de91e3926306bdf8a650357"
+  },
+  "ebug-creator/references/validation-1.10.1.md": {
+    "kind": "receipt",
+    "sha256": "0245ae71a5ebd174252b6ef166098f42938cc21145e4dde819abb3b792d2559b"
+  },
+  "ebug-creator/references/validation-1.10.md": {
+    "kind": "receipt",
+    "sha256": "b27314146cb71acd968ce4f161a53f958b744d27ffe731e7ae69e944c6ae090e"
+  },
+  "ebug-creator/references/validation-1.11.0.md": {
+    "kind": "receipt",
+    "sha256": "0504efea61dedb6dd6bba0684025b43639d6e8d0ac0ca59a68f0f23b0e80d6d5"
+  },
+  "ebug-creator/references/validation-1.11.1.md": {
+    "kind": "receipt",
+    "sha256": "b3ea79475680a2ef964dbb68fc2026020c28afea9f66e111b1700954fca74371"
+  },
+  "ebug-creator/references/validation-1.12.0.md": {
+    "kind": "receipt",
+    "sha256": "4eaa78005ac41bd462d78c0d4c5404834be4e0cc258d4a7443f53b44414dc011"
+  },
+  "ebug-creator/references/visual-attempt-latest-1.11.1.md": {
+    "kind": "receipt",
+    "sha256": "07d99032b3acefc2b5a5d41e4a5a185aaecea0e00b9b5981150c62b08bb92ff3"
+  },
+  "powerdirector-bug-verify/references/browser-visual-acceptance-1.25.2.md": {
+    "kind": "receipt",
+    "sha256": "830fc9049c4b7bc76c76833347f05e48f9d7d1277a887b7ec817771cb9b30793"
+  },
+  "powerdirector-bug-verify/references/qr261112-0010-readonly-acceptance-1.33.9.md": {
+    "kind": "receipt",
+    "sha256": "302fd281f635f37cae9f9b5631da6a4b30d0edaca081f21c276cfddccfb09eb6"
+  },
+  "powerdirector-bug-verify/references/reference-alignment-1.30.1.md": {
+    "kind": "receipt",
+    "sha256": "f722a9a8a9873bbb0f6f92374ce983a4d11558fda7ee3b125cffbfa61300eeb4"
+  },
+  "powerdirector-bug-verify/references/release-history.md": {
+    "kind": "history",
+    "sha256": "8cdc762e282b9f920d2cd4b59ed0001cf2d43d58ea3bad90c9dbe9bee16a8c55"
+  }
+}

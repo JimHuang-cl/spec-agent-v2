@@ -794,6 +794,9 @@ current list.
 | `ebug-draft-generator` | eBug drafts from failed cases |
 | `ebug-tr-filer` | Dedupe, format check, review page, filing through the IF3 API, read-back (needs `~/.ecl_token`) |
 | `qa-report` | Verify a TR's bugs on its build and file the QA Report (needs `~/.ecl_token`) |
+| `ebug-creator` | Imported drafting/review/publication workflow; loads the selected product profile before using title, field or diagnostic policies (separate Node/tsx/yaml runtime) |
+| `powerdirector-bug-verify` | Imported desktop fix-verification workflow with old/new-build evidence and QR preparation; needs the product's PC profile and agent desktop/browser tools |
+| `spec-agent-recording-guard` | Bounded issue-reproduction recording and incident evidence; actual recording additionally needs FFmpeg/ffprobe and a usable Windows desktop |
 | `figma` | Full Design Figma data (source) and the design check against the app (conformance) |
 | `at-conversion` | A finished table (Android, or iOS where the product has an iOS AT repo) → AT checklist in the team's sheet format and pytest code in that repo's shape |
 | `domain-knowledge` | Facts no spec states, filed at CyberLink, product or feature scope |
@@ -807,6 +810,15 @@ platform's file (`run-ios.md` / `run-android.md`, `code-ios.md` / `code-android.
 `node scripts/skill-lint.ts` holds both. Each `SKILL.md` opens with the team preferences file for its work
 (`preferences/<topic>.md`) and its knowledge step. A skill's `HISTORY.md` records why its rules exist. The eBug skills
 share their spec agent v2 rules in `ebug-tr-filer/references/spec-agent-v2-overlay.md`.
+
+The imported workflows use product profiles too. The writing corpus under `library/myedit/profile/` supplies
+product-specific examples; its name-only `product.json` does not configure a live app or filing target. Historical
+receipts, examples and source snapshots listed in `scripts/skill-provenance.json` retain their original content and
+are not current instructions. The index hashes UTF-8 text with CRLF normalized to LF, so it is stable across Git
+checkouts. Changed/missing artifacts fail provenance validation; uncatalogued/new Markdown is checked normally,
+and entrypoints cannot be exempted. Active product rules must move into profiles, never into that index. The existing
+neutrality baselines were not raised. Readiness for the imported workflows is reported separately from agent-only
+desktop/browser checks; these workflows do not implement the planned generic PC table driver.
 
 **Edit skills under `.claude/skills/` only**, then copy them to `.codex/skills/`:
 

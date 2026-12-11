@@ -46,6 +46,9 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Bugs, verifies and reports | Draft eBugs from a run's failures and show them on a review page | `ebug-draft-generator` | `ebugs` |
 | Bugs, verifies and reports | Dedupe, format-check and file the reviewed eBugs on a TR | `ebug-tr-filer` | `ebugs` |
 | Bugs, verifies and reports | Verify a TR's bugs on its build and file the QA Report | `qa-report` | `qr` |
+| Bugs, verifies and reports | Imported drafting/review/publication workflow with product-specific profiles | `ebug-creator` | `creator` |
+| Bugs, verifies and reports | Imported desktop old/new-build fix verification and QR preparation | `powerdirector-bug-verify` | `desktop-verify` |
+| Design, Figma, AT and pages | Bounded desktop issue-reproduction recording and incident evidence | `spec-agent-recording-guard` | `desktop-recording` |
 | Design, Figma, AT and pages | Design check: does the app match the Design, screen by screen | `figma` (conformance) | `design` |
 | Design, Figma, AT and pages | Full Design Figma data (geometry, styling, text, variables, arrows) | `figma` (source) | `figma-data` |
 | Design, Figma, AT and pages | Convert a finished table to an AT checklist (team sheet format) and pytest code | `at-conversion` | `at` |
@@ -64,6 +67,13 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Knowledge, rules and upkeep | Check this computer's setup, and fix what is missing | `scripts/capabilities.ts`, README › Setup | (all) |
 
 ## What each one needs
+
+**Imported QA workflows** (`creator`, `desktop-verify`, `desktop-recording`)
+- Bring: the product/platform, source findings or target TR/builds, fixtures and requested scope. Load `profile.ts <product> <skill> --platform <platform>` before choosing product-specific titles, fields, diagnostics or installation paths.
+- Runtime: Creator has its own Node/tsx/yaml setup. The desktop verifier needs Python 3 and current agent desktop/browser tools. Actual recording additionally needs Windows, verified FFmpeg/ffprobe and a usable interactive desktop; missing recording does not prevent screenshot-only testing.
+- Access and decisions: apply repository eBug/run/QA preferences and current authorization. Imports, historical approvals and installation do not permit testing or publication. Read the applicable product profile branch instead of inheriting historical examples.
+- Readiness: `verification_needed` lists checks a CLI cannot establish, such as current agent tools, builds, browser access and capture health. Report these as pending verification even when packages are installed. These workflows do not implement the planned generic PC table driver.
+- Say: "Prepare these findings with the imported creator", "Verify this desktop TR", or "Record this authorized reproduction".
 
 **Spec → table** (`spec-agent-v2`)
 - Bring: the spec files (PM, Design, MX PDFs), the Figma links (a Kanban item: `SPEC:` is PM, `Guideline:` Design) or
@@ -232,6 +242,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 - Skills are edited under `.claude/skills/` only and copied to `.codex/skills/` with `node scripts/sync-skills.ts`.
   `node scripts/skill-lint.ts` keeps them product-neutral and keeps one platform's detail in that platform's file;
   `node scripts/page-lint.ts` holds pages to the shared components.
+- Provenance: `scripts/skill-provenance.json` catalogues unchanged historical receipts/examples/source snapshots by canonical-text SHA-256. It is not an allowlist for current rules: never put an active procedure or entrypoint there. Missing/changed artifacts fail validation and new files are linted normally; active product rules belong in profiles. Baselines may only decrease.
 - Say: "Commit and push."
 
 **Setting up this computer** (`scripts/capabilities.ts`, README › Setup)

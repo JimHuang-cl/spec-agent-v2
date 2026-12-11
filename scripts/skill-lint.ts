@@ -14,12 +14,14 @@
 //                                           it never raises one: a raise is an edit of the baseline file, in review
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CLAUDE_SKILLS, LINT_BASELINE, PLATFORM_BASELINE, isPlatformFile, lintRegressions, platformLines, platformMentions, platformRegressions, skillMentions, specificLines } from './lib/skills.ts';
+import { CLAUDE_SKILLS, LINT_BASELINE, PLATFORM_BASELINE, isPlatformFile, lintRegressions, platformLines, platformMentions, platformRegressions, provenanceErrors, skillMentions, specificLines } from './lib/skills.ts';
 
 const argv = process.argv.slice(2);
 const now = skillMentions();
 const base: Record<string, number> = existsSync(LINT_BASELINE) ? JSON.parse(readFileSync(LINT_BASELINE, 'utf8')) : {};
 const total = (o: Record<string, number>) => Object.values(o).reduce((a, b) => a + b, 0);
+const provenance = provenanceErrors();
+if (provenance.length) { for (const error of provenance) console.error(error); process.exit(1); }
 
 if (argv[0] === '--show') {
   const f = argv[1];

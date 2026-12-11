@@ -5,7 +5,7 @@ New QA default: [human-readable Description / For AI MD / tagged image HTML](hum
 
 Write concise eBug text for RD and PM. Treat the eBug as a work item, not a test report; keep measurements and detailed analysis in attachments.
 
-The conventions come from 1,831 MyEdit Biz eBugs. The section structure and brevity guidance may also be used for MyEdit consumer eBugs, but MyEdit Biz tag frequency is not evidence of consumer-product conventions.
+Product-specific corpus provenance, title formats and examples are in the selected product's writing profile. Reusable structure and brevity guidance do not establish another product's tag or field conventions.
 
 ## Writing and local filing handoff
 
@@ -13,7 +13,7 @@ The conventions come from 1,831 MyEdit Biz eBugs. The section structure and brev
 
 Use the official [functional / UI-UX severity rubric](severity.md), including its retained source image. Historical corpus frequencies are not grading authority. Select the actual failure category, supported criterion IDs and S1–S4 level; explain task impact/reproducibility and supporting evidence in `severityAssessment.rationale`. Keep evidence.status/refs/limitations independent. Insufficient evidence or an undetermined level remains a reviewable draft, held for publication; never downgrade to S3 to hide missing evidence or initiate tests automatically.
 
-Keep the full assessment **outside** Short Description/Description/Note in structured local drafting metadata. It contains policy, category, level, criteria, rationale, evidence and remote.field/value/label/templateId/confirmed/observedRefs/rationale. Existing `severity` is the exact reviewed remote display label; rubric names and PDR labels such as `3 Normal` are distinct. Non-PDR options such as Must Fix require an explicitly reviewed mapping, not a default. Preserve criterion/impact reasoning even though the remote body stays concise. Classification/assessment edits require renewed review; native replay is unchanged if Description/build/starting bytes match.
+Keep the full assessment **outside** Short Description/Description/Note in structured local drafting metadata. It contains policy, category, level, criteria, rationale, evidence and remote.field/value/label/templateId/confirmed/observedRefs/rationale. Existing `severity` is the exact reviewed remote display label; rubric names and the target app labels such as `3 Normal` are distinct. Other products' options such as Must Fix require an explicitly reviewed mapping, not a default. Preserve criterion/impact reasoning even though the remote body stays concise. Classification/assessment edits require renewed review; native replay is unchanged if Description/build/starting bytes match.
 
 Run `node --import tsx .codex/skills/ebug-creator/scripts/check-draft.ts <config.json>` before handing a draft to publication. This read-only wrapper uses the shared title and severity checkers; it reports gaps without rewriting text or judging native evidence. See [draft.sample.json](../examples/writing.sample.json) and [functional.sample.json](../examples/writing-functional.sample.json). Existing title-only examples remain title-only inputs for the title checker, not complete publication configurations. Legacy metadata can be inspected without migration; new publication needs the missing assessment/mapping resolved. Handoff the same assessment to this skill for live-field verification and actual remote readback/local synchronization.
 
@@ -27,7 +27,7 @@ Use local publication.md for product/version targets, form fields, selectors, at
 
 ## Short Description
 
-New preparation uses `originPolicy: "exclusive-v1"`: specification testing `[AIAgent]`; AI exploration `[AIFound]`, never both. Place the selected origin immediately after product/version. Keep applicable Qt and content tags adjacent. Separate the final closing tag and the module with exactly one ASCII space, e.g. `PDR25.0.11 - [AIAgent] AI Video Enhancement: …`. Other non-exploratory sources retain `[AIAgent]`. Historical records use the compatible unmarked/legacy-v1 path; never auto-rewrite them. See maintenance-1.10.md.
+New preparation uses `originPolicy: "exclusive-v1"`: specification testing `[AIAgent]`; AI exploration `[AIFound]`, never both. Place the selected origin immediately after product/version. Keep applicable Qt and content tags adjacent. Separate the final closing tag and the module with exactly one ASCII space, e.g. `Product25.0.11 - [AIAgent] AI Video Enhancement: …`. Other non-exploratory sources retain `[AIAgent]`. Historical records use the compatible unmarked/legacy-v1 path; never auto-rewrite them. See maintenance-1.10.md.
 
 Use:
 
@@ -35,14 +35,14 @@ Use:
 {Product} {Version} - [AIFound][ContentTag] {Feature}({Sub-feature}): {problem statement}
 ```
 
-- For new or materially revised PDR QA, use the confirmed target release as the title prefix, e.g. `PDR25.0.11 - `. Preserve the complete tested Build, including any supplied qualifier, in Environment. Resolve the release from the filing target without truncating the Build.
+- Apply the selected product profile's confirmed-release title prefix. Keep the complete tested executable Build in Environment; do not truncate it or reuse an example release.
 - For exploratory-test bugs, use only `[AIFound]` as the origin tag. Do not use `[AIFound]` for specification-conformance or regression findings.
 - Do not use `[Agent Filed]`.
 - Add a content tag only when it applies: `[L10N]`, `[UI]`, `[UX]`, `[Quality]`, `[Performance]`, `[SideEffect]`, `[8 Langs]`, `[Strapi]`, `[SEO]`, or `[Spec Update]`. Do not invent tags.
 - For confirmed translation errors, missing translations, mixed-language UI or incorrect locale-specific date/number formats, default to `[L10N]`. For language-caused clipping, overlap or layout defects, use `[L10N][UI]`. Generic UI defects alone do not establish localization. Retain historical `[8 Langs]`; do not convert it automatically. See [localization evidence and compatibility](localization-tags.md).
 - Use [UI] for a visible mismatch such as layout, icons, text rendering, or control state. Use [UX] when the workflow, prompts, or feedback make the next action hard to understand or the task hard to complete. Apply both when the evidence supports both findings.
 - For [HDR], verify the project mode in the same run that reproduced the issue. A project settings capture or an RD log entry such as WorkingColorSpace restored from project data with colorSpace=PQ can establish the mode when tied to that project and run. Treat an unmapped numeric setting, a startup default, or a later passing run as insufficient on its own.
-- For PowerDirector, add the feature tag [DMT] when reproduction involves Dual Monitor, such as switching its preview to another display or interacting with the secondary preview. Record the triggering action and affected display in Description. Keep applicable origin and classification tags adjacent, followed by one ASCII space before the module.
+- Feature-specific classification tags and their evidence thresholds come from the selected product profile. Keep supported tags adjacent and one ASCII space before the module; hardware presence alone does not prove feature involvement.
 - Default to `[SideEffect]` for confirmed current-version NG / previous-version OK observations of the same issue scenario. Record exact builds and comparison evidence; do not infer OK from a lower version number, an untested build, a different operation, or a newer fix. Use the [comparison metadata and compatibility rules](side-effect-tags.md).
 - If no content tag fits, keep `[AIFound]` for exploration, or `[AIAgent]` for other sources.
 - Produce exactly one Short Description, with no alternative versions.
