@@ -1,0 +1,18 @@
+{
+  "phase": "initial-status",
+  "startedAt": "2026-10-30T10:38:54.215Z",
+  "scope": "Local synthetic pages only; responsive viewport, not physical mobile/touch; no credentials or remote eBug access",
+  "checks": [],
+  "policyBlocked": false,
+  "sources": [
+    {
+      "name": "status",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\current-status.html",
+      "sha256": "7fe5acaeb904a07b80fb140c2673bbb0b5f9b921ce7108ecaa1b9fe4740416e2"
+    }
+  ],
+  "status": "pending-or-failed",
+  "error": "Error: CDP timeout: Page.captureScreenshot",
+  "viewportReset": true,
+  "finishedAt": "2026-10-30T10:39:24.475Z"
+}

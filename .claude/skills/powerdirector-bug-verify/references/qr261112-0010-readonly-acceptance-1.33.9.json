@@ -1,0 +1,73 @@
+{
+  "skill_version": "1.33.8",
+  "observed": {
+    "qr_id": "QR261112-0010",
+    "tr": "TR261111-0044",
+    "source_url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261112-0010",
+    "recorded_at": "2026-11-12T16:28:09.005555+08:00",
+    "method": "Visible Chrome DOM; QR and linked TR viewed only; no Edit/Save/Submit",
+    "test_result": "Bug Verify [OK=3] (1110／1111 365)",
+    "product_version": "PowerDirector 365 25.0.1110.0 / 25.0.1111.0",
+    "build_no": "1110 / 1111",
+    "bug_results": {
+      "VDE261105P0012": "OK",
+      "VDE261107P0025": "OK",
+      "VDE261107P0029": "OK"
+    },
+    "tr_results": {
+      "VDE261105P0012": "OK",
+      "VDE261107P0025": "OK",
+      "VDE261107P0029": "OK"
+    },
+    "detail_version_mapping": {
+      "VDE261105P0012": "25.0.1110.0 365",
+      "VDE261107P0025": "25.0.1111.0 365",
+      "VDE261107P0029": "25.0.1111.0 365"
+    },
+    "qr_sr": "VDE261005-02",
+    "essential_verified": false,
+    "target_tr": {
+      "build": "1111_25.0.11_365",
+      "edition": "Essential",
+      "sr": "VDE261005-01",
+      "revision": "R27"
+    },
+    "version_conclusion": "Build-only policy per user: edition and SR differences are recorded, not blockers. QR internal mixed-build labeling consistent. P0025/P0029 recorded 1111 matches target TR build; P0012 recorded 1110 does not. No fresh product execution in this audit."
+  },
+  "checks": [
+    {
+      "case": "observed_canonical",
+      "summary": "Bug Verify [OK=3] (1110／1111 365)",
+      "edit_summary_gate": "pass",
+      "publication_summary_gate": "pass",
+      "expected_pass": true
+    },
+    {
+      "case": "republish_zero_count",
+      "summary": "Bug Verify [OK=3 & NG=0] (1110／1111 365)",
+      "edit_summary_gate": "Acceptance scope: QR Test Result must match observed build and all selected rows and omit zero counts; regenerate with qr_summary()",
+      "publication_summary_gate": "QR Test Result must match canonical counts/build and omit zero counts",
+      "expected_pass": false
+    },
+    {
+      "case": "wrong_count",
+      "summary": "Bug Verify [OK=2] (1110／1111 365)",
+      "edit_summary_gate": "Acceptance scope: QR Test Result must match observed build and all selected rows and omit zero counts; regenerate with qr_summary()",
+      "publication_summary_gate": "QR Test Result must match canonical counts/build and omit zero counts",
+      "expected_pass": false
+    },
+    {
+      "case": "wrong_version",
+      "summary": "Bug Verify [OK=3] (25.0.1111.0)",
+      "edit_summary_gate": "Acceptance scope: QR Test Result must match observed build and all selected rows and omit zero counts; regenerate with qr_summary()",
+      "publication_summary_gate": "QR Test Result must match canonical counts/build and omit zero counts",
+      "expected_pass": false
+    }
+  ],
+  "scope": "Real readonly QR/TR field audit plus offline gate tests. Not a product retest, remote save attempt, full authorized edit plan, or target-TR certification.",
+  "source_hashes": {
+    "acceptance_scope": "4ee503846d97afad260e7a70f138884c70bc38023ae573dbc21969fa92635ed7",
+    "qr_edit_guard": "b0f02b0149b60fc68d39eb9004831c5463b5676af674dc5dea4fe05213207c56",
+    "publication_gate": "e0fa21886d235e8a172a264945519d40cd76e59c04ad612857505dcc017d882b"
+  }
+}

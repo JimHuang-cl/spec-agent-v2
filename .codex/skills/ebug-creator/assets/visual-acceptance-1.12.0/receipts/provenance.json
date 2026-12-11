@@ -1,0 +1,54 @@
+{
+  "purpose": "Byte-preserved copies of prior actual observations, not new browser or network checks",
+  "originalReceiptDirectory": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.12.0\\visual-acceptance-20261102",
+  "files": [
+    {
+      "sourceRelative": "acceptance-receipt.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/acceptance-receipt.json",
+      "sha256": "c6175dad7851553930c8dacf3bf5c9b4281eceafc7b24c968151f75446a1bd33"
+    },
+    {
+      "sourceRelative": "native-final-receipt.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/native-final-receipt.json",
+      "sha256": "9e3294a24ec5ca738c02e214f8a7b98183636d2e546bf0b347a65f5d440c9c28"
+    },
+    {
+      "sourceRelative": "final-source-manifest.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/final-source-manifest.json",
+      "sha256": "26527bac94d6ca00c1db671136c7b9341f563df422d37ecf9036b94813ef11dc"
+    },
+    {
+      "sourceRelative": "anonymous-access.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/anonymous-access.json",
+      "sha256": "a214b2d8ead657143df086af3c26b89cfc52aa3766b649a430e8c404b61557e9"
+    },
+    {
+      "sourceRelative": "stage-completion.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/stage-completion.json",
+      "sha256": "364bcdfba525412bb866fd8a168a22916a65ffca4097264c9bfaa356d086d585"
+    },
+    {
+      "sourceRelative": "stage-completion-plan.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/stage-completion-plan.json",
+      "sha256": "2d2aa31d06a3befcd2b54e0ac3515be7b1c72394b1a15f24628ce89ddd5cb409"
+    },
+    {
+      "sourceRelative": "checks-after-fix.log",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/checks-after-fix.log",
+      "sha256": "7e4abe9047b544458914d69f2bc4aa6766f7d04f7fd7dc2a006d1d5f34ed8876"
+    },
+    {
+      "sourceRelative": "tsc.log",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/tsc.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "sourceRelative": "initial-tool-observation.json",
+      "packageRelative": "assets/visual-acceptance-1.12.0/receipts/initial-tool-observation.json",
+      "sha256": "91ab6475a25ad39a7508a14d4fc99376490b8e3620b2e75205960478c12aaa58"
+    }
+  ],
+  "agentsSha256": "c8ebfdaa44830edcbce9ecb459e33999ccc6c1a1003057a1927ec3f27e69c7a8",
+  "absolutePathsInOriginalReceipts": "Historical source/archive provenance only; not required for packaged evidence navigation",
+  "browserReferences": "acceptance-receipt.json screenshotRef/sourceRefs resolve within this receipts directory"
+}

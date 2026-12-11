@@ -1,0 +1,15 @@
+{
+  "expected": {
+    "build": "1028",
+    "problemType": [
+      "Project save/load"
+    ]
+  },
+  "observed": {
+    "build": "1027",
+    "problemType": [
+      "Project save/load",
+      "UILayout"
+    ]
+  }
+}

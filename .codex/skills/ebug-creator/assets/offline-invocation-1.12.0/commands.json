@@ -1,0 +1,26 @@
+[
+  {
+    "stage": "human-draft",
+    "exit": 0
+  },
+  {
+    "stage": "source",
+    "exit": 0
+  },
+  {
+    "stage": "source-verify",
+    "exit": 0
+  },
+  {
+    "stage": "workflow-review",
+    "exit": 0
+  },
+  {
+    "stage": "review-readback",
+    "exit": 0
+  },
+  {
+    "stage": "gaps",
+    "exit": 2
+  }
+]

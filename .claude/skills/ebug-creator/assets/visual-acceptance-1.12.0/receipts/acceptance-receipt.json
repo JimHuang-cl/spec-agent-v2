@@ -1,0 +1,139 @@
+{
+  "at": "2026-11-02T04:01:34.369Z",
+  "version": "1.12.0",
+  "status": "passed",
+  "site": {
+    "id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "version": 5,
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site",
+    "role": "owner",
+    "mode": "custom",
+    "users": 1,
+    "groups": 0,
+    "workspaceGroups": 0,
+    "tenantGroups": 0
+  },
+  "source": {
+    "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "checkout_path": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\sites\\ebug-creator-1111-private-visual-20261102\\source",
+    "commit_sha": "5aced293b918fbec43e16f41a11d424164a7a326",
+    "archive": "D:/codex-project/qadm-pdr-pc-spec-contract-runner-agent/.scratch/sites/ebug-creator-1111-private-visual-20261102/artifacts/deploy-1120-2.tar.gz"
+  },
+  "deployment": {
+    "id": "appgdep_6ae809f4d7288191875f526ea68ec53f",
+    "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "title": "eBug Creator 1.11.1 Private Visual Acceptance",
+    "version_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b~appgver_5cdb5983beac8191941598ff5223f750",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae7e992ac108191adf68eb814c2a77b",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-02T03:56:54.557174+00:00"
+  },
+  "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+  "cases": [
+    {
+      "page": "/Quick-Guide",
+      "width": 1440,
+      "height": 900,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/guide-desktop.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 390,
+      "height": 844,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/guide-mobile.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 360,
+      "height": 800,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/guide-narrow.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 1440,
+      "height": 900,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/sites-flow-desktop.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 390,
+      "height": 844,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/sites-flow-mobile.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 360,
+      "height": 800,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/sites-flow-narrow.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    }
+  ],
+  "anonymous": {
+    "checked": 61,
+    "denied": 61
+  },
+  "fixes": [
+    "Replace hard-coded pending wording with current-receipt status; preserve historical stage status"
+  ],
+  "validation": {
+    "affectedTestsPassed": 42,
+    "rootTypeScript": "passed",
+    "priorReleaseRegressionTests": 380,
+    "priorReleaseTestsAreHistorical": true
+  },
+  "browser": {
+    "surface": "internal",
+    "viewportReset": true,
+    "deliverableMarked": true,
+    "chromeUsed": false
+  },
+  "notes": [
+    "Immediate post-reload narrow-image check was premature; later actual DOM confirmed both loaded. Original metrics retained.",
+    "Old browser handle unavailable recovered through a documented fresh tab on the same internal browser. No current policy denial.",
+    "One helper missing-input parse error occurred before Git operations; corrected invocation used separate Site checkout.",
+    "Only Site repository committed/pushed. Sites credential only memory/hidden stdin and cleared; no eBug token read, main commit, remote eBug edits or PDR run.",
+    "Viewport testing does not certify physical mobile/touch. Access is a point-in-time check. Site service title remains historical 1.11.1; published content is 1.12.0."
+  ],
+  "historicalRecordsPreserved": true
+}

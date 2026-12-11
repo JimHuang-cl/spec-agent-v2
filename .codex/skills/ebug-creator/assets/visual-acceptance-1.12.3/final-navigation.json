@@ -1,0 +1,338 @@
+[
+  {
+    "width": 1440,
+    "expected": "#sites-workflow-1120",
+    "exists": true,
+    "hash": "#sites-workflow-1120",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#scope-correction-1111",
+    "exists": true,
+    "hash": "#scope-correction-1111",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#private-visual-1110",
+    "exists": true,
+    "hash": "#private-visual-1110",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#internal-first-1101",
+    "exists": true,
+    "hash": "#internal-first-1101",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#maintenance-110",
+    "exists": true,
+    "hash": "#maintenance-110",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#handoff-190",
+    "exists": true,
+    "hash": "#handoff-190",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#integrity-180",
+    "exists": true,
+    "hash": "#integrity-180",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#filing-checks",
+    "exists": true,
+    "hash": "#filing-checks",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#ai-install",
+    "exists": true,
+    "hash": "#ai-install",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#api",
+    "exists": true,
+    "hash": "#api",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#comparison",
+    "exists": true,
+    "hash": "#comparison",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#start",
+    "exists": true,
+    "hash": "#start",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#review",
+    "exists": true,
+    "hash": "#review",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#evidence",
+    "exists": true,
+    "hash": "#evidence",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#audit",
+    "exists": true,
+    "hash": "#audit",
+    "visible": true
+  },
+  {
+    "width": 1440,
+    "expected": "#cases",
+    "exists": true,
+    "hash": "#cases",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#sites-workflow-1120",
+    "exists": true,
+    "hash": "#sites-workflow-1120",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#scope-correction-1111",
+    "exists": true,
+    "hash": "#scope-correction-1111",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#private-visual-1110",
+    "exists": true,
+    "hash": "#private-visual-1110",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#internal-first-1101",
+    "exists": true,
+    "hash": "#internal-first-1101",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#maintenance-110",
+    "exists": true,
+    "hash": "#maintenance-110",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#handoff-190",
+    "exists": true,
+    "hash": "#handoff-190",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#integrity-180",
+    "exists": true,
+    "hash": "#integrity-180",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#filing-checks",
+    "exists": true,
+    "hash": "#filing-checks",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#ai-install",
+    "exists": true,
+    "hash": "#ai-install",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#api",
+    "exists": true,
+    "hash": "#api",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#comparison",
+    "exists": true,
+    "hash": "#comparison",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#start",
+    "exists": true,
+    "hash": "#start",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#review",
+    "exists": true,
+    "hash": "#review",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#evidence",
+    "exists": true,
+    "hash": "#evidence",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#audit",
+    "exists": true,
+    "hash": "#audit",
+    "visible": true
+  },
+  {
+    "width": 390,
+    "expected": "#cases",
+    "exists": true,
+    "hash": "#cases",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#sites-workflow-1120",
+    "exists": true,
+    "hash": "#sites-workflow-1120",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#scope-correction-1111",
+    "exists": true,
+    "hash": "#scope-correction-1111",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#private-visual-1110",
+    "exists": true,
+    "hash": "#private-visual-1110",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#internal-first-1101",
+    "exists": true,
+    "hash": "#internal-first-1101",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#maintenance-110",
+    "exists": true,
+    "hash": "#maintenance-110",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#handoff-190",
+    "exists": true,
+    "hash": "#handoff-190",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#integrity-180",
+    "exists": true,
+    "hash": "#integrity-180",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#filing-checks",
+    "exists": true,
+    "hash": "#filing-checks",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#ai-install",
+    "exists": true,
+    "hash": "#ai-install",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#api",
+    "exists": true,
+    "hash": "#api",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#comparison",
+    "exists": true,
+    "hash": "#comparison",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#start",
+    "exists": true,
+    "hash": "#start",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#review",
+    "exists": true,
+    "hash": "#review",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#evidence",
+    "exists": true,
+    "hash": "#evidence",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#audit",
+    "exists": true,
+    "hash": "#audit",
+    "visible": true
+  },
+  {
+    "width": 360,
+    "expected": "#cases",
+    "exists": true,
+    "hash": "#cases",
+    "visible": true
+  }
+]

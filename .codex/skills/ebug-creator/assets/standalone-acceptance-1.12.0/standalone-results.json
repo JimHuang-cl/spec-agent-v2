@@ -1,0 +1,54 @@
+{
+  "runtime": "Node 22.14.0 Windows",
+  "isolation": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-standalone-wjk68nb9\\ebug-creator",
+  "outsideMainRepository": true,
+  "install": "fresh npm cache, empty user/global npm config, allowlisted environment, no lifecycle scripts",
+  "beforeInstall": "blocked: local tsx/yaml missing",
+  "afterInstall": "ready: local tsx4.23.0/yaml2.9.0",
+  "offlineCommands": [
+    {
+      "command": "offline-check",
+      "exit": 0
+    },
+    {
+      "command": "offline-review",
+      "exit": 0
+    },
+    {
+      "command": "offline-sites",
+      "exit": 0
+    },
+    {
+      "command": "offline-preflight",
+      "exit": 0
+    },
+    {
+      "command": "offline-source-verify",
+      "exit": 0
+    },
+    {
+      "command": "resolution",
+      "exit": 0
+    }
+  ],
+  "networkAndMainProjectReadGuard": "passed for offline smoke",
+  "reviewBytes": 23019,
+  "plannerReadback": {
+    "policy": "sites-private-visual-v1",
+    "next": "obtain-sites-source-access-in-memory",
+    "status": "ready",
+    "gaps": [],
+    "execute": false,
+    "visualLogin": "needs-human",
+    "scope": "Offline supplied state only; real authorization/tool responses and evidence require operator review"
+  },
+  "sourceVerify": "empty gaps",
+  "dependencyResolution": {
+    "tsx": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-standalone-wjk68nb9\\ebug-creator\\node_modules\\tsx\\package.json",
+    "yaml": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-standalone-wjk68nb9\\ebug-creator\\node_modules\\yaml\\package.json"
+  },
+  "acceptanceCasesResolved": 6,
+  "links": "passed",
+  "fullIsolatedRegressionTests": 380,
+  "scope": "No browser/Codex skill-list recognition, physical device, FFmpeg or remote eBug verification"
+}

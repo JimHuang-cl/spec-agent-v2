@@ -1,0 +1,30 @@
+Summary:
+實際：按鈕未對齊。
+預期：按鈕應對齊。
+
+Preconditions:
+- Open the synthetic fixture; no product execution is authorized.
+
+Repro Steps:
+1. Open "Generator".
+2. Inspect "Apply".
+
+Result:
+The button is misaligned.
+中文摘要：按鈕未對齊。
+
+Expect Result:
+The button should align.
+中文摘要：按鈕應對齊。
+
+Environment:
+Synthetic documentation only; no build/TR verified.
+
+Reproducibility / Scope:
+- Not measured; build unverified. Synthetic formatting example only.
+
+Attachments:
+Detailed reproduction and technical notes (download from HTML):"[For AI] SYNTHETIC-SUMMARY-FIRST-Reproduction.md"
+Evidence images and captions:"[Evidence] SYNTHETIC-SUMMARY-FIRST-Evidence.html"
+
+<Codex Reviewed>

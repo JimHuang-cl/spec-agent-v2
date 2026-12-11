@@ -1,0 +1,9 @@
+# Existing-ticket Save ambiguity (2026-10-29)
+
+The user approved Description + one HTML maintenance of an existing ticket, preserving eight prior files and every other field. The editor exposed two Save buttons: a Profile `type=button` and an Actions `type=submit`. Both had the same enclosing form and DescribeIssue. Selecting the unique Save with type=button accidentally changed the reusable Profile; the modal said **Save Profile success**. The ticket was then saved with the correct Actions submit and read back exactly; eight originals plus the new HTML matched their downloaded SHA256.
+
+This example is not authorization. Observe current controls; neither button order nor a historical selector proves identity. Run save-target.ts on fresh metadata, then require an unambiguous Actions context immediately before input. An exact text or type match without that context must hold.
+
+1.6.4 checks real JSON booleans, rejects mixed Actions/Profile context and requires the actual local backup bytes/hash for Profile mode. A syntactically plausible SHA256 does not prove a file exists. A byte-identical historical ticket snapshot is still historical: the blocked synthetic sample retains that gap even with a matching file. A passing supplied declaration does not authenticate its provenance or create authority to save or restore a Profile.
+
+For recovery, the retained ticket ProfileData had 51 fields and matched several dated historical copies, and an older successful Profile-save receipt supported that historical baseline. These are useful candidates but do not establish the live Profile's last pre-incident state or intervening changes. Do not call them a verified immediate backup, overwrite the Profile with them, or mark recovery complete without the required source/version proof. Keep incident records distinct from the verified ticket maintenance receipt. The recipient package contains no live user data, token, ticket payload or restoration authorization.

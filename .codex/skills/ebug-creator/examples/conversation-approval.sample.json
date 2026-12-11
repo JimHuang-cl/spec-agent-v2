@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "batchDigest": "SYNTHETIC-current-batch-digest",
+  "reviewPath": "review-r2.html",
+  "authorization": {
+    "source": "conversation",
+    "userMessageRef": "SYNTHETIC-human-message-reference",
+    "userMessage": "同意 demo-batch／review-r2 的 DEMO-01 正式送出，其餘暫緩；使用頁面所列 Creator 與送出方式。",
+    "reviewSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "creator": "SYNTHETIC_CREATOR",
+    "method": "browser"
+  },
+  "decisions": [
+    {
+      "id": "DEMO-01",
+      "action": "file",
+      "reason": "Explicitly selected by human in referenced message"
+    },
+    {
+      "id": "DEMO-02",
+      "action": "hold",
+      "reason": "Not approved"
+    }
+  ]
+}

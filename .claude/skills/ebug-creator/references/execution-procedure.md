@@ -1,0 +1,29 @@
+# Execution Procedure
+
+當次 Create 欄位或 API 準備先讀 [動態欄位／API 規則](live-fields-api.md)；適用範圍依該頁，不回改歷史或新增 RD／maintenance QA gate。
+
+Paths in commands remain relative to the skill root; document links are relative to this reference. Read only this procedure and its applicable linked rules for the current stage.
+
+This procedure is also the remote-stage handoff from RD and maintenance routes. Apply the checks for the actual operation: direct RD uses rd-transfer.md's authorization/optional HTML rules; maintenance uses its own exact scope, receipt and existing BugCode, not create-intent/new-create receipt or fresh-QA admission. For an unchanged existing approval, reconcile and resume without reminting approval or repeating human consent. Steps about new review, create and new-content approval apply only when those operations actually occur; remote account/field/Save-target/readback checks remain required where applicable.
+
+For fresh or materially revised QA, use the [current admission checklist](gate-audit-1.14.1.md) before review. For an existing approval or unknown operation, use the [resume and completion rules](admission-audit-1.14.4.md), including receipt order, timestamps and durable completion. Collect only evidence for the current issue and stage.
+
+- **File**: publish only the identified issues, target, method, text and attachments covered by current human authorization. One approval can cover the batch, uploads, readback and local bookkeeping; do not ask again per ticket.
+
+- **Resume**: reconcile ledger/remote receipts before any create. Uncertain create requires search/readback, never blind retry.
+
+New receipts-v1 work uses `workflow.ts review → approve → resume → record`; this is the supported content/execution handoff. Complete Source packaging before review. Do not substitute an ad-hoc preflight for held gates or use legacy apply-conversation to bypass the new receipt gates. The numbered workflow below remains the shared operational procedure and legacy-compatible route; the 1.9 reference defines which runtime receipts can append without content reapproval.
+
+6. Obtain direct user approval in conversation of the identified review version, batch, issue IDs, Creator/method and exact fields/attachments. The review is read-only: no decision export/import or editing controls. Record the actual human message reference and exact wording in an internal conversation-approval record; for receipts-v1 run `scripts/workflow.ts approve` to bind review SHA256 and current batch digest; only RD verbatim legacy transfers may use `scripts/batch.ts apply-conversation`; legacy QA approvals are retained for resume, never reminted. Preserve all filing gates. Internal JSON alone is not authorization. Text, target, account, severity, owner, method or attachment edits invalidate approval; rebuild and reapprove affected scope. Do not quietly apply edits from another batch. Continue independently approved issues when one is held.
+
+7. Read [publication.md](publication.md) before remote operations. Browser is default with internal browser first (browser-routing.md); authorized Chrome only for observed unsupported internal login/required functionality, never for policy denial. IF3 API is an explicitly selected alternative requiring current endpoint/authentication verification. Verify account/actual Creator, target build/line/TR, live required fields and exact reviewed text/attachments. Reconcile inherited Profile values and current dedupe before submit; save a reusable Profile only within user-authorized scope. Distinguish the Actions ticket Save from Profile Save using fresh section/type/form evidence and a unique scoped locator; use save-target.ts, never button order or type alone. Preserve a verified live Profile backup before authorized Profile changes; historical ticket ProfileData alone cannot justify rollback. Do not silently switch transport.
+
+8. Recheck files immediately before submission. Append durable intent to `filing-ledger.jsonl` **before** create; record actual BugCode/URL immediately after success. On timeout/unreadable response mark uncertain and search/read back before retry. An existing BugCode routes to pending uploads/readback, not create. Isolate affected issues and finish independent approved work.
+
+9. Read back actual target/classification/text/TR/Creator and all intended attachments. Record actual state/logs and readback limits; compare exact text and fresh published attachment downloads by size/SHA256 when available. Use the optional bundled publication receipt checker to bind readback to local writeback; submit success proves filing, not reproduction. Keep result tabs available. Write compatible ordinary records under `.scratch/create-ebug/<slug>/`; RD transfers update source Markdown/list by default. Preserve existing fields/history/verification attempts.
+
+10. Reconcile counts and dispositions. Return BugCodes, known matches, holds, uncertain/pending stages and links. Optional requested KB/Word/report writeback preserves originals and uses applicable artifact skills. Shared-sheet edits require a user request; available statistics do not imply permission. No automatic commit.
+
+- Publication record: use `scripts/record-published-ebug.ts` with observed BugCode/actual URL/severity and explicit readback flags. It preserves compatible manifests, fix history and assessment while recording unknown signals truthfully.
+
+Use available documented internal browser controls first, following internal-first-v1 and the user's authenticated session. Only observed unsupported login/required functionality permits an already authorized Chrome fallback; policy denial stays pending and never grants a switch. Do not assume obsolete `chrome:control-chrome` exists. Credentials/tokens never enter review HTML, source or logs. API limitations and current-browser routing are in publication.md.

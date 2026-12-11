@@ -1,0 +1,20 @@
+{
+  "policy": "source-zip-v1",
+  "id": "SYNTHETIC-SOURCE",
+  "files": [
+    {
+      "path": "empty-project.sample.pds",
+      "member": "project/empty-project.pds",
+      "sourceRefs": [
+        "synthetic empty input; not an actual PDR project"
+      ]
+    },
+    {
+      "path": "source-media.sample.txt",
+      "member": "project/media/source.txt",
+      "sourceRefs": [
+        "synthetic media dependency fixture"
+      ]
+    }
+  ]
+}

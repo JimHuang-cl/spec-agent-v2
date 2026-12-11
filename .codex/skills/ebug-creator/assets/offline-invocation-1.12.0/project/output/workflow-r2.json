@@ -1,0 +1,333 @@
+{
+  "batch": {
+    "schemaVersion": 1,
+    "id": "synthetic-invocation-1120",
+    "creator": "SIMULATED-NOT-A-USER",
+    "creatorProvenance": "Synthetic documentation example; no live account checked",
+    "method": "browser",
+    "maxAttachmentBytes": 5242880,
+    "limitSource": "Conservative offline default; live limit not verified",
+    "findings": [
+      {
+        "id": "SYNTHETIC-FINDING-1120",
+        "sourceRefs": [
+          "../input/scenario.md"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "id": "SYNTHETIC-INVOKE-1120",
+        "findingIds": [
+          "SYNTHETIC-FINDING-1120"
+        ],
+        "source": "spec",
+        "disposition": "draft",
+        "reason": "Synthetic scenario only; no actual product issue or replay asserted",
+        "title": "PDR25.0.11 - [AIAgent][UI] Synthetic offline Apply alignment draft",
+        "description": "Environment:\nSynthetic documentation only; no build/TR verified.\n\nSummary:\n實際：按鈕未對齊。\n預期：按鈕應對齊。\n\nPreconditions:\n- Open the synthetic fixture; no product execution is authorized.\n\nRepro Steps:\n1. Open \"Generator\".\n2. Inspect \"Apply\".\n\nResult:\nThe button is misaligned.\n中文摘要：按鈕未對齊。\n\nExpect Result:\nThe button should align.\n中文摘要：按鈕應對齊。\n\nReproducibility / Scope:\n- Not measured; build unverified; synthetic wording only.\n\nAttachments:\nDetailed reproduction and technical notes (download from HTML):\"[For AI] SYNTHETIC-INVOKE-1120-Reproduction.md\"\nEvidence images and captions:\"[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html\"\n\n<Codex Reviewed>\n",
+        "feature": "Timeline",
+        "fullBuild": "UNVERIFIED-SYNTHETIC",
+        "severity": "Not assessed",
+        "owner": "RD",
+        "problemType": "UILayout",
+        "bugSource": "QA",
+        "previousBuild": "Unknown",
+        "target": {
+          "product": "PowerDirector",
+          "productId": "SIMULATED",
+          "project": "SIMULATED",
+          "templateId": "SIMULATED",
+          "version": "25.0.11",
+          "buildNo": "1007",
+          "trCode": "SIMULATED-NOT-A-TR"
+        },
+        "expectedSourceRefs": [
+          "This tool example, not a product requirement"
+        ],
+        "attachments": [
+          {
+            "path": "human/[For AI] SYNTHETIC-INVOKE-1120-Reproduction.md",
+            "group": "diagnostic",
+            "embeddedIn": {
+              "path": "human/[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+              "kind": "html-md"
+            },
+            "sourceRefs": [
+              "generated from supplied reproduction source"
+            ]
+          },
+          {
+            "path": "human/[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+            "role": "evidence",
+            "group": "diagnostic",
+            "sourceRefs": [
+              "generated from source image bytes"
+            ]
+          },
+          {
+            "path": "human/[Result] 01-synthetic.png",
+            "embeddedIn": {
+              "path": "human/[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+              "kind": "html-image"
+            },
+            "group": "actual",
+            "sourceRefs": [
+              "synthetic fixture"
+            ]
+          },
+          {
+            "path": "source/[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+            "group": "fixture",
+            "sourceRefs": [
+              "generated from explicit Source inventory"
+            ],
+            "taggedSource": {
+              "role": "source-project",
+              "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+              "originalSha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30"
+            },
+            "role": "source"
+          },
+          {
+            "path": "../input/source.txt",
+            "group": "fixture",
+            "sourceRefs": [
+              "Current offline synthetic input"
+            ],
+            "archivedIn": {
+              "path": "source/[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+              "member": "fixture/source.txt"
+            }
+          }
+        ],
+        "requiredFixturePaths": [
+          "../input/source.txt"
+        ],
+        "dedupe": {
+          "beforeDraft": [],
+          "beforeFile": [],
+          "matches": [],
+          "resolution": "Not queried: offline-only"
+        },
+        "generatedTestCase": false,
+        "reproduction": {
+          "status": "unverified",
+          "sourceRefs": [],
+          "stepSources": {},
+          "preconditionSources": [],
+          "requiredFiles": [],
+          "limitations": [
+            "No product run; no measured N/M or executable identity"
+          ]
+        },
+        "descriptionLayout": "qa-v3",
+        "pdrDiagnostics": {
+          "incident": "other",
+          "replay": {
+            "startedAt": "2026-10-21T10:00:00+08:00",
+            "endedAt": "2026-10-21T10:01:00+08:00",
+            "build": "SIMULATED-25.0.11.1007",
+            "sourceRefs": [
+              "SYNTHETIC replay receipt"
+            ]
+          },
+          "userLog": {
+            "status": "missing",
+            "reason": "Synthetic example: no native PDR process was executed; no log was produced",
+            "sourceRefs": [
+              "SYNTHETIC inventory"
+            ]
+          }
+        },
+        "originPolicy": "exclusive-v1",
+        "presentationPolicy": "concise-zh-v1",
+        "tagPolicy": "attachment-tags-v1",
+        "languagePolicy": {
+          "policy": "english-v1"
+        },
+        "filingPolicy": "review-v1",
+        "filingChecks": {
+          "minimal": {
+            "status": "not-checked",
+            "reason": "Synthetic offline drafting; no product run performed.",
+            "sourceRefs": []
+          },
+          "bilingual": {
+            "actualEnglish": "The button is misaligned.",
+            "actualChinese": "按鈕未對齊。",
+            "expectedEnglish": "The button should align.",
+            "expectedChinese": "按鈕應對齊。",
+            "reviewed": true,
+            "sourceRefs": [
+              "synthetic text review only"
+            ]
+          },
+          "routing": {
+            "category": "function",
+            "proposedOwner": "RD",
+            "reason": "合成功能實作問題；僅示範分派。",
+            "liveOptionRefs": [
+              "synthetic option; not a real form"
+            ]
+          },
+          "linked": {
+            "status": "unknown",
+            "searchRefs": [],
+            "reason": "No remote query allowed in this task; no formal links proposed.",
+            "items": [],
+            "policy": "recent-similar-v1",
+            "asOf": "2026-10-30T00:00:00Z"
+          }
+        },
+        "humanDelivery": {
+          "languagePolicy": {
+            "policy": "english-v1"
+          },
+          "filingChecks": {
+            "minimal": {
+              "status": "not-checked",
+              "reason": "Synthetic offline drafting; no product run performed.",
+              "sourceRefs": []
+            },
+            "bilingual": {
+              "actualEnglish": "The button is misaligned.",
+              "actualChinese": "按鈕未對齊。",
+              "expectedEnglish": "The button should align.",
+              "expectedChinese": "按鈕應對齊。",
+              "reviewed": true,
+              "sourceRefs": [
+                "synthetic text review only"
+              ]
+            },
+            "routing": {
+              "category": "function",
+              "proposedOwner": "RD",
+              "reason": "合成功能實作問題；僅示範分派。",
+              "liveOptionRefs": [
+                "synthetic option; not a real form"
+              ]
+            },
+            "linked": {
+              "status": "unknown",
+              "searchRefs": [],
+              "reason": "No remote query allowed in this task; no formal links proposed.",
+              "items": [],
+              "policy": "recent-similar-v1",
+              "asOf": "2026-10-30T00:00:00Z"
+            }
+          },
+          "viewportStyle": "border-box-v1",
+          "codexReview": {
+            "sourceRefs": [
+              "Synthetic wording reviewed for documentation only; not a product review or filing approval"
+            ]
+          },
+          "deliveryPolicy": "rd-evidence-v1",
+          "primaryResultPath": "human/[Result] 01-synthetic.png",
+          "mdSpans": {
+            "detailed": {
+              "offset": 960,
+              "bytes": 111
+            },
+            "technical": {
+              "offset": 1098,
+              "bytes": 108
+            }
+          },
+          "viewer": "lightbox-v2",
+          "presentation": "cards-v1",
+          "descriptionSha256": "0be5782b6738b736a4508c54c50b65349f5de3ef3902144a932821633e4c8aaa",
+          "detailedReproductionSha256": "ecab03e6304e4b24a15d3b4dcc2f100c63cc2f84567023f160235b2a7da790a8",
+          "technicalNotesSha256": "50d4caf20ff49156a6a5d3c02b71584c89ceea6cf91820b11c810c23f5bdde2e",
+          "mdPath": "human/[For AI] SYNTHETIC-INVOKE-1120-Reproduction.md",
+          "mdSha256": "e93a3c03d680b47bcd986e4f9930c9bf9c3f30c8c6cb1af07f4cb7a52d87c39c",
+          "htmlPath": "human/[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+          "htmlSha256": "3e5886c2bfda56b76076b969b24db4e880088dfc8061d9d36cbc1bf688d7b3ab",
+          "images": [
+            {
+              "path": "human/[Result] 01-synthetic.png",
+              "sha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+              "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\input\\synthetic.png",
+              "originalSha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+              "annotation": {
+                "width": 1,
+                "height": 1,
+                "boxes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1,
+                    "height": 1
+                  }
+                ],
+                "visuallyChecked": true,
+                "sourceRefs": [
+                  "synthetic reviewed 1px region; not product evidence"
+                ]
+              },
+              "tag": "Result",
+              "caption": "合成示意用 1px 圖片，非產品證據。",
+              "sourceRefs": [
+                "synthetic fixture"
+              ]
+            }
+          ],
+          "presentationPolicy": "concise-zh-v1"
+        },
+        "sourcePolicy": "source-zip-v1",
+        "sourceBundle": {
+          "policy": "source-zip-v1",
+          "status": "prepared-not-approved",
+          "sourceBytes": 61,
+          "deliveredBytes": 612,
+          "limitBytes": 100000000,
+          "limitMeaning": "local packaging threshold; remote maximum unknown",
+          "uploadAdmission": "pending actual server capacity/readback",
+          "deliveredPath": "source/[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+          "sha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30",
+          "members": [
+            {
+              "path": "../input/source.txt",
+              "member": "fixture/source.txt",
+              "sourceRefs": [
+                "Current offline synthetic input"
+              ],
+              "sha256": "5e7c480859ae31cb5fd4c05bda0af382b8c6d246beee5c05e01fbec11b607b77",
+              "bytes": 61
+            }
+          ],
+          "singleFileException": null,
+          "remoteMutation": false,
+          "attachments": [
+            {
+              "path": "source/[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+              "group": "fixture",
+              "sourceRefs": [
+                "generated from explicit Source inventory"
+              ],
+              "taggedSource": {
+                "role": "source-project",
+                "originalPath": "source/[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+                "originalSha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30"
+              }
+            },
+            {
+              "path": "../input/source.txt",
+              "group": "fixture",
+              "sourceRefs": [
+                "Current offline synthetic input"
+              ],
+              "archivedIn": {
+                "path": "source/[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+                "member": "fixture/source.txt"
+              }
+            }
+          ]
+        },
+        "attachmentPolicy": "rd-evidence-v1"
+      }
+    ],
+    "executionPolicy": "receipts-v1"
+  }
+}

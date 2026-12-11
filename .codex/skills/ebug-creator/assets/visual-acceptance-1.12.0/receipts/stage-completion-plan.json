@@ -1,0 +1,9 @@
+{
+  "policy": "sites-private-visual-v1",
+  "next": "append-completion-and-reset-viewport",
+  "status": "complete",
+  "gaps": [],
+  "execute": false,
+  "visualLogin": "unconfirmed",
+  "scope": "Offline supplied state only; real authorization/tool responses and evidence require operator review"
+}

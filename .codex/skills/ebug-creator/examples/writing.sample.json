@@ -1,0 +1,41 @@
+{
+  "ebugTarget": {
+    "product": "MyEdit Biz",
+    "version": "1.8.0",
+    "templateId": "SYNTHETIC-WRITING"
+  },
+  "source": "exploration",
+  "shortDescription": "MyEdit Biz 1.8.0 - [AIAgent][AIFound][UI] Generator: Synthetic spacing inconsistency",
+  "description": "Environment:\nSynthetic offline MyEdit Biz 1.8.0 example; no live TR verified.\n\nSummary:\n實際：控制項間距不一致。\n預期：控制項應依規格對齊。\n\nPreconditions:\nUse synthetic evidence only; this is not a verified product issue.\n\nRepro Steps:\n1. Inspect the synthetic \"Generator\" example.\n\nResult:\nSynthetic spacing differs.\n\nExpect Result:\nSynthetic controls align.\n\nReproducibility / Scope:\nDocumentation only; no native attempt or real N/M claimed.\n\nTechnical Notes:\nSynthetic offline sample only.\n<Codex Reviewed>\n",
+  "severity": "Better Fix",
+  "severityAssessment": {
+    "policy": "severity-definitions-2026-10-21",
+    "category": "ui-ux",
+    "level": "S3",
+    "criteria": [
+      "ui-ux.minor-visual-inconsistency"
+    ],
+    "rationale": "Synthetic example: a small spacing inconsistency does not block the demonstrated task and has low user impact.",
+    "evidence": {
+      "status": "sufficient",
+      "refs": [
+        "SYNTHETIC screenshot and successful task receipt; not native evidence"
+      ],
+      "limitations": [
+        "Documentation example only; no real issue or template verified"
+      ]
+    },
+    "remote": {
+      "field": "Severity",
+      "value": "SYNTHETIC-BETTER-FIX",
+      "label": "Better Fix",
+      "templateId": "SYNTHETIC-WRITING",
+      "confirmed": true,
+      "observedRefs": [
+        "SYNTHETIC template receipt"
+      ],
+      "rationale": "Synthetic reviewed MyEdit mapping of low-impact S3 UI/UX to this template option; no PDR integer assumption."
+    }
+  },
+  "descriptionLayout": "qa-v2"
+}

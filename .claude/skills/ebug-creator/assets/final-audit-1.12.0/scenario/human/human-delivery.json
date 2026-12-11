@@ -1,0 +1,173 @@
+{
+  "presentationPolicy": "concise-zh-v1",
+  "tagPolicy": "attachment-tags-v1",
+  "languagePolicy": {
+    "policy": "english-v1"
+  },
+  "filingPolicy": "review-v1",
+  "filingChecks": {
+    "minimal": {
+      "status": "not-checked",
+      "reason": "合成範例，未執行 PDR；不能宣稱已簡化重現。",
+      "sourceRefs": []
+    },
+    "bilingual": {
+      "actualEnglish": "The button is misaligned.",
+      "actualChinese": "按鈕未對齊。",
+      "expectedEnglish": "The button should align.",
+      "expectedChinese": "按鈕應對齊。",
+      "reviewed": true,
+      "sourceRefs": [
+        "synthetic text review only"
+      ]
+    },
+    "routing": {
+      "category": "function",
+      "proposedOwner": "RD",
+      "reason": "合成功能實作問題；僅示範分派。",
+      "liveOptionRefs": [
+        "synthetic option; not a real form"
+      ]
+    },
+    "linked": {
+      "status": "unknown",
+      "searchRefs": [],
+      "reason": "Offline-only example; live search has not run.",
+      "items": [],
+      "policy": "recent-similar-v1",
+      "asOf": "2026-10-30T00:00:00Z"
+    }
+  },
+  "descriptionLayout": "qa-v3",
+  "description": "Environment:\nSynthetic documentation only; no build/TR verified.\n\nSummary:\n實際：按鈕未對齊。\n預期：按鈕應對齊。\n\nPreconditions:\n- Open the synthetic fixture; no product execution is authorized.\n\nRepro Steps:\n1. Open \"Generator\".\n2. Inspect \"Apply\".\n\nResult:\nThe button is misaligned.\n中文摘要：按鈕未對齊。\n\nExpect Result:\nThe button should align.\n中文摘要：按鈕應對齊。\n\nReproducibility / Scope:\n- Not measured; build unverified; synthetic wording only.\n\nAttachments:\nDetailed reproduction and technical notes (download from HTML):\"[For AI] PORTABLE-1120-Reproduction.md\"\nEvidence images and captions:\"[Evidence] PORTABLE-1120-Evidence.html\"\n\n<Codex Reviewed>\n",
+  "humanDelivery": {
+    "languagePolicy": {
+      "policy": "english-v1"
+    },
+    "filingChecks": {
+      "minimal": {
+        "status": "not-checked",
+        "reason": "合成範例，未執行 PDR；不能宣稱已簡化重現。",
+        "sourceRefs": []
+      },
+      "bilingual": {
+        "actualEnglish": "The button is misaligned.",
+        "actualChinese": "按鈕未對齊。",
+        "expectedEnglish": "The button should align.",
+        "expectedChinese": "按鈕應對齊。",
+        "reviewed": true,
+        "sourceRefs": [
+          "synthetic text review only"
+        ]
+      },
+      "routing": {
+        "category": "function",
+        "proposedOwner": "RD",
+        "reason": "合成功能實作問題；僅示範分派。",
+        "liveOptionRefs": [
+          "synthetic option; not a real form"
+        ]
+      },
+      "linked": {
+        "status": "unknown",
+        "searchRefs": [],
+        "reason": "Offline-only example; live search has not run.",
+        "items": [],
+        "policy": "recent-similar-v1",
+        "asOf": "2026-10-30T00:00:00Z"
+      }
+    },
+    "viewportStyle": "border-box-v1",
+    "codexReview": {
+      "sourceRefs": [
+        "Synthetic wording reviewed for documentation only; not a product review or filing approval"
+      ]
+    },
+    "deliveryPolicy": "rd-evidence-v1",
+    "primaryResultPath": "[Result] 01-synthetic.png",
+    "mdSpans": {
+      "detailed": {
+        "offset": 936,
+        "bytes": 83
+      },
+      "technical": {
+        "offset": 1046,
+        "bytes": 81
+      }
+    },
+    "viewer": "lightbox-v2",
+    "presentation": "cards-v1",
+    "descriptionSha256": "a57d5703e2d034459966f1572a269fd20f446fa09b4e2031aaae8739f09612df",
+    "detailedReproductionSha256": "fda858c6c6869d82982a9eca41d6f1262da2e778024e3fc8a95848715dbdfefc",
+    "technicalNotesSha256": "8bb18d0f83c90deceb1bb14a2a381a5a7ba74d198a888e62c90b3540b3f39ad0",
+    "mdPath": "[For AI] PORTABLE-1120-Reproduction.md",
+    "mdSha256": "cef8071ea1a03a8ab3af942e9749b1421d6e3cc4636ebd2473d5626d1606fe2b",
+    "htmlPath": "[Evidence] PORTABLE-1120-Evidence.html",
+    "htmlSha256": "f94ffac0dd5661f65abe6eba5d107f94760bea618974e59c38f4fc9274ae3347",
+    "images": [
+      {
+        "path": "[Result] 01-synthetic.png",
+        "sha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+        "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\input\\synthetic.png",
+        "originalSha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+        "annotation": {
+          "width": 1,
+          "height": 1,
+          "boxes": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "visuallyChecked": true,
+          "sourceRefs": [
+            "synthetic reviewed 1px region; not product evidence"
+          ]
+        },
+        "tag": "Result",
+        "caption": "合成示意用 1px 圖片，非產品證據。",
+        "sourceRefs": [
+          "synthetic fixture"
+        ]
+      }
+    ],
+    "presentationPolicy": "concise-zh-v1"
+  },
+  "attachments": [
+    {
+      "path": "[For AI] PORTABLE-1120-Reproduction.md",
+      "group": "diagnostic",
+      "embeddedIn": {
+        "path": "[Evidence] PORTABLE-1120-Evidence.html",
+        "kind": "html-md"
+      },
+      "sourceRefs": [
+        "generated from supplied reproduction source"
+      ]
+    },
+    {
+      "path": "[Evidence] PORTABLE-1120-Evidence.html",
+      "role": "evidence",
+      "group": "diagnostic",
+      "sourceRefs": [
+        "generated from source image bytes"
+      ]
+    },
+    {
+      "path": "[Result] 01-synthetic.png",
+      "embeddedIn": {
+        "path": "[Evidence] PORTABLE-1120-Evidence.html",
+        "kind": "html-image"
+      },
+      "group": "actual",
+      "sourceRefs": [
+        "synthetic fixture"
+      ]
+    }
+  ],
+  "limitations": [
+    "No replay, visual inspection, upload or authorization performed; reconcile with existing batch and evidence."
+  ]
+}

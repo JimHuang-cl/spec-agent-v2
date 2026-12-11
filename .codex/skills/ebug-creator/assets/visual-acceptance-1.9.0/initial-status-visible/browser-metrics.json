@@ -1,0 +1,137 @@
+{
+  "phase": "initial-status-visible",
+  "startedAt": "2026-10-30T10:39:55.978Z",
+  "scope": "Local synthetic pages only; responsive viewport, not physical mobile/touch; no credentials or remote eBug access",
+  "checks": [
+    {
+      "name": "status",
+      "width": 1440,
+      "height": 900,
+      "title": "Current filing status",
+      "scrollWidth": 1440,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "status-expanded",
+      "width": 1440,
+      "scrollWidth": 2662,
+      "cards": [
+        "SYNTHETIC-COMPLETE · SYNTHETIC-r4\n\nSYNTHETIC-NOT-A-LIVE-BUG · verified\n\n最新收據：SYNTHETIC/archive/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/10-of-10-hashes-and-accepted-diagnostic-limit.json\n\n保留歷史\nSYNTHETIC-old-review\nSYNTHETIC-created-observation-only\nSYNTHETIC/archive/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/10-of-10-hashes-and-accepted-diagnostic-limit.json",
+        "SYNTHETIC-HELD · SYNTHETIC-r5\n\n未取得 BugCode · held\n\n最新收據：SYNTHETIC-hold-reason\n\n保留歷史\nSYNTHETIC-hold-reason",
+        "SYNTHETIC-MAINTENANCE · SYNTHETIC-r5\n\nSYNTHETIC-EXISTING-ONLY · maintenance-pending\n\n最新收據：SYNTHETIC-changed-content-needs-review\n\n保留歷史\nSYNTHETIC-existing-code\nSYNTHETIC-changed-content-needs-review"
+      ],
+      "pre": [
+        {
+          "width": 1343,
+          "scrollWidth": 2621,
+          "whiteSpace": "pre"
+        },
+        {
+          "width": 1343,
+          "scrollWidth": 1343,
+          "whiteSpace": "pre"
+        },
+        {
+          "width": 1343,
+          "scrollWidth": 1343,
+          "whiteSpace": "pre"
+        }
+      ],
+      "overflow": []
+    },
+    {
+      "name": "status",
+      "width": 390,
+      "height": 844,
+      "title": "Current filing status",
+      "scrollWidth": 375,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "status-expanded",
+      "width": 390,
+      "scrollWidth": 2662,
+      "cards": [
+        "SYNTHETIC-COMPLETE · SYNTHETIC-r4\n\nSYNTHETIC-NOT-A-LIVE-BUG · verified\n\n最新收據：SYNTHETIC/archive/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/10-of-10-hashes-and-accepted-diagnostic-limit.json\n\n保留歷史\nSYNTHETIC-old-review\nSYNTHETIC-created-observation-only\nSYNTHETIC/archive/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/10-of-10-hashes-and-accepted-diagnostic-limit.json",
+        "SYNTHETIC-HELD · SYNTHETIC-r5\n\n未取得 BugCode · held\n\n最新收據：SYNTHETIC-hold-reason\n\n保留歷史\nSYNTHETIC-hold-reason",
+        "SYNTHETIC-MAINTENANCE · SYNTHETIC-r5\n\nSYNTHETIC-EXISTING-ONLY · maintenance-pending\n\n最新收據：SYNTHETIC-changed-content-needs-review\n\n保留歷史\nSYNTHETIC-existing-code\nSYNTHETIC-changed-content-needs-review"
+      ],
+      "pre": [
+        {
+          "width": 293,
+          "scrollWidth": 2621,
+          "whiteSpace": "pre"
+        },
+        {
+          "width": 293,
+          "scrollWidth": 293,
+          "whiteSpace": "pre"
+        },
+        {
+          "width": 293,
+          "scrollWidth": 334,
+          "whiteSpace": "pre"
+        }
+      ],
+      "overflow": []
+    },
+    {
+      "name": "status",
+      "width": 360,
+      "height": 800,
+      "title": "Current filing status",
+      "scrollWidth": 345,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "status-expanded",
+      "width": 360,
+      "scrollWidth": 2662,
+      "cards": [
+        "SYNTHETIC-COMPLETE · SYNTHETIC-r4\n\nSYNTHETIC-NOT-A-LIVE-BUG · verified\n\n最新收據：SYNTHETIC/archive/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/10-of-10-hashes-and-accepted-diagnostic-limit.json\n\n保留歷史\nSYNTHETIC-old-review\nSYNTHETIC-created-observation-only\nSYNTHETIC/archive/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/long-receipt-reference-without-real-user-data/10-of-10-hashes-and-accepted-diagnostic-limit.json",
+        "SYNTHETIC-HELD · SYNTHETIC-r5\n\n未取得 BugCode · held\n\n最新收據：SYNTHETIC-hold-reason\n\n保留歷史\nSYNTHETIC-hold-reason",
+        "SYNTHETIC-MAINTENANCE · SYNTHETIC-r5\n\nSYNTHETIC-EXISTING-ONLY · maintenance-pending\n\n最新收據：SYNTHETIC-changed-content-needs-review\n\n保留歷史\nSYNTHETIC-existing-code\nSYNTHETIC-changed-content-needs-review"
+      ],
+      "pre": [
+        {
+          "width": 263,
+          "scrollWidth": 2621,
+          "whiteSpace": "pre"
+        },
+        {
+          "width": 263,
+          "scrollWidth": 263,
+          "whiteSpace": "pre"
+        },
+        {
+          "width": 263,
+          "scrollWidth": 334,
+          "whiteSpace": "pre"
+        }
+      ],
+      "overflow": []
+    }
+  ],
+  "policyBlocked": false,
+  "sources": [
+    {
+      "name": "status",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\current-status.html",
+      "sha256": "7fe5acaeb904a07b80fb140c2673bbb0b5f9b921ce7108ecaa1b9fe4740416e2"
+    }
+  ],
+  "viewportReset": true,
+  "finishedAt": "2026-10-30T10:39:58.514Z"
+}

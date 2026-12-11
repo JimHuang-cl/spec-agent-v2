@@ -1,0 +1,32 @@
+{
+  "files": [
+    {
+      "path": "D:/AUTHORIZED-REPLAY/source/sample.pds",
+      "role": "source-project",
+      "sourceRefs": [
+        "replace with actual source evidence"
+      ]
+    },
+    {
+      "path": "D:/AUTHORIZED-REPLAY/log/user.log",
+      "role": "user-log",
+      "sourceRefs": [
+        "replace with matched replay log evidence"
+      ]
+    },
+    {
+      "path": "D:/AUTHORIZED-REPLAY/log/crash.dmp",
+      "role": "crash-dump",
+      "sourceRefs": [
+        "crash only; remove this row for a non-crash"
+      ]
+    },
+    {
+      "path": "D:/AUTHORIZED-REPLAY/iris/[RD Log] Iris-EXAMPLE.zip",
+      "role": "iris-log",
+      "sourceRefs": [
+        "Agentic only; matched collector receipt"
+      ]
+    }
+  ]
+}

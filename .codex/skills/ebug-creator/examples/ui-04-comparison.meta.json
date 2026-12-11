@@ -1,0 +1,21 @@
+{
+  "source": "25.0.11_UI-04_comparison.png",
+  "sourceSha256": "09ba70223a8e35440cd902e1b7589141c737a4a71d0424a27dadf252e65f8580",
+  "sourceBytes": 475223,
+  "evidenceBasis": "existing user-supplied comparison image only; original video unavailable",
+  "recordingLabels": [
+    20,
+    65
+  ],
+  "projectPositions": [
+    "near 15s",
+    "near 0s"
+  ],
+  "previewTimecodes": [
+    "00:00:15:11",
+    "00:00:16:11"
+  ],
+  "browserVisualAcceptance": "pending",
+  "noProductRun": true,
+  "viewportStyle": "border-box-v1"
+}

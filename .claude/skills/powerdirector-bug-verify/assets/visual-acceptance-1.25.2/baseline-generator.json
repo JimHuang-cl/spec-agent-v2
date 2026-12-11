@@ -1,0 +1,17 @@
+{
+  "version": "1.25.1",
+  "files": [
+    {
+      "path": "scripts\\build_evidence_html.py",
+      "sha256": "d49a57211b04d1625690fd6fdcb28e86dd4f0742d91811df897f62fbdbdb60e1"
+    },
+    {
+      "path": "assets\\evidence-viewer.css",
+      "sha256": "ae69b7de3168f4ce188f549059740fd3d761d071006032783674ca2cc6be73dd"
+    },
+    {
+      "path": "assets\\evidence-viewer.js",
+      "sha256": "bd92c40ae00e3af191ce5c1d75e76bb36f0fa86c5da6f838f903d322009b27a2"
+    }
+  ]
+}

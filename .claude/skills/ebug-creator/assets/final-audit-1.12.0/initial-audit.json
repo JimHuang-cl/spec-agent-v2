@@ -1,0 +1,11 @@
+{
+  "package": {
+    "path": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.12.0\\invocation-audit-20261102\\ebug-creator-1.12.0-offline-invoked.zip",
+    "bytes": 15208007,
+    "sha256": "a46ebab418c1f38c584328e8160279a2090c9bbf5b176a766ade4d9ba7537a81",
+    "membersVerified": 468
+  },
+  "zipMismatches": [],
+  "localLinksChecked": 238,
+  "issues": []
+}

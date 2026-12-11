@@ -1,0 +1,6 @@
+interface:
+  display_name: "Spec 來源準備度審查（舊入口）"
+  short_description: "相容舊名稱，導向正式 Spec 來源準備度審查與 PM 決策流程"
+  default_prompt: "Use $review-spec-completeness-trial as a compatibility entry for $review-spec-source-readiness."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,217 @@
+<!doctype html><html lang='zh-Hant'><meta charset='utf-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>SYNTHETIC｜未完成且無圖片的報告</title>
+<style>body{font:17px/1.65 system-ui,sans-serif;color:#182638;background:#f2f5f9;margin:0;overflow-wrap:anywhere}main{max-width:1180px;margin:auto;padding:24px}section,header,details{background:white;padding:24px;margin:18px 0;border-radius:12px}h1{font-size:28px;margin:0 0 12px}h2{font-size:22px;margin:0 0 10px}h3{font-size:18px}img{display:block;max-width:100%;height:auto;margin:12px auto}p{white-space:pre-wrap;margin:8px 0}figcaption{overflow-wrap:anywhere;font-size:13px;color:#465568}a{color:#075ba8}table{border-collapse:collapse;width:100%;font-size:15px}th,td{border:1px solid #cbd5e1;padding:10px;text-align:left;vertical-align:top;white-space:pre-wrap}.table-wrap{overflow:auto}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}figure{margin:0;min-width:0}.verdict{font-size:22px;font-weight:700;border-left:5px solid #245ba5;padding:8px 14px;background:#edf4ff}.limit{background:#fff5dc;padding:10px 14px}.meta{font-size:14px;color:#465568}summary{cursor:pointer;font-weight:700}details section{padding:0}details figure{margin:18px 0}@media(max-width:740px){.pair{grid-template-columns:1fr}main{padding:12px}section,header,details{padding:16px}}@media print{body{background:white}main{padding:0}.pair{grid-template-columns:1fr}figure{break-inside:avoid}details{display:block}}</style><main>
+<header><h1>SYNTHETIC｜未完成且無圖片的報告</h1>
+<h2>原來的問題</h2><p>合成無圖片案例，驗證缺口不被隱藏。</p>
+<h2>修好後應該怎樣</h2><p>保持未完成；文字、限制與連結可閱讀。</p>
+<div class='verdict'>原始案例：未完成</div><p>沒有圖片與產品實測，不能判通過。</p>
+<p class='limit'>判讀限制：僅版面驗收；沒有任何真實證據。</p><p class='meta'>紀錄來源：synthetic browser fixture</p></header>
+<section><h2>操作前、舊版與新版的差異</h2><div class='table-wrap'><table><thead><tr><th>觀察位置</th><th>操作前／預期基準</th><th>舊版原問題</th><th>新版實際結果</th><th>依據／限制</th></tr></thead><tbody>
+<tr><td>必要觀察</td><td>需要原始實測</td><td>未執行</td><td>未執行</td><td>沒有證據</td></tr>
+</tbody></table></div></section>
+<style>.image-stage{position:relative;line-height:0;cursor:zoom-in;outline-offset:4px;box-sizing:content-box;--callout-height:0px;padding-top:var(--callout-height)}
+.image-stage.has-callouts{--callout-height:84px}
+.image-stage>img{display:block;width:100%;height:auto;margin:0;user-select:none;-webkit-user-drag:none}
+.annotations{position:absolute;inset:0;pointer-events:none;line-height:1.4}
+.callout-rail{position:absolute;top:0;left:0;right:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;padding:4px 0}
+.callout-label{background:#edf5ff;color:#184b7a;border:1px solid #6191bd;border-radius:5px;padding:7px 10px;font:600 var(--callout-font-size,14px)/1.4 system-ui,sans-serif;overflow-wrap:anywhere;box-sizing:border-box}
+.focus-regions{position:absolute;top:var(--callout-height);left:0;right:0;bottom:0}
+.focus-region{position:absolute;box-sizing:border-box;border:3px solid #2467a8;box-shadow:0 0 0 1px white}
+.callout-arrows{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.callout-arrows line{stroke:#2467a8;stroke-width:2;stroke-dasharray:5 3}
+.callout-arrows polygon{fill:#2467a8}
+.annotations[hidden]{display:block;visibility:hidden}
+.image-controls{display:none;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0;font-size:14px}
+.viewer-ready .image-controls{display:flex}
+.image-controls button,.viewer-toolbar button{font:inherit;padding:6px 12px;border:1px solid #9aabbf;border-radius:6px;background:white;color:#182638;cursor:pointer}
+.image-controls button:focus-visible,.viewer-toolbar button:focus-visible{outline:3px solid #1678b8;outline-offset:2px}
+.annotation-note{font-size:13px;color:#355c79;line-height:1.5}
+#image-viewer{width:min(96vw,1440px);max-width:96vw;padding:16px;border:1px solid #8194a9;border-radius:12px;background:#f4f7fa;color:#182638;box-sizing:border-box}
+#image-viewer::backdrop{background:rgba(12,22,36,.78)}
+.viewer-toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:8px 0}
+#viewer-title{font-size:19px;margin:0}
+#viewer-percent{min-width:58px;font-variant-numeric:tabular-nums}
+#viewer-viewport{position:relative;overflow:hidden;width:100%;height:65vh;min-height:220px;background:#dbe3ee;touch-action:none;cursor:grab}
+#viewer-viewport.dragging{cursor:grabbing}
+#viewer-viewport>.image-stage{position:absolute;left:50%;top:50%;max-width:none;transform-origin:center;cursor:inherit}
+#viewer-help{font-size:14px;margin:8px 0}
+@media print{.image-controls,#image-viewer{display:none!important}.image-stage{cursor:default}.focus-region{border-width:2px;print-color-adjust:exact}.callout-label,.callout-arrows{print-color-adjust:exact}}
+
+.viewer-status{padding:24px;font:17px/1.6 system-ui,sans-serif;color:#355c79}
+
+#viewer-viewport .callout-rail{max-height:var(--callout-max-height);overflow:auto;pointer-events:auto;box-sizing:border-box;overscroll-behavior:contain;cursor:auto;z-index:1}
+#viewer-viewport .callout-rail:focus-visible{outline:2px solid #2467a8;outline-offset:-2px}
+
+/* Safe reading layout when scripts are disabled or dialog support is unavailable. */
+html:not(.viewer-ready) .image-stage{padding-top:0;cursor:default}
+html:not(.viewer-ready) .annotations{position:static;pointer-events:auto}
+html:not(.viewer-ready) .callout-rail{position:static;margin-top:8px}
+html:not(.viewer-ready) .focus-regions,html:not(.viewer-ready) .callout-arrows{display:none}
+</style><noscript><p>圖片互動需啟用 JavaScript；未啟用時，原圖下方列出完整圖說，不顯示框線與箭頭。原始圖片與雜湊仍可閱讀。藍色注意區域為獨立說明圖層，不代表測試失敗，也不是原圖內容。</p></noscript>
+<section><h2>證據說明與缺口</h2><p>本次沒有圖片；只驗證空圖片報告的缺口與連結呈現。</p></section>
+<section><h2>必要影片（獨立附件）</h2>
+<p>合成附件連結測試（不是影片）：只驗證 HTTPS 連結可開啟；目的頁不是實際影片。<br><a href='https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/pdr-verifier/link-target.html'>開啟影片附件</a></p>
+</section><details><summary>詳細紀錄：版本、步驟、來源與原始檔資訊</summary>
+</details></main>
+<dialog id="image-viewer" aria-labelledby="viewer-title">
+<h2 id="viewer-title">圖片檢視</h2>
+<div class="viewer-toolbar">
+<button type="button" id="viewer-zoom-in">放大＋</button><button type="button" id="viewer-zoom-out">縮小−</button>
+<button type="button" id="viewer-fit">適合視窗</button><button type="button" id="viewer-actual">原始大小 100%</button>
+<output id="viewer-percent" aria-live="polite">100%</output>
+<label><input type="checkbox" id="viewer-regions" checked>顯示注意區域</label>
+<button type="button" id="viewer-close">關閉</button></div>
+<div id="viewer-viewport" aria-label="圖片檢視區，可拖曳移動"></div>
+<p id="viewer-help">按放大／縮小或使用滑鼠滾輪；拖曳移動圖片。按適合視窗還原位置；Esc 關閉。注意區域及箭頭跟隨圖片縮放；圖說位於圖片外，長圖說可獨立捲動閱讀，不改動原圖。</p>
+</dialog>
+<script id='evidence-viewer-script'>/* Offline viewer; annotations never rewrite original evidence bytes. */
+(() => {
+  'use strict';
+  const dialog = document.getElementById('image-viewer');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  const viewport = document.getElementById('viewer-viewport');
+  const title = document.getElementById('viewer-title');
+  const percent = document.getElementById('viewer-percent');
+  const regionToggle = document.getElementById('viewer-regions');
+  let stage = null, source = null, opener = null, dimensions = null;
+  let scale = 1, x = 0, y = 0, pointer = null, generation = 0;
+  const arrows = board => {
+    const svg = board.querySelector('.callout-arrows');
+    if (!svg || !board.clientWidth || !board.clientHeight) return;
+    const bounds = board.getBoundingClientRect();
+    if (!bounds.width || !bounds.height) return;
+    const width = board.clientWidth, height = board.clientHeight;
+    svg.setAttribute('viewBox', `0 0 ${width} ${height}`);
+    svg.querySelectorAll('g').forEach(group => {
+      const index = group.getAttribute('data-callout');
+      const label = board.querySelector(`[data-label="${index}"]`);
+      const region = board.querySelector(`[data-region="${index}"]`);
+      if (!label || !region) return;
+      const a = label.getBoundingClientRect(), b = region.getBoundingClientRect();
+      const sx = (a.left + a.width / 2 - bounds.left) * width / bounds.width;
+      const rail = board.querySelector('.callout-rail').getBoundingClientRect();
+      const sy = (Math.max(rail.top, Math.min(a.bottom, rail.bottom)) - bounds.top) * height / bounds.height;
+      const tx = (b.left + b.width / 2 - bounds.left) * width / bounds.width;
+      const ty = (b.top - bounds.top) * height / bounds.height;
+      const line = group.querySelector('line'), tip = group.querySelector('polygon');
+      for (const [key, value] of Object.entries({x1:sx,y1:sy,x2:tx,y2:ty})) line.setAttribute(key, value);
+      const angle = Math.atan2(ty-sy,tx-sx), length = 9;
+      tip.setAttribute('points', `${tx},${ty} ${tx-length*Math.cos(angle-.45)},${ty-length*Math.sin(angle-.45)} ${tx-length*Math.cos(angle+.45)},${ty-length*Math.sin(angle+.45)}`);
+    });
+  };
+  const layout = board => {
+    const rail = board.querySelector('.callout-rail');
+    const height = rail ? Math.max(rail.offsetHeight + 12, 72) : 0;
+    board.style.setProperty('--callout-height', `${height}px`);
+    return height;
+  };
+  const draw = () => {
+    if (!stage || !dimensions) return;
+    stage.style.setProperty('--callout-font-size', `${14/scale}px`);
+    stage.style.setProperty('--callout-max-height', `${Math.min(160, viewport.clientHeight*.3)/scale}px`);
+    dimensions.rail = layout(stage);
+    const maxX = Math.max(0, (dimensions.width * scale + viewport.clientWidth) / 2 - 40);
+    const maxY = Math.max(0, ((dimensions.height + dimensions.rail) * scale + viewport.clientHeight) / 2 - 40);
+    x = Math.max(-maxX, Math.min(maxX, x)); y = Math.max(-maxY, Math.min(maxY, y));
+    stage.style.transform = `translate(-50%,-50%) translate(${x}px,${y}px) scale(${scale})`;
+    percent.textContent = `${Math.round(scale * 100)}%`;
+    const overlay = stage.querySelector('.annotations');
+    if (overlay) overlay.hidden = !regionToggle.checked;
+    arrows(stage);
+  };
+  const changeScale = value => { scale = Math.max(.01, Math.min(8, value)); draw(); };
+  const fit = () => {
+    if (!stage || !dimensions) return;
+    // Original dimensions are authoritative, even before the cloned img decodes.
+    stage.style.width = `${dimensions.width}px`;
+    stage.style.height = `${dimensions.height}px`;
+    dimensions.rail = layout(stage);
+    x = 0; y = 0;
+    for (let pass=0;pass<24;pass++) {
+      const next = Math.max(.01, Math.min((viewport.clientWidth-24)/dimensions.width,
+                        (viewport.clientHeight-24)/(dimensions.height+dimensions.rail),1));
+      const previous = scale; changeScale(next);
+      if (Math.abs(previous-scale)<.00001) break;
+    }
+  };
+  const message = text => {
+    const node = document.createElement('p'); node.className = 'viewer-status';
+    node.setAttribute('role','status'); node.textContent = text; viewport.replaceChildren(node);
+  };
+  const open = card => {
+    const img = card.querySelector('.image-stage>img');
+    if (!img) return;
+    const request = ++generation;
+    opener = document.activeElement; source = card; stage = null; dimensions = null;
+    pointer = null; x = 0; y = 0; scale = 1; percent.textContent = '載入中';
+    regionToggle.disabled = true; regionToggle.checked = false;
+    title.textContent = card.querySelector('h3').textContent;
+    message('圖片載入中…');
+    if (!dialog.open) dialog.showModal();
+    const render = () => {
+      if (request !== generation || !dialog.open) return;
+      if (!img.naturalWidth || !img.naturalHeight) { percent.textContent = '無法載入'; message('圖片載入失敗，請關閉後重新開啟或檢查原始附件。'); return; }
+      dimensions = {width:img.naturalWidth, height:img.naturalHeight, rail:0};
+      stage = card.querySelector('.image-stage').cloneNode(true);
+      stage.removeAttribute('role'); stage.removeAttribute('tabindex'); stage.removeAttribute('aria-label');
+      stage.querySelector('img').draggable = false;
+      viewport.replaceChildren(stage);
+      const toggle = card.querySelector('.toggle-regions');
+      regionToggle.checked = toggle ? toggle.checked : false; regionToggle.disabled = !toggle;
+      fit();
+      const rail = stage.querySelector('.callout-rail');
+      if (rail) rail.addEventListener('scroll', () => { if (request === generation && stage) arrows(stage); });
+      stage.querySelector('img').addEventListener('load', () => { if (request === generation && stage) arrows(stage); }, {once:true});
+    };
+    if (img.complete) render();
+    else {
+      img.addEventListener('load', render, {once:true});
+      img.addEventListener('error', () => { if (request === generation && dialog.open) { percent.textContent='無法載入'; message('圖片載入失敗，請檢查原始附件。'); } }, {once:true});
+    }
+    document.getElementById('viewer-close').focus();
+  };
+  document.documentElement.classList.add('viewer-ready');
+  document.querySelectorAll('.image-card').forEach(card => {
+    const area = card.querySelector('.image-stage');
+    area.setAttribute('role', 'button'); area.setAttribute('tabindex', '0');
+    area.setAttribute('aria-label', '放大檢視：' + area.querySelector('img').alt);
+    layout(area); arrows(area);
+    const image = area.querySelector('img');
+    image.addEventListener('load', () => { layout(area); arrows(area); });
+    area.addEventListener('click', () => open(card));
+    area.addEventListener('keydown', event => { if (event.key==='Enter' || event.key===' ') { event.preventDefault(); open(card); } });
+    card.querySelector('.open-image').addEventListener('click', () => open(card));
+    const toggle = card.querySelector('.toggle-regions');
+    if (toggle) toggle.addEventListener('change', () => { card.querySelector('.annotations').hidden = !toggle.checked; });
+  });
+  document.getElementById('viewer-zoom-in').addEventListener('click', () => changeScale(scale*1.25));
+  document.getElementById('viewer-zoom-out').addEventListener('click', () => changeScale(scale/1.25));
+  document.getElementById('viewer-fit').addEventListener('click', fit);
+  document.getElementById('viewer-actual').addEventListener('click', () => { x=0;y=0;changeScale(1); });
+  regionToggle.addEventListener('change', () => {
+    if (source) {
+      const toggle=source.querySelector('.toggle-regions'), overlay=source.querySelector('.annotations');
+      if (toggle) toggle.checked=regionToggle.checked;
+      if (overlay) overlay.hidden=!regionToggle.checked;
+    }
+    draw();
+  });
+  viewport.addEventListener('wheel', event => { if(event.target && event.target.closest('.callout-rail')) return; if(stage) {event.preventDefault();changeScale(scale*(event.deltaY<0?1.12:1/1.12));} }, {passive:false});
+  viewport.addEventListener('pointerdown', event => {
+    if(!stage || !event.isPrimary || event.button!==0 || (event.target && event.target.closest('.callout-rail')))return;
+    event.preventDefault();pointer={id:event.pointerId,startX:event.clientX,startY:event.clientY,x,y};
+    viewport.setPointerCapture(event.pointerId);viewport.classList.add('dragging');
+  });
+  viewport.addEventListener('pointermove', event => { if(pointer&&pointer.id===event.pointerId){x=pointer.x+event.clientX-pointer.startX;y=pointer.y+event.clientY-pointer.startY;draw();} });
+  const release=()=>{pointer=null;viewport.classList.remove('dragging');};
+  for(const name of ['pointerup','pointercancel','lostpointercapture'])viewport.addEventListener(name,release);
+  const cleanup=()=>{generation++;release();viewport.replaceChildren();stage=null;source=null;dimensions=null;if(opener&&opener.isConnected)opener.focus();};
+  const close=()=>{cleanup();if(dialog.open)dialog.close();};
+  document.getElementById('viewer-close').addEventListener('click',close);
+  dialog.addEventListener('cancel',event=>{event.preventDefault();close();});
+  // Ignore a queued close event from an earlier dialog once a new image is open.
+  dialog.addEventListener('close',()=>{if(!dialog.open&&(stage||source))cleanup();});
+  window.addEventListener('resize',()=>{document.querySelectorAll('.image-card .image-stage').forEach(board=>{layout(board);arrows(board);});if(dialog.open)fit();});
+})();
+</script></html>

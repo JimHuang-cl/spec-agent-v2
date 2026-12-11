@@ -1,0 +1,13 @@
+{
+  "intent": "ticket-save",
+  "target": {
+    "locator": "observed Actions footer > button[type=submit], exact Save",
+    "matches": 1,
+    "visible": true,
+    "enabled": true,
+    "text": " Save",
+    "type": "submit",
+    "localContext": "Actions Save Back without save",
+    "formHasDescription": true
+  }
+}

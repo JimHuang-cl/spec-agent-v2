@@ -1,0 +1,434 @@
+{
+  "at": "2026-11-02T04:00:30.045Z",
+  "method": "Fresh anonymous fetch, no cookies/credentials, redirects manual",
+  "rows": [
+    {
+      "path": "/",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4635,
+      "responseSha256": "7f9facaac4fe2ec291fa9aa2f5ddbad2319805c9acf4a51bc55e934f21c45f33"
+    },
+    {
+      "path": "/assets/ebug-workflow-comparison.png",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 3595,
+      "responseSha256": "431d84fb03ff98d7df90fa3f6b27f4d408b5c08b7e2e2d6f9b3acd30720eb9b9"
+    },
+    {
+      "path": "/CHANGELOG.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4659,
+      "responseSha256": "1a0b25812d9380cc94e20d52f7d70374469892f388b5910208a5d09fad6e5937"
+    },
+    {
+      "path": "/examples/batch.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4691,
+      "responseSha256": "f17d0c1689a3fd73f145d8ac1dcfcec70122dedc398e627b08144df85cbe7eea"
+    },
+    {
+      "path": "/examples/human-delivery-english.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4725,
+      "responseSha256": "d4d52ef459b651a0454e064f947708958248ffe0c34223c5a91d7864ac9f70ce"
+    },
+    {
+      "path": "/examples/linked-readback-related.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4727,
+      "responseSha256": "7eabce7c043112f1a38be8083a880950ae1879861f70bd74bb42b42dea55f42c"
+    },
+    {
+      "path": "/examples/linked-readback.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4711,
+      "responseSha256": "9eb513d5649adc1c6f83442e0609d19c23b1a8bc702eaed55edf7e40ff5d79c6"
+    },
+    {
+      "path": "/examples/offline-review-writeback.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4729,
+      "responseSha256": "f457c62abe256e117f0f7867e4fc8e7864f46dd56cf765620bdd58dcd2fc73bb"
+    },
+    {
+      "path": "/examples/readonly-api-live-0057-0058.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4717,
+      "responseSha256": "a6e1cd498a2cd37d831dd69c84e8538e3516e42acc57cc0eed3042e16aca82df"
+    },
+    {
+      "path": "/examples/readonly-api-live-acceptance.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4737,
+      "responseSha256": "77d0491ef10c339bd2a03dcf64eb917a34103dfc744a5a8b5e1ea3b8fb2e1dff"
+    },
+    {
+      "path": "/examples/readonly-api.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4705,
+      "responseSha256": "86d33001152d926480023339b299ddad62a4395fcdeeddb24669e37cf920d821"
+    },
+    {
+      "path": "/examples/save-target.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4703,
+      "responseSha256": "659731448e70c2fde6d809a0a019d8c0a8217d7244fe58178eac4b1d67fcd523"
+    },
+    {
+      "path": "/examples/source-bundle.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4707,
+      "responseSha256": "f47b39b486414000a81b51d73b08155357fa049fb348d315e412b6976fab7e25"
+    },
+    {
+      "path": "/examples/ui-04-comparison-preview.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4715,
+      "responseSha256": "29658b498dfd0afbe99211832d6690c3381d688dc3b03b7eb4c2913a5309c2c2"
+    },
+    {
+      "path": "/examples/workflow.sample.json",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4697,
+      "responseSha256": "90779f31e41544df156f698af4626dcb813e7c2a50eb5c41a58b1f22da926e6f"
+    },
+    {
+      "path": "/index.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4655,
+      "responseSha256": "fc5f2ebe281a3c1ed74787a2362d87efc4be8f5ee1e920135074ba5115ab4846"
+    },
+    {
+      "path": "/Quick-Guide.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4667,
+      "responseSha256": "782cea82a2f83b7f664919ac7a6c5f5fd0bc1d4c025656d4277289c7c9c0b83d"
+    },
+    {
+      "path": "/references/ai-installation.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4697,
+      "responseSha256": "d9a7fc4fc4a77253ac735f82d9bbf3618ddbb48732cf01d1ad6c060a1eb9997e"
+    },
+    {
+      "path": "/references/attachment-delivery.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4705,
+      "responseSha256": "4a508e373ce6e05c1f2ae00e5e8439102f3df19183d1ae3c9ccc2a25ce7d418c"
+    },
+    {
+      "path": "/references/batch-format.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4691,
+      "responseSha256": "cdc7565f88534ac306b397cc779ac83e33043e2a2352c51b818cd8121c14b582"
+    },
+    {
+      "path": "/references/before-after.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4691,
+      "responseSha256": "0b1f1cc3ca61042223da1781bd55476183a08b5db8d4b7ed89259d63fa41ec5b"
+    },
+    {
+      "path": "/references/browser-routing.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4701,
+      "responseSha256": "b9c2784182db9e1815b22385241b5d34e206437cda3cb6976b6f4f63eb3ad8fa"
+    },
+    {
+      "path": "/references/browser-routing.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4697,
+      "responseSha256": "24663baf40b450a9b6471735da65f099dfaaf23de4eb784d727ba636d0553fb1"
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.11.1.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4731,
+      "responseSha256": "bfe770aac48f29303ba805d60d603c2eabda8a724b1f7f8e0aae60ac08dcdfd3"
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.8.0.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4729,
+      "responseSha256": "1208d3690388f0e1b2a69e5e90eac78744ec112595c0f61836eb255024391909"
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.9.0.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4729,
+      "responseSha256": "d7e9739ec54539c6b51c6099a2b33683b9532f0c8187c4dda65fa318b142d045"
+    },
+    {
+      "path": "/references/filing-checks.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4693,
+      "responseSha256": "fdc2533ddd8c61e8130ec62e1ab8689ba344131bb794de99a92d7430d11bd579"
+    },
+    {
+      "path": "/references/filing-integrity.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4699,
+      "responseSha256": "1bebdf558ba3eb0c1b6ad1abd028d5685258bff5d30be5ae280d987b3e1c5acb"
+    },
+    {
+      "path": "/references/human-delivery.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4695,
+      "responseSha256": "f920aec8f10769e4b5689d73277a972846f7c130fa33ee3348125e1983bfaa3e"
+    },
+    {
+      "path": "/references/maintenance-1.10.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4699,
+      "responseSha256": "73809cbd512274e96190e53ea7eccbc181bef9a13f6bef0a17ea34e55dfdf044"
+    },
+    {
+      "path": "/references/offline-review-audit.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4707,
+      "responseSha256": "fa18e3dc5036d00abe46c8cd6e6e80e62f7affc9d48176da4fd4c1711ce64209"
+    },
+    {
+      "path": "/references/owner-handoff-1.9.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4701,
+      "responseSha256": "73b8835cc199664daa8ebaf4e2972158f6c8840731a453b6e4554d19ab3541da"
+    },
+    {
+      "path": "/references/pdr-diagnostics.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4697,
+      "responseSha256": "3b4dff81e59ab6ab23828ef15d70c021bbf3be24e8a28e683e2a85d4125bac1e"
+    },
+    {
+      "path": "/references/policy-scope-correction.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4717,
+      "responseSha256": "6dd17cbda422a904864b01f436dd740357f3b6b0e32ec0b2dae483a974dbf8a2"
+    },
+    {
+      "path": "/references/policy-scope-correction.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4713,
+      "responseSha256": "238807077af5a7cffba1c8476575397cccb6d6277aefb4f66ef6ec51f2218613"
+    },
+    {
+      "path": "/references/private-visual.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4699,
+      "responseSha256": "15efb681f66214a7b9d1897ed410e39a45d50874d5abbf47e72d266db9ac6e5a"
+    },
+    {
+      "path": "/references/private-visual.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4695,
+      "responseSha256": "b0d130071f05db3db4f5e5a4d9b0e5d3dd2fea353cf015794d7d0840bd39dd9d"
+    },
+    {
+      "path": "/references/profiles.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4683,
+      "responseSha256": "bdc26aad60bac00dfc9c162e4ee6f7749c9b33a4d374bdd66d1d4e2a48d241ea"
+    },
+    {
+      "path": "/references/publication.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4689,
+      "responseSha256": "bbbdf85d77728f433bc0d8c07792dfcc4b62d815d9e30c298b901e56e12bff6e"
+    },
+    {
+      "path": "/references/rd-evidence.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4689,
+      "responseSha256": "41bc2610d4ea4f1febce89e2ded290e29666b93ea2024e84c05fa770d8ffc261"
+    },
+    {
+      "path": "/references/readonly-api.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4691,
+      "responseSha256": "3e70dd76d3c10e991e03bf02567e68f8d5003621a44453cbb32035125fa013d3"
+    },
+    {
+      "path": "/references/reproduction.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4691,
+      "responseSha256": "e50833d2c12ea1e70b8cddc5cc7f5dc2a2023e5edd6f79d14ac494150fd1844c"
+    },
+    {
+      "path": "/references/severity.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4683,
+      "responseSha256": "32765fdda53660b130143c1a20c5a741a0f0d63a3f247167ed5321e561ea7864"
+    },
+    {
+      "path": "/references/sharing.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4681,
+      "responseSha256": "5e22f8b05e6a7eabab20a52af13a9d1bda6e4bb8d095b434e972aabe7c461f28"
+    },
+    {
+      "path": "/references/sites-live-auth-1.11.1.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4711,
+      "responseSha256": "9cd139c7132134f3fdf98fd9e46ecfdcc2431a485c2013bbb9ab320b3855cdb9"
+    },
+    {
+      "path": "/references/sites-visual-workflow.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4713,
+      "responseSha256": "d80eafdbc35f1e3f5da282ec0ab1cdea0561f6822df78fae8e805b7e51861226"
+    },
+    {
+      "path": "/references/sites-visual-workflow.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4709,
+      "responseSha256": "015ab9ba2e980e2f7bb302fc3102d6f7e7adb4ffe2d29e0610c9c19da20a7d5d"
+    },
+    {
+      "path": "/references/writing.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4681,
+      "responseSha256": "9c99039bf272a3cb43bb74396c6dbb3276286a8e7c0dbf738580f83d02718f20"
+    },
+    {
+      "path": "/rules/browser-routing.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4691,
+      "responseSha256": "40c6978da2402231fe7b28af341cec79c3e144b409ce0cb24bbdfc087b19db2b"
+    },
+    {
+      "path": "/rules/browser-routing.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4687,
+      "responseSha256": "2e39eabe4824d881d0bc44ea11045b45e679ddfa3b3d9b74c459027ea112ea4d"
+    },
+    {
+      "path": "/rules/browser-visual-acceptance-1.11.1.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4721,
+      "responseSha256": "21036de1dfe4812eb0f8752c84912dba7bb2b2167bd16381868a1a4b4b49de91"
+    },
+    {
+      "path": "/rules/policy-scope-correction.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4707,
+      "responseSha256": "bef456f804edd642074f9984d21df753aef853891c8a7fd902aaee0aa58bd6c4"
+    },
+    {
+      "path": "/rules/policy-scope-correction.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4703,
+      "responseSha256": "cdb814fcfd64b361cf8c83aa222bfa5005fb46636cd89a7f62aad55dd0e6c7b1"
+    },
+    {
+      "path": "/rules/private-visual.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4689,
+      "responseSha256": "2e07d48737cc5839457903153f8deb0681ab2e915243c1dd67d6f65565c2aad9"
+    },
+    {
+      "path": "/rules/private-visual.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4685,
+      "responseSha256": "7111df0366c42898f45309db1fdd604bf3e399558643bbeeecf0816f75cdd5a4"
+    },
+    {
+      "path": "/rules/sites-live-auth-1.11.1.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4701,
+      "responseSha256": "e2bb9c80fbe8dcbdd0e16a0ec4c831148446a1f59595c56c0d78ff30c0bcd41e"
+    },
+    {
+      "path": "/rules/sites-visual-workflow.html",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4703,
+      "responseSha256": "28ee90225efc3fd84b8ce18290a1eceaa660289d859f633cabd6eebc146a495f"
+    },
+    {
+      "path": "/rules/sites-visual-workflow.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4699,
+      "responseSha256": "ec78dd0c6699541c9e8f5b4a0d75aa84d5d051188010bcd1352e45b717e7ec42"
+    },
+    {
+      "path": "/SKILL.md",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4651,
+      "responseSha256": "f7f82e64e6a372e870f0d85b198bfdfed8589e1f1ab3c186fb12a329ac4c1861"
+    },
+    {
+      "path": "/Quick-Guide",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4657,
+      "responseSha256": "6206c826ea23af6a4ba9c9e3309af85da22be47c2df47bb4bfaa69dfb7a1a45a"
+    },
+    {
+      "path": "/references/sites-visual-workflow",
+      "status": 401,
+      "anonymousDenied": true,
+      "responseBytes": 4703,
+      "responseSha256": "5db3bebf7f1b17af36c1e43bcfcd954599dd1a6f8ebc55ddacc93179b6651442"
+    }
+  ],
+  "passed": true
+}

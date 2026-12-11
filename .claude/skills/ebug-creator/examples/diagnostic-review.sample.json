@@ -1,0 +1,43 @@
+{
+  "purpose": "SYNTHETIC offline diagnostic-panel example; no native run, remote receipt or user approval",
+  "diagnostics": {
+    "incident": "other",
+    "replay": {
+      "startedAt": "2026-10-21T10:00:00+08:00",
+      "endedAt": "2026-10-21T10:01:00+08:00",
+      "build": "SIMULATED-25.0.1021.0",
+      "sourceRefs": [
+        "SYNTHETIC replay receipt"
+      ]
+    },
+    "userLog": {
+      "status": "attached",
+      "path": "user.log",
+      "sha256": "bd43878c64852db10058544f16a21297f6bc6ddeef16311b977ccb8a04ed6f4a",
+      "build": "SIMULATED-25.0.1021.0",
+      "observedBuild": "SIMULATED-25.0.1020.0",
+      "startedAt": "2026-10-21T09:59:00+08:00",
+      "endedAt": "2026-10-21T10:02:00+08:00",
+      "sourceRefs": [
+        "SYNTHETIC session correlation"
+      ],
+      "buildAssociation": {
+        "reason": "合成範例：操作時間與同次啟動憑據對應；log內部1020、執行檔1021差異分開記錄，不能宣稱版本完全一致。",
+        "sourceRefs": [
+          "SYNTHETIC replay identity"
+        ],
+        "acceptedByUserRefs": [
+          "SYNTHETIC human acceptance for this example only; not live authority"
+        ]
+      }
+    },
+    "dumpNotApplicable": {
+      "reason": "合成範例：UI初始值問題，原始incident記載無crash/hang且正常結束；FATAL日誌級別不等於crash。",
+      "sourceRefs": [
+        "SYNTHETIC incident and normal exit"
+      ]
+    }
+  },
+  "browserVisualAcceptance": "pending",
+  "expectation": "Always-visible diagnostic section shows observed internal build, executable build, association reason, recorded acceptance state and non-crash dump explanation. No hidden JSON is counted as visible proof."
+}

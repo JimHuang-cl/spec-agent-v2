@@ -1,0 +1,38 @@
+{
+  "source": "SYNTHETIC-original.mkv",
+  "sourceSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "durationSeconds": 41,
+  "segments": [
+    {
+      "start": 0,
+      "end": 4,
+      "speed": 1,
+      "kind": "operation",
+      "label": "Launcher - initial context",
+      "sourceRefs": [
+        "SYNTHETIC context"
+      ]
+    },
+    {
+      "start": 4,
+      "end": 34,
+      "speed": 4,
+      "kind": "wait",
+      "label": "Launcher - reviewed idle",
+      "sourceRefs": [
+        "SYNTHETIC full-frame review and action log"
+      ],
+      "visuallyChecked": true
+    },
+    {
+      "start": 34,
+      "end": 41,
+      "speed": 1,
+      "kind": "operation",
+      "label": "Launcher - before Open Project",
+      "sourceRefs": [
+        "SYNTHETIC operation guard"
+      ]
+    }
+  ]
+}

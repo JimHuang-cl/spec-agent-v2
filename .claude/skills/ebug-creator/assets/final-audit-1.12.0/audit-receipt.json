@@ -1,0 +1,107 @@
+{
+  "at": "2026-11-02T04:41:27.489016+00:00",
+  "version": "1.12.0",
+  "rounds": [
+    {
+      "round": 1,
+      "found": [
+        "relative original provenance used cwd",
+        "crop original provenance used cwd",
+        "Source/Log direct roles missing",
+        "Source inventory total checked while already reading members",
+        "runtime-probe test file URL escaping broke paths with spaces"
+      ]
+    },
+    {
+      "round": 2,
+      "testsPassed": 385,
+      "portableScenario": "passed after correcting synthetic input limitations metadata",
+      "cropBranches": "expanded negative/relocation fixtures"
+    },
+    {
+      "round": 3,
+      "testsPassed": 387,
+      "testsFailed": 0,
+      "rootTsc": "passed",
+      "additionalDefectsFound": 0
+    }
+  ],
+  "testedFiles": [
+    {
+      "path": "scripts/human-delivery.ts",
+      "sha256": "de5bbd19cbaf1498c08e2299730cde1104478f50ba84b2df4fadeefaa62bda8b"
+    },
+    {
+      "path": "scripts/attachment-policy.ts",
+      "sha256": "ba4abbae2ca919226b005fb5edd6754312d4afb85fcc4e4a363438774d971c96"
+    },
+    {
+      "path": "scripts/source-bundle.ts",
+      "sha256": "63731d8092607acdc6b0b4c06f028416b2b54e268cc531b939df65f7f9d1a8fa"
+    },
+    {
+      "path": "tests/package-portability.test.ts",
+      "sha256": "4128be5e6b16b25dd1e6ea66abfdb51e22928d0d4553bfc4e87c0182fa3199bd"
+    },
+    {
+      "path": "tests/handoff-1.9.test.ts",
+      "sha256": "db3a29fc04d33fc4897a8c8de51aa4dfa929b599145ed3bdc1a6dedc7ea99050"
+    }
+  ],
+  "baseBindings": "relative originalPath now resolves against batch/delivery base; absolute historical paths unchanged",
+  "sourceAdmission": "stat all explicit members before any content read; strict100000000 bytes for input and ZIP",
+  "roleIntegration": "source helper and tagged staging emit current direct roles; embedded/archive members retained",
+  "portableScenario": {
+    "status": "passed",
+    "initialScenario": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario",
+    "movedScenario": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug relocated tg0ebwcv\\scenario",
+    "runtime": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\project\\.agents\\skills\\ebug-creator",
+    "commands": [
+      {
+        "stage": "portable-review",
+        "exit": 0
+      },
+      {
+        "stage": "portable-review-check",
+        "exit": 0
+      },
+      {
+        "stage": "portable-gaps",
+        "exit": 2
+      },
+      {
+        "stage": "relocated-check-review",
+        "exit": 0
+      },
+      {
+        "stage": "relocated-gaps",
+        "exit": 2
+      },
+      {
+        "stage": "relocated-source-verify",
+        "exit": 0
+      }
+    ],
+    "sameDigestAndGapsAfterMove": true,
+    "mainProjectAndNetworkBlocked": true,
+    "originalLocationBlockedAfterMove": true,
+    "directRoleAddedWithoutManualPatch": true,
+    "publication": "held with actual missing native/live evidence",
+    "source": "container/member verification passed"
+  },
+  "staticImports": {
+    "checked": 227,
+    "missingOrOutsideSkill": 0
+  },
+  "agentsCurrentSha256": "c8ebfdaa44830edcbce9ecb459e33999ccc6c1a1003057a1927ec3f27e69c7a8",
+  "expectedLimitations": [
+    "Synthetic draft is held for missing actual replay/live mapping/dedupe; no remote action authorized.",
+    "Modified Quick Guide install prompt visual acceptance remains pending; original private-site screenshots are historical.",
+    "Observed on Windows Node22.14.0; other OS and actual external services not certified."
+  ],
+  "secretReads": false,
+  "remoteEbugMutations": false,
+  "pdrRuns": false,
+  "mainProjectCommits": false,
+  "existingInstallationsChanged": false
+}

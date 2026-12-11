@@ -1,0 +1,41 @@
+{
+  "ebugTarget": {
+    "product": "MyEdit Biz",
+    "version": "1.8.0",
+    "templateId": "SYNTHETIC-WRITING"
+  },
+  "source": "spec",
+  "shortDescription": "MyEdit Biz 1.8.0 - [AIAgent][Performance] Export: Synthetic high-impact slowdown",
+  "description": "Environment:\nSynthetic offline MyEdit Biz 1.8.0 example; no live TR verified.\n\nSummary:\n實際：匯出耗時明顯增加。\n預期：匯出應符合已確認的效能需求。\n\nPreconditions:\nUse synthetic evidence only; this is not a verified product issue.\n\nRepro Steps:\n1. Inspect the synthetic \"Export\" example.\n\nResult:\nSynthetic export time exceeds the confirmed requirement.\n\nExpect Result:\nSynthetic export meets the confirmed performance requirement.\n\nReproducibility / Scope:\nDocumentation only; no native attempt or real N/M claimed.\n\nTechnical Notes:\nSynthetic offline sample only.\n<Codex Reviewed>\n",
+  "severity": "Must Fix",
+  "severityAssessment": {
+    "policy": "severity-definitions-2026-10-21",
+    "category": "functional",
+    "level": "S2",
+    "criteria": [
+      "functional.high-impact-performance-quality"
+    ],
+    "rationale": "Synthetic documented delay prevents ordinary completion within the accepted performance requirement; high task impact.",
+    "evidence": {
+      "status": "sufficient",
+      "refs": [
+        "SYNTHETIC screenshot and successful task receipt; not native evidence"
+      ],
+      "limitations": [
+        "Documentation example only; no real issue or template verified"
+      ]
+    },
+    "remote": {
+      "field": "Severity",
+      "value": "SYNTHETIC-MUST-FIX",
+      "label": "Must Fix",
+      "templateId": "SYNTHETIC-WRITING",
+      "confirmed": true,
+      "observedRefs": [
+        "SYNTHETIC template receipt"
+      ],
+      "rationale": "Synthetic reviewed functional S2 mapping to the observed product-specific Must Fix option; not a global default."
+    }
+  },
+  "descriptionLayout": "qa-v2"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "review-spec-source-readiness-share",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --import tsx --test .codex/skills/review-spec-source-readiness/scripts/record-review-work.test.ts .codex/skills/review-spec-source-readiness/scripts/review-performance.test.ts .codex/skills/review-spec-source-readiness/scripts/review-supplements.test.ts .codex/skills/review-spec-source-readiness/scripts/source-answer-review-v2.test.ts .codex/skills/review-spec-source-readiness/scripts/source-answer-review.test.ts .codex/skills/review-spec-source-readiness/scripts/source-readiness.test.ts .codex/skills/review-spec-source-readiness/scripts/validate-open-questions.test.ts",
+    "test:crop": "node --import tsx --test .codex/skills/review-spec-source-readiness/scripts/crop-source-snippets.test.ts",
+    "render": "node --import tsx .codex/skills/review-spec-source-readiness/scripts/render-spec-completeness-review.ts",
+    "validate": "node --import tsx .codex/skills/review-spec-source-readiness/scripts/validate-open-questions.ts"
+  },
+  "dependencies": {
+    "tsx": "4.20.0",
+    "web-app-agent-runner": "file:../..",
+    "yaml": "2.9.1"
+  },
+  "engines": {
+    "node": ">=22.14.0"
+  }
+}

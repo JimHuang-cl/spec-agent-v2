@@ -1,0 +1,173 @@
+{
+  "presentationPolicy": "concise-zh-v1",
+  "tagPolicy": "attachment-tags-v1",
+  "languagePolicy": {
+    "policy": "english-v1"
+  },
+  "filingPolicy": "review-v1",
+  "filingChecks": {
+    "minimal": {
+      "status": "not-checked",
+      "reason": "Synthetic offline drafting; no product run performed.",
+      "sourceRefs": []
+    },
+    "bilingual": {
+      "actualEnglish": "The button is misaligned.",
+      "actualChinese": "按鈕未對齊。",
+      "expectedEnglish": "The button should align.",
+      "expectedChinese": "按鈕應對齊。",
+      "reviewed": true,
+      "sourceRefs": [
+        "synthetic text review only"
+      ]
+    },
+    "routing": {
+      "category": "function",
+      "proposedOwner": "RD",
+      "reason": "合成功能實作問題；僅示範分派。",
+      "liveOptionRefs": [
+        "synthetic option; not a real form"
+      ]
+    },
+    "linked": {
+      "status": "unknown",
+      "searchRefs": [],
+      "reason": "No remote query allowed in this task; no formal links proposed.",
+      "items": [],
+      "policy": "recent-similar-v1",
+      "asOf": "2026-10-30T00:00:00Z"
+    }
+  },
+  "descriptionLayout": "qa-v3",
+  "description": "Environment:\nSynthetic documentation only; no build/TR verified.\n\nSummary:\n實際：按鈕未對齊。\n預期：按鈕應對齊。\n\nPreconditions:\n- Open the synthetic fixture; no product execution is authorized.\n\nRepro Steps:\n1. Open \"Generator\".\n2. Inspect \"Apply\".\n\nResult:\nThe button is misaligned.\n中文摘要：按鈕未對齊。\n\nExpect Result:\nThe button should align.\n中文摘要：按鈕應對齊。\n\nReproducibility / Scope:\n- Not measured; build unverified; synthetic wording only.\n\nAttachments:\nDetailed reproduction and technical notes (download from HTML):\"[For AI] SYNTHETIC-INVOKE-1120-Reproduction.md\"\nEvidence images and captions:\"[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html\"\n\n<Codex Reviewed>\n",
+  "humanDelivery": {
+    "languagePolicy": {
+      "policy": "english-v1"
+    },
+    "filingChecks": {
+      "minimal": {
+        "status": "not-checked",
+        "reason": "Synthetic offline drafting; no product run performed.",
+        "sourceRefs": []
+      },
+      "bilingual": {
+        "actualEnglish": "The button is misaligned.",
+        "actualChinese": "按鈕未對齊。",
+        "expectedEnglish": "The button should align.",
+        "expectedChinese": "按鈕應對齊。",
+        "reviewed": true,
+        "sourceRefs": [
+          "synthetic text review only"
+        ]
+      },
+      "routing": {
+        "category": "function",
+        "proposedOwner": "RD",
+        "reason": "合成功能實作問題；僅示範分派。",
+        "liveOptionRefs": [
+          "synthetic option; not a real form"
+        ]
+      },
+      "linked": {
+        "status": "unknown",
+        "searchRefs": [],
+        "reason": "No remote query allowed in this task; no formal links proposed.",
+        "items": [],
+        "policy": "recent-similar-v1",
+        "asOf": "2026-10-30T00:00:00Z"
+      }
+    },
+    "viewportStyle": "border-box-v1",
+    "codexReview": {
+      "sourceRefs": [
+        "Synthetic wording reviewed for documentation only; not a product review or filing approval"
+      ]
+    },
+    "deliveryPolicy": "rd-evidence-v1",
+    "primaryResultPath": "[Result] 01-synthetic.png",
+    "mdSpans": {
+      "detailed": {
+        "offset": 960,
+        "bytes": 111
+      },
+      "technical": {
+        "offset": 1098,
+        "bytes": 108
+      }
+    },
+    "viewer": "lightbox-v2",
+    "presentation": "cards-v1",
+    "descriptionSha256": "0be5782b6738b736a4508c54c50b65349f5de3ef3902144a932821633e4c8aaa",
+    "detailedReproductionSha256": "ecab03e6304e4b24a15d3b4dcc2f100c63cc2f84567023f160235b2a7da790a8",
+    "technicalNotesSha256": "50d4caf20ff49156a6a5d3c02b71584c89ceea6cf91820b11c810c23f5bdde2e",
+    "mdPath": "[For AI] SYNTHETIC-INVOKE-1120-Reproduction.md",
+    "mdSha256": "e93a3c03d680b47bcd986e4f9930c9bf9c3f30c8c6cb1af07f4cb7a52d87c39c",
+    "htmlPath": "[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+    "htmlSha256": "3e5886c2bfda56b76076b969b24db4e880088dfc8061d9d36cbc1bf688d7b3ab",
+    "images": [
+      {
+        "path": "[Result] 01-synthetic.png",
+        "sha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+        "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\input\\synthetic.png",
+        "originalSha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+        "annotation": {
+          "width": 1,
+          "height": 1,
+          "boxes": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1,
+              "height": 1
+            }
+          ],
+          "visuallyChecked": true,
+          "sourceRefs": [
+            "synthetic reviewed 1px region; not product evidence"
+          ]
+        },
+        "tag": "Result",
+        "caption": "合成示意用 1px 圖片，非產品證據。",
+        "sourceRefs": [
+          "synthetic fixture"
+        ]
+      }
+    ],
+    "presentationPolicy": "concise-zh-v1"
+  },
+  "attachments": [
+    {
+      "path": "[For AI] SYNTHETIC-INVOKE-1120-Reproduction.md",
+      "group": "diagnostic",
+      "embeddedIn": {
+        "path": "[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+        "kind": "html-md"
+      },
+      "sourceRefs": [
+        "generated from supplied reproduction source"
+      ]
+    },
+    {
+      "path": "[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+      "role": "evidence",
+      "group": "diagnostic",
+      "sourceRefs": [
+        "generated from source image bytes"
+      ]
+    },
+    {
+      "path": "[Result] 01-synthetic.png",
+      "embeddedIn": {
+        "path": "[Evidence] SYNTHETIC-INVOKE-1120-Evidence.html",
+        "kind": "html-image"
+      },
+      "group": "actual",
+      "sourceRefs": [
+        "synthetic fixture"
+      ]
+    }
+  ],
+  "limitations": [
+    "No replay, visual inspection, upload or authorization performed; reconcile with existing batch and evidence."
+  ]
+}

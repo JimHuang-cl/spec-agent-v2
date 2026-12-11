@@ -1,0 +1,59 @@
+[
+  {
+    "heading": "UI-04｜問題與證據",
+    "href": "examples/ui-04-comparison-preview.html",
+    "images": [
+      {
+        "complete": true,
+        "naturalWidth": 335
+      },
+      {
+        "complete": true,
+        "naturalWidth": 335
+      },
+      {
+        "complete": true,
+        "naturalWidth": 2580
+      },
+      {
+        "complete": true,
+        "naturalWidth": 2580
+      }
+    ],
+    "notFound": false,
+    "title": "UI-04 圖片附件",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/ui-04-comparison-preview"
+  },
+  {
+    "heading": "瀏覽器路由：internal-first-v1（1.10.1）",
+    "href": "references/browser-routing.html",
+    "notFound": false,
+    "sourceSha": "91a1e7c5dc445db3e4a2d26da7b7b0b543ee2c191dc20f633bb24abadcb7f5a4",
+    "title": "Internal browser 選擇規則 · eBug Creator 1.12.3",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/references/browser-routing"
+  },
+  {
+    "heading": "1.11.0 — 私人網站先行的視覺驗收",
+    "href": "references/private-visual.html",
+    "notFound": false,
+    "sourceSha": "4eef250495d982b6be285f70ac0d869e356e029f131b1752d1b899bdd01589f6",
+    "title": "私人網站驗收規則 · eBug Creator 1.12.3",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/references/private-visual"
+  },
+  {
+    "heading": "2026-11-02 policy 範圍更正",
+    "href": "references/policy-scope-correction.html",
+    "notFound": false,
+    "sourceSha": "006fde1d26d031f1685cb269243f28b2cb64de3e97ad79633647ead5ca8550fa",
+    "title": "Policy 範圍更正 · eBug Creator 1.12.3",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/references/policy-scope-correction"
+  },
+  {
+    "heading": "1.12.0 — 成功的 Sites 私人發布與 internal browser 驗收流程",
+    "href": "references/sites-visual-workflow.html",
+    "notFound": false,
+    "sourceSha": "6f8bd6a462f8a6c1000e987854605d29f753ee05f5973c8e841c3be60008bbe6",
+    "title": "Sites 私人發布與驗收流程 · eBug Creator 1.12.3",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/references/sites-visual-workflow"
+  }
+]

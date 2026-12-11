@@ -1,0 +1,54 @@
+{
+  "policy": "private-site-first-v1",
+  "policyDenied": false,
+  "priorBlockedOperation": false,
+  "publicationAuthorized": true,
+  "authorizationRef": "SYNTHETIC fixture only; not live publication approval",
+  "contentDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "now": "2026-11-02T01:00:00Z",
+  "pages": [
+    "https://private.example.invalid/guide",
+    "https://private.example.invalid/rules"
+  ],
+  "deployment": {
+    "published": true,
+    "contentDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "sourceRefs": [
+      "SYNTHETIC deployment observation, not a real website"
+    ]
+  },
+  "access": {
+    "mode": "allowlist",
+    "anonymousDenied": true,
+    "authorizedRead": true,
+    "assetsProtected": true,
+    "checkedAt": "2026-11-02T00:00:00Z",
+    "expiresAt": "2026-11-02T02:00:00Z",
+    "contentDigest": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "pages": [
+      "https://private.example.invalid/guide",
+      "https://private.example.invalid/rules"
+    ],
+    "sourceRefs": [
+      "SYNTHETIC anonymous denial and authorized page/assets access observation"
+    ]
+  },
+  "routing": {
+    "policy": "internal-first-v1",
+    "operation": "SYNTHETIC private visual acceptance; no actual browser execution",
+    "policyDenied": false,
+    "outcome": "not-started",
+    "internal": {
+      "login": "ready",
+      "functionality": "supported",
+      "sourceRefs": [
+        "SYNTHETIC supported capability"
+      ]
+    },
+    "chrome": {
+      "authorized": false,
+      "loginReady": false,
+      "functionalitySupported": false
+    }
+  }
+}

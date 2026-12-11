@@ -1,0 +1,152 @@
+[
+  {
+    "clientWidth": 1425,
+    "font": "17px",
+    "height": 900,
+    "images": [
+      {
+        "complete": true,
+        "naturalHeight": 1106,
+        "naturalWidth": 1422,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "complete": true,
+        "naturalHeight": 1106,
+        "naturalWidth": 1422,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "missingAnchors": [],
+    "scrollWidth": 1425,
+    "scrollY": 0,
+    "tables": [
+      {
+        "parentClientWidth": 1002,
+        "parentScrollWidth": 1002,
+        "width": 1002.4000244140624
+      },
+      {
+        "parentClientWidth": 1002,
+        "parentScrollWidth": 1002,
+        "width": 1002.4000244140624
+      },
+      {
+        "parentClientWidth": 1002,
+        "parentScrollWidth": 1002,
+        "width": 1002.4000244140624
+      }
+    ],
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/Quick-Guide",
+    "version": "eBug Creator Quick Guide · 1.12.3 · 2026-11-02本頁為離線操作指南，示意圖不是即時遠端畫面，也不包含可執行的送出按鈕。以 SKILL.md 與對應 references 的正式規則為準。此頁圖片隨包存放；無外部字型、外部圖片、CDN 或網路請求，可直接開啟或列印。",
+    "width": 1440,
+    "screenshots": [
+      "final-1440-top.jpg",
+      "final-1440-comparison.jpg",
+      "final-1440-start.jpg",
+      "final-1440-review.jpg",
+      "final-1440-evidence.jpg",
+      "final-1440-cases.jpg"
+    ]
+  },
+  {
+    "clientWidth": 375,
+    "font": "16px",
+    "height": 844,
+    "images": [
+      {
+        "complete": true,
+        "naturalHeight": 1106,
+        "naturalWidth": 1422,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "complete": true,
+        "naturalHeight": 1106,
+        "naturalWidth": 1422,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "missingAnchors": [],
+    "scrollWidth": 375,
+    "scrollY": 0,
+    "tables": [
+      {
+        "parentClientWidth": 302,
+        "parentScrollWidth": 302,
+        "width": 301.6000061035156
+      },
+      {
+        "parentClientWidth": 302,
+        "parentScrollWidth": 302,
+        "width": 301.6000061035156
+      },
+      {
+        "parentClientWidth": 302,
+        "parentScrollWidth": 302,
+        "width": 301.6000061035156
+      }
+    ],
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/Quick-Guide#cases",
+    "version": "eBug Creator Quick Guide · 1.12.3 · 2026-11-02本頁為離線操作指南，示意圖不是即時遠端畫面，也不包含可執行的送出按鈕。以 SKILL.md 與對應 references 的正式規則為準。此頁圖片隨包存放；無外部字型、外部圖片、CDN 或網路請求，可直接開啟或列印。",
+    "width": 390,
+    "screenshots": [
+      "final-390-top.jpg",
+      "final-390-comparison.jpg",
+      "final-390-start.jpg",
+      "final-390-review.jpg",
+      "final-390-evidence.jpg",
+      "final-390-cases.jpg"
+    ]
+  },
+  {
+    "clientWidth": 345,
+    "font": "16px",
+    "height": 800,
+    "images": [
+      {
+        "complete": true,
+        "naturalHeight": 1106,
+        "naturalWidth": 1422,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "complete": true,
+        "naturalHeight": 1106,
+        "naturalWidth": 1422,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "missingAnchors": [],
+    "scrollWidth": 345,
+    "scrollY": 0,
+    "tables": [
+      {
+        "parentClientWidth": 271,
+        "parentScrollWidth": 271,
+        "width": 271.20001220703125
+      },
+      {
+        "parentClientWidth": 271,
+        "parentScrollWidth": 271,
+        "width": 271.20001220703125
+      },
+      {
+        "parentClientWidth": 271,
+        "parentScrollWidth": 271,
+        "width": 271.20001220703125
+      }
+    ],
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/Quick-Guide#cases",
+    "version": "eBug Creator Quick Guide · 1.12.3 · 2026-11-02本頁為離線操作指南，示意圖不是即時遠端畫面，也不包含可執行的送出按鈕。以 SKILL.md 與對應 references 的正式規則為準。此頁圖片隨包存放；無外部字型、外部圖片、CDN 或網路請求，可直接開啟或列印。",
+    "width": 360,
+    "screenshots": [
+      "final-360-top.jpg",
+      "final-360-comparison.jpg",
+      "final-360-start.jpg",
+      "final-360-review.jpg",
+      "final-360-evidence.jpg",
+      "final-360-cases.jpg"
+    ]
+  }
+]

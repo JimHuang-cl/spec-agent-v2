@@ -1,0 +1,111 @@
+import fs from 'node:fs';
+import {readApiCreateProof,type ApiCreateProof} from './api-compatibility.ts';
+import path from 'node:path';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+const hash=(b:Buffer|string)=>createHash('sha256').update(b).digest('hex');
+function ensure(v:unknown,m:string):asserts v{if(!v)throw Error(m);}
+export type ApiConfig={initialEmptyAttachments?:{bugCode:string;proof:ApiCreateProof};baseUrl?:string;tokenEnv?:string;outputDir:string;bugCodes?:string[];search?:{conditions:Record<string,unknown>[];pageSize?:number;maxPages?:number};expected?:{bugCode:string;fields?:Record<string,unknown>;attachments:{name:string;bytes:number;sha256:string}[]}[];maxDownloadBytes?:number};
+export type ApiRuntime={fetch:typeof fetch;sleep:(ms:number)=>Promise<void>;now:()=>string};
+const defaultRuntime:ApiRuntime={fetch:globalThis.fetch,sleep:ms=>new Promise(r=>setTimeout(r,ms)),now:()=>new Date().toISOString()};
+const queryPaths={search:'/IF3/tsr/api/public/Query/TSR.EbugSearch',form:'/IF3/tsr/api/public/Query/TSR.EbugLogAndData',template:'/IF3/templatesrv/api/public/Query/TemplateService.TemplateData'};
+const codePattern=/^[A-Z0-9]+(?:P\d{4}|-\d{3,})$/;
+function validCondition(c:Record<string,unknown>){
+ const scalar=(v:unknown)=>typeof v==='boolean'||typeof v==='number'&&Number.isFinite(v)||typeof v==='string'&&v.trim().length>0;
+ const keys=Object.keys(c);if(keys.length!==2||typeof c.field!=='string')return false;const op=keys.find(k=>k!=='field')!,v=c[op];
+ if(op==='isNull')return typeof v==='boolean';if(!v||typeof v!=='object'||Array.isArray(v))return false;const object=v as Record<string,unknown>,names=Object.keys(object);
+ if(['term','match','termNot','matchNot'].includes(op))return names.length===1&&(names[0]==='query'?scalar(object.query):names[0]==='querys'&&Array.isArray(object.querys)&&object.querys.length>0&&object.querys.every(scalar));
+ return op==='range'&&names.length>0&&names.every(k=>['gt','lt','gte','lte'].includes(k)&&scalar(object[k]));
+}
+/** Explicitly named existing token file, or existing environment value; never provision/copy credentials. */
+export function loadReadonlyApiToken(tokenFile?:string,tokenEnv='EBUG_API_TOKEN'){
+ ensure(/^[A-Z][A-Z0-9_]*$/.test(tokenEnv),'Invalid token environment variable name');
+ let value:string;if(tokenFile){try{const stat=fs.statSync(tokenFile);ensure(stat.isFile()&&stat.size>0&&stat.size<=65536,'Invalid credential file');value=fs.readFileSync(tokenFile,'utf8').replace(/^\uFEFF/,'').trim();}catch{throw Error('Cannot read explicitly authorized token file');}if(/^Bearer /i.test(value))value=value.slice(7).trim();}
+ else value=process.env[tokenEnv]??'';
+ ensure(/^[A-Za-z0-9._~+\/-]+=*$/.test(value),'Missing or invalid API token');return value;
+}
+/** Workspace default: selected file failures never fall back to environment credentials. */
+export function loadConfiguredReadonlyApiToken(tokenFile?:string,tokenEnv='EBUG_API_TOKEN'){return loadReadonlyApiToken(tokenFile??process.env.ECL_TOKEN_FILE,tokenEnv);}
+export async function runReadonlyApi(config:ApiConfig,base:string,token:string,runtime:ApiRuntime=defaultRuntime){
+ ensure(/^[A-Za-z0-9._~+\/-]+=*$/.test(token),'Missing or invalid API token');
+ ensure(!JSON.stringify(config).includes(token),'API credential must not appear in configuration');
+ const origin=new URL(config.baseUrl??'https://ecl.cyberlink.com');ensure(origin.origin==='https://ecl.cyberlink.com'&&origin.pathname==='/'&&!origin.search&&!origin.hash&&!origin.username&&!origin.password,'Only approved eCL HTTPS origin is supported');
+ ensure(config.outputDir&&(!config.bugCodes||Array.isArray(config.bugCodes)),'Invalid config');
+ const codes=config.bugCodes??[];ensure(codes.length<=100&&new Set(codes).size===codes.length&&codes.every(c=>typeof c==='string'&&codePattern.test(c)),'Invalid or duplicate BugCodes');ensure(config.search||codes.length,'Provide product-scoped search or BugCodes');
+ const expected=config.expected??[];ensure(new Set(expected.map(e=>e.bugCode)).size===expected.length&&expected.every(e=>codes.includes(e.bugCode)&&Array.isArray(e.attachments)&&new Set(e.attachments.map(a=>a.name.toLowerCase())).size===e.attachments.length&&e.attachments.every(a=>Number.isSafeInteger(a.bytes)&&a.bytes>0&&/^[a-f0-9]{64}$/.test(a.sha256))),'Invalid independent expected identities');
+ const maxBytes=config.maxDownloadBytes??104857600;ensure(Number.isSafeInteger(maxBytes)&&maxBytes>0&&maxBytes<=1073741824,'Invalid local download bound');
+ const output=path.resolve(base,config.outputDir);ensure(!output.includes(token),'Output path contains API credential');ensure(!fs.existsSync(output),'Output exists; use a new outputDir');
+ const search=config.search;const pageSize=search?.pageSize??100,maxPages=search?.maxPages??20;
+ if(search){ensure(Number.isInteger(pageSize)&&pageSize>0&&pageSize<=100&&Number.isInteger(maxPages)&&maxPages>0&&maxPages<=100,'Invalid pagination bounds');ensure(Array.isArray(search.conditions)&&search.conditions.every(c=>['BugCode','Status','Creator','UserName','CRUserName','ProductID','ProductName','TemplateID','TemplateName','Version','Build','BugBelong','BugType','IssueHandler','IssueReproducer','ParentTRCode','ParentSRCode','ShortDescription','CreateTime','CloseTime'].includes(String(c.field)))&&search.conditions.some(c=>['ProductID','ProductName'].includes(String(c.field))&&['term','match'].some(k=>{const v=c[k] as {query?:unknown}|undefined;return v?.query!==undefined&&String(v.query).trim().length>0;}))&&search.conditions.every(validCondition),'Search requires explicit product scope and documented condition syntax');}
+ fs.mkdirSync(output,{recursive:true});
+ const report={schemaVersion:1,startedAt:runtime.now(),finishedAt:'',status:'running',scope:'read-only API; no create/upload/comment/status change',remoteMutation:false,browserVisualAcceptance:'pending',independentExpected:expected.length?'provided':'not provided; downloads are not independently verified',search:{conditions:search?.conditions??[],candidates:[] as Record<string,unknown>[],pages:0,complete:!search},forms:[] as {bugCode:string;data:Record<string,unknown>;mapping:Record<string,unknown>;attachments:{name:string;objectKey:string;path:string;bytes:number;sha256:string;downloadedAt:string;independentlyMatched:boolean}[];gaps:string[]}[],gaps:[] as string[],requests:[] as {method:string;endpoint:string;status:number;at:string}[]};
+ let requests=0;
+ async function request(endpoint:string,method:'GET'|'POST',body?:unknown){
+  ensure(endpoint.startsWith('/')&&!endpoint.startsWith('//'),'Invalid API route');
+  const allowed=Object.values(queryPaths).some(p=>p===endpoint)||/^\/IF3\/ebug\/api\/Attachments\/Code\/[A-Z0-9-]+$/.test(endpoint)||endpoint.startsWith('/IF3/ebug/Data/DownloadByToken?o=');ensure(allowed,'Mutation or unsupported route denied');
+  for(let retry=0;retry<=2;retry++){
+   ensure(requests<1000,'Per-run read-only request cap reached');if(requests++)await runtime.sleep(150);
+   let response:Response;try{response=await runtime.fetch(origin.origin+endpoint,{method,headers:{Authorization:'Bearer '+token,...(body?{'Content-Type':'application/json'}:{})},body:body?JSON.stringify(body):undefined,redirect:'manual',signal:AbortSignal.timeout(30000)});}catch{throw Error('API network failure/timeout; no write was attempted');}
+   report.requests.push({method,endpoint:endpoint.split('?')[0],status:response.status,at:runtime.now()});
+   if(response.status===429&&retry<2){await response.body?.cancel();const header=response.headers.get('retry-after');const ms=header?( /^\d+$/.test(header)?Number(header)*1000:Date.parse(header)-Date.now()):1000*(retry+1);ensure(Number.isFinite(ms)&&ms>=0&&ms<=10000,'Rate limit requires later rerun');await runtime.sleep(ms);continue;}
+   if(response.status<200||response.status>=300){await response.body?.cancel();throw Error('API HTTP failure '+response.status);}return response;
+  }throw Error('API retry budget exhausted');
+ }
+ async function boundedJson(response:Response){
+  const limit=16*1024*1024,length=response.headers.get('content-length');
+  if(length&&(!/^\d+$/.test(length)||Number(length)>limit)){await response.body?.cancel();throw Error('JSON response exceeds/invalid local byte bound');}
+  ensure(response.body,'Missing JSON response stream');const reader=response.body.getReader(),parts:Buffer[]=[];let size=0;
+  try{while(true){const item=await reader.read();if(item.done)break;size+=item.value.length;ensure(size<=limit,'JSON response exceeds local byte bound');parts.push(Buffer.from(item.value));}}catch(e){await reader.cancel();throw e;}
+  if(length)ensure(size===Number(length),'JSON response length mismatch');return Buffer.concat(parts).toString('utf8');
+ }
+ async function json(endpoint:string,method:'GET'|'POST',body?:unknown){const response=await request(endpoint,method,body);ensure(/^application\/(?:[\w.+-]*\+)?json(?:;|$)/i.test(response.headers.get('content-type')??''),'Expected JSON response');const text=await boundedJson(response);let data:any;try{data=JSON.parse(text);}catch{throw Error('Malformed API JSON');}ensure(data&&typeof data==='object'&&!Array.isArray(data)&&data.status!=='fail'&&data.Status!=='Error'&&data.success!==false,'API reported failure');return data;}
+ async function query(endpoint:string,conditions:unknown[],size:number,page=1){return json(endpoint,'POST',{queryModel:endpoint.slice(endpoint.lastIndexOf('/')+1),pageSize:size,pageIndex:page,sortBy:endpoint===queryPaths.search?'CreateTime':'',isDesc:endpoint===queryPaths.search,conditions});}
+ const templates=new Map<number,any[]>();
+ try{
+  if(search){const seen=new Set<string>();let total:number|undefined;for(let page=1;page<=maxPages;page++){const data=await query(queryPaths.search,search.conditions,pageSize,page);ensure(Array.isArray(data.results)&&Number.isSafeInteger(data.total)&&data.total>=0,'Invalid search results/total');ensure(total===undefined||total===data.total,'Search changed during pagination; rerun');total=data.total;ensure(data.results.length<=pageSize,'Oversized search page');for(const row of data.results){ensure(typeof row.BugCode==='string'&&codePattern.test(row.BugCode)&&!seen.has(row.BugCode),'Duplicate or missing BugCode in pagination');seen.add(row.BugCode);report.search.candidates.push(row);}report.search.pages=page;if(seen.size===data.total){report.search.complete=true;break;}ensure(data.results.length>0&&seen.size<data.total,'Incomplete/inconsistent search pagination');}ensure(report.search.complete,'Search page cap reached; duplicate search remains unknown');}
+  // Search candidates are never auto-promoted into readback/download scope.
+  if(codes.length){const data=await query(queryPaths.form,[{field:'FormCode',term:{querys:codes}}],100);ensure(Array.isArray(data.results),'Missing form results');const found=new Map<string,any>();for(const row of data.results){ensure(codes.includes(row.FormCode)&&!found.has(row.FormCode),'Unexpected/duplicate form result');found.set(row.FormCode,row);}
+   for(const code of codes){const form={bugCode:code,data:{} as Record<string,unknown>,mapping:{} as Record<string,unknown>,attachments:[] as typeof report.forms[number]['attachments'],gaps:[] as string[]};report.forms.push(form);
+    if(!found.has(code)){form.gaps.push('Form not returned; legacy/unsupported/missing is not an empty successful ticket');continue;}
+    let raw:any;try{raw=JSON.parse(found.get(code).DataJSON);}catch{throw Error('Invalid nested form DataJSON');}ensure(raw&&typeof raw==='object'&&!Array.isArray(raw),'Invalid form object');form.data=raw;
+    const tid=Number(raw.IF3TemplateID);if(Number.isSafeInteger(tid)&&tid>0){if(!templates.has(tid)){const def=await query(queryPaths.template,[{field:'FormCode',term:{query:'OTID'+tid}}],1);ensure(Array.isArray(def.results)&&def.results.length===1&&def.results[0].FormCode==='OTID'+tid,'Template not uniquely returned');let blocks:any;try{blocks=JSON.parse(JSON.parse(def.results[0].DataJSON).template);}catch{throw Error('Invalid nested template JSON');}ensure(Array.isArray(blocks),'Invalid template blocks');templates.set(tid,blocks);}
+     for(const block of templates.get(tid)!){if(block.IsValid===0)continue;for(const field of block.Fields??[]){if(field.IsHidden||!['select','radio','checkbox'].includes(field.Style))continue;const present=Object.hasOwn(raw,field.FieldCode);const values=!present?[]:Array.isArray(raw[field.FieldCode])?raw[field.FieldCode]:[raw[field.FieldCode]];form.mapping[field.FieldCode]={label:field.FieldName,present,raw:present?raw[field.FieldCode]:undefined,items:values.map((v:unknown)=>({value:v,name:field.Items?.find((x:any)=>x.ItemValue===v)?.ItemName??(field.Style==='checkbox'&&field.HasText===true&&typeof v==='string'?v:null),customText:field.Style==='checkbox'&&field.HasText===true&&typeof v==='string'&&!field.Items?.some((x:any)=>x.ItemValue===v),hidden:field.Items?.find((x:any)=>x.ItemValue===v)?.IsItemHidden??null}))};}}
+     for(const [key,value] of Object.entries(form.mapping)){const m=value as {items:{value:unknown;name:unknown}[]};if(m.items.some(i=>i.value!==null&&i.value!==undefined&&i.value!==''&&i.name===null))form.gaps.push('Unknown option mapping: '+key);}
+     for(const key of ['Severity','Priority','ProblemType'])if(raw[key]!==undefined&&raw[key]!==null&&raw[key]!==''&&!Object.hasOwn(form.mapping,key))form.gaps.push('Missing option mapping: '+key);
+    }else form.gaps.push('IF3TemplateID missing; field mapping unknown');
+    const ex=expected.find(e=>e.bugCode===code);for(const [key,value] of Object.entries(ex?.fields??{}))if(JSON.stringify(raw[key])!==JSON.stringify(value))form.gaps.push('Expected form field differs: '+key);
+    let initialMissing=false;
+    if(!Object.hasOwn(raw,'UploadFiles')&&config.initialEmptyAttachments?.bugCode===code){
+     const intent=readApiCreateProof(config.initialEmptyAttachments.proof,base,code,true);
+     ensure(ex&&ex.attachments.length===0&&JSON.stringify(ex.fields)===JSON.stringify(intent.body),'Initial empty scope must match exact created request');
+     ensure(Object.entries(intent.body).every(([k,v])=>JSON.stringify(raw[k])===JSON.stringify(v)),'Created form differs from proof');
+     const history=await json('/IF3/ebug/api/Attachments/Code/'+code,'GET');ensure(history.status==='success'&&Array.isArray(history.data)&&history.data.length===0,'Missing inventory requires confirmed empty attachment history');initialMissing=true;
+    }
+    ensure(initialMissing||Object.hasOwn(raw,'UploadFiles')&&(raw.UploadFiles===null||Array.isArray(raw.UploadFiles)),'Current UploadFiles missing or invalid; never substitute historical attachment list');const current=initialMissing||raw.UploadFiles===null?[]:raw.UploadFiles;ensure(current.length<=1000,'Current attachment count exceeds local bound');ensure(current.every((a:any)=>a&&typeof a==='object'&&!Array.isArray(a)),'Invalid current attachment');const fileIds=current.filter((a:any)=>a.fileID!==undefined).map((a:any)=>a.fileID);ensure(fileIds.every((id:unknown)=>Number.isSafeInteger(id)&&Number(id)>0)&&new Set(fileIds).size===fileIds.length,'Invalid/duplicate current attachment file IDs');ensure(new Set(current.map((a:any)=>String(a.displayName).toLowerCase())).size===current.length,'Ambiguous duplicate current attachment names');
+    // Historical list supplies objectKey only; UploadFiles remains authoritative membership.
+    const historical=current.length?await json('/IF3/ebug/api/Attachments/Code/'+code,'GET'):{status:'success',data:[]};ensure(historical.status==='success'&&Array.isArray(historical.data),'Invalid attachment history response');
+    for(let n=0;n<current.length;n++){const item=current[n];ensure(typeof item.displayName==='string'&&item.displayName.length>0,'Missing attachment name');let key:string|undefined=item.objectKey;
+     if(item.fileURL!==undefined){ensure(typeof item.fileURL==='string','Invalid current attachment URL');const u=new URL(item.fileURL,origin);ensure(u.origin===origin.origin&&!u.username&&!u.password&&u.pathname==='/IF3/Data/Download'&&!u.hash,'Foreign/unsupported current attachment URL denied');const urlKeys=u.searchParams.getAll('o');ensure(urlKeys.length===1&&urlKeys[0].length>0,'Ambiguous/missing current attachment URL key');if(key)ensure(key===urlKeys[0],'Current objectKey/fileURL mismatch');key??=urlKeys[0];}
+     const matches=historical.data.filter((a:any)=>a.fileID===item.fileID&&item.fileID!==undefined);ensure(matches.length<=1,'Ambiguous historical file identity');if(matches.length===1){if(key&&matches[0].objectKey)ensure(key===matches[0].objectKey,'Current/history objectKey mismatch');key??=matches[0].objectKey;}
+     ensure(typeof key==='string'&&!key.includes(token)&&key.startsWith('iForm/')&&!key.split('/').some(p=>p==='..'||p==='.')&&!/[\\?#\r\n]/.test(key),'Invalid/missing attachment objectKey');
+     const response=await request('/IF3/ebug/Data/DownloadByToken?o='+encodeURIComponent(key),'GET');ensure(response.status===200,'Unexpected partial download; no Range was requested');const type=response.headers.get('content-type')??'';const htmlResponse=/text\/html/i.test(type),approvedHtml=htmlResponse&&/\.html?$/i.test(item.displayName)&&Boolean(ex?.attachments.some(a=>a.name===item.displayName));const jsonResponse=/application\/json/i.test(type),approvedJson=jsonResponse&&/\.json$/i.test(item.displayName)&&Boolean(ex?.attachments.some(a=>a.name===item.displayName));ensure(type&&(!jsonResponse||approvedJson)&&(!htmlResponse||approvedHtml),'Download returned HTML/JSON instead of file');const length=response.headers.get('content-length');if(length)ensure(/^\d+$/.test(length)&&Number(length)<=maxBytes,'Download exceeds local byte bound');
+     ensure(response.body,'Missing download stream');const reader=response.body.getReader(),parts:Buffer[]=[];let size=0;try{while(true){const read=await reader.read();if(read.done)break;size+=read.value.length;ensure(size<=maxBytes,'Download exceeds local byte bound');parts.push(Buffer.from(read.value));}}catch(e){await reader.cancel();throw e;}const bytes=Buffer.concat(parts);if(length)ensure(Number(length)===size,'Download length mismatch');ensure(bytes.length>0&&!['No Permission','No found file'].includes(bytes.toString('utf8').trim()),'Download returned empty/error text');
+     ensure(!bytes.includes(Buffer.from(token)),'Downloaded content reflects API credential; file not persisted');const sha=hash(bytes);if(htmlResponse||jsonResponse)ensure(ex?.attachments.some(a=>a.name===item.displayName&&a.bytes===size&&a.sha256===sha),'HTML/JSON attachment does not match independent approved bytes; file not persisted');const target=path.join(output,code,String(n+1).padStart(3,'0')+'.bin');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,bytes,{flag:'wx'});const independent=ex?.attachments.find(a=>a.name===item.displayName);const matched=Boolean(independent&&independent.bytes===size&&independent.sha256===sha);if(ex&&!matched)form.gaps.push('Independent attachment differs/unlisted: '+item.displayName);form.attachments.push({name:item.displayName,objectKey:key,path:target,bytes:size,sha256:sha,downloadedAt:runtime.now(),independentlyMatched:matched});
+    }
+    if(ex&&ex.attachments.some(a=>!form.attachments.some(f=>f.name===a.name)))form.gaps.push('Expected current attachment missing');
+   }
+  }
+  report.status='passed';
+ }catch(error){report.status='failed';report.gaps.push(error instanceof Error?error.message:'API failure');}
+ report.gaps.push(...report.forms.flatMap(f=>f.gaps.map(g=>f.bugCode+': '+g)));if(report.status!=='failed'&&report.gaps.length)report.status='gaps';
+ report.finishedAt=runtime.now();
+ // Never persist auth headers/token, even if a server reflects them in returned fields.
+ const summarize=(saved:typeof report)=>({status:saved.status,searchComplete:saved.search.complete,candidates:saved.search.candidates.length,forms:saved.forms.length,downloads:saved.forms.reduce((n:number,f:any)=>n+f.attachments.length,0),independentExpected:saved.independentExpected,independentlyMatchedDownloads:saved.forms.reduce((n:number,f:any)=>n+f.attachments.filter((a:any)=>a.independentlyMatched).length,0),gaps:saved.gaps,reportPath:path.join(output,'readonly-api-report.json'),remoteMutation:false,browserVisualAcceptance:'pending'});
+ const serialized=JSON.stringify(report,null,2).split(token).join('[REDACTED]');fs.writeFileSync(path.join(output,'readonly-api-report.json'),serialized+'\n',{flag:'wx'});
+ try{
+ const readback=fs.readFileSync(path.join(output,'readonly-api-report.json'),'utf8');ensure(readback===serialized+'\n','Saved API report differs from completed record');const saved=JSON.parse(readback);const summary=summarize(saved);fs.writeFileSync(path.join(output,'summary.json'),JSON.stringify(summary,null,2)+'\n',{flag:'wx'});ensure(fs.readFileSync(path.join(output,'summary.json'),'utf8')===JSON.stringify(summary,null,2)+'\n','Saved API summary differs from full report');return {summary,report:saved};
+ }catch{report.status='failed';report.gaps.push('Local report/summary completion readback failed');const failed=JSON.stringify(report,null,2).split(token).join('[REDACTED]');fs.writeFileSync(path.join(output,'readonly-api-report.json'),failed+'\n');fs.writeFileSync(path.join(output,'summary.json'),JSON.stringify(summarize(JSON.parse(failed)),null,2)+'\n');throw Error('Local report/summary completion readback failed');}
+} 
+if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
+ try{const args=process.argv.slice(2);ensure(args.length===1||args.length===3&&args[1]==='--token-file','Usage: readonly-api.ts config.json [--token-file existing-file]');const configFile=path.resolve(args[0]);const config=JSON.parse(fs.readFileSync(configFile,'utf8')) as ApiConfig;let credential=loadConfiguredReadonlyApiToken(args.length===3?path.resolve(args[2]):undefined,config.tokenEnv);try{const {summary}=await runReadonlyApi(config,path.dirname(configFile),credential);console.log(JSON.stringify(summary,null,2));if(summary.status!=='passed')process.exitCode=1;}finally{credential='';}}catch{console.error('Read-only API failed: validate configuration, output path and token source; no remote write was attempted.');process.exitCode=1;}
+}

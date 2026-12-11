@@ -1,0 +1,43 @@
+{
+  "baseUrl": "https://ecl.cyberlink.com",
+  "tokenEnv": "EBUG_API_TOKEN",
+  "outputDir": "readonly-api-run-unique",
+  "search": {
+    "conditions": [
+      {
+        "field": "ProductName",
+        "term": {
+          "query": "PowerDirector"
+        }
+      },
+      {
+        "field": "ShortDescription",
+        "match": {
+          "query": "Background Fill"
+        }
+      }
+    ],
+    "pageSize": 100,
+    "maxPages": 20
+  },
+  "bugCodes": [
+    "VDE261021P0057"
+  ],
+  "expected": [
+    {
+      "bugCode": "VDE261021P0057",
+      "fields": {
+        "ShortDescription": "SYNTHETIC: replace with exact approved title",
+        "ParentTRCode": "SYNTHETIC: replace with approved TR"
+      },
+      "attachments": [
+        {
+          "name": "SYNTHETIC-user.log",
+          "bytes": 100,
+          "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+      ]
+    }
+  ],
+  "maxDownloadBytes": 104857600
+}

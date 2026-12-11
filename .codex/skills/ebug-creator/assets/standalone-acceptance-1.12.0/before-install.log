@@ -1,0 +1,11 @@
+{
+  "status": "blocked",
+  "node": "22.14.0",
+  "packages": {},
+  "gaps": [
+    "tsx is missing from this skill; run npm ci --ignore-scripts inside the extracted ebug-creator folder",
+    "yaml is missing from this skill; run npm ci --ignore-scripts inside the extracted ebug-creator folder"
+  ],
+  "scope": "Offline runtime prerequisites only; no token, browser, network or publication check",
+  "publicationAuthorized": false
+}

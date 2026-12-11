@@ -1,0 +1,220 @@
+TAP version 13
+# Subtest: private published access-checked site precedes internal browser selection
+ok 1 - private published access-checked site precedes internal browser selection
+  ---
+  duration_ms: 6.4778
+  ...
+# Subtest: private authorization and publication cannot be inferred from requested visual testing
+ok 2 - private authorization and publication cannot be inferred from requested visual testing
+  ---
+  duration_ms: 0.5811
+  ...
+# Subtest: unlisted/public/unknown sites are never treated as access-controlled private sites
+ok 3 - unlisted/public/unknown sites are never treated as access-controlled private sites
+  ---
+  duration_ms: 0.3709
+  ...
+# Subtest: anonymous denial, authorized read and protected assets all required
+ok 4 - anonymous denial, authorized read and protected assets all required
+  ---
+  duration_ms: 1.3141
+  ...
+# Subtest: expired, future and malformed access receipt windows remain pending
+ok 5 - expired, future and malformed access receipt windows remain pending
+  ---
+  duration_ms: 4.644
+  ...
+# Subtest: both current published content and access scope must match reviewed digest
+ok 6 - both current published content and access scope must match reviewed digest
+  ---
+  duration_ms: 0.6638
+  ...
+# Subtest: every exact page URL must be checked with no duplicate/unknown pages
+ok 7 - every exact page URL must be checked with no duplicate/unknown pages
+  ---
+  duration_ms: 0.5346
+  ...
+# Subtest: local, insecure, data and credential/query URLs fail closed
+ok 8 - local, insecure, data and credential/query URLs fail closed
+  ---
+  duration_ms: 0.4751
+  ...
+# Subtest: any current or prior policy denial prevents publishing/mirroring as a workaround
+ok 9 - any current or prior policy denial prevents publishing/mirroring as a workaround
+  ---
+  duration_ms: 0.7548
+  ...
+# Subtest: only private-ready unsupported internal login/function permits authorized Chrome
+ok 10 - only private-ready unsupported internal login/function permits authorized Chrome
+  ---
+  duration_ms: 2.1356
+  ...
+# Subtest: uncertain action and unknown internal capabilities remain pending after site admission
+ok 11 - uncertain action and unknown internal capabilities remain pending after site admission
+  ---
+  duration_ms: 0.4323
+  ...
+# Subtest: no implicit runtime truthiness, missing provenance or input mutation
+ok 12 - no implicit runtime truthiness, missing provenance or input mutation
+  ---
+  duration_ms: 0.337
+  ...
+# Subtest: documented CLI runs offline, preserves receipts and returns pending exit 2
+ok 13 - documented CLI runs offline, preserves receipts and returns pending exit 2
+  ---
+  duration_ms: 999.7983
+  ...
+# Subtest: historical protocol denial is scoped, never automatically a permanent content ban
+ok 14 - historical protocol denial is scoped, never automatically a permanent content ban
+  ---
+  duration_ms: 0.3379
+  ...
+# Subtest: same operation, unclear scope, missing authority or mismatched scope cannot clear prior review
+ok 15 - same operation, unclear scope, missing authority or mismatched scope cannot clear prior review
+  ---
+  duration_ms: 0.2263
+  ...
+# Subtest: protocol-only historical rejection may be reviewed using current permitted hosted HTTPS observations
+ok 16 - protocol-only historical rejection may be reviewed using current permitted hosted HTTPS observations
+  ---
+  duration_ms: 0.3596
+  ...
+# Subtest: a syntactically allowed HTTPS URL without actual route evidence does not clear historical review
+ok 17 - a syntactically allowed HTTPS URL without actual route evidence does not clear historical review
+  ---
+  duration_ms: 0.1455
+  ...
+# Subtest: all guide sections stay inside the bounded main container and before the footer
+ok 18 - all guide sections stay inside the bounded main container and before the footer
+  ---
+  duration_ms: 2.3156
+  ...
+# Subtest: offline guide anchors, local resources and documented command entrypoints are portable
+ok 19 - offline guide anchors, local resources and documented command entrypoints are portable
+  ---
+  duration_ms: 5.0346
+  ...
+# Subtest: guide explains QA gates, RD exception, derivative limits and offline boundaries
+ok 20 - guide explains QA gates, RD exception, derivative limits and offline boundaries
+  ---
+  duration_ms: 0.5253
+  ...
+# Subtest: comparison figure has portable PNG, full-size access and text equivalents
+ok 21 - comparison figure has portable PNG, full-size access and text equivalents
+  ---
+  duration_ms: 2.4844
+  ...
+# Subtest: comparison bytes match reviewed identity and every image source remains local
+ok 22 - comparison bytes match reviewed identity and every image source remains local
+  ---
+  duration_ms: 8.9763
+  ...
+# Subtest: guide describes conversational consent instead of decision-file interaction
+ok 23 - guide describes conversational consent instead of decision-file interaction
+  ---
+  duration_ms: 0.3702
+  ...
+# Subtest: AI installation prompt matches its local canonical instructions and remains permission-bounded
+ok 24 - AI installation prompt matches its local canonical instructions and remains permission-bounded
+  ---
+  duration_ms: 1.129
+  ...
+# Subtest: rule rendering uses headings/lists/code instead of one raw Markdown block
+ok 25 - rule rendering uses headings/lists/code instead of one raw Markdown block
+  ---
+  duration_ms: 3.3473
+  ...
+# Subtest: untrusted HTML and unsafe links are not executed and known rule links stay local
+ok 26 - untrusted HTML and unsafe links are not executed and known rule links stay local
+  ---
+  duration_ms: 1.3263
+  ...
+# Subtest: all current derived pages regenerate deterministically without changing Markdown sources
+ok 27 - all current derived pages regenerate deterministically without changing Markdown sources
+  ---
+  duration_ms: 68.1831
+  ...
+# Subtest: historical file denial does not poison current permitted private HTTPS
+ok 28 - historical file denial does not poison current permitted private HTTPS
+  ---
+  duration_ms: 2.7651
+  ...
+# Subtest: actual current denial, explicit same-operation restriction and unclear scope stay pending
+ok 29 - actual current denial, explicit same-operation restriction and unclear scope stay pending
+  ---
+  duration_ms: 0.4217
+  ...
+# Subtest: current unobserved HTTPS entry is inspected through tool, not guessed content permission
+ok 30 - current unobserved HTTPS entry is inspected through tool, not guessed content permission
+  ---
+  duration_ms: 0.3761
+  ...
+# Subtest: existing and uncertain registration never trigger duplicate create
+ok 31 - existing and uncertain registration never trigger duplicate create
+  ---
+  duration_ms: 0.2554
+  ...
+# Subtest: owner-private audience and tool-returned origin are required before source access
+ok 32 - owner-private audience and tool-returned origin are required before source access
+  ---
+  duration_ms: 0.4665
+  ...
+# Subtest: actual http_extra_header is supported with memory-only authority; no forced work_proxy
+ok 33 - actual http_extra_header is supported with memory-only authority; no forced work_proxy
+  ---
+  duration_ms: 0.7203
+  ...
+# Subtest: human login does not block independent authorized source preparation/publication
+ok 34 - human login does not block independent authorized source preparation/publication
+  ---
+  duration_ms: 0.9035
+  ...
+# Subtest: Site-only Git root/project validation rejects parent main repository and wrong identity
+ok 35 - Site-only Git root/project validation rejects parent main repository and wrong identity
+  ---
+  duration_ms: 1.2694
+  ...
+# Subtest: Site commit permission cannot become main-project permission
+ok 36 - Site commit permission cannot become main-project permission
+  ---
+  duration_ms: 0.5619
+  ...
+# Subtest: push uncertainty, pending and uncertain deployment reconcile without blind retries
+ok 37 - push uncertainty, pending and uncertain deployment reconcile without blind retries
+  ---
+  duration_ms: 0.7707
+  ...
+# Subtest: archive/source/deployment mismatches do not reach completion
+ok 38 - archive/source/deployment mismatches do not reach completion
+  ---
+  duration_ms: 0.3486
+  ...
+# Subtest: real access observations are separate from native deploy success
+ok 39 - real access observations are separate from native deploy success
+  ---
+  duration_ms: 0.2062
+  ...
+# Subtest: completion binds unique current page/dimension/digest screenshots; stale and duplicate evidence remains pending
+ok 40 - completion binds unique current page/dimension/digest screenshots; stale and duplicate evidence remains pending
+  ---
+  duration_ms: 0.6204
+  ...
+# Subtest: invalid booleans and matrices fail closed; results never echo secrets or mutate state
+ok 41 - invalid booleans and matrices fail closed; results never echo secrets or mutate state
+  ---
+  duration_ms: 0.5152
+  ...
+# Subtest: documented planner CLI uses synthetic observations only and refuses overwriting receipts
+ok 42 - documented planner CLI uses synthetic observations only and refuses overwriting receipts
+  ---
+  duration_ms: 1377.5756
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2242.6369

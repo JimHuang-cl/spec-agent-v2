@@ -1,0 +1,79 @@
+{
+  "phase": "initial-r2",
+  "startedAt": "2026-10-30T10:38:22.309Z",
+  "scope": "Local synthetic pages only; responsive viewport, not physical mobile/touch; no credentials or remote eBug access",
+  "checks": [
+    {
+      "name": "guide",
+      "width": 1440,
+      "height": 900,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 1425,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 1440,
+      "hash": "#handoff-190",
+      "top": 20.34375,
+      "scrollWidth": 1425
+    },
+    {
+      "name": "guide",
+      "width": 390,
+      "height": 844,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 375,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 390,
+      "hash": "#handoff-190",
+      "top": 20.125,
+      "scrollWidth": 375
+    },
+    {
+      "name": "guide",
+      "width": 360,
+      "height": 800,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 345,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    }
+  ],
+  "policyBlocked": false,
+  "sources": [
+    {
+      "name": "guide",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.codex\\skills\\ebug-creator\\Quick-Guide.html",
+      "sha256": "a56dcde55a7116b9ff9a809d63990f44a134d599aa31dd2b3941a1fdb544842e"
+    },
+    {
+      "name": "source",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\source-review.html",
+      "sha256": "b9bfcc9e2966dbb337acf7ee77d2e8c8b8dc39f20f24e07d25c865bd2dee989c"
+    },
+    {
+      "name": "status",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\current-status.html",
+      "sha256": "7fe5acaeb904a07b80fb140c2673bbb0b5f9b921ce7108ecaa1b9fe4740416e2"
+    }
+  ],
+  "status": "pending-or-failed",
+  "error": "Error: CDP timeout: Page.captureScreenshot",
+  "viewportReset": true,
+  "finishedAt": "2026-10-30T10:38:33.868Z"
+}

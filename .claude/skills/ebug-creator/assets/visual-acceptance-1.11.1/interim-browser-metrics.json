@@ -1,0 +1,344 @@
+[
+  {
+    "clientWidth": 1425,
+    "headingCount": 54,
+    "images": [
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "nav": [
+      {
+        "href": "#scope-correction-1111",
+        "text": "1.11.1 Policy 範圍"
+      },
+      {
+        "href": "#private-visual-1110",
+        "text": "1.11.0 私人驗收"
+      },
+      {
+        "href": "#internal-first-1101",
+        "text": "Internal browser"
+      },
+      {
+        "href": "#maintenance-110",
+        "text": "附件維護"
+      },
+      {
+        "href": "#handoff-190",
+        "text": "1.9.0 Source／核准"
+      },
+      {
+        "href": "#integrity-180",
+        "text": "1.8.0 發單核對"
+      },
+      {
+        "href": "#filing-checks",
+        "text": "發單前四件事"
+      },
+      {
+        "href": "#ai-install",
+        "text": "請 AI 安裝"
+      },
+      {
+        "href": "#api",
+        "text": "唯讀 API 核對"
+      },
+      {
+        "href": "#comparison",
+        "text": "版本比較圖"
+      },
+      {
+        "href": "#start",
+        "text": "① 快速開始"
+      },
+      {
+        "href": "#review",
+        "text": "② 看懂審核頁"
+      },
+      {
+        "href": "#evidence",
+        "text": "③ 附件與判級"
+      },
+      {
+        "href": "#audit",
+        "text": "④ 離線驗收"
+      },
+      {
+        "href": "#cases",
+        "text": "⑤ 常見情境"
+      }
+    ],
+    "path": "/Quick-Guide",
+    "scrollWidth": 1425,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "guide-desktop-final.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headingCount": 54,
+    "images": [
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "nav": [
+      {
+        "href": "#scope-correction-1111",
+        "text": "1.11.1 Policy 範圍"
+      },
+      {
+        "href": "#private-visual-1110",
+        "text": "1.11.0 私人驗收"
+      },
+      {
+        "href": "#internal-first-1101",
+        "text": "Internal browser"
+      },
+      {
+        "href": "#maintenance-110",
+        "text": "附件維護"
+      },
+      {
+        "href": "#handoff-190",
+        "text": "1.9.0 Source／核准"
+      },
+      {
+        "href": "#integrity-180",
+        "text": "1.8.0 發單核對"
+      },
+      {
+        "href": "#filing-checks",
+        "text": "發單前四件事"
+      },
+      {
+        "href": "#ai-install",
+        "text": "請 AI 安裝"
+      },
+      {
+        "href": "#api",
+        "text": "唯讀 API 核對"
+      },
+      {
+        "href": "#comparison",
+        "text": "版本比較圖"
+      },
+      {
+        "href": "#start",
+        "text": "① 快速開始"
+      },
+      {
+        "href": "#review",
+        "text": "② 看懂審核頁"
+      },
+      {
+        "href": "#evidence",
+        "text": "③ 附件與判級"
+      },
+      {
+        "href": "#audit",
+        "text": "④ 離線驗收"
+      },
+      {
+        "href": "#cases",
+        "text": "⑤ 常見情境"
+      }
+    ],
+    "path": "/Quick-Guide",
+    "scrollWidth": 375,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "guide-mobile-final.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headingCount": 54,
+    "images": [
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "nav": [
+      {
+        "href": "#scope-correction-1111",
+        "text": "1.11.1 Policy 範圍"
+      },
+      {
+        "href": "#private-visual-1110",
+        "text": "1.11.0 私人驗收"
+      },
+      {
+        "href": "#internal-first-1101",
+        "text": "Internal browser"
+      },
+      {
+        "href": "#maintenance-110",
+        "text": "附件維護"
+      },
+      {
+        "href": "#handoff-190",
+        "text": "1.9.0 Source／核准"
+      },
+      {
+        "href": "#integrity-180",
+        "text": "1.8.0 發單核對"
+      },
+      {
+        "href": "#filing-checks",
+        "text": "發單前四件事"
+      },
+      {
+        "href": "#ai-install",
+        "text": "請 AI 安裝"
+      },
+      {
+        "href": "#api",
+        "text": "唯讀 API 核對"
+      },
+      {
+        "href": "#comparison",
+        "text": "版本比較圖"
+      },
+      {
+        "href": "#start",
+        "text": "① 快速開始"
+      },
+      {
+        "href": "#review",
+        "text": "② 看懂審核頁"
+      },
+      {
+        "href": "#evidence",
+        "text": "③ 附件與判級"
+      },
+      {
+        "href": "#audit",
+        "text": "④ 離線驗收"
+      },
+      {
+        "href": "#cases",
+        "text": "⑤ 常見情境"
+      }
+    ],
+    "path": "/Quick-Guide",
+    "scrollWidth": 345,
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "guide-narrow-final.jpg"
+  },
+  {
+    "clientWidth": 1425,
+    "headingCount": 5,
+    "listCount": 1,
+    "path": "/references/private-visual",
+    "preCount": 1,
+    "scrollWidth": 1425,
+    "title": "私人網站驗收規則 · eBug Creator 1.11.1",
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "private-rules-desktop-final.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headingCount": 5,
+    "listCount": 1,
+    "path": "/references/private-visual",
+    "preCount": 1,
+    "scrollWidth": 375,
+    "title": "私人網站驗收規則 · eBug Creator 1.11.1",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "private-rules-mobile-final.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headingCount": 5,
+    "listCount": 1,
+    "path": "/references/private-visual",
+    "preCount": 1,
+    "scrollWidth": 345,
+    "title": "私人網站驗收規則 · eBug Creator 1.11.1",
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "private-rules-narrow-final.jpg"
+  },
+  {
+    "clientWidth": 1425,
+    "headingCount": 4,
+    "listCount": 0,
+    "path": "/references/browser-routing",
+    "preCount": 1,
+    "scrollWidth": 1425,
+    "title": "Internal browser 選擇規則 · eBug Creator 1.11.1",
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "browser-rules-desktop-final.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headingCount": 4,
+    "listCount": 0,
+    "path": "/references/browser-routing",
+    "preCount": 1,
+    "scrollWidth": 375,
+    "title": "Internal browser 選擇規則 · eBug Creator 1.11.1",
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "browser-rules-mobile-final.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headingCount": 4,
+    "listCount": 0,
+    "path": "/references/browser-routing",
+    "preCount": 1,
+    "scrollWidth": 345,
+    "title": "Internal browser 選擇規則 · eBug Creator 1.11.1",
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "browser-rules-narrow-final.jpg"
+  }
+]

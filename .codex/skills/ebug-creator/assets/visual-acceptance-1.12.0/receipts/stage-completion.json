@@ -1,0 +1,180 @@
+{
+  "policy": "sites-private-visual-v1",
+  "currentDenied": false,
+  "sameOperationProhibited": false,
+  "scopeUnclear": false,
+  "historicalFileDenied": true,
+  "authority": {
+    "publication": true,
+    "siteRepositoryCommitPush": true,
+    "memoryOnlySitesCredential": true,
+    "messageRef": "Current direct user request: 1.12.0 private visual acceptance; Site-only commits; in-memory short-lived credential; no eBug token/main commit"
+  },
+  "site": {
+    "projectId": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "registration": "confirmed",
+    "audience": "owner-private",
+    "expectedOrigin": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site",
+    "sourceRefs": [
+      "Current get_site owner/custom allowlist1 groups0; existing hosting.json"
+    ]
+  },
+  "route": {
+    "state": "allowed",
+    "sourceRefs": [
+      "Current fresh internal-browser tab loaded private Site; DOM, evaluate and screenshot succeeded after old handle error"
+    ]
+  },
+  "source": {
+    "authMode": "http_extra_header",
+    "checkoutPath": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\sites\\ebug-creator-1111-private-visual-20261102\\source",
+    "observedGitRoot": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\sites\\ebug-creator-1111-private-visual-20261102\\source",
+    "mainRepositoryRoot": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent",
+    "manifestProjectId": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "dirty": false,
+    "localCommit": "5aced293b918fbec43e16f41a11d424164a7a326",
+    "pushedCommit": "5aced293b918fbec43e16f41a11d424164a7a326",
+    "pushOutcome": "confirmed",
+    "archiveCommit": "5aced293b918fbec43e16f41a11d424164a7a326"
+  },
+  "deployment": {
+    "state": "succeeded",
+    "commit": "5aced293b918fbec43e16f41a11d424164a7a326",
+    "receiptRef": "native-final-receipt.json"
+  },
+  "access": {
+    "verified": true,
+    "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+    "sourceRefs": [
+      "anonymous-access.json",
+      "native-final-receipt.json",
+      "browser/final-r2/metrics.json",
+      "browser/final-r2/interaction-checks.json"
+    ]
+  },
+  "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+  "browser": {
+    "policy": "internal-first-v1",
+    "operation": "1.12.0 private Site visual acceptance",
+    "policyDenied": false,
+    "outcome": "confirmed",
+    "internal": {
+      "login": "ready",
+      "functionality": "supported",
+      "sourceRefs": [
+        "Current standard Site login reused; fresh internal tab supports DOM/evaluate/screenshot"
+      ]
+    },
+    "chrome": {
+      "authorized": false,
+      "loginReady": false,
+      "functionalitySupported": false
+    }
+  },
+  "required": [
+    {
+      "page": "/Quick-Guide",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 360,
+      "height": 800
+    }
+  ],
+  "observations": [
+    {
+      "page": "/Quick-Guide",
+      "width": 1440,
+      "height": 900,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/guide-desktop.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 390,
+      "height": 844,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/guide-mobile.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 360,
+      "height": 800,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/guide-narrow.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 1440,
+      "height": 900,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/sites-flow-desktop.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 390,
+      "height": 844,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/sites-flow-mobile.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    },
+    {
+      "page": "/references/sites-visual-workflow",
+      "width": 360,
+      "height": 800,
+      "contentDigest": "ea3e47a805450ccd4d26c8146ada9ce1417e26580f051c672c1a7b4140c8020e",
+      "passed": true,
+      "screenshotRef": "browser/final-r2/sites-flow-narrow.jpg",
+      "sourceRefs": [
+        "browser/final-r2/metrics.json",
+        "browser/final-r2/interaction-checks.json"
+      ]
+    }
+  ]
+}

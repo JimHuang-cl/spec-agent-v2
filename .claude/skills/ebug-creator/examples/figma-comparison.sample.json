@@ -1,0 +1,95 @@
+{
+  "policy": "figma-comparison-v1",
+  "id": "SYNTHETIC-FIGMA",
+  "title": "SYNTHETIC / SIDEBAR INSETS",
+  "summary": "Synthetic fixture only - no product run or remote approval.",
+  "mode": "layout",
+  "fullBuild": "25.0.1102.0",
+  "environment": "SYNTHETIC WINDOWS 100 PERCENT / FIGMA EXPORT 2X",
+  "baselineLabel": "SIDEBAR LEFT EDGE",
+  "displayScale": 2,
+  "actual": {
+    "path": "figma-actual.synthetic.png",
+    "sha256": "eac4b73cffc5214fb0b497b482569ca6c1661febb6021f29172fd9cc978729ef",
+    "crop": {
+      "x": 12,
+      "y": 4,
+      "width": 260,
+      "height": 110
+    },
+    "pixelsPerUnit": 1,
+    "baseline": {
+      "x": 12,
+      "y": 4
+    },
+    "capturedAt": "2026-11-05T01:00:00Z",
+    "sourceRefs": [
+      "synthetic-capture"
+    ],
+    "scaleEvidenceRefs": [
+      "synthetic native 1 pixel per UI unit"
+    ]
+  },
+  "expected": {
+    "path": "figma-expected.synthetic.png",
+    "sha256": "655b167c594aa1f49cfdc97960ab0c510f023992e0d352f4a4cc7145764f2ce4",
+    "crop": {
+      "x": 24,
+      "y": 8,
+      "width": 520,
+      "height": 220
+    },
+    "pixelsPerUnit": 2,
+    "baseline": {
+      "x": 24,
+      "y": 8
+    },
+    "capturedAt": "2026-11-05T01:00:00Z",
+    "sourceRefs": [
+      "https://www.figma.com/design/SYNTHETIC/Fixture?node-id=1-2"
+    ],
+    "scaleEvidenceRefs": [
+      "synthetic Figma export 2 source pixels per design unit"
+    ],
+    "figmaUrl": "https://www.figma.com/design/SYNTHETIC/Fixture?node-id=1-2",
+    "nodeId": "1:2"
+  },
+  "measurements": [
+    {
+      "id": "ROW",
+      "label": "ROW INSET",
+      "axis": "x",
+      "actual": {
+        "from": 12,
+        "to": 20,
+        "at": 108
+      },
+      "expected": {
+        "from": 24,
+        "to": 56,
+        "at": 216
+      },
+      "sourceRefs": [
+        "synthetic coordinate observations"
+      ]
+    },
+    {
+      "id": "LABEL",
+      "label": "LABEL INSET",
+      "axis": "x",
+      "actual": {
+        "from": 12,
+        "to": 28,
+        "at": 8
+      },
+      "expected": {
+        "from": 24,
+        "to": 72,
+        "at": 16
+      },
+      "sourceRefs": [
+        "synthetic coordinate observations"
+      ]
+    }
+  ]
+}

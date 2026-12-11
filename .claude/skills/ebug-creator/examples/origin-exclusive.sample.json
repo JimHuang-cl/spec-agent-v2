@@ -1,0 +1,9 @@
+{
+  "originPolicy": "exclusive-v1",
+  "source": "exploration",
+  "ebugTarget": {
+    "product": "PowerDirector",
+    "version": "25.0.11"
+  },
+  "shortDescription": "PDR25.0.11 - [AIFound][UI] Synthetic example only"
+}

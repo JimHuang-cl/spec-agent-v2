@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "image": "ebug-workflow-comparison.png",
+  "sha256": "b94aae3491de6c38253662426b894b1563d1cb7248400a772850a6411778127e",
+  "bytes": 1816587,
+  "width": 1422,
+  "height": 1106,
+  "reviewDate": "2026-10-22",
+  "textReview": "Compared rendered image and Quick Guide text with current rules. 單指令 corrected; attachment layout marked 可選. Shared origin/severity/RD rules retained. Old skill mentions are comparison history only.",
+  "ruleRefs": [
+    "../SKILL.md",
+    "../references/profiles.md",
+    "../references/attachment-delivery.md",
+    "../references/pdr-diagnostics.md",
+    "../references/offline-review-audit.md"
+  ],
+  "browserVisualAcceptance": "pending"
+}

@@ -1,0 +1,1 @@
+{"policy": "source-zip-v1", "id": "PORTABLE-1120", "files": [{"path": "source.txt", "member": "fixture/source.txt", "sourceRefs": ["synthetic input"]}]}

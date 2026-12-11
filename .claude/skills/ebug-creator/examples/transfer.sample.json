@@ -1,0 +1,41 @@
+{
+  "ebugTarget": {
+    "product": "PowerDirector",
+    "templateId": "SIMULATED-TEMPLATE",
+    "version": "25.0.11"
+  },
+  "severity": "3 Normal",
+  "severityAssessment": {
+    "policy": "severity-definitions-2026-10-21",
+    "category": "ui-ux",
+    "level": "S3",
+    "criteria": [
+      "ui-ux.minor-visual-inconsistency"
+    ],
+    "rationale": "Synthetic RD report describes minor visual spacing with the core task still completable; UI/UX S3, pending real source review.",
+    "evidence": {
+      "status": "sufficient",
+      "refs": [
+        "SYNTHETIC RD source outside publication; no native replay claimed"
+      ],
+      "limitations": [
+        "Documentation example only; no real issue or template verified"
+      ]
+    },
+    "remote": {
+      "field": "Severity(QA)",
+      "value": "SIMULATED-OPTION-3",
+      "label": "3 Normal",
+      "templateId": "SIMULATED-TEMPLATE",
+      "confirmed": true,
+      "observedRefs": [
+        "SYNTHETIC template receipt"
+      ],
+      "rationale": "Synthetic S3 maps to the displayed ordinal 3; remote label Normal is distinct from rubric Minor UI/UX."
+    }
+  },
+  "source": "rd-pm",
+  "sourceIssuePath": "rd-issue.sample.md",
+  "shortDescription": "PowerDirector 25.0.11 - [AIAgent][RD Filed] Tooltip: Synthetic spacing issue",
+  "description": "RD 原始問題：工具提示間距不一致，但主要操作仍可完成。\r\n請由 PM 確認設計。\r\n\r\n"
+}

@@ -1,0 +1,162 @@
+{
+  "id": "synthetic-guide-update",
+  "bugCode": "VDE261020P0009",
+  "bugUrl": "https://example.invalid/observed/VDE261020P0009",
+  "before": [
+    {
+      "name": "Original.mkv",
+      "bytes": 22,
+      "sha256": "71aeab40ac009c650ac5958351d9a4d3165ce5dd500a6b2cd9aa43c43474cb0f"
+    },
+    {
+      "name": "OldGuide.mp4",
+      "bytes": 22,
+      "sha256": "8a5eb2a16b58cab23aae25c6c2f031e526157ed8eb987d37ae017b2fccb8b36f"
+    },
+    {
+      "name": "Spec.png",
+      "bytes": 18,
+      "sha256": "8af066f356620dff35b50dce898e9e273acb41909619667527c99ec7488bd483"
+    },
+    {
+      "name": "Highlight.png",
+      "bytes": 23,
+      "sha256": "61497be12d4f8db8d9786b874fcee8e11901b13210c79c6b42390fb0f46b204d"
+    },
+    {
+      "name": "Repro.zip",
+      "bytes": 19,
+      "sha256": "14316f24c5e8a778816a8904bf966414ec8103f2c505930a00fe435ab0944b36"
+    },
+    {
+      "name": "Reference.zip",
+      "bytes": 23,
+      "sha256": "2a079cde97890187ace6d51d8b7ba7b94b7599726e85c193d683ca642117b9a4"
+    }
+  ],
+  "addedGuide": {
+    "name": "NewGuide.mp4",
+    "bytes": 22,
+    "sha256": "ac88c5b403709a496a726519b7910df7e81532cea96fbe786b0dba9c6b17c410"
+  },
+  "originalName": "Original.mkv",
+  "descriptionBefore": "Synthetic unchanged Description\n",
+  "descriptionAfter": "Synthetic unchanged Description\n",
+  "guide": {
+    "plan": {
+      "source": "Original.mkv",
+      "sourceSha256": "71aeab40ac009c650ac5958351d9a4d3165ce5dd500a6b2cd9aa43c43474cb0f",
+      "durationSeconds": 3,
+      "segments": [
+        {
+          "start": 0,
+          "end": 1,
+          "speed": 1,
+          "kind": "operation",
+          "label": "Context",
+          "sourceRefs": [
+            "SYNTHETIC"
+          ]
+        },
+        {
+          "start": 1,
+          "end": 2,
+          "speed": 4,
+          "kind": "wait",
+          "label": "Launcher wait",
+          "sourceRefs": [
+            "SYNTHETIC full frames"
+          ],
+          "visuallyChecked": true
+        },
+        {
+          "start": 2,
+          "end": 3,
+          "speed": 1,
+          "kind": "result",
+          "label": "Result",
+          "sourceRefs": [
+            "SYNTHETIC"
+          ]
+        }
+      ]
+    },
+    "recording": {
+      "durationSeconds": 2.25,
+      "sourceSha256": "ac88c5b403709a496a726519b7910df7e81532cea96fbe786b0dba9c6b17c410",
+      "index": [
+        {
+          "seconds": 0,
+          "label": "Context",
+          "sourceRefs": [
+            "SYNTHETIC"
+          ]
+        },
+        {
+          "seconds": 1,
+          "label": "Launcher wait",
+          "sourceRefs": [
+            "SYNTHETIC full frames"
+          ]
+        },
+        {
+          "seconds": 1.25,
+          "label": "Result",
+          "sourceRefs": [
+            "SYNTHETIC"
+          ]
+        }
+      ]
+    }
+  },
+  "comment": {
+    "expected": "SYNTHETIC guide update: NewGuide.mp4\nGuide playback index; original source index retained in unchanged Description.\n00:00.00 Context\n00:01.00 Launcher wait\n00:01.25 Result",
+    "observed": "SYNTHETIC guide update: NewGuide.mp4\nGuide playback index; original source index retained in unchanged Description.\n00:00.00 Context\n00:01.00 Launcher wait\n00:01.25 Result",
+    "author": "SYNTHETIC_USER",
+    "publishedAt": "2026-10-21T10:38:22Z",
+    "timeline": "guide",
+    "receiptRefs": [
+      "SYNTHETIC comment-cell readback"
+    ]
+  },
+  "downloads": [
+    {
+      "name": "Original.mkv",
+      "path": "Original.mkv",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    },
+    {
+      "name": "OldGuide.mp4",
+      "path": "OldGuide.mp4",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    },
+    {
+      "name": "Spec.png",
+      "path": "Spec.png",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    },
+    {
+      "name": "Highlight.png",
+      "path": "Highlight.png",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    },
+    {
+      "name": "Repro.zip",
+      "path": "Repro.zip",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    },
+    {
+      "name": "Reference.zip",
+      "path": "Reference.zip",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    },
+    {
+      "name": "NewGuide.mp4",
+      "path": "NewGuide.mp4",
+      "downloadedAt": "2026-10-21T10:39:00Z"
+    }
+  ],
+  "receiptRefs": [
+    "SYNTHETIC details and download observations; fixture bytes are not real media"
+  ]
+}

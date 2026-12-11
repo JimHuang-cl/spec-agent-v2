@@ -1,0 +1,41 @@
+{
+  "desktop": {
+    "client": 1425,
+    "pair": "557px 557px",
+    "scroll": 1425,
+    "width": 1440
+  },
+  "mobile": {
+    "client": 375,
+    "details": true,
+    "pair": "319.2px",
+    "scroll": 375,
+    "width": 390
+  },
+  "smallMobile": {
+    "client": 345,
+    "details": true,
+    "scroll": 345,
+    "width": 360
+  },
+  "zoom": [
+    {
+      "name": "放大＋",
+      "percent": "101%"
+    },
+    {
+      "name": "縮小−",
+      "percent": "81%"
+    },
+    {
+      "name": "原始大小 100%",
+      "percent": "100%"
+    },
+    {
+      "name": "適合視窗",
+      "percent": "81%"
+    }
+  ],
+  "synthetic": true,
+  "version": "1.25.2"
+}

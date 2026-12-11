@@ -1,0 +1,136 @@
+{
+  "id": "UI-04",
+  "source": "ad-hoc",
+  "environment": "依使用者提供的 25.0.11 對照圖；執行檔 build 與完整重播未核對。",
+  "actual": "圖中 Undo 後，標題與字幕區塊移到約 0 秒；預覽仍顯示原本段落附近的畫面。",
+  "expected": "還需要原始操作紀錄，才能確認 Undo 後正確的位置；這裡先呈現兩張畫面的差異。",
+  "preconditions": "這是附件呈現示範；完整專案、原片與重現操作紀錄未隨附。",
+  "steps": [
+    "查看 \"UI-04\" 對照圖中的操作前畫面。",
+    "比較標為 \"After Undo\" 的操作後畫面。"
+  ],
+  "scope": "本次只閱讀既有圖片，沒有操作產品。上述兩步是讀圖方式，不是已驗證的重現步驟。",
+  "limitations": [
+    "未核對原片；錄影 00:20／01:05 僅沿用附圖標註。",
+    "預覽時間碼分別為 00:00:15:11 與 00:00:16:11，不能寫成完全相同的時間。",
+    "缺少完整 Undo 操作歷程、規格預期、重播憑據、severity 與遠端 TR 資料，不能作為可直接發單的草稿。",
+    "沒有執行新的測試、收集 log、錄影或遠端操作。"
+  ],
+  "detailedReproduction": "Source: user-supplied UI-04 comparison PNG only. Complete original reproduction action sequence is unavailable. The visible image labels Before video 00:20 and After Undo video 01:05. These are annotation references, not newly verified playback offsets. Timeline title/subtitle blocks are near 15s before and near 0s afterward. Preview timecodes visibly differ: 00:00:15:11 and 00:00:16:11. No claim of an unchanged exact playhead time, output defect or replay verification.",
+  "technicalNotes": "Original image retained byte-for-byte. Focus rectangles copy source pixels; red boxes and numbers are HTML overlays. Existing source image contains green/red annotation. This is an offline presentation demonstration; [Before] is an observed baseline and never substitutes for [Expected] or a requirement source. Source video name is read from the image footer; video file was not provided. No publication authorization.",
+  "codexReview": {
+    "sourceRefs": [
+      "UI-04 supplied image reviewed for presentation content; not a product replay or filing approval"
+    ]
+  },
+  "images": [
+    {
+      "path": "ui-04-comparison-source.png",
+      "tag": "Before",
+      "comparisonId": "undo-block-position",
+      "caption": "標題與字幕位於約 15 秒。",
+      "sourceRefs": [
+        "user supplied UI-04 comparison image; Before panel"
+      ],
+      "focus": {
+        "x": 90,
+        "y": 520,
+        "width": 335,
+        "height": 320,
+        "visuallyChecked": true,
+        "sourceRefs": [
+          "visually located timeline blocks in supplied UI-04 image"
+        ]
+      },
+      "annotation": {
+        "width": 335,
+        "height": 320,
+        "boxes": [
+          {
+            "x": 160,
+            "y": 80,
+            "width": 55,
+            "height": 35
+          },
+          {
+            "x": 160,
+            "y": 260,
+            "width": 60,
+            "height": 45
+          }
+        ],
+        "visuallyChecked": true,
+        "sourceRefs": [
+          "reviewed source timeline title/subtitle blocks"
+        ]
+      },
+      "moment": {
+        "recording": {
+          "file": "UI-04-recheck.mp4",
+          "seconds": 20,
+          "timeline": "original"
+        },
+        "projectPosition": "約 15 秒（標題／字幕區塊）",
+        "previewTimecode": "00:00:15:11",
+        "note": "錄影位置來自附圖標註；原片未隨附。專案位置指標題／字幕區塊，不是播放頭。",
+        "sourceRefs": [
+          "image footer/header labels and visible preview timecode"
+        ]
+      }
+    },
+    {
+      "path": "ui-04-comparison-source.png",
+      "tag": "After",
+      "comparisonId": "undo-block-position",
+      "caption": "Undo 後，標題與字幕移到約 0 秒。",
+      "sourceRefs": [
+        "user supplied UI-04 comparison image; After panel"
+      ],
+      "focus": {
+        "x": 1380,
+        "y": 520,
+        "width": 335,
+        "height": 320,
+        "visuallyChecked": true,
+        "sourceRefs": [
+          "visually located timeline blocks in supplied UI-04 image"
+        ]
+      },
+      "annotation": {
+        "width": 335,
+        "height": 320,
+        "boxes": [
+          {
+            "x": 24,
+            "y": 80,
+            "width": 55,
+            "height": 35
+          },
+          {
+            "x": 24,
+            "y": 260,
+            "width": 60,
+            "height": 45
+          }
+        ],
+        "visuallyChecked": true,
+        "sourceRefs": [
+          "reviewed source timeline title/subtitle blocks"
+        ]
+      },
+      "moment": {
+        "recording": {
+          "file": "UI-04-recheck.mp4",
+          "seconds": 65,
+          "timeline": "original"
+        },
+        "projectPosition": "約 0 秒（標題／字幕區塊）",
+        "previewTimecode": "00:00:16:11",
+        "note": "錄影位置來自附圖標註；原片未隨附。專案位置指標題／字幕區塊，不是播放頭。",
+        "sourceRefs": [
+          "image footer/header labels and visible preview timecode"
+        ]
+      }
+    }
+  ]
+}

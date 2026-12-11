@@ -1,0 +1,26 @@
+[
+  {
+    "bug": "VDE260903-0040",
+    "path": "VDE260903-0040.html",
+    "sha256": "023d65a9db8a487479cc257711372a6fcfd6523268cf7bdad58ebbf4e72487c2",
+    "browser_tested": true
+  },
+  {
+    "bug": "VDE261020P0009",
+    "path": "VDE261020P0009.html",
+    "sha256": "08db346f2c1fdc8e00dac3df3fad0f22ae61110e15b9c7c7dba520eaa6e288a3",
+    "browser_tested": true
+  },
+  {
+    "bug": "VDE261027P0018",
+    "path": "VDE261027P0018.html",
+    "sha256": "d02ebe4225aa3db05b49c344da085105685e526e2a637db66577bf5d8fdb6603",
+    "browser_tested": true
+  },
+  {
+    "bug": "VDE261101P0004",
+    "path": "VDE261101P0004.html",
+    "sha256": "bc9a869c1d25360e3cdcaffff7a6b673220ed2a97594bbd19b238af6e35a8812",
+    "browser_tested": true
+  }
+]

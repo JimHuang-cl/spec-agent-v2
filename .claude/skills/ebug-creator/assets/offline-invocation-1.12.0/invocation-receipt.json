@@ -1,0 +1,140 @@
+{
+  "at": "2026-11-02T04:28:32.204348+00:00",
+  "version": "1.12.0",
+  "invocationMode": "Current Codex turn explicitly read the isolated SKILL and applied its prepare/review workflow; no separate model turn or inference process",
+  "loadedSkillPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\.agents\\skills\\ebug-creator\\SKILL.md",
+  "inputPackage": {
+    "path": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.12.0\\recognition-audit-20261102\\ebug-creator-1.12.0-codex-recognized.zip",
+    "bytes": 15137301,
+    "sha256": "3ef564ffe60fd640d0e3d85913c4cda07a3b8beae1e4113862f7e30fdb426565",
+    "membersVerified": 440
+  },
+  "loadedRuntimeFiles": [
+    {
+      "file": "SKILL.md",
+      "sha256": "8d9293e1f71dcd8c007c7ba8958611d86838dc8e5ba8b2477ba15f7e7583ee20"
+    },
+    {
+      "file": "package.json",
+      "sha256": "479e65f6418d1d5f15493c3aa6d79a64bb50e063d19edb75d4a87200a18f839d"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "cb78b0b0a887e942533ff8310ec64e6468915f04ac68393b2aea5320a4ab9d18"
+    },
+    {
+      "file": "scripts/task-policy.ts",
+      "sha256": "be15e5348a492671f2ecd73cd9c8143fa1a0154026a2111400592c174b48656c"
+    },
+    {
+      "file": "scripts/filing-checks.ts",
+      "sha256": "9e51c39e0972be6f497da4e35a3884134d8b7ffca902db2fa726d16e91465130"
+    },
+    {
+      "file": "scripts/human-delivery.ts",
+      "sha256": "1652af54450470ba1b593babf13650db48add63260e7a03efa8ebe0bc01a5975"
+    },
+    {
+      "file": "scripts/workflow.ts",
+      "sha256": "410fa65c835e63b753187233765c9bc42b3db8a3518ed83a8343b5710d673a63"
+    }
+  ],
+  "runtimePatches": "Applied only the documented local fixes to the test copy; final package code is hash-bound separately",
+  "actualCommands": [
+    {
+      "stage": "human-draft",
+      "exit": 0
+    },
+    {
+      "stage": "source",
+      "exit": 0
+    },
+    {
+      "stage": "source-verify",
+      "exit": 0
+    },
+    {
+      "stage": "workflow-review",
+      "exit": 0
+    },
+    {
+      "stage": "review-readback",
+      "exit": 0
+    },
+    {
+      "stage": "gaps",
+      "exit": 2
+    }
+  ],
+  "latestReview": "project/output/review-r2.html",
+  "draft": "project/output/batch-r2.json",
+  "description": "project/output/Description.txt",
+  "sourceVerify": "empty gaps",
+  "reviewReadback": {
+    "assets": 1,
+    "htmlSha256": "9551561b614a3cb755a2c58b13b44baaede209bdaa23f741b62bef2d8859c0d2"
+  },
+  "embeddedMd": "byte-matched",
+  "publication": "held: no actual replay, live mapping, dedupe or human filing approval",
+  "publicationGaps": {
+    "batchDigest": "5da2aa3cac1fc4652622cf0cbc83e82872c2923d3d8522c0be604aa1827f9caf",
+    "gaps": {
+      "SYNTHETIC-INVOKE-1120": [
+        "Severity policy missing/outdated",
+        "Severity category must be functional or ui-ux",
+        "Severity level invalid",
+        "Severity grading rationale missing",
+        "Severity criterion missing",
+        "Severity evidence status missing",
+        "Severity evidence insufficient or unresolved; do not downgrade to S3",
+        "Severity evidence references missing",
+        "Severity evidence limitations must be an explicit string list",
+        "Severity remote mapping field missing",
+        "Severity remote mapping value missing",
+        "Severity remote mapping label missing",
+        "Severity remote mapping templateId missing",
+        "Severity remote mapping rationale missing",
+        "Severity remote options/mapping not confirmed from live template",
+        "Severity mapping template mismatch",
+        "Severity field differs from reviewed remote mapping",
+        "PDR severity mapping field must be Severity(QA)",
+        "PDR mapped ordinal differs from assessment level or explicit human decision",
+        "PDR diagnostic replay time/build evidence missing or mismatched",
+        "Linked eBug assessment/search missing",
+        "Before-draft remote dedupe not observed",
+        "Before-file remote dedupe not observed",
+        "Actual reproduction N/M unresolved",
+        "Missing evidence group: spec",
+        "Agentic Editor applicability/reason/source refs required",
+        "Linked eBug assessment/search missing",
+        "Final-text replay not verified",
+        "Description replay hash mismatch",
+        "Replay build/executable mismatch or missing",
+        "Replay/precondition source refs missing",
+        "Every ordered numbered step needs provenance",
+        "Starting-state provenance/evidence missing",
+        "Replay symptom/result evidence missing",
+        "Fixture not bound to replay: ../input/source.txt"
+      ]
+    }
+  },
+  "testsPassed": 381,
+  "rootTypeScript": "passed",
+  "networkAndMainProjectReads": "process guard blocked network/fetch and main-project file reads for preparation/review commands",
+  "visualStatus": "new Quick Guide installation prompt pending; no browser/site action in this task",
+  "history": [
+    "Initial unmeasured Scope rejected; failure log retained.",
+    "After Scope fix, unknown Linked Bugs rejected by generation; changed generation-only handling while downstream validation remains strict.",
+    "First transport collection of regression output failed due cp950 decoding, rerun with UTF-8; no product actions.",
+    "Regression detected previous install-prompt mismatch and test expectation; corrected single-package prompt and preserved historical bundle instructions.",
+    "Intermediate batch path merge used relative originalPath where existing validators require original absolute provenance, and lacked Source role; corrected in revision2 while retaining revision1 externally."
+  ],
+  "notPerformed": [
+    "credential reads",
+    "remote eBug operations",
+    "PDR",
+    "main-project commit",
+    "separate model turn",
+    "new visual acceptance"
+  ]
+}

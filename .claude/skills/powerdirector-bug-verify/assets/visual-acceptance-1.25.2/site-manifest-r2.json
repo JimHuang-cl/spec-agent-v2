@@ -1,0 +1,17 @@
+{
+  "version": "1.25.2",
+  "files": [
+    {
+      "path": "pdr-verifier/link-target.html",
+      "sha256": "fed9fdb426694227263ee846ee4cb4099282c5d3dbd36f5a8d1baf01efa592b3"
+    },
+    {
+      "path": "pdr-verifier/visual-gap.html",
+      "sha256": "996bca4da87089d8aa890d7bd569b0b58d9ec7ff50abfa93b643dd5275084f0b"
+    },
+    {
+      "path": "pdr-verifier/visual-main.html",
+      "sha256": "7bf95d4e9e555825909066834ba62b07d9de8eead48419d35ee146a8ca905ea4"
+    }
+  ]
+}

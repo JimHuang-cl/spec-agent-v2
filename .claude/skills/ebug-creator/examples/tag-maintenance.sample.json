@@ -1,0 +1,22 @@
+{
+  "policy": "attachment-tags-v1",
+  "bugCode": "VDE261028P9999",
+  "approval": {
+    "message": "SYNTHETIC fixture only; no live authorization",
+    "messageRef": "synthetic fixture",
+    "deleteOriginalIds": []
+  },
+  "items": [
+    {
+      "original": {
+        "id": "SYNTHETIC-ORIGINAL",
+        "name": "interaction-summary.txt",
+        "bytes": 45,
+        "sha256": "54823815aa3fb2666dc3fb3e4107886eedb69ad2e8584881f498cb848e3d6390"
+      },
+      "role": "steps",
+      "path": "tag-original.sample.txt",
+      "preserveOriginal": true
+    }
+  ]
+}

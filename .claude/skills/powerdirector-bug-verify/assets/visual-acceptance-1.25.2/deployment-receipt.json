@@ -1,0 +1,32 @@
+{
+  "source": {
+    "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "checkout_path": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\sites\\ebug-creator-1111-private-visual-20261102\\source",
+    "commit_sha": "5bd7f7588165fe72d9d45a5ae8079dda122c0bc6",
+    "archive": "D:/codex-project/qadm-pdr-pc-spec-contract-runner-agent/.scratch/sites/ebug-creator-1111-private-visual-20261102/artifacts/deploy-pdr-verifier-1252-r2.tar.gz"
+  },
+  "deployment": {
+    "id": "appgdep_6ae844a033c481918b93d3ce2a0dcffe",
+    "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "title": "eBug Creator 1.11.1 Private Visual Acceptance",
+    "version_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b~appgver_8d20b005e5e881918e388cd64962b5e7",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae7e992ac108191adf68eb814c2a77b",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-02T08:07:10.460477+00:00"
+  },
+  "access": {
+    "id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "role": "owner",
+    "mode": "custom",
+    "users": 1,
+    "groups": 0,
+    "owners": true,
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site"
+  }
+}

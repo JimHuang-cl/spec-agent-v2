@@ -1,0 +1,255 @@
+{
+  "status": "passed",
+  "date": "2026-11-02",
+  "version": "1.12.3",
+  "package_revision": "visual-verified-r2",
+  "guide_sha256": "62ac94a5394d2bbd96c26997c16cf353c70b82010c22443631ce8282db770867",
+  "deployment": {
+    "id": "appgdep_6ae82928ba288191bbc1c74a9a877fd2",
+    "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "title": "eBug Creator 1.11.1 Private Visual Acceptance",
+    "version_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b~appgver_e5578dab0528819198662032e7f1652f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae7e992ac108191adf68eb814c2a77b",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-02T06:10:00.068979+00:00"
+  },
+  "site_access": {
+    "id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "role": "owner",
+    "access_mode": "custom",
+    "allowed_users": 1,
+    "all_users_owner": true,
+    "groups": 0,
+    "version": 7,
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site"
+  },
+  "source": {
+    "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+    "checkout_path": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\sites\\ebug-creator-1111-private-visual-20261102\\source",
+    "commit_sha": "ad784f37eec819c1b303e0377d5264afb84f75d9",
+    "archive": "D:/codex-project/qadm-pdr-pc-spec-contract-runner-agent/.scratch/sites/ebug-creator-1111-private-visual-20261102/artifacts/deploy-1123-visual-r2.tar.gz"
+  },
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "clientWidth": 375,
+      "scrollWidth": 375
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "clientWidth": 345,
+      "scrollWidth": 345
+    }
+  ],
+  "navigation_checks": 48,
+  "markdown_downloads_matched": 25,
+  "json_rendered_bytes_matched": 10,
+  "html_links_opened": 5,
+  "anonymous_denied": 132,
+  "screenshots": [
+    {
+      "path": "final-1440-cases.jpg",
+      "sha256": "7c99529d92d1c2ea5953fbfb1aa5ed9a002297be0d27cacea612a4f4fde452ef",
+      "bitmap": {
+        "width": 1425,
+        "height": 891
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-1440-comparison.jpg",
+      "sha256": "58d91afde827f843a9a221e48b575b2a3268cca57e57e5b4e09643741ed5cde0",
+      "bitmap": {
+        "width": 1425,
+        "height": 891
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-1440-evidence.jpg",
+      "sha256": "1f6a2939346be53ee33c7cb8b90937aacaf07c9dbafad5a3464008d2cc857889",
+      "bitmap": {
+        "width": 1425,
+        "height": 891
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-1440-review.jpg",
+      "sha256": "af977e922727daa16a70f09e595b65c37edd7a108f086a69697f16051219a991",
+      "bitmap": {
+        "width": 1425,
+        "height": 891
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-1440-start.jpg",
+      "sha256": "7b957d06ce4d2ef0da27034db8b2ad5385771eeda9482027bf36c126e8a8d672",
+      "bitmap": {
+        "width": 1425,
+        "height": 891
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-1440-top.jpg",
+      "sha256": "4b37fff45354b53364b0d5e1053688e113a87c7289bb8182e27be1a44d1a63cf",
+      "bitmap": {
+        "width": 1425,
+        "height": 891
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-360-cases.jpg",
+      "sha256": "a5fd54ef8ad9d4b989a2bb4b9cd80360c3f1c87cc93c1cd352540c906d9758c3",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-360-comparison.jpg",
+      "sha256": "53b75e74eb35226938df75eaf4f63e115dd8b25af9177e7356073fa7d0872cce",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-360-evidence.jpg",
+      "sha256": "6b35660b67778a32714d1e7f146da7a1fb027fec25d95f5813c6900b77866269",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-360-review.jpg",
+      "sha256": "9c92775ba5428c1d511633d8a7c1028f691f48bdb7690e4a34066300cba18b6e",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-360-start.jpg",
+      "sha256": "682d4b7419c352bbbc8d7ffdec677f90ed894743eb8c18a2a035895f585aa9e0",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-360-top.jpg",
+      "sha256": "2234a33b64ac0147a4e71cccefaa1b5a489bc9097d7493d828471965cb3f3adb",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-390-cases.jpg",
+      "sha256": "05bad1580bb24d8bce14994fe569a53d98f3279fed81964acbe210dfa2380731",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-390-comparison.jpg",
+      "sha256": "9096174e6189dfb07a76b6d6267729ef2570ff11e123f93be123c533cbcdb90f",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-390-evidence.jpg",
+      "sha256": "81cd2442ea0ddffd852f9ea89cece8493f4a16468487cba551d5dd0d42b1651e",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-390-review.jpg",
+      "sha256": "68d69689425a5819e69d276d8d5faabacd0825100c6848fa9484fb132630a88e",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-390-start.jpg",
+      "sha256": "9c4c9f24bfe3ff27f7ed916e73bda955f883785030cdcb949a5d4d080e392682",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "final"
+    },
+    {
+      "path": "final-390-top.jpg",
+      "sha256": "f98a8bb90e2fa6897465c7260d27a9a63ad3fec650f343fc69330dee51ad26e2",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "final"
+    },
+    {
+      "path": "mobile-360-zoom-final.jpg",
+      "sha256": "34d446bb00f28e71eff9d2303fbe3eb6a178db52012cbaef5d22d91c377371a9",
+      "bitmap": {
+        "width": 345,
+        "height": 767
+      },
+      "role": "final"
+    },
+    {
+      "path": "mobile-390-table-before.jpg",
+      "sha256": "fba9cf7f91038fc7c89249a1494447ed087befd96cb94520097df92e7d9e025f",
+      "bitmap": {
+        "width": 375,
+        "height": 811
+      },
+      "role": "before-fix"
+    }
+  ],
+  "fixes": [
+    "Mobile tables use fixed layout and word wrapping; no horizontal table scrolling needed at 390/360px",
+    "Replace fixed pending wording with evidence/hash-based wording"
+  ],
+  "retained_attempt_limitations": [
+    "JSON downloadMedia was inapplicable; verified actual JSON rendering and exact bytes instead",
+    "HTML navigation timeouts recovered by inspecting the already loaded tab within the same browser",
+    "Initial viewport controls affected an auxiliary tab; those attempt screenshots excluded; final three viewports were verified on selected Guide tab"
+  ],
+  "scope": "Actual internal-browser desktop/mobile viewport checks; not physical touch-device or PDR/eBug product verification. Existing historical acceptance receipts retain original scope."
+}

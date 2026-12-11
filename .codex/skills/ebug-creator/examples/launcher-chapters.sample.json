@@ -1,0 +1,28 @@
+{
+  "planPath": "launcher-guide.sample.json",
+  "derivedDurationSeconds": 18.5,
+  "index": [
+    {
+      "seconds": 0,
+      "label": "Launcher - initial context",
+      "sourceRefs": [
+        "SYNTHETIC context"
+      ]
+    },
+    {
+      "seconds": 4,
+      "label": "Launcher - reviewed idle",
+      "sourceRefs": [
+        "SYNTHETIC full-frame review and action log"
+      ]
+    },
+    {
+      "seconds": 11.5,
+      "label": "Launcher - before Open Project",
+      "sourceRefs": [
+        "SYNTHETIC operation guard"
+      ]
+    }
+  ],
+  "note": "Synthetic chapter example, not native evidence; regenerate from actual revised plan."
+}

@@ -1,0 +1,30 @@
+{
+  "title": "SYNTHETIC｜未完成且無圖片的報告",
+  "overview": {
+    "problem": "合成無圖片案例，驗證缺口不被隱藏。",
+    "expected": "保持未完成；文字、限制與連結可閱讀。",
+    "verdict": "未完成",
+    "result": "沒有圖片與產品實測，不能判通過。",
+    "limitations": "僅版面驗收；沒有任何真實證據。",
+    "provenance": "synthetic browser fixture"
+  },
+  "comparison": [
+    {
+      "item": "必要觀察",
+      "baseline": "需要原始實測",
+      "old": "未執行",
+      "new": "未執行",
+      "basis": "沒有證據"
+    }
+  ],
+  "images": [],
+  "evidence_groups": [],
+  "evidence_note": "本次沒有圖片；只驗證空圖片報告的缺口與連結呈現。",
+  "videos": [
+    {
+      "name": "合成附件連結測試（不是影片）",
+      "purpose": "只驗證 HTTPS 連結可開啟；目的頁不是實際影片。",
+      "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/pdr-verifier/link-target.html"
+    }
+  ]
+}

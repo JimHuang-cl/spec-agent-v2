@@ -1,0 +1,13 @@
+{
+  "ebugTarget": {"product":"PowerDirector","templateId":"SIMULATED-TEMPLATE"},
+  "severity":"3 Normal",
+  "severityAssessment": {
+    "policy":"severity-definitions-2026-10-21",
+    "category":"ui-ux",
+    "level":"S3",
+    "criteria":["ui-ux.minor-visual-inconsistency"],
+    "rationale":"Synthetic example: a small spacing inconsistency does not block the demonstrated task and has low user impact.",
+    "evidence":{"status":"sufficient","refs":["SYNTHETIC screenshot and successful task receipt; not native evidence"],"limitations":["Documentation example only; no real issue or template verified"]},
+    "remote":{"field":"Severity(QA)","value":"SIMULATED-OPTION-3","label":"3 Normal","templateId":"SIMULATED-TEMPLATE","confirmed":true,"observedRefs":["SYNTHETIC template receipt"],"rationale":"Synthetic S3 maps to the displayed ordinal 3; remote label Normal is distinct from rubric Minor UI/UX."}
+  }
+}

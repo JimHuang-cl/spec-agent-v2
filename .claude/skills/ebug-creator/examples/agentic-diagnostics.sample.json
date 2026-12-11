@@ -1,0 +1,39 @@
+{
+  "incident": "crash",
+  "replay": {
+    "startedAt": "2026-10-21T10:00:00+08:00",
+    "endedAt": "2026-10-21T10:01:00+08:00",
+    "build": "SIMULATED-25.0.1021.0",
+    "sourceRefs": [
+      "SYNTHETIC replay receipt"
+    ]
+  },
+  "userLog": {
+    "status": "missing",
+    "reason": "Synthetic example: native PDR was not executed; checked synthetic replay inventory and no user log exists",
+    "sourceRefs": [
+      "SYNTHETIC inventory"
+    ]
+  },
+  "crashDump": {
+    "status": "missing",
+    "reason": "Synthetic crash-schema example only: no native crash was executed, and synthetic diagnostic inventory contains no dump",
+    "sourceRefs": [
+      "SYNTHETIC inventory"
+    ]
+  },
+  "agentic": {
+    "applicable": true,
+    "reason": "Synthetic Agentic chat failure scenario",
+    "sourceRefs": [
+      "SYNTHETIC scenario"
+    ],
+    "irisLog": {
+      "status": "missing",
+      "reason": "No actual log collection authorized; synthetic example only",
+      "sourceRefs": [
+        "SYNTHETIC no-collection inventory"
+      ]
+    }
+  }
+}

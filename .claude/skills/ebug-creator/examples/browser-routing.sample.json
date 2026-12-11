@@ -1,0 +1,18 @@
+{
+  "policy": "internal-first-v1",
+  "operation": "SYNTHETIC attachment readback; not live authorization",
+  "policyDenied": false,
+  "outcome": "not-started",
+  "internal": {
+    "login": "ready",
+    "functionality": "supported",
+    "sourceRefs": [
+      "SYNTHETIC capability observation; replace with actual observation before use"
+    ]
+  },
+  "chrome": {
+    "authorized": false,
+    "loginReady": false,
+    "functionalitySupported": false
+  }
+}

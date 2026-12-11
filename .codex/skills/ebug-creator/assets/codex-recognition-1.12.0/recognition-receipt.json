@@ -1,0 +1,76 @@
+{
+  "at": "2026-11-02T04:15:51.548655+00:00",
+  "status": "passed",
+  "observer": "Installed Codex app-server skills/list forceReload=true; no thread/start or turn/start",
+  "codexVersion": "0.165.0-alpha.1.2",
+  "isolation": {
+    "project": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-codex-project-7juzmh9x\\project",
+    "codexHome": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-codex-project-7juzmh9x\\codex-home",
+    "userConfigOrCredentialsCopied": false,
+    "environment": "allowlisted OS runtime vars; fresh CODEX_HOME/HOME/USERPROFILE; no credential env inherited"
+  },
+  "rpcRequest": {
+    "method": "skills/list",
+    "params": {
+      "cwds": [
+        "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-codex-project-7juzmh9x\\project"
+      ],
+      "forceReload": true
+    }
+  },
+  "skill": {
+    "name": "ebug-creator",
+    "description": "Prepare, review, file and maintain CyberLink eBugs from Spec Agent evidence, exploratory findings or RD Markdown, with batch reconciliation, deduplication, exact-text review and resumable publication. Use for eBug drafts, filing or filing continuation; route fix verification to existing verification skills.",
+    "interface": {
+      "displayName": "eBug 發單",
+      "shortDescription": "整合 Spec Agent 與探索發現的 eBug 草稿、批次審核、查重、發單與回寫",
+      "iconSmall": null,
+      "iconLarge": null,
+      "iconSmallUrl": null,
+      "iconLargeUrl": null,
+      "brandColor": null,
+      "defaultPrompt": "使用 $ebug-creator，將指定問題整理為可審核的 eBug 批次，依目前授權完成發單與回寫。"
+    },
+    "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-codex-project-7juzmh9x\\project\\.agents\\skills\\ebug-creator\\SKILL.md",
+    "scope": "repo",
+    "enabled": true,
+    "pluginId": null
+  },
+  "errors": [],
+  "duplicateMatches": 1,
+  "verifiedVersion": "1.12.0",
+  "versionSource": "skills/list has no version field; resolved SKILL.md body + package.json + lock, byte-matched against input ZIP",
+  "inputPackage": {
+    "path": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.12.0\\standalone-audit-20261102\\ebug-creator-1.12.0-standalone-verified.zip",
+    "bytes": 15131834,
+    "sha256": "63b61ff6c4259a735de0c1733bb139f43fdba2cb9f2d3022cc5d18103a156e56",
+    "membersVerified": 437
+  },
+  "loadedFiles": [
+    {
+      "name": "SKILL.md",
+      "sha256": "4784a80cb67838bae37bab3be9c74745f9e55c21d007a4066771e0a87b5ce3e7"
+    },
+    {
+      "name": "package.json",
+      "sha256": "479e65f6418d1d5f15493c3aa6d79a64bb50e063d19edb75d4a87200a18f839d"
+    },
+    {
+      "name": "package-lock.json",
+      "sha256": "cb78b0b0a887e942533ff8310ec64e6468915f04ac68393b2aea5320a4ab9d18"
+    },
+    {
+      "name": "agents/openai.yaml",
+      "sha256": "318013c5cff9bc3aed78501b3e4594fc100c29efb0f973464a477e9b1aad7022"
+    }
+  ],
+  "limitations": [
+    "Real local Codex registry discovery and metadata only; not desktop selector UI rendering or model-turn instruction execution.",
+    "Version is verified from actual returned path, not a server-reported version field."
+  ],
+  "protocolSources": [
+    "https://learn.chatgpt.com/docs/app-server",
+    "https://learn.chatgpt.com/docs/build-skills"
+  ],
+  "serverShutdown": "owned audit process exited after closing stdin"
+}

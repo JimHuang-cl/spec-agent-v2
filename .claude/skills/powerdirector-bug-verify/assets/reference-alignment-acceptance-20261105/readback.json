@@ -1,0 +1,357 @@
+{
+  "version": "1.30.1",
+  "observed_at": "2026-11-05T09:28:45.925Z",
+  "configured_sizes": {
+    "desktop": [
+      1365,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "site_access": {
+    "mode": "custom",
+    "allowed_accounts": 1,
+    "groups": 0,
+    "external_visitors": 0,
+    "role": "owner"
+  },
+  "cases": [
+    {
+      "sample": "reference",
+      "mode": "desktop",
+      "client_width": 1350,
+      "whole_page_overflow": false,
+      "images_loaded": 4,
+      "layout_passed": true,
+      "image_top_delta_px": 0,
+      "viewer": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 4,
+          "actual": "100%",
+          "fit": "56%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "90%",
+        "plus": "113%",
+        "minus": "90%",
+        "fit": "90%",
+        "closed": true
+      }
+    },
+    {
+      "sample": "reference",
+      "mode": "mobile",
+      "client_width": 375,
+      "whole_page_overflow": false,
+      "images_loaded": 4,
+      "layout_passed": true,
+      "image_top_delta_px": null,
+      "viewer": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 4,
+          "actual": "100%",
+          "fit": "53%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "30%",
+        "plus": "38%",
+        "minus": "30%",
+        "fit": "30%",
+        "closed": true
+      }
+    },
+    {
+      "sample": "reference_long",
+      "mode": "desktop",
+      "client_width": 1350,
+      "whole_page_overflow": false,
+      "images_loaded": 4,
+      "layout_passed": true,
+      "image_top_delta_px": 0,
+      "viewer": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "80%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 4,
+          "actual": "100%",
+          "fit": "56%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "80%",
+        "plus": "99%",
+        "minus": "80%",
+        "fit": "80%",
+        "closed": true
+      }
+    },
+    {
+      "sample": "reference_long",
+      "mode": "mobile",
+      "client_width": 375,
+      "whole_page_overflow": false,
+      "images_loaded": 4,
+      "layout_passed": true,
+      "image_top_delta_px": null,
+      "viewer": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 4,
+          "actual": "100%",
+          "fit": "53%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "30%",
+        "plus": "38%",
+        "minus": "30%",
+        "fit": "30%",
+        "closed": true
+      }
+    },
+    {
+      "sample": "new_only",
+      "mode": "desktop",
+      "client_width": 1350,
+      "whole_page_overflow": false,
+      "images_loaded": 3,
+      "layout_passed": true,
+      "image_top_delta_px": null,
+      "viewer": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "56%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "90%",
+        "plus": "113%",
+        "minus": "90%",
+        "fit": "90%",
+        "closed": true
+      }
+    },
+    {
+      "sample": "new_only",
+      "mode": "mobile",
+      "client_width": 375,
+      "whole_page_overflow": false,
+      "images_loaded": 3,
+      "layout_passed": true,
+      "image_top_delta_px": null,
+      "viewer": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "53%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "30%",
+        "plus": "38%",
+        "minus": "30%",
+        "fit": "30%",
+        "closed": true
+      }
+    }
+  ],
+  "alignment": {
+    "normal_image_y": [
+      1282.4375,
+      1282.4375
+    ],
+    "long_with_left_annotation_image_y": [
+      1473.109375,
+      1473.109375
+    ],
+    "annotation_toggle_off_image_y": [
+      575.109375,
+      575.109375
+    ],
+    "annotation_toggle_on_image_y": [
+      575.109375,
+      575.109375
+    ],
+    "resize_mobile_back_to_desktop_image_y": [
+      -1615.890625,
+      -1615.890625
+    ],
+    "long_desktop_stage_padding": [
+      "95px",
+      "95px"
+    ],
+    "long_mobile_stage_padding": [
+      "134px",
+      "0px"
+    ],
+    "coordinate_note": "Viewport-relative y, negative when scrolled; compare simultaneous pairs only."
+  },
+  "viewer_scope": "All 11 image cards in both sizes: 22 opens/100%/fit/close; plus/minus on first image per sample/size.",
+  "preview_commit": "c36d562bc8ab68509e4e5df174161f92cb8a1db6",
+  "limits": [
+    "Synthetic layout checks, no PDR product verdict or publication lifecycle proof.",
+    "Browser mobile dimensions, not physical phone/touch gesture testing.",
+    "Actual screenshots visually inspected in CUA outputs; no local screenshot files retained.",
+    "Desktop alignment uses CSS subgrid. Unsupported browsers intentionally fall back to a readable single column; not tested as two-column browsers."
+  ],
+  "temporary_cleanup": {
+    "confirmed": true,
+    "observed_at": "2026-11-05T09:34:22.357Z",
+    "blank_commit": "a6bf02f7f0828b5350af094d12c7cd8ff25ba404",
+    "routes": [
+      "/",
+      "/reference-preview",
+      "/reference-long-preview",
+      "/new-only-preview",
+      "/VDE261101P0004",
+      "/VDE261020P0009",
+      "/VDE261027P0018",
+      "/VDE260903-0040"
+    ],
+    "all_blank": true,
+    "private_history_may_remain": true
+  },
+  "ebug_attachment_comment_qr_changes": 0,
+  "automation_incident": "One single-column fit click timed out. Still-open viewer was observed and recovered; the complete desktop image sequence was rerun successfully. Blank source push initially failed due expired short-lived credential, refreshed same scoped credential and successfully deployed; final long readback timed out, recovered same Bill browser and rechecked all eight routes in bounded calls.",
+  "tested_artifacts": [
+    {
+      "name": "reference-preview",
+      "sha256": "685052c4134f1089177fbc324c5d2b39789bd11f8b9cc3fd34a8a2bc3a2d4903"
+    },
+    {
+      "name": "reference-long-preview",
+      "sha256": "c0000a39a76cea16df88e9b57db9dcfc730b446e9b15fa2d9403cab8bf897ebb"
+    },
+    {
+      "name": "new-only-preview",
+      "sha256": "ae1c1e6623b6d2af6dccdfae803fb05d2450d72444d3e621dc8d4bb0d2315d09"
+    }
+  ]
+}

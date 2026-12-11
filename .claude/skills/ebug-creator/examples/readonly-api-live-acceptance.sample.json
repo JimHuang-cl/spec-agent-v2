@@ -1,0 +1,46 @@
+{
+  "purpose": "SYNTHETIC illustration; not remote evidence or approval",
+  "tokenLoading": {
+    "mode": "explicit existing file or environment",
+    "exampleFlag": "--token-file C:/secure/ebug-token.txt",
+    "neverPersistToken": true
+  },
+  "cases": [
+    {
+      "bugCode": "VDE261021P0057",
+      "syntheticExpectedCount": 10
+    },
+    {
+      "bugCode": "VDE261021P0058",
+      "syntheticExpectedCount": 12
+    }
+  ],
+  "independentExpectedSource": "Approved local manifests; rehash originals before remote readback",
+  "requiredFieldChecks": [
+    "ShortDescription",
+    "DescribeIssue",
+    "Creator",
+    "ParentTRCode",
+    "Version",
+    "BuildNo",
+    "Severity"
+  ],
+  "expectedLabelsForHistoricalTemplate": {
+    "Severity": [
+      "3 Normal"
+    ],
+    "ProblemType": [
+      "Quality"
+    ],
+    "Priority": [
+      "N/A"
+    ]
+  },
+  "allowedManifestKeys": [
+    "attachmentAuditHistory",
+    "latestAttachmentAudit"
+  ],
+  "preserveOldHistoryPrefix": true,
+  "browserVisualAcceptance": "pending",
+  "remoteMutation": false
+}

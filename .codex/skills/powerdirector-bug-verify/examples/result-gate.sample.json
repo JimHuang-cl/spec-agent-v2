@@ -1,0 +1,65 @@
+{
+  "schema": "pdr-result-v1",
+  "date": "2026/11/02",
+  "qr_short_description": "Synthetic QR only",
+  "run_id": "synthetic",
+  "tr": "TR-test",
+  "build": "25.1.1027.0",
+  "bugs": [
+    {
+      "bug": "BUG-test",
+      "build": "25.1.1027.0",
+      "status": "PASS",
+      "attempts": 1,
+      "result": "Original action restored the clip",
+      "limitations": "Only declared project",
+      "old": {
+        "status": "reproduced",
+        "build": "25.1.1020.0",
+        "note": "Original reproduced once",
+        "evidence": [
+          "old-native.png"
+        ]
+      },
+      "steps": [
+        {
+          "id": "1",
+          "action": "Undo",
+          "completed": true,
+          "evidence": [
+            "action.log"
+          ]
+        }
+      ],
+      "checkpoints": [
+        {
+          "id": "clip",
+          "expected": "Clip restored",
+          "expected_refs": [
+            "published-expected"
+          ],
+          "status": "passed",
+          "observation": "Clip restored",
+          "evidence": [
+            "new-native.png"
+          ]
+        }
+      ],
+      "published_evidence": [
+        {
+          "label": "① 合成測試報告（非真實證據）",
+          "url": "https://example.invalid/report.html",
+          "scope": "combined",
+          "readback_refs": [
+            "synthetic-readback"
+          ]
+        }
+      ],
+      "extension_status": "FAIL",
+      "extension_result": "Separate Redo issue",
+      "extension_evidence": [
+        "extension-native.png"
+      ]
+    }
+  ]
+}

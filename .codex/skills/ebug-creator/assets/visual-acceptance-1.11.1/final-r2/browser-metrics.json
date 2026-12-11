@@ -1,0 +1,419 @@
+[
+  {
+    "clientWidth": 1425,
+    "headings": [
+      "把問題說清楚，再放心送出 eBug。",
+      "1.9.0：先整理 Source，再核准內容",
+      "1.8.0：流程、語言與核對",
+      "直接請 Codex 的 AI 安裝",
+      "新版與既有發單工具，最大差異在哪裡？",
+      "第一次拿到這包，先做什麼？",
+      "先記住：準備 → 審核 → 確認 → 發單 → 核對",
+      "直接對 Agent 這樣說",
+      "給出問題與證據",
+      "查看缺件",
+      "逐筆決定",
+      "審核頁先看這三個地方",
+      "① 這一批要用誰的帳號、送去哪裡？",
+      "② 批次概況與決策",
+      "③ 每筆問題的詳細資料",
+      "帳號與目標",
+      "內容與診斷",
+      "附件與操作",
+      "1.6.4：存問題單前，先認清 Save",
+      "1.6.2：先看操作前後差在哪裡",
+      "① [Before] 操作前",
+      "② [After] 操作後",
+      "先看問題區域，再看完整畫面",
+      "1.5.1：附件一眼就知道用途",
+      "[Source] 來源專案",
+      "Result 直接框出問題",
+      "[RD Log] 診斷資料",
+      "Agentic Editor 加 Iris Log",
+      "讓 RD 快速看懂，也能確實重現",
+      "離線驗收：確認「看到的」和「實際檔案」一致",
+      "📄 摘要",
+      "🔎 完整報告",
+      "📝 選用本地回寫",
+      "交給 Agent 執行最省事",
+      "唯讀 API：查得快，也核對實際檔案",
+      "查重候選",
+      "表單讀回",
+      "附件雜湊",
+      "遇到這些情境，怎麼做？",
+      "已經有 BugCode",
+      "只同步導覽版／log",
+      "RD 原文轉 PM",
+      "看完唯讀頁，在對話中確認",
+      "正式送出前的最後確認",
+      "新版：Description 簡短、細節有地方查",
+      "1.7：送出前，先把四件事說清楚",
+      "操作能再簡單嗎？",
+      "結果看得懂",
+      "交給對的人",
+      "相關單分清楚",
+      "1.10.0：附件辨識與安全維護",
+      "1.10.1：優先 internal browser",
+      "1.11.0：視覺驗收先發布私人網站",
+      "1.11.1：按實際範圍核對 policy 拒絕"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "orderedItems": 4,
+    "path": "/Quick-Guide",
+    "scrollWidth": 1425,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "guide-desktop.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headings": [
+      "把問題說清楚，再放心送出 eBug。",
+      "1.9.0：先整理 Source，再核准內容",
+      "1.8.0：流程、語言與核對",
+      "直接請 Codex 的 AI 安裝",
+      "新版與既有發單工具，最大差異在哪裡？",
+      "第一次拿到這包，先做什麼？",
+      "先記住：準備 → 審核 → 確認 → 發單 → 核對",
+      "直接對 Agent 這樣說",
+      "給出問題與證據",
+      "查看缺件",
+      "逐筆決定",
+      "審核頁先看這三個地方",
+      "① 這一批要用誰的帳號、送去哪裡？",
+      "② 批次概況與決策",
+      "③ 每筆問題的詳細資料",
+      "帳號與目標",
+      "內容與診斷",
+      "附件與操作",
+      "1.6.4：存問題單前，先認清 Save",
+      "1.6.2：先看操作前後差在哪裡",
+      "① [Before] 操作前",
+      "② [After] 操作後",
+      "先看問題區域，再看完整畫面",
+      "1.5.1：附件一眼就知道用途",
+      "[Source] 來源專案",
+      "Result 直接框出問題",
+      "[RD Log] 診斷資料",
+      "Agentic Editor 加 Iris Log",
+      "讓 RD 快速看懂，也能確實重現",
+      "離線驗收：確認「看到的」和「實際檔案」一致",
+      "📄 摘要",
+      "🔎 完整報告",
+      "📝 選用本地回寫",
+      "交給 Agent 執行最省事",
+      "唯讀 API：查得快，也核對實際檔案",
+      "查重候選",
+      "表單讀回",
+      "附件雜湊",
+      "遇到這些情境，怎麼做？",
+      "已經有 BugCode",
+      "只同步導覽版／log",
+      "RD 原文轉 PM",
+      "看完唯讀頁，在對話中確認",
+      "正式送出前的最後確認",
+      "新版：Description 簡短、細節有地方查",
+      "1.7：送出前，先把四件事說清楚",
+      "操作能再簡單嗎？",
+      "結果看得懂",
+      "交給對的人",
+      "相關單分清楚",
+      "1.10.0：附件辨識與安全維護",
+      "1.10.1：優先 internal browser",
+      "1.11.0：視覺驗收先發布私人網站",
+      "1.11.1：按實際範圍核對 policy 拒絕"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "orderedItems": 4,
+    "path": "/Quick-Guide",
+    "scrollWidth": 375,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "guide-mobile.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headings": [
+      "把問題說清楚，再放心送出 eBug。",
+      "1.9.0：先整理 Source，再核准內容",
+      "1.8.0：流程、語言與核對",
+      "直接請 Codex 的 AI 安裝",
+      "新版與既有發單工具，最大差異在哪裡？",
+      "第一次拿到這包，先做什麼？",
+      "先記住：準備 → 審核 → 確認 → 發單 → 核對",
+      "直接對 Agent 這樣說",
+      "給出問題與證據",
+      "查看缺件",
+      "逐筆決定",
+      "審核頁先看這三個地方",
+      "① 這一批要用誰的帳號、送去哪裡？",
+      "② 批次概況與決策",
+      "③ 每筆問題的詳細資料",
+      "帳號與目標",
+      "內容與診斷",
+      "附件與操作",
+      "1.6.4：存問題單前，先認清 Save",
+      "1.6.2：先看操作前後差在哪裡",
+      "① [Before] 操作前",
+      "② [After] 操作後",
+      "先看問題區域，再看完整畫面",
+      "1.5.1：附件一眼就知道用途",
+      "[Source] 來源專案",
+      "Result 直接框出問題",
+      "[RD Log] 診斷資料",
+      "Agentic Editor 加 Iris Log",
+      "讓 RD 快速看懂，也能確實重現",
+      "離線驗收：確認「看到的」和「實際檔案」一致",
+      "📄 摘要",
+      "🔎 完整報告",
+      "📝 選用本地回寫",
+      "交給 Agent 執行最省事",
+      "唯讀 API：查得快，也核對實際檔案",
+      "查重候選",
+      "表單讀回",
+      "附件雜湊",
+      "遇到這些情境，怎麼做？",
+      "已經有 BugCode",
+      "只同步導覽版／log",
+      "RD 原文轉 PM",
+      "看完唯讀頁，在對話中確認",
+      "正式送出前的最後確認",
+      "新版：Description 簡短、細節有地方查",
+      "1.7：送出前，先把四件事說清楚",
+      "操作能再簡單嗎？",
+      "結果看得懂",
+      "交給對的人",
+      "相關單分清楚",
+      "1.10.0：附件辨識與安全維護",
+      "1.10.1：優先 internal browser",
+      "1.11.0：視覺驗收先發布私人網站",
+      "1.11.1：按實際範圍核對 policy 拒絕"
+    ],
+    "images": [
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      },
+      {
+        "loaded": true,
+        "src": "assets/ebug-workflow-comparison.png"
+      }
+    ],
+    "orderedItems": 4,
+    "path": "/Quick-Guide",
+    "scrollWidth": 345,
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "guide-narrow.jpg"
+  },
+  {
+    "clientWidth": 1425,
+    "headings": [
+      "1.11.0 — 私人網站先行的視覺驗收",
+      "發布前與存取核對",
+      "瀏覽器與 policy 邊界",
+      "離線 admission checker",
+      "實際驗收與紀錄"
+    ],
+    "images": [],
+    "orderedItems": 0,
+    "path": "/references/private-visual",
+    "scrollWidth": 1425,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "private-rules-desktop.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headings": [
+      "1.11.0 — 私人網站先行的視覺驗收",
+      "發布前與存取核對",
+      "瀏覽器與 policy 邊界",
+      "離線 admission checker",
+      "實際驗收與紀錄"
+    ],
+    "images": [],
+    "orderedItems": 0,
+    "path": "/references/private-visual",
+    "scrollWidth": 375,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "private-rules-mobile.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headings": [
+      "1.11.0 — 私人網站先行的視覺驗收",
+      "發布前與存取核對",
+      "瀏覽器與 policy 邊界",
+      "離線 admission checker",
+      "實際驗收與紀錄"
+    ],
+    "images": [],
+    "orderedItems": 0,
+    "path": "/references/private-visual",
+    "scrollWidth": 345,
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "private-rules-narrow.jpg"
+  },
+  {
+    "clientWidth": 1425,
+    "headings": [
+      "瀏覽器路由：internal-first-v1（1.10.1）",
+      "判定順序",
+      "離線檢查器",
+      "相容與驗證範圍"
+    ],
+    "images": [],
+    "orderedItems": 6,
+    "path": "/references/browser-routing",
+    "scrollWidth": 1425,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "browser-rules-desktop.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headings": [
+      "瀏覽器路由：internal-first-v1（1.10.1）",
+      "判定順序",
+      "離線檢查器",
+      "相容與驗證範圍"
+    ],
+    "images": [],
+    "orderedItems": 6,
+    "path": "/references/browser-routing",
+    "scrollWidth": 375,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "browser-rules-mobile.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headings": [
+      "瀏覽器路由：internal-first-v1（1.10.1）",
+      "判定順序",
+      "離線檢查器",
+      "相容與驗證範圍"
+    ],
+    "images": [],
+    "orderedItems": 6,
+    "path": "/references/browser-routing",
+    "scrollWidth": 345,
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "browser-rules-narrow.jpg"
+  },
+  {
+    "clientWidth": 1425,
+    "headings": [
+      "2026-11-02 policy 範圍更正",
+      "原始訊息證實與未證實的事項",
+      "判定修正",
+      "本次私人網站可行性調查",
+      "後續授權更新：Sites 專用倉庫 commit/push",
+      "Sites 當次回應核對",
+      "記憶體內 Sites 憑證與倉庫授權已更新"
+    ],
+    "images": [],
+    "orderedItems": 0,
+    "path": "/references/policy-scope-correction",
+    "scrollWidth": 1425,
+    "viewport": {
+      "height": 900,
+      "width": 1440
+    },
+    "label": "desktop",
+    "screenshot": "scope-rules-desktop.jpg"
+  },
+  {
+    "clientWidth": 375,
+    "headings": [
+      "2026-11-02 policy 範圍更正",
+      "原始訊息證實與未證實的事項",
+      "判定修正",
+      "本次私人網站可行性調查",
+      "後續授權更新：Sites 專用倉庫 commit/push",
+      "Sites 當次回應核對",
+      "記憶體內 Sites 憑證與倉庫授權已更新"
+    ],
+    "images": [],
+    "orderedItems": 0,
+    "path": "/references/policy-scope-correction",
+    "scrollWidth": 375,
+    "viewport": {
+      "height": 844,
+      "width": 390
+    },
+    "label": "mobile",
+    "screenshot": "scope-rules-mobile.jpg"
+  },
+  {
+    "clientWidth": 345,
+    "headings": [
+      "2026-11-02 policy 範圍更正",
+      "原始訊息證實與未證實的事項",
+      "判定修正",
+      "本次私人網站可行性調查",
+      "後續授權更新：Sites 專用倉庫 commit/push",
+      "Sites 當次回應核對",
+      "記憶體內 Sites 憑證與倉庫授權已更新"
+    ],
+    "images": [],
+    "orderedItems": 0,
+    "path": "/references/policy-scope-correction",
+    "scrollWidth": 345,
+    "viewport": {
+      "height": 800,
+      "width": 360
+    },
+    "label": "narrow",
+    "screenshot": "scope-rules-narrow.jpg"
+  }
+]

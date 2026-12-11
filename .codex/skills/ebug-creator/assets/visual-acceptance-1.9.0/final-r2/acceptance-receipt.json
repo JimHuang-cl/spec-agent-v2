@@ -1,0 +1,191 @@
+{
+  "skillVersion": "1.9.0",
+  "status": "passed-scoped-local-browser",
+  "scope": [
+    "Quick Guide",
+    "synthetic Source ZIP review with content-only gates",
+    "synthetic current-status index and long histories",
+    "1440x900, 390x844, 360x800 responsive viewport",
+    "3 fresh local Source downloads with all members verified"
+  ],
+  "checks": 39,
+  "sources": [
+    {
+      "name": "guide",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.codex\\skills\\ebug-creator\\Quick-Guide.html",
+      "sha256": "cdbd632187fc6411dc956346c0add248969d2a1126e5f78f2ff738971289094f"
+    },
+    {
+      "name": "source",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\source-review-final.html",
+      "sha256": "6d4aadd483a29a1369c0da60d65590ef90a9787207ac65019610fa02186547b0"
+    },
+    {
+      "name": "status",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\current-status-final.html",
+      "sha256": "1e54f729bae36494a558fa548f18c66e8aa1448e040a9fe906d3f50b1a1541f9"
+    }
+  ],
+  "evidence": [
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/guide-1440-source-policy.png",
+      "bytes": 128852,
+      "sha256": "30894bb20c763a04192ca7c2c8526bd1ebe9d2e56b278195f4daffc3d8060c72"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/guide-1440-top.png",
+      "bytes": 111736,
+      "sha256": "df188817022adf41262dc9a5d458934c3576667781d9a3fa53797623cdae9aa7"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/guide-360-source-policy.png",
+      "bytes": 57669,
+      "sha256": "f587d96b9f129caa59a8582762be258dc2284c8d81641c3be8c9127830ff51b1"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/guide-360-top.png",
+      "bytes": 52323,
+      "sha256": "7ff46608cef37c215e8a2a944c6bb4faba299db879d8083f764363593cfc15f6"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/guide-390-source-policy.png",
+      "bytes": 64918,
+      "sha256": "52e6ec2ecdd281f8c0ee548ca22bad26946747a69b1ab48489df1ac88d2a925f"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/guide-390-top.png",
+      "bytes": 62182,
+      "sha256": "8831123f5ee4ecd842708644625c23629ba6a683c2048fc7d4e0a73aa98e35a6"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-1440-members.png",
+      "bytes": 64273,
+      "sha256": "2c12c437eee40be45e8c2ccf8087e99921ee7a4d70a1111480ef585c31d94a64"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-1440-package.png",
+      "bytes": 72045,
+      "sha256": "45a7635f74d816e1961ef7338af38a60c6d1aeba5eee4b4b7159944daaad80c2"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-1440-top.png",
+      "bytes": 60677,
+      "sha256": "59b11e3ab20ddb6865107bb6807cb0898bea2b6dd7257bf071b0926c2814c15c"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-1440-zip.png",
+      "bytes": 63076,
+      "sha256": "56d30c69a4220efae053cbee37ba93fbd52a09232e2849973550062b99292ee4"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-360-members.png",
+      "bytes": 38546,
+      "sha256": "438bf593c6e55d65b7984c1c95e415efa74aedf06743e6216fa391bb95e24113"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-360-package.png",
+      "bytes": 40922,
+      "sha256": "220ca0471eb007345b59f4838b337a60c59353d12c39fd31ccedd4f209b83c8b"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-360-top.png",
+      "bytes": 35457,
+      "sha256": "71c52e22a2428c3aa59f60279010cc2dae1eacbc00010f5c1d8b0b57e9c01b20"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-360-zip.png",
+      "bytes": 39729,
+      "sha256": "eb2bf4ae4f27f4a51a2e94080d9e164d88cfb9b1ff2df803852ccf6440b77564"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-390-members.png",
+      "bytes": 42496,
+      "sha256": "ede3227a59c0a42788080b786fc5ec8046a3ed22f1de9830bece8a64218d4ad8"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-390-package.png",
+      "bytes": 41678,
+      "sha256": "d045564dc63431a9fa179799d17d9ab0b5674d382cf2bb788049266b117a4a9c"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-390-top.png",
+      "bytes": 38965,
+      "sha256": "35ff8b2b7f1f27152d4e3f4dc57d37afee6f3ff29ee043a210d5f1dfc6132148"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/source-390-zip.png",
+      "bytes": 41331,
+      "sha256": "8781b15097e156542d7a4ef816493d76762195726b0ded94970cc096b2028eab"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/status-1440-history.png",
+      "bytes": 69356,
+      "sha256": "e90df4f50d1b44c06d8875eb272404bf35970e7b5b15a8e2f6dcd0aac2c6e947"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/status-1440-top.png",
+      "bytes": 58040,
+      "sha256": "4b825d2a34093d22303e9953ada0f38bce19949fe2b2c389fd7d07c08ca95b91"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/status-360-history.png",
+      "bytes": 40067,
+      "sha256": "8aff775e4324f03fbdc9642f0d563e9b53d97abc6f4b9ef4dc07d41c763dbfd4"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/status-360-top.png",
+      "bytes": 41504,
+      "sha256": "b7397eac3eb9bcc714bbe09263b161ad6831fad3a99943d0973ef756a6027ad5"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/status-390-history.png",
+      "bytes": 44135,
+      "sha256": "9501f1b390d081cd0de099dcf94674ab22421fa8756a351c7da7be5f69ce2ec8"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/status-390-top.png",
+      "bytes": 45198,
+      "sha256": "83afb2c46ffc7fe17fa6962348f382d3f046f066e45ac0c6d37d2e1402192617"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.9.0/final-r2/browser-metrics.json",
+      "bytes": 17757,
+      "sha256": "9f579fbb694169384b4b7e838801c51daec65ae1a9b0aa465236fdb20e10333d"
+    }
+  ],
+  "code": [
+    {
+      "path": ".codex/skills/ebug-creator/scripts/batch.ts",
+      "bytes": 32899,
+      "sha256": "fc2618b102774dfc0360eb3741401e206ae5ab9d9ef081fc9fb6bdbae66f0a7b"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/scripts/review-card.ts",
+      "bytes": 14118,
+      "sha256": "e1fbebe9de047470e74ac6b79c29369a15832623f9f5f6950b1cb4bdfd6897c8"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/scripts/current-status.ts",
+      "bytes": 5845,
+      "sha256": "03bb22636008b8042fdb584064efc7fb3c3a16c37201543eb49448d04b2a8997"
+    }
+  ],
+  "tests": {
+    "passed": 322,
+    "failed": 0,
+    "skillTypeScript": "passed",
+    "repositoryTypeScript": "blocked by unrelated background-fill/scripts/r43-artifact-audit.test.ts TS2345 at line 26"
+  },
+  "notCovered": [
+    "physical mobile/touch",
+    "real eBug or upload server limit",
+    "PDR execution",
+    "full live workflow"
+  ],
+  "policyBlocked": false,
+  "remoteMutation": false,
+  "productExecution": false,
+  "tokenAccess": false,
+  "commit": false,
+  "completedAt": "2026-10-30T10:48:57.485895+00:00"
+}

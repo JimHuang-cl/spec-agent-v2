@@ -7,6 +7,7 @@
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { PLATFORM_RE, arg, ROOT } from './lib/library.ts';
+import { containsCredential } from './lib/git-secrets.ts';
 
 const base = arg('base', process.argv) ?? 'origin/main';
 const git = (...a: string[]) => execFileSync('git', a, { cwd: ROOT, encoding: 'utf8', maxBuffer: 256 << 20 });
@@ -21,9 +22,10 @@ if (!process.argv.includes('--no-fetch')) {
 const blockers: string[] = [];
 const warnings: string[] = [];
 const mergeBase = git('merge-base', base, 'HEAD').trim();
-const changed = lines(git('diff', '--name-only', '--diff-filter=AMR', mergeBase, 'HEAD'));
-const touched = lines(git('diff', '--name-only', mergeBase, 'HEAD'));
-const mainChanged = new Set(lines(git('diff', '--name-only', mergeBase, base)));
+const paths = (s: string) => s.split('\0').filter(Boolean);
+const changed = paths(git('diff', '--name-only', '-z', '--diff-filter=AMR', mergeBase, 'HEAD'));
+const touched = paths(git('diff', '--name-only', '-z', mergeBase, 'HEAD'));
+const mainChanged = new Set(paths(git('diff', '--name-only', '-z', mergeBase, base)));
 
 // 1. Up to date with main, no conflicts
 const behind = Number(git('rev-list', '--count', `HEAD..${base}`).trim());
@@ -35,7 +37,18 @@ if (behind) {
 }
 
 // 2. Files .gitignore keeps local (force-added) and large files
-const ignored = changed.length ? lines(tryGit('check-ignore', '--no-index', ...changed.slice(0, 5000))) : [];
+let ignored: string[] = [];
+if (changed.length) {
+  try {
+    // Pass all paths through stdin: a large import exceeds Windows' command-line limit. NUL delimiters also
+    // preserve spaces and non-ASCII filenames without Git's display quoting.
+    ignored = paths(execFileSync('git', ['check-ignore', '--no-index', '--stdin', '-z'], {
+      cwd: ROOT, encoding: 'utf8', input: changed.join('\0') + '\0', maxBuffer: 256 << 20,
+    }));
+  } catch (e: any) {
+    if (e.status !== 1) blockers.push('Could not check ignored files; fix the Git check before pushing.');
+  }
+}
 if (ignored.length) blockers.push(`Files .gitignore keeps local (images, spec originals, logs, review pages…) were committed:\n    ${ignored.join('\n    ')}`);
 const LARGE = 5 << 20;
 for (const f of changed) {
@@ -44,11 +57,10 @@ for (const f of changed) {
 }
 
 // 3. Likely secrets in added lines
-const SECRET = /(gh[pousr]_[A-Za-z0-9]{30,}|\bsk-[A-Za-z0-9_-]{30,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|figd_[A-Za-z0-9_-]{20,}|(?:password|passwd|api[_-]?key|access[_-]?token|secret)["']?\s*[:=]\s*["'][^"'\s]{8,})/i;
 let file = '';
 for (const l of lines(git('diff', '-U0', mergeBase, 'HEAD'))) {
   if (l.startsWith('+++ ')) file = l.slice(6);
-  else if (l.startsWith('+') && SECRET.test(l)) blockers.push(`Possible credential in ${file}: ${l.slice(1, 120).trim()}`);
+  else if (l.startsWith('+') && containsCredential(l)) blockers.push(`Possible credential in ${file}: ${l.slice(1, 120).trim()}`);
 }
 
 // 4. Approved tables: both sides changed one, or cases.csv changed without a Save

@@ -1,0 +1,77 @@
+{
+  "sourcePolicy": "source-zip-v1",
+  "sourceBundle": {
+    "policy": "source-zip-v1",
+    "status": "prepared-not-approved",
+    "sourceBytes": 61,
+    "deliveredBytes": 612,
+    "limitBytes": 100000000,
+    "limitMeaning": "local packaging threshold; remote maximum unknown",
+    "uploadAdmission": "pending actual server capacity/readback",
+    "deliveredPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+    "sha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30",
+    "members": [
+      {
+        "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\input\\source.txt",
+        "member": "fixture/source.txt",
+        "sourceRefs": [
+          "Current offline synthetic input"
+        ],
+        "sha256": "5e7c480859ae31cb5fd4c05bda0af382b8c6d246beee5c05e01fbec11b607b77",
+        "bytes": 61
+      }
+    ],
+    "singleFileException": null,
+    "remoteMutation": false,
+    "attachments": [
+      {
+        "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+        "group": "fixture",
+        "sourceRefs": [
+          "generated from explicit Source inventory"
+        ],
+        "taggedSource": {
+          "role": "source-project",
+          "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+          "originalSha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30"
+        }
+      },
+      {
+        "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\input\\source.txt",
+        "group": "fixture",
+        "sourceRefs": [
+          "Current offline synthetic input"
+        ],
+        "archivedIn": {
+          "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+          "member": "fixture/source.txt"
+        }
+      }
+    ]
+  },
+  "attachments": [
+    {
+      "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+      "group": "fixture",
+      "sourceRefs": [
+        "generated from explicit Source inventory"
+      ],
+      "taggedSource": {
+        "role": "source-project",
+        "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+        "originalSha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30"
+      }
+    },
+    {
+      "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\input\\source.txt",
+      "group": "fixture",
+      "sourceRefs": [
+        "Current offline synthetic input"
+      ],
+      "archivedIn": {
+        "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-invocation-d85wgjri\\project\\output\\source\\[Source] SYNTHETIC-INVOKE-1120-Repro.zip",
+        "member": "fixture/source.txt"
+      }
+    }
+  ]
+}

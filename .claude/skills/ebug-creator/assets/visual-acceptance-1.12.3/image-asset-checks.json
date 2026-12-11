@@ -1,0 +1,19 @@
+{
+  "summary": {
+    "downloadedCount": 2,
+    "elapsedMs": 464.7232999999542,
+    "failedCount": 0,
+    "requestedCount": 2
+  },
+  "checks": [
+    {
+      "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/assets/ebug-workflow-comparison.png",
+      "sha256": "b94aae3491de6c38253662426b894b1563d1cb7248400a772850a6411778127e",
+      "expected": "b94aae3491de6c38253662426b894b1563d1cb7248400a772850a6411778127e"
+    },
+    {
+      "url": "inline-svg:38b23e37221371f7",
+      "sha256": "2318957c7778f0f765ba74c6322defda8436f4a6b1985f388d4414f08429f704"
+    }
+  ]
+}

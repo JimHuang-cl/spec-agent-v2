@@ -1,0 +1,123 @@
+{
+  "title": "SYNTHETIC｜HTML 報告視覺驗收（非 PDR 實測）",
+  "overview": {
+    "problem": "本報告只驗證產生器的繁中文字、圖片對照與互動，不代表任何真實 bug。",
+    "expected": "桌面與手機可閱讀文字、放大圖片、切換注意區域，並開啟合成連結目的頁。",
+    "verdict": "未執行",
+    "result": "未執行產品測試；圖片為程式繪製的合成素材。",
+    "limitations": "不是原始 bug 的證據；沒有 PDR 專案、真實影片或修復結論。",
+    "provenance": "本次 browser-only 合成視覺驗收；不得轉成 OK／NG。"
+  },
+  "comparison": [
+    {
+      "item": "原始案例／合成前後對照",
+      "baseline": "以相同畫布確認合成紫色片段位置",
+      "old": "合成片段在右側",
+      "new": "合成片段在左側",
+      "basis": "僅驗證呈現；沒有產品觀察。"
+    },
+    {
+      "item": "長字串與來源紀錄",
+      "baseline": "SHA256／檔名應保持可讀",
+      "old": "尚未做舊版產品重現",
+      "new": "本次只驗證報告",
+      "basis": "未確認欄位需明示，不隱藏限制。"
+    }
+  ],
+  "images": [
+    {
+      "id": "before",
+      "path": "synthetic-before.png",
+      "title": "合成操作前圖：非產品證據",
+      "explanation": "合成紫色片段在右側；只驗證圖像、圖說與注意區域是否對齊。",
+      "focus": "紫色矩形與四周完整邊界",
+      "regions": [
+        {
+          "x": 45,
+          "y": 71.7,
+          "width": 27,
+          "height": 8.1,
+          "role": "old_issue",
+          "label": "示意紫色片段：合成位置，不代表真實問題。"
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "path": "synthetic-after.png",
+      "title": "合成操作後圖：長圖說壓力案例",
+      "explanation": "合成紫色片段在左側；不是修復成功證據。",
+      "regions": [
+        {
+          "x": 20,
+          "y": 71.7,
+          "width": 27,
+          "height": 8.1,
+          "role": "new_state",
+          "label": "長圖說可捲動測試：這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。這是合成版面驗收文字，確認圖說不遮住圖片與時間刻度。"
+        },
+        {
+          "x": 4,
+          "y": 89,
+          "width": 85,
+          "height": 8,
+          "role": "other",
+          "label": "合成時間刻度；不推定真實播放或影音同步。"
+        }
+      ]
+    },
+    {
+      "id": "portrait",
+      "path": "synthetic-portrait.png",
+      "title": "合成直式圖：未標註案例",
+      "explanation": "直式圖片不含注意區域，應可放大且關閉注意區域切換。",
+      "annotation_note": "此為全圖可讀性測試，不需要標註。"
+    }
+  ],
+  "evidence_groups": [
+    {
+      "title": "合成原始案例對照",
+      "conclusion": "僅比較兩張合成圖；沒有原案通過判定。",
+      "scope": "original",
+      "images": [
+        {
+          "id": "before",
+          "label": "操作前（合成）"
+        },
+        {
+          "id": "after",
+          "label": "操作後（合成）"
+        }
+      ]
+    },
+    {
+      "title": "合成延伸區塊",
+      "conclusion": "直式圖單獨呈現，不與原始判定混淆。",
+      "scope": "extension",
+      "images": [
+        {
+          "id": "portrait",
+          "label": "直式／無標註（合成）"
+        }
+      ]
+    }
+  ],
+  "videos": [
+    {
+      "name": "合成附件連結測試（不是影片）",
+      "purpose": "只驗證 HTTPS 連結可開啟；目的頁不是實際影片。",
+      "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/pdr-verifier/link-target.html"
+    }
+  ],
+  "summary": "這份報告僅供瀏覽器版面驗收，不可發單。",
+  "sections": [
+    {
+      "title": "版本與合成步驟",
+      "text": "產生器基準 v1.25.1；本次長來源換行修訂 v1.25.2。\n三張合成圖；沒有操作 PDR、收集 log 或執行原 bug。"
+    },
+    {
+      "title": "長來源字串",
+      "text": "SYNTHETIC_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_LongSourceName_\n這是長字串換行測試，不是實際路徑。"
+    }
+  ]
+}

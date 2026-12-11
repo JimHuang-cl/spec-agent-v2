@@ -1,0 +1,16 @@
+{
+  "issueId": "EXAMPLE",
+  "installVersionDir": "C:/Program Files/CyberLink/PowerDirector/REPLACE_VERSION",
+  "roamingVersionDir": "C:/Users/REPLACE_USER/AppData/Roaming/CyberLink/PowerDirector/REPLACE_MAJOR",
+  "loggerPath": "C:/Users/REPLACE_USER/AppData/Roaming/CyberLink/PowerDirector/REPLACE_MAJOR/dmp/logger-261029-100000.txt",
+  "build": "REPLACE_VERIFIED_EXECUTABLE_BUILD",
+  "replay": {
+    "startedAt": "2026-10-29T10:00:30+08:00",
+    "endedAt": "2026-10-29T10:01:00+08:00"
+  },
+  "timezoneOffsetMinutes": 480,
+  "pdrState": "running",
+  "sourceRefs": [
+    "SYNTHETIC placeholders; replace with actual action and build evidence"
+  ]
+}

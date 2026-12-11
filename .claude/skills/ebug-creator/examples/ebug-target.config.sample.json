@@ -1,0 +1,14 @@
+{
+  "ebugTarget": {
+    "product": "MyEdit",
+    "productId": "274",
+    "project": "(23209)MyEdit 5.7.0 (2026 July)",
+    "templateId": "23209",
+    "version": "5.7.0",
+    "buildNo": "07072225",
+    "releaseLabel": "2026 July"
+  },
+  "featureName": "Cinematics Shorts",
+  "source": "spec",
+  "shortDescription": "MyEdit 5.7.0 - [AIAgent] Cinematics Shorts: Entrance links route to 404"
+}

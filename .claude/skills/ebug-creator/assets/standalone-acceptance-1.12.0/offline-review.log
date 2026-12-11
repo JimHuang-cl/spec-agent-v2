@@ -1,0 +1,5 @@
+
+> ebug-creator@1.12.0 review
+> node --import tsx scripts/batch.ts review examples/batch.sample.json offline-review.html
+
+{"review":"C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug-1120-standalone-wjk68nb9\\ebug-creator\\offline-review.html","batchDigest":"94bdf8bf8375a235782180aa99c3e39e51d437856975c3c2c1c83fc1c431321f"}

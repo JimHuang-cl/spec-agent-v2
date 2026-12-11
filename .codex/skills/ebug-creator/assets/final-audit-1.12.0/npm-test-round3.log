@@ -1,0 +1,1949 @@
+
+> ebug-creator@1.12.0 test
+> node --import tsx --test tests/*.test.ts
+
+TAP version 13
+# Subtest: partial publication updates retain actual IF3 URL, identity, timestamp and observed flags
+ok 1 - partial publication updates retain actual IF3 URL, identity, timestamp and observed flags
+  ---
+  duration_ms: 2140.6224
+  ...
+# Subtest: new publication records require actual URLs instead of inventing legacy routes
+ok 2 - new publication records require actual URLs instead of inventing legacy routes
+  ---
+  duration_ms: 707.7378
+  ...
+# Subtest: missing release label is explicit and actual remote option values survive ordinary recording
+ok 3 - missing release label is explicit and actual remote option values survive ordinary recording
+  ---
+  duration_ms: 759.9745
+  ...
+# Subtest: attachment collisions are rejected before output or cleanup, including case/sanitization collisions
+ok 4 - attachment collisions are rejected before output or cleanup, including case/sanitization collisions
+  ---
+  duration_ms: 3589.093
+  ...
+# Subtest: material preparation preserves Description/spec bytes, hashes copies and rejects invalid boxes/limits
+ok 5 - material preparation preserves Description/spec bytes, hashes copies and rejects invalid boxes/limits
+  ---
+  duration_ms: 6961.4916
+  ...
+# Subtest: RD post-publication writeback preserves observed PM results even with insufficient grading, without weakening pre-submit gates
+ok 6 - RD post-publication writeback preserves observed PM results even with insufficient grading, without weakening pre-submit gates
+  ---
+  duration_ms: 19.0424
+  ...
+# Subtest: contract traversal and truncated screenshot data are rejected rather than interpreted as valid evidence
+ok 7 - contract traversal and truncated screenshot data are rejected rather than interpreted as valid evidence
+  ---
+  duration_ms: 1554.8206
+  ...
+# Subtest: ZIP reader returns exact stored and deflated original bytes
+ok 8 - ZIP reader returns exact stored and deflated original bytes
+  ---
+  duration_ms: 6.3982
+  ...
+# Subtest: ZIP reader rejects unsafe, duplicate, corrupted and truncated members
+ok 9 - ZIP reader rejects unsafe, duplicate, corrupted and truncated members
+  ---
+  duration_ms: 1.7628
+  ...
+# Subtest: ZIP reader rejects conflicting encryption/local flags and split-volume entries
+ok 10 - ZIP reader rejects conflicting encryption/local flags and split-volume entries
+  ---
+  duration_ms: 0.5895
+  ...
+# Subtest: archived source members remain receipt-bound, ZIP bytes invalidate decisions and missing members hold
+ok 11 - archived source members remain receipt-bound, ZIP bytes invalidate decisions and missing members hold
+  ---
+  duration_ms: 98.8203
+  ...
+# Subtest: recording has standalone original download, sourced time index and hash/interval gates
+ok 12 - recording has standalone original download, sourced time index and hash/interval gates
+  ---
+  duration_ms: 158.6487
+  ...
+# Subtest: large review media uses byte-identical portable sidecars without changing batch digest
+ok 13 - large review media uses byte-identical portable sidecars without changing batch digest
+  ---
+  duration_ms: 237.784
+  ...
+# Subtest: moved review validates without sources and rejects changed/missing assets or HTML
+ok 14 - moved review validates without sources and rejects changed/missing assets or HTML
+  ---
+  duration_ms: 295.8047
+  ...
+# Subtest: small ZIP downloads also use portable file assets rather than data URLs
+ok 15 - small ZIP downloads also use portable file assets rather than data URLs
+  ---
+  duration_ms: 39.6913
+  ...
+# Subtest: review prioritizes sourced summary and blockers without changing exact text or digest
+ok 16 - review prioritizes sourced summary and blockers without changing exact text or digest
+  ---
+  duration_ms: 54.4262
+  ...
+# Subtest: review separates assessed grade, remote mapping and default hold while escaping summaries
+ok 17 - review separates assessed grade, remote mapping and default hold while escaping summaries
+  ---
+  duration_ms: 9.4277
+  ...
+# Subtest: eligible exact receipt can produce a bound handoff without authorizing publication
+ok 18 - eligible exact receipt can produce a bound handoff without authorizing publication
+  ---
+  duration_ms: 11.0173
+  ...
+# Subtest: spec annotations preserve and bind original, require visual review and invalidate decisions
+ok 19 - spec annotations preserve and bind original, require visual review and invalidate decisions
+  ---
+  duration_ms: 117.9598
+  ...
+# Subtest: malformed Spec annotation metadata is rejected with a clear validation error
+ok 20 - malformed Spec annotation metadata is rejected with a clear validation error
+  ---
+  duration_ms: 5.3471
+  ...
+# Subtest: review never presents expected-only text as actual and keeps inline Result text intact
+ok 21 - review never presents expected-only text as actual and keeps inline Result text intact
+  ---
+  duration_ms: 22.7144
+  ...
+# Subtest: attachment change or target change invalidates an existing decision
+ok 22 - attachment change or target change invalidates an existing decision
+  ---
+  duration_ms: 31.7391
+  ...
+# Subtest: Description newline changes invalidate native replay binding even with fresh approval
+ok 23 - Description newline changes invalidate native replay binding even with fresh approval
+  ---
+  duration_ms: 19.7371
+  ...
+# Subtest: missing fixture, replay evidence or before-file dedupe prevents selection but permits review
+ok 24 - missing fixture, replay evidence or before-file dedupe prevents selection but permits review
+  ---
+  duration_ms: 15.7363
+  ...
+# Subtest: saved project requires opened attachment copy and bound bytes
+ok 25 - saved project requires opened attachment copy and bound bytes
+  ---
+  duration_ms: 38.6708
+  ...
+# Subtest: findings cannot disappear; splits and merges preserve source mappings
+ok 26 - findings cannot disappear; splits and merges preserve source mappings
+  ---
+  duration_ms: 4.2911
+  ...
+# Subtest: non-bug and withdrawn remain reviewable but cannot be filed
+ok 27 - non-bug and withdrawn remain reviewable but cannot be filed
+  ---
+  duration_ms: 15.3343
+  ...
+# Subtest: spec sources require three evidence groups and reviewed highlight
+ok 28 - spec sources require three evidence groups and reviewed highlight
+  ---
+  duration_ms: 21.5585
+  ...
+# Subtest: RD original bypasses QA replay, preserves exact bytes and accepts no attachments
+ok 29 - RD original bypasses QA replay, preserves exact bytes and accepts no attachments
+  ---
+  duration_ms: 47.1392
+  ...
+# Subtest: all decisions are unique, bound and exhaustive
+ok 30 - all decisions are unique, bound and exhaustive
+  ---
+  duration_ms: 7.8947
+  ...
+# Subtest: untrusted text cannot break out of HTML pre or script
+ok 31 - untrusted text cannot break out of HTML pre or script
+  ---
+  duration_ms: 9.15
+  ...
+# Subtest: per-file limit does not reject combined bytes under each file limit
+ok 32 - per-file limit does not reject combined bytes under each file limit
+  ---
+  duration_ms: 19.5863
+  ...
+# Subtest: highlight creates PNG copy, refuses overwrite and rejects out-of-image box
+ok 33 - highlight creates PNG copy, refuses overwrite and rejects out-of-image box
+  ---
+  duration_ms: 17.4158
+  ...
+# Subtest: AIAgent is required exactly once at the product/version prefix
+ok 34 - AIAgent is required exactly once at the product/version prefix
+  ---
+  duration_ms: 3.5296
+  ...
+# Subtest: all current source profiles use AIAgent and only exploration retains AIFound
+ok 35 - all current source profiles use AIAgent and only exploration retains AIFound
+  ---
+  duration_ms: 3.9246
+  ...
+# Subtest: exploration rejects duplicate AIFound and Qt follows the agent tags
+ok 36 - exploration rejects duplicate AIFound and Qt follows the agent tags
+  ---
+  duration_ms: 3.4082
+  ...
+# Subtest: title-only updates invalidate approval but can reuse matching replay evidence
+ok 37 - title-only updates invalidate approval but can reuse matching replay evidence
+  ---
+  duration_ms: 17.5656
+  ...
+# Subtest: historical non-draft rows are not migrated by the new title gate
+ok 38 - historical non-draft rows are not migrated by the new title gate
+  ---
+  duration_ms: 3.1544
+  ...
+# Subtest: severity gaps stay reviewable, block filing and do not upgrade evidence on submit
+ok 39 - severity gaps stay reviewable, block filing and do not upgrade evidence on submit
+  ---
+  duration_ms: 20.8777
+  ...
+# Subtest: legacy draft assessment is optional on read but required for new publication
+ok 40 - legacy draft assessment is optional on read but required for new publication
+  ---
+  duration_ms: 46.176
+  ...
+# Subtest: bulk remote severity edits cannot silently change the assessed grade
+ok 41 - bulk remote severity edits cannot silently change the assessed grade
+  ---
+  duration_ms: 12.2642
+  ...
+# Subtest: assessment edits invalidate approval even when remote label stays unchanged
+ok 42 - assessment edits invalidate approval even when remote label stays unchanged
+  ---
+  duration_ms: 10.7745
+  ...
+# Subtest: RD batch matches direct-transfer semantics without fabricated QA N/M
+ok 43 - RD batch matches direct-transfer semantics without fabricated QA N/M
+  ---
+  duration_ms: 22.4879
+  ...
+# Subtest: Master routing blocks SubSR target and changes invalidate reviewed batch digest
+ok 44 - Master routing blocks SubSR target and changes invalidate reviewed batch digest
+  ---
+  duration_ms: 42.241
+  ...
+# Subtest: guide and original remain separately hash-bound, and guide preview precedes original
+ok 45 - guide and original remain separately hash-bound, and guide preview precedes original
+  ---
+  duration_ms: 47.252
+  ...
+# Subtest: declared SubSR without routing receipt holds and known rows are not gap-filter candidates
+ok 46 - declared SubSR without routing receipt holds and known rows are not gap-filter candidates
+  ---
+  duration_ms: 11.5572
+  ...
+# Subtest: gap filter includes blocked holds and the header reports holds without granting eligibility
+ok 47 - gap filter includes blocked holds and the header reports holds without granting eligibility
+  ---
+  duration_ms: 23.7429
+  ...
+# Subtest: read-only review retains viewing controls and filters without decision/edit paths
+ok 48 - read-only review retains viewing controls and filters without decision/edit paths
+  ---
+  duration_ms: 12.5408
+  ...
+# Subtest: conversation approval binds human reference, account, review bytes and unchanged filing gates
+ok 49 - conversation approval binds human reference, account, review bytes and unchanged filing gates
+  ---
+  duration_ms: 67.9981
+  ...
+# Subtest: PDR diagnostic check participates in filing gate and digest without rewriting Description
+ok 50 - PDR diagnostic check participates in filing gate and digest without rewriting Description
+  ---
+  duration_ms: 23.346
+  ...
+# Subtest: conversation CLI writes traced handoff once and cannot bypass evidence gaps
+ok 51 - conversation CLI writes traced handoff once and cannot bypass evidence gaps
+  ---
+  duration_ms: 3013.168
+  ...
+# Subtest: conversation handoff rejects digest-only counterfeit HTML and altered sidecar bytes
+ok 52 - conversation handoff rejects digest-only counterfeit HTML and altered sidecar bytes
+  ---
+  duration_ms: 563.449
+  ...
+# Subtest: self-consistent fault-injection HTML cannot become a canonical review or conversation handoff
+ok 53 - self-consistent fault-injection HTML cannot become a canonical review or conversation handoff
+  ---
+  duration_ms: 1161.2934
+  ...
+# Subtest: review-v1 is visible read-only and metadata edits invalidate the approval digest
+ok 54 - review-v1 is visible read-only and metadata edits invalidate the approval digest
+  ---
+  duration_ms: 15.9151
+  ...
+# Subtest: internal browser is preferred even when authorized Chrome is ready
+ok 55 - internal browser is preferred even when authorized Chrome is ready
+  ---
+  duration_ms: 1.8503
+  ...
+# Subtest: Chrome fallback only for observed unsupported internal login or required function
+ok 56 - Chrome fallback only for observed unsupported internal login or required function
+  ---
+  duration_ms: 0.4285
+  ...
+# Subtest: policy denial dominates readiness and unsupported capability: no fallback
+ok 57 - policy denial dominates readiness and unsupported capability: no fallback
+  ---
+  duration_ms: 7.3117
+  ...
+# Subtest: expired login requires human authentication rather than unsupported fallback
+ok 58 - expired login requires human authentication rather than unsupported fallback
+  ---
+  duration_ms: 0.5098
+  ...
+# Subtest: unknown capability or missing source observations cannot select Chrome
+ok 59 - unknown capability or missing source observations cannot select Chrome
+  ---
+  duration_ms: 0.2848
+  ...
+# Subtest: fallback requires authorized ready Chrome with required function
+ok 60 - fallback requires authorized ready Chrome with required function
+  ---
+  duration_ms: 0.2803
+  ...
+# Subtest: unknown previous action outcome prevents switch/retry even for unsupported internal function
+ok 61 - unknown previous action outcome prevents switch/retry even for unsupported internal function
+  ---
+  duration_ms: 0.2625
+  ...
+# Subtest: invalid runtime booleans and unsupported policy fail closed
+ok 62 - invalid runtime booleans and unsupported policy fail closed
+  ---
+  duration_ms: 0.2367
+  ...
+# Subtest: routing decisions are pure and do not grant execution or publication
+ok 63 - routing decisions are pure and do not grant execution or publication
+  ---
+  duration_ms: 0.4594
+  ...
+# Subtest: offline CLI preserves existing receipts and returns pending exit 2
+ok 64 - offline CLI preserves existing receipts and returns pending exit 2
+  ---
+  duration_ms: 1235.9753
+  ...
+# Subtest: border-box viewport style is bound for new pages while original unmarked pages remain verifiable
+ok 65 - border-box viewport style is bound for new pages while original unmarked pages remain verifiable
+  ---
+  duration_ms: 259.4079
+  ...
+# Subtest: Before/After cards crop losslessly, retain complete originals and separate recording/project/preview time
+ok 66 - Before/After cards crop losslessly, retain complete originals and separate recording/project/preview time
+  ---
+  duration_ms: 71.7878
+  ...
+# Subtest: comparison phases cannot become Expected, incomplete or duplicate pairs
+ok 67 - comparison phases cannot become Expected, incomplete or duplicate pairs
+  ---
+  duration_ms: 4.9752
+  ...
+# Subtest: missing time labels remain explicit and do not invent project positions or video links
+ok 68 - missing time labels remain explicit and do not invent project positions or video links
+  ---
+  duration_ms: 55.5446
+  ...
+# Subtest: unchecked focus, out-of-bounds crop and invalid recording metadata fail before writing
+ok 69 - unchecked focus, out-of-bounds crop and invalid recording metadata fail before writing
+  ---
+  duration_ms: 5.8154
+  ...
+# Subtest: rehashed cards cannot swap times, remove full source, change numbering or alter focused pixels
+ok 70 - rehashed cards cannot swap times, remove full source, change numbering or alter focused pixels
+  ---
+  duration_ms: 208.2246
+  ...
+# Subtest: full source and primary After annotation cannot be silently removed
+ok 71 - full source and primary After annotation cannot be silently removed
+  ---
+  duration_ms: 84.2659
+  ...
+# Subtest: recording clock is independent of frame-based project timecodes
+ok 72 - recording clock is independent of frame-based project timecodes
+  ---
+  duration_ms: 0.1963
+  ...
+# Subtest: comparison zoom retains numbered marks and clears transient state; no number cannot open
+ok 73 - comparison zoom retains numbered marks and clears transient state; no number cannot open
+  ---
+  duration_ms: 2.3436
+  ...
+# Subtest: existing Result/Expected/Spec tags remain supported alongside observed comparison
+ok 74 - existing Result/Expected/Spec tags remain supported alongside observed comparison
+  ---
+  duration_ms: 144.6131
+  ...
+# Subtest: current comparison integrates with read-only batch review without weakening replay, dedupe or Spec highlight checks
+ok 75 - current comparison integrates with read-only batch review without weakening replay, dedupe or Spec highlight checks
+  ---
+  duration_ms: 271.924
+  ...
+# Subtest: UI-04 example retains supplied bytes and clearly identifies unverified original-video times
+ok 76 - UI-04 example retains supplied bytes and clearly identifies unverified original-video times
+  ---
+  duration_ms: 865.3936
+  ...
+# Subtest: changing visible recording labels and outer hash still requires matching AI metadata
+ok 77 - changing visible recording labels and outer hash still requires matching AI metadata
+  ---
+  duration_ms: 71.3196
+  ...
+# Subtest: comparison presentation cannot drop the existing Spec crop gate after fully refreshed outer hashes
+ok 78 - comparison presentation cannot drop the existing Spec crop gate after fully refreshed outer hashes
+  ---
+  duration_ms: 171.3541
+  ...
+# Subtest: invalid preview minute/second fields and unrepresentable recording clocks fail explicitly
+ok 79 - invalid preview minute/second fields and unrepresentable recording clocks fail explicitly
+  ---
+  duration_ms: 3.1259
+  ...
+# Subtest: blank image provenance cannot pass comparison checks with matching regenerated gallery and AI metadata
+ok 80 - blank image provenance cannot pass comparison checks with matching regenerated gallery and AI metadata
+  ---
+  duration_ms: 93.0914
+  ...
+# Subtest: malformed image or metadata paths return gaps instead of reading numeric descriptors
+ok 81 - malformed image or metadata paths return gaps instead of reading numeric descriptors
+  ---
+  duration_ms: 30.1376
+  ...
+# Subtest: top-edge numbers have reserved space; valid 1.6.0 style remains readable without forced recollection
+ok 82 - top-edge numbers have reserved space; valid 1.6.0 style remains readable without forced recollection
+  ---
+  duration_ms: 68.1297
+  ...
+# Subtest: offline gallery rejects navigation, duplicate viewer IDs and hidden canonical content after outer rehash
+ok 83 - offline gallery rejects navigation, duplicate viewer IDs and hidden canonical content after outer rehash
+  ---
+  duration_ms: 581.6638
+  ...
+# Subtest: intact comparison delivery can live under a batch subfolder without rewriting AI MD or image bytes
+ok 84 - intact comparison delivery can live under a batch subfolder without rewriting AI MD or image bytes
+  ---
+  duration_ms: 227.4616
+  ...
+# Subtest: new QA examples validate both functional and UI/UX grading with ordered summaries
+ok 85 - new QA examples validate both functional and UI/UX grading with ordered summaries
+  ---
+  duration_ms: 20.6236
+  ...
+# Subtest: QA layout catches section reorder, incomplete summary and broken object quotes
+ok 86 - QA layout catches section reorder, incomplete summary and broken object quotes
+  ---
+  duration_ms: 6.1728
+  ...
+# Subtest: CRLF QA text is checked and rendered without changing receipt bytes
+ok 87 - CRLF QA text is checked and rendered without changing receipt bytes
+  ---
+  duration_ms: 5.1472
+  ...
+# Subtest: duplicate headings, reversed summary labels and skipped step numbers fail QA layout
+ok 88 - duplicate headings, reversed summary labels and skipped step numbers fail QA layout
+  ---
+  duration_ms: 3.1779
+  ...
+# Subtest: review surfaces the new two-line summary without rewriting the exact Description
+ok 89 - review surfaces the new two-line summary without rewriting the exact Description
+  ---
+  duration_ms: 1.9485
+  ...
+# Subtest: RD originals bypass QA layout and remain untouched, while old QA inputs remain supported
+ok 90 - RD originals bypass QA layout and remain untouched, while old QA inputs remain supported
+  ---
+  duration_ms: 1.5232
+  ...
+# Subtest: opting RD input into QA layout never permits changing its source bytes
+ok 91 - opting RD input into QA layout never permits changing its source bytes
+  ---
+  duration_ms: 9.6566
+  ...
+# Subtest: accepted build association, explained non-crash and append-only attachment receipt pass
+ok 92 - accepted build association, explained non-crash and append-only attachment receipt pass
+  ---
+  duration_ms: 47.965
+  ...
+# Subtest: old attachment replacement, comment/Description edits and corrupt final log downloads reject
+ok 93 - old attachment replacement, comment/Description edits and corrupt final log downloads reject
+  ---
+  duration_ms: 51.4782
+  ...
+# Subtest: recorder binds diagnostics before writes and appends idempotently without losing guide/fix history
+ok 94 - recorder binds diagnostics before writes and appends idempotently without losing guide/fix history
+  ---
+  duration_ms: 3102.2566
+  ...
+# Subtest: missing declarations, duplicate or reordered baseline and pre-comment downloads cannot certify maintenance
+ok 95 - missing declarations, duplicate or reordered baseline and pre-comment downloads cannot certify maintenance
+  ---
+  duration_ms: 12.9566
+  ...
+# Subtest: fixed viewer opens clicked image, toggles native size, closes outside and clears transient state
+ok 96 - fixed viewer opens clicked image, toggles native size, closes outside and clears transient state
+  ---
+  duration_ms: 3.7409
+  ...
+# Subtest: annotated viewer copies reviewed box geometry into modal and clears on close; invalid data cannot open
+ok 97 - annotated viewer copies reviewed box geometry into modal and clears on close; invalid data cannot open
+  ---
+  duration_ms: 2.2107
+  ...
+# Subtest: skill metadata and package locks remain consistent and documented policy links resolve
+ok 98 - skill metadata and package locks remain consistent and documented policy links resolve
+  ---
+  duration_ms: 13.3169
+  ...
+# Subtest: comparison canvases reject independently resized pixel extents
+ok 99 - comparison canvases reject independently resized pixel extents
+  ---
+  duration_ms: 1.4292
+  ...
+# Subtest: current documented fixture generates English Description with byte-checked HTML members
+ok 100 - current documented fixture generates English Description with byte-checked HTML members
+  ---
+  duration_ms: 58.0247
+  ...
+# Subtest: English policy permits only Chinese summary sections, with explicit literal exceptions
+ok 101 - English policy permits only Chinese summary sections, with explicit literal exceptions
+  ---
+  duration_ms: 0.5075
+  ...
+# Subtest: dedicated linked form accepts a single code without Description; wrong form and profile outcome fail
+ok 102 - dedicated linked form accepts a single code without Description; wrong form and profile outcome fail
+  ---
+  duration_ms: 1.4241
+  ...
+# Subtest: formal links require age, conditions, result sources and preserve removals
+ok 103 - formal links require age, conditions, result sources and preserve removals
+  ---
+  duration_ms: 0.4046
+  ...
+# Subtest: receipts retain append-only history; current state resolves pending only from supplied observations
+ok 104 - receipts retain append-only history; current state resolves pending only from supplied observations
+  ---
+  duration_ms: 8.5251
+  ...
+# Subtest: minimal assessment cannot claim simplification without evidence; not checked remains explicit
+ok 105 - minimal assessment cannot claim simplification without evidence; not checked remains explicit
+  ---
+  duration_ms: 5.4467
+  ...
+# Subtest: bilingual text, strict review boolean, unknown policy and owner changes fail closed
+ok 106 - bilingual text, strict review boolean, unknown policy and owner changes fail closed
+  ---
+  duration_ms: 0.7989
+  ...
+# Subtest: routing maps categories, requires live options and supports documented exceptions
+ok 107 - routing maps categories, requires live options and supports documented exceptions
+  ---
+  duration_ms: 0.9272
+  ...
+# Subtest: related tickets require differences; publication requires actual linked-code readback
+ok 108 - related tickets require differences; publication requires actual linked-code readback
+  ---
+  duration_ms: 0.8267
+  ...
+# Subtest: inherited object keys cannot masquerade as supported routing categories
+ok 109 - inherited object keys cannot masquerade as supported routing categories
+  ---
+  duration_ms: 0.5412
+  ...
+# Subtest: linked readback rejects duplicate, malformed and unsupported plans as well as actual-code drift
+ok 110 - linked readback rejects duplicate, malformed and unsupported plans as well as actual-code drift
+  ---
+  duration_ms: 0.4931
+  ...
+# Subtest: bilingual results must occur once at actual section boundaries and cannot hide in another sentence
+ok 111 - bilingual results must occur once at actual section boundaries and cannot hide in another sentence
+  ---
+  duration_ms: 0.2628
+  ...
+# Subtest: nested review metadata cannot silently lose outer policy; publication permits only readback additions
+ok 112 - nested review metadata cannot silently lose outer policy; publication permits only readback additions
+  ---
+  duration_ms: 1.5133
+  ...
+# Subtest: malformed linked items stay readable as gaps instead of crashing review rendering
+ok 113 - malformed linked items stay readable as gaps instead of crashing review rendering
+  ---
+  duration_ms: 2.202
+  ...
+# Subtest: six preserved plus one new guide and exact index comment pass offline receipt checks
+ok 114 - six preserved plus one new guide and exact index comment pass offline receipt checks
+  ---
+  duration_ms: 42.0487
+  ...
+# Subtest: preserved original/old guide cannot be omitted, replaced or corrupted
+ok 115 - preserved original/old guide cannot be omitted, replaced or corrupted
+  ---
+  duration_ms: 40.0739
+  ...
+# Subtest: changed Description, incomplete/mismatched comment and stale guide index hold completion
+ok 116 - changed Description, incomplete/mismatched comment and stale guide index hold completion
+  ---
+  duration_ms: 87.8756
+  ...
+# Subtest: recorder binds maintenance receipt before writes, retains fix history and persists index idempotently
+ok 117 - recorder binds maintenance receipt before writes, retains fix history and persists index idempotently
+  ---
+  duration_ms: 5103.0969
+  ...
+# Subtest: Source default packages empty project, Unicode/relative media, guide and hashes without duplicate delivery
+ok 118 - Source default packages empty project, Unicode/relative media, guide and hashes without duplicate delivery
+  ---
+  duration_ms: 49.4435
+  ...
+# Subtest: Source rejects unsafe/reserved name "../bad"
+ok 119 - Source rejects unsafe/reserved name "../bad"
+  ---
+  duration_ms: 6.0882
+  ...
+# Subtest: Source rejects unsafe/reserved name "/absolute"
+ok 120 - Source rejects unsafe/reserved name "/absolute"
+  ---
+  duration_ms: 2.6853
+  ...
+# Subtest: Source rejects unsafe/reserved name "C:/bad"
+ok 121 - Source rejects unsafe/reserved name "C:/bad"
+  ---
+  duration_ms: 2.5389
+  ...
+# Subtest: Source rejects unsafe/reserved name "a\\\\b"
+ok 122 - Source rejects unsafe/reserved name "a\\\\b"
+  ---
+  duration_ms: 3.2117
+  ...
+# Subtest: Source rejects unsafe/reserved name "a//b"
+ok 123 - Source rejects unsafe/reserved name "a//b"
+  ---
+  duration_ms: 2.603
+  ...
+# Subtest: Source rejects unsafe/reserved name "a/./b"
+ok 124 - Source rejects unsafe/reserved name "a/./b"
+  ---
+  duration_ms: 3.1426
+  ...
+# Subtest: Source rejects unsafe/reserved name "README-REPRO.txt"
+ok 125 - Source rejects unsafe/reserved name "README-REPRO.txt"
+  ---
+  duration_ms: 2.5585
+  ...
+# Subtest: Source rejects unsafe/reserved name "readme-repro.TXT"
+ok 126 - Source rejects unsafe/reserved name "readme-repro.TXT"
+  ---
+  duration_ms: 5.2598
+  ...
+# Subtest: Source rejects unsafe/reserved name "SHA256SUMS"
+ok 127 - Source rejects unsafe/reserved name "SHA256SUMS"
+  ---
+  duration_ms: 3.1549
+  ...
+# Subtest: Source rejects unsafe/reserved name "bad\\nname"
+ok 128 - Source rejects unsafe/reserved name "bad\\nname"
+  ---
+  duration_ms: 4.7002
+  ...
+# Subtest: Source rejects unsafe/reserved name "CON.txt"
+ok 129 - Source rejects unsafe/reserved name "CON.txt"
+  ---
+  duration_ms: 2.6022
+  ...
+# Subtest: Source rejects unsafe/reserved name "name."
+ok 130 - Source rejects unsafe/reserved name "name."
+  ---
+  duration_ms: 2.354
+  ...
+# Subtest: Source rejects unsafe/reserved name "bad?name"
+ok 131 - Source rejects unsafe/reserved name "bad?name"
+  ---
+  duration_ms: 2.2907
+  ...
+# Subtest: Source decimal 100 MB boundaries, duplicate members, single-file exception and 0 byte exception
+ok 132 - Source decimal 100 MB boundaries, duplicate members, single-file exception and 0 byte exception
+  ---
+  duration_ms: 14.9968
+  ...
+# Subtest: Source raw size checked before reading giant sparse input; ZIP creation validates its own safe members
+ok 133 - Source raw size checked before reading giant sparse input; ZIP creation validates its own safe members
+  ---
+  duration_ms: 3.4913
+  ...
+# Subtest: Source relative duplicate basenames are valid, but direct reuploads and missing member rows hold
+ok 134 - Source relative duplicate basenames are valid, but direct reuploads and missing member rows hold
+  ---
+  duration_ms: 38.9508
+  ...
+# Subtest: diagnostic acceptance retains 1023/1028 and 7.510 seconds technical gap, with bound evidence only
+ok 135 - diagnostic acceptance retains 1023/1028 and 7.510 seconds technical gap, with bound evidence only
+  ---
+  duration_ms: 34.0496
+  ...
+# Subtest: human Severity decision preserves original S1 criteria, cannot invent criterion or bypass missing evidence
+ok 136 - human Severity decision preserves original S1 criteria, cannot invent criterion or bypass missing evidence
+  ---
+  duration_ms: 2.3745
+  ...
+# Subtest: Qt tag decision leaves actual framework unchanged; concise Scope never fabricates counts
+ok 137 - Qt tag decision leaves actual framework unchanged; concise Scope never fabricates counts
+  ---
+  duration_ms: 0.8215
+  ...
+# Subtest: download timeout reconciles only unique fresh bound artifact, preserving timeout and renamed path
+ok 138 - download timeout reconciles only unique fresh bound artifact, preserving timeout and renamed path
+  ---
+  duration_ms: 16.3192
+  ...
+# Subtest: capacity distinguishes unknown, tested size, maximum, per-file limits and stale scope
+ok 139 - capacity distinguishes unknown, tested size, maximum, per-file limits and stale scope
+  ---
+  duration_ms: 0.5784
+  ...
+# Subtest: Profile selected sets, observed legacy frames, capability denial and runtime probes remain scoped
+ok 140 - Profile selected sets, observed legacy frames, capability denial and runtime probes remain scoped
+  ---
+  duration_ms: 678.7045
+  ...
+# Subtest: current index retains creation, updated review and hashes without reverting to stale draft
+ok 141 - current index retains creation, updated review and hashes without reverting to stale draft
+  ---
+  duration_ms: 1.4325
+  ...
+# Subtest: standard content approval -> receipt preflight -> create reconciliation -> strict readback -> record, no remote execution
+ok 142 - standard content approval -> receipt preflight -> create reconciliation -> strict readback -> record, no remote execution
+  ---
+  duration_ms: 156.9732
+  ...
+# Subtest: execution additions do not invalidate unchanged reviewed content; stale/mismatched receipts and changed bytes do
+ok 143 - execution additions do not invalidate unchanged reviewed content; stale/mismatched receipts and changed bytes do
+  ---
+  duration_ms: 69.0762
+  ...
+# Subtest: Source issue patch integrates with batch review; missing policy, empty direct and changed package hold
+ok 144 - Source issue patch integrates with batch review; missing policy, empty direct and changed package hold
+  ---
+  duration_ms: 344.7278
+  ...
+# Subtest: workflow completion builds an idempotent latest index and keeps original event bytes
+ok 145 - workflow completion builds an idempotent latest index and keeps original event bytes
+  ---
+  duration_ms: 0.6092
+  ...
+# Subtest: documented Source, workflow-review and selected-field CLI fixtures execute offline without overwrites
+ok 146 - documented Source, workflow-review and selected-field CLI fixtures execute offline without overwrites
+  ---
+  duration_ms: 4029.6667
+  ...
+# Subtest: quoted attribute prose remains inert across quote styles
+ok 147 - quoted attribute prose remains inert across quote styles
+  ---
+  duration_ms: 2.97
+  ...
+# Subtest: gallery rejects external resources, executable attributes and unsupported controls
+ok 148 - gallery rejects external resources, executable attributes and unsupported controls
+  ---
+  duration_ms: 0.7814
+  ...
+# Subtest: noncomparison lightbox v1/v2 retain old style compatibility without silently downgrading new viewport metadata
+ok 149 - noncomparison lightbox v1/v2 retain old style compatibility without silently downgrading new viewport metadata
+  ---
+  duration_ms: 312.4381
+  ...
+# Subtest: human Description, exact AI source and tagged byte-identical embedded images are generated offline
+ok 150 - human Description, exact AI source and tagged byte-identical embedded images are generated offline
+  ---
+  duration_ms: 173.5093
+  ...
+# Subtest: missing AI details, removed HTML attachment and changed image bytes hold new QA filing
+ok 151 - missing AI details, removed HTML attachment and changed image bytes hold new QA filing
+  ---
+  duration_ms: 61.4566
+  ...
+# Subtest: all three tags are supported without requiring an invented Expected image
+ok 152 - all three tags are supported without requiring an invented Expected image
+  ---
+  duration_ms: 38.4067
+  ...
+# Subtest: RD originals, unsupported image bytes, unsafe IDs and overwrite are rejected
+ok 153 - RD originals, unsupported image bytes, unsafe IDs and overwrite are rejected
+  ---
+  duration_ms: 15.1602
+  ...
+# Subtest: rehashed MD missing actual reproduction or stale human text still holds filing
+ok 154 - rehashed MD missing actual reproduction or stale human text still holds filing
+  ---
+  duration_ms: 43.9509
+  ...
+# Subtest: rehashed gallery missing an image, caption or zoom image is rejected
+ok 155 - rehashed gallery missing an image, caption or zoom image is rejected
+  ---
+  duration_ms: 52.7723
+  ...
+# Subtest: invalid summary cannot create a partial output directory
+ok 156 - invalid summary cannot create a partial output directory
+  ---
+  duration_ms: 3.9388
+  ...
+# Subtest: qa-v3 batch integration retains final replay, Description hash and submission dedupe gates
+ok 157 - qa-v3 batch integration retains final replay, Description hash and submission dedupe gates
+  ---
+  duration_ms: 29.7749
+  ...
+# Subtest: HTML contains exact downloadable AI MD and images; upload list contains only HTML
+ok 158 - HTML contains exact downloadable AI MD and images; upload list contains only HTML
+  ---
+  duration_ms: 28.5002
+  ...
+# Subtest: HTML MD download removed with refreshed outer hash cannot suppress separate delivery
+ok 159 - HTML MD download removed with refreshed outer hash cannot suppress separate delivery
+  ---
+  duration_ms: 24.1004
+  ...
+# Subtest: batch review and offline audit count one delivered HTML and verify contained members
+ok 160 - batch review and offline audit count one delivered HTML and verify contained members
+  ---
+  duration_ms: 175.5895
+  ...
+# Subtest: changing the lightbox script or CSP remains blocked after outer HTML hash refresh
+ok 161 - changing the lightbox script or CSP remains blocked after outer HTML hash refresh
+  ---
+  duration_ms: 59.4451
+  ...
+# Subtest: Spec defaults to reviewed requirement crop; exact source pixels and original provenance remain verified
+ok 162 - Spec defaults to reviewed requirement crop; exact source pixels and original provenance remain verified
+  ---
+  duration_ms: 48.861
+  ...
+# Subtest: Spec without a reviewed crop or with out-of-bounds region cannot generate a new page
+ok 163 - Spec without a reviewed crop or with out-of-bounds region cannot generate a new page
+  ---
+  duration_ms: 6.5194
+  ...
+# Subtest: four readable cards retain preparation, test limits and escaped user text in order
+ok 164 - four readable cards retain preparation, test limits and escaped user text in order
+  ---
+  duration_ms: 54.2054
+  ...
+# Subtest: rehashed cards cannot change summary, preparation, limits, steps or responsive structure
+ok 165 - rehashed cards cannot change summary, preparation, limits, steps or responsive structure
+  ---
+  duration_ms: 295.6822
+  ...
+# Subtest: AI source Markdown may contain the same section headings without losing content boundaries
+ok 166 - AI source Markdown may contain the same section headings without losing content boundaries
+  ---
+  duration_ms: 31.5257
+  ...
+# Subtest: attribute-like prose in a caption is data, not an inline event handler
+ok 167 - attribute-like prose in a caption is data, not an inline event handler
+  ---
+  duration_ms: 33.5873
+  ...
+# Subtest: external frame or single-quoted URL cannot be introduced into an offline gallery
+ok 168 - external frame or single-quoted URL cannot be introduced into an offline gallery
+  ---
+  duration_ms: 49.6841
+  ...
+# Subtest: current default requires reviewed primary Result red box and preserves image bytes in normal and enlarged views
+ok 169 - current default requires reviewed primary Result red box and preserves image bytes in normal and enlarged views
+  ---
+  duration_ms: 71.0378
+  ...
+# Subtest: current Result rejects wrong dimensions, unchecked or out of range regions before writing
+ok 170 - current Result rejects wrong dimensions, unchecked or out of range regions before writing
+  ---
+  duration_ms: 14.9243
+  ...
+# Subtest: current Result bytes cannot diverge from retained original after hashes and embedded payload refresh
+ok 171 - current Result bytes cannot diverge from retained original after hashes and embedded payload refresh
+  ---
+  duration_ms: 29.2825
+  ...
+# Subtest: current red box cannot be hidden, detached or given a second conflicting geometry after outer rehash
+ok 172 - current red box cannot be hidden, detached or given a second conflicting geometry after outer rehash
+  ---
+  duration_ms: 132.7356
+  ...
+# Subtest: current reviewed Result red box supplies Spec highlight while replay and dedupe gates remain required
+ok 173 - current reviewed Result red box supplies Spec highlight while replay and dedupe gates remain required
+  ---
+  duration_ms: 90.5757
+  ...
+# Subtest: reviewed current QA delivery renders a draft review without bypassing missing evidence or human approval
+ok 174 - reviewed current QA delivery renders a draft review without bypassing missing evidence or human approval
+  ---
+  duration_ms: 134.0939
+  ...
+# Subtest: review-v1 generates bilingual results and binds review metadata in AI MD without weakening old gates
+ok 175 - review-v1 generates bilingual results and binds review metadata in AI MD without weakening old gates
+  ---
+  duration_ms: 38.1114
+  ...
+# Subtest: draft checker rejects removed or divergent outer checks from a new self-contained delivery
+ok 176 - draft checker rejects removed or divergent outer checks from a new self-contained delivery
+  ---
+  duration_ms: 81.8672
+  ...
+# Subtest: unmeasured compact draft generates without fabricated counts but rejects contradictory or incomplete scope
+ok 177 - unmeasured compact draft generates without fabricated counts but rejects contradictory or incomplete scope
+  ---
+  duration_ms: 96.3239
+  ...
+# Subtest: exclusive origin picks source and rejects mixed, duplicate and misplaced tags
+ok 178 - exclusive origin picks source and rejects mixed, duplicate and misplaced tags
+  ---
+  duration_ms: 1.1244
+  ...
+# Subtest: historical combined exploration title remains supported only on legacy path
+ok 179 - historical combined exploration title remains supported only on legacy path
+  ---
+  duration_ms: 0.3244
+  ...
+# Subtest: batch exclusive origin validates exploration without AIAgent
+ok 180 - batch exclusive origin validates exploration without AIAgent
+  ---
+  duration_ms: 2.588
+  ...
+# Subtest: all role tags are stable and conflicts/path traversal rejected
+ok 181 - all role tags are stable and conflicts/path traversal rejected
+  ---
+  duration_ms: 1.5291
+  ...
+# Subtest: byte preserving copies and fresh downloaded byte checks; tampering blocks cleanup
+ok 182 - byte preserving copies and fresh downloaded byte checks; tampering blocks cleanup
+  ---
+  duration_ms: 18.7049
+  ...
+# Subtest: missing, duplicate, unbound downloads cannot unlock cleanup
+ok 183 - missing, duplicate, unbound downloads cannot unlock cleanup
+  ---
+  duration_ms: 9.3644
+  ...
+# Subtest: preserveOriginal forbids removal even when bytes match; unknown deletion rejected
+ok 184 - preserveOriginal forbids removal even when bytes match; unknown deletion rejected
+  ---
+  duration_ms: 43.9923
+  ...
+# Subtest: row reordering is allowed but neighbor deletion, stale identity and history loss block
+ok 185 - row reordering is allowed but neighbor deletion, stale identity and history loss block
+  ---
+  duration_ms: 15.1497
+  ...
+# Subtest: empty file input is compatible with immediate upload; missing rows still pending
+ok 186 - empty file input is compatible with immediate upload; missing rows still pending
+  ---
+  duration_ms: 0.4857
+  ...
+# Subtest: compact Summary Chinese and setup/scope bullets; legacy and RD unchanged
+ok 187 - compact Summary Chinese and setup/scope bullets; legacy and RD unchanged
+  ---
+  duration_ms: 0.4756
+  ...
+# Subtest: surface sync detects CRLF mismatch, embedded MD/image changes
+ok 188 - surface sync detects CRLF mismatch, embedded MD/image changes
+  ---
+  duration_ms: 0.8119
+  ...
+# Subtest: current index separates upload, download verification, cleanup pending and complete
+ok 189 - current index separates upload, download verification, cleanup pending and complete
+  ---
+  duration_ms: 0.7762
+  ...
+# Subtest: compact human generator emits tagged HTML and propagates policies through delivery
+ok 190 - compact human generator emits tagged HTML and propagates policies through delivery
+  ---
+  duration_ms: 28.3732
+  ...
+# Subtest: offline audit binds visible panel, actual embedded/video payloads, ZIP members and independent identities
+ok 191 - offline audit binds visible panel, actual embedded/video payloads, ZIP members and independent identities
+  ---
+  duration_ms: 267.6893
+  ...
+# Subtest: fully embedded review supports zero assets and changed embedded bytes fail
+ok 192 - fully embedded review supports zero assets and changed embedded bytes fail
+  ---
+  duration_ms: 25.7961
+  ...
+# Subtest: archived-source tampering and missing/corrupt sidecars fail independently
+ok 193 - archived-source tampering and missing/corrupt sidecars fail independently
+  ---
+  duration_ms: 71.1561
+  ...
+# Subtest: diagnostic text hidden only in JSON cannot pass direct-panel checks
+ok 194 - diagnostic text hidden only in JSON cannot pass direct-panel checks
+  ---
+  duration_ms: 60.5654
+  ...
+# Subtest: diagnostic panel in an HTML comment cannot count as visible generated markup
+ok 195 - diagnostic panel in an HTML comment cannot count as visible generated markup
+  ---
+  duration_ms: 20.3281
+  ...
+# Subtest: duplicate cards and unlisted download entries cannot pass inventory acceptance
+ok 196 - duplicate cards and unlisted download entries cannot pass inventory acceptance
+  ---
+  duration_ms: 25.5318
+  ...
+# Subtest: noncanonical base64 is rejected even if Node decodes it to matching bytes
+ok 197 - noncanonical base64 is rejected even if Node decodes it to matching bytes
+  ---
+  duration_ms: 17.626
+  ...
+# Subtest: invocation read/hash cache reuses bytes, catches changes and does not persist across runs
+ok 198 - invocation read/hash cache reuses bytes, catches changes and does not persist across runs
+  ---
+  duration_ms: 17.3079
+  ...
+# Subtest: one-command acceptance saves full reports and writes only local acceptance metadata
+ok 199 - one-command acceptance saves full reports and writes only local acceptance metadata
+  ---
+  duration_ms: 100.2529
+  ...
+# Subtest: failed payload audit or wrong local binding writes reports without changing the local manifest
+ok 200 - failed payload audit or wrong local binding writes reports without changing the local manifest
+  ---
+  duration_ms: 81.9786
+  ...
+# Subtest: CLI summary and verbose preserve full report results and stale batches fail
+ok 201 - CLI summary and verbose preserve full report results and stale batches fail
+  ---
+  duration_ms: 2978.8658
+  ...
+# Subtest: reviewable diagnostic evidence gaps preserve reports but cannot update the matching local record
+ok 202 - reviewable diagnostic evidence gaps preserve reports but cannot update the matching local record
+  ---
+  duration_ms: 42.9704
+  ...
+# Subtest: duplicate local upload rows cannot substitute for complete one-to-one payload binding
+ok 203 - duplicate local upload rows cannot substitute for complete one-to-one payload binding
+  ---
+  duration_ms: 105.7481
+  ...
+# Subtest: a file changed after audit cannot be written back using the cached successful result
+ok 204 - a file changed after audit cannot be written back using the cached successful result
+  ---
+  duration_ms: 24.3839
+  ...
+# Subtest: a linked report directory cannot modify review assets
+ok 205 - a linked report directory cannot modify review assets
+  ---
+  duration_ms: 64.0798
+  ...
+# Subtest: a read-set change while reports are written invalidates JSON/Markdown and prevents manifest writeback
+ok 206 - a read-set change while reports are written invalidates JSON/Markdown and prevents manifest writeback
+  ---
+  duration_ms: 37.8898
+  ...
+# Subtest: saved completion matches summary and records explicitly scoped elapsed phases
+ok 207 - saved completion matches summary and records explicitly scoped elapsed phases
+  ---
+  duration_ms: 35.4796
+  ...
+# Subtest: completion readback permits only appended history/latest pointer and rejects rewritten history or other fields
+ok 208 - completion readback permits only appended history/latest pointer and rejects rewritten history or other fields
+  ---
+  duration_ms: 51.9485
+  ...
+# Subtest: completion rejects shared invalid timings, missing readback and unrelated appended rows
+ok 209 - completion rejects shared invalid timings, missing readback and unrelated appended rows
+  ---
+  duration_ms: 78.3288
+  ...
+# Subtest: corrupt full report readback is failed without a success receipt
+ok 210 - corrupt full report readback is failed without a success receipt
+  ---
+  duration_ms: 63.6366
+  ...
+# Subtest: a moved image delivery resolves relative originals against its declared base and still detects changed originals
+ok 211 - a moved image delivery resolves relative originals against its declared base and still detects changed originals
+  ---
+  duration_ms: 128.9941
+  ...
+# Subtest: moved tagged Source and Log copies retain relative provenance and current role tags
+ok 212 - moved tagged Source and Log copies retain relative provenance and current role tags
+  ---
+  duration_ms: 49.8367
+  ...
+# Subtest: moved spec crops verify against the relocated original pixels
+ok 213 - moved spec crops verify against the relocated original pixels
+  ---
+  duration_ms: 62.3238
+  ...
+# Subtest: moved focus crops verify against the relocated original pixels
+ok 214 - moved focus crops verify against the relocated original pixels
+  ---
+  duration_ms: 118.9812
+  ...
+# Subtest: Source inventories exceeding 100MB are rejected before reading any member, without partial output
+ok 215 - Source inventories exceeding 100MB are rejected before reading any member, without partial output
+  ---
+  duration_ms: 6.9029
+  ...
+# Subtest: Source ZIP and direct exception receipts can merge into tagged draft delivery without a missing-role gap
+ok 216 - Source ZIP and direct exception receipts can merge into tagged draft delivery without a missing-role gap
+  ---
+  duration_ms: 22.4037
+  ...
+# Subtest: missing diagnostic reasons remain visible and reviewed; unchecked/missing reason blocks
+ok 217 - missing diagnostic reasons remain visible and reviewed; unchecked/missing reason blocks
+  ---
+  duration_ms: 35.2453
+  ...
+# Subtest: attached diagnostics bind actual bytes, replay build, time and delivery inventory
+ok 218 - attached diagnostics bind actual bytes, replay build, time and delivery inventory
+  ---
+  duration_ms: 49.1977
+  ...
+# Subtest: batch review prominently renders escaped missing reasons and leaves exact Description intact
+ok 219 - batch review prominently renders escaped missing reasons and leaves exact Description intact
+  ---
+  duration_ms: 4.6991
+  ...
+# Subtest: invalid dates and empty build cannot masquerade as a matched diagnostic replay
+ok 220 - invalid dates and empty build cannot masquerade as a matched diagnostic replay
+  ---
+  duration_ms: 4.4401
+  ...
+# Subtest: dump time range must be contained in replay; empty files and shared log/dump paths fail
+ok 221 - dump time range must be contained in replay; empty files and shared log/dump paths fail
+  ---
+  duration_ms: 16.524
+  ...
+# Subtest: diagnostics in Reference ZIP retain member identity and require the delivered container
+ok 222 - diagnostics in Reference ZIP retain member identity and require the delivered container
+  ---
+  duration_ms: 42.596
+  ...
+# Subtest: direct visible diagnostic panel shows internal/executable build, acceptance and dump rationale outside scripts
+ok 223 - direct visible diagnostic panel shows internal/executable build, acceptance and dump rationale outside scripts
+  ---
+  duration_ms: 7.3427
+  ...
+# Subtest: missing acceptance or observed version remains explicitly unresolved in diagnostic display
+ok 224 - missing acceptance or observed version remains explicitly unresolved in diagnostic display
+  ---
+  duration_ms: 4.2582
+  ...
+# Subtest: blank diagnostic fields never render as known values or suppress missing-data notices
+ok 225 - blank diagnostic fields never render as known values or suppress missing-data notices
+  ---
+  duration_ms: 7.1249
+  ...
+# Subtest: unknown incident and missing executable cannot imply non-crash or matching builds
+ok 226 - unknown incident and missing executable cannot imply non-crash or matching builds
+  ---
+  duration_ms: 2.1798
+  ...
+# Subtest: missing association rationale/evidence is visible even when acceptance references exist
+ok 227 - missing association rationale/evidence is visible even when acceptance references exist
+  ---
+  duration_ms: 2.7236
+  ...
+# Subtest: private published access-checked site precedes internal browser selection
+ok 228 - private published access-checked site precedes internal browser selection
+  ---
+  duration_ms: 3.4132
+  ...
+# Subtest: private authorization and publication cannot be inferred from requested visual testing
+ok 229 - private authorization and publication cannot be inferred from requested visual testing
+  ---
+  duration_ms: 1.2065
+  ...
+# Subtest: unlisted/public/unknown sites are never treated as access-controlled private sites
+ok 230 - unlisted/public/unknown sites are never treated as access-controlled private sites
+  ---
+  duration_ms: 0.4308
+  ...
+# Subtest: anonymous denial, authorized read and protected assets all required
+ok 231 - anonymous denial, authorized read and protected assets all required
+  ---
+  duration_ms: 0.7029
+  ...
+# Subtest: expired, future and malformed access receipt windows remain pending
+ok 232 - expired, future and malformed access receipt windows remain pending
+  ---
+  duration_ms: 0.3605
+  ...
+# Subtest: both current published content and access scope must match reviewed digest
+ok 233 - both current published content and access scope must match reviewed digest
+  ---
+  duration_ms: 0.3569
+  ...
+# Subtest: every exact page URL must be checked with no duplicate/unknown pages
+ok 234 - every exact page URL must be checked with no duplicate/unknown pages
+  ---
+  duration_ms: 0.4806
+  ...
+# Subtest: local, insecure, data and credential/query URLs fail closed
+ok 235 - local, insecure, data and credential/query URLs fail closed
+  ---
+  duration_ms: 0.6053
+  ...
+# Subtest: any current or prior policy denial prevents publishing/mirroring as a workaround
+ok 236 - any current or prior policy denial prevents publishing/mirroring as a workaround
+  ---
+  duration_ms: 0.6835
+  ...
+# Subtest: only private-ready unsupported internal login/function permits authorized Chrome
+ok 237 - only private-ready unsupported internal login/function permits authorized Chrome
+  ---
+  duration_ms: 0.8256
+  ...
+# Subtest: uncertain action and unknown internal capabilities remain pending after site admission
+ok 238 - uncertain action and unknown internal capabilities remain pending after site admission
+  ---
+  duration_ms: 0.6642
+  ...
+# Subtest: no implicit runtime truthiness, missing provenance or input mutation
+ok 239 - no implicit runtime truthiness, missing provenance or input mutation
+  ---
+  duration_ms: 0.3721
+  ...
+# Subtest: documented CLI runs offline, preserves receipts and returns pending exit 2
+ok 240 - documented CLI runs offline, preserves receipts and returns pending exit 2
+  ---
+  duration_ms: 1456.8623
+  ...
+# Subtest: historical protocol denial is scoped, never automatically a permanent content ban
+ok 241 - historical protocol denial is scoped, never automatically a permanent content ban
+  ---
+  duration_ms: 0.2949
+  ...
+# Subtest: same operation, unclear scope, missing authority or mismatched scope cannot clear prior review
+ok 242 - same operation, unclear scope, missing authority or mismatched scope cannot clear prior review
+  ---
+  duration_ms: 0.2281
+  ...
+# Subtest: protocol-only historical rejection may be reviewed using current permitted hosted HTTPS observations
+ok 243 - protocol-only historical rejection may be reviewed using current permitted hosted HTTPS observations
+  ---
+  duration_ms: 0.3676
+  ...
+# Subtest: a syntactically allowed HTTPS URL without actual route evidence does not clear historical review
+ok 244 - a syntactically allowed HTTPS URL without actual route evidence does not clear historical review
+  ---
+  duration_ms: 0.1443
+  ...
+# Subtest: five-file published receipt validates exact text, field set and downloaded bytes
+ok 245 - five-file published receipt validates exact text, field set and downloaded bytes
+  ---
+  duration_ms: 61.7548
+  ...
+# Subtest: old Profile values, omitted clear, changed newlines and unconfirmed profile save fail
+ok 246 - old Profile values, omitted clear, changed newlines and unconfirmed profile save fail
+  ---
+  duration_ms: 67.7801
+  ...
+# Subtest: duplicate search failure or post-create search cannot masquerade as pre-submit dedupe
+ok 247 - duplicate search failure or post-create search cannot masquerade as pre-submit dedupe
+  ---
+  duration_ms: 20.6066
+  ...
+# Subtest: missing, extra, duplicate, corrupt and unavailable attachment downloads fail
+ok 248 - missing, extra, duplicate, corrupt and unavailable attachment downloads fail
+  ---
+  duration_ms: 35.9939
+  ...
+# Subtest: strict recorder binds BugCode/text/inventory before writes and preserves existing history
+ok 249 - strict recorder binds BugCode/text/inventory before writes and preserves existing history
+  ---
+  duration_ms: 4025.7507
+  ...
+# Subtest: recording current TR and six-file inventory keeps route and maintenance history visible
+ok 250 - recording current TR and six-file inventory keeps route and maintenance history visible
+  ---
+  duration_ms: 896.1579
+  ...
+# Subtest: review-v1 receipt cannot complete with missing formal Linked Ebug readback
+ok 251 - review-v1 receipt cannot complete with missing formal Linked Ebug readback
+  ---
+  duration_ms: 24.1683
+  ...
+# Subtest: review-v1 local writeback requires matching review metadata and a strict receipt before changing records
+ok 252 - review-v1 local writeback requires matching review metadata and a strict receipt before changing records
+  ---
+  duration_ms: 3990.4022
+  ...
+# Subtest: all guide sections stay inside the bounded main container and before the footer
+ok 253 - all guide sections stay inside the bounded main container and before the footer
+  ---
+  duration_ms: 2.3249
+  ...
+# Subtest: offline guide anchors, local resources and documented command entrypoints are portable
+ok 254 - offline guide anchors, local resources and documented command entrypoints are portable
+  ---
+  duration_ms: 6.167
+  ...
+# Subtest: guide explains QA gates, RD exception, derivative limits and offline boundaries
+ok 255 - guide explains QA gates, RD exception, derivative limits and offline boundaries
+  ---
+  duration_ms: 0.4838
+  ...
+# Subtest: comparison figure has portable PNG, full-size access and text equivalents
+ok 256 - comparison figure has portable PNG, full-size access and text equivalents
+  ---
+  duration_ms: 2.7931
+  ...
+# Subtest: comparison bytes match reviewed identity and every image source remains local
+ok 257 - comparison bytes match reviewed identity and every image source remains local
+  ---
+  duration_ms: 14.0917
+  ...
+# Subtest: guide describes conversational consent instead of decision-file interaction
+ok 258 - guide describes conversational consent instead of decision-file interaction
+  ---
+  duration_ms: 0.2682
+  ...
+# Subtest: AI installation prompt matches its local canonical instructions and remains permission-bounded
+ok 259 - AI installation prompt matches its local canonical instructions and remains permission-bounded
+  ---
+  duration_ms: 3.632
+  ...
+# Subtest: published examples use current policy, box dimensions and dry Iris plan
+ok 260 - published examples use current policy, box dimensions and dry Iris plan
+  ---
+  duration_ms: 10.1226
+  ...
+# Subtest: Result dimensions accept JPEG and supported WebP headers without rewriting originals
+ok 261 - Result dimensions accept JPEG and supported WebP headers without rewriting originals
+  ---
+  duration_ms: 1.1179
+  ...
+# Subtest: skill frontmatter is a supported finished instruction document
+ok 262 - skill frontmatter is a supported finished instruction document
+  ---
+  duration_ms: 39.5887
+  ...
+# Subtest: tags preserve original bytes, provenance and reject overwrite/collision/duplicate tags
+ok 263 - tags preserve original bytes, provenance and reject overwrite/collision/duplicate tags
+  ---
+  duration_ms: 102.9231
+  ...
+# Subtest: Iris selected launch uses internal activity, includes reopened conversation, excludes unrelated launches and preserves all sources
+ok 264 - Iris selected launch uses internal activity, includes reopened conversation, excludes unrelated launches and preserves all sources
+  ---
+  duration_ms: 103.5196
+  ...
+# Subtest: Iris missing quality and unaccepted build differences remain uncertain
+ok 265 - Iris missing quality and unaccepted build differences remain uncertain
+  ---
+  duration_ms: 60.8553
+  ...
+# Subtest: accepted build association recorded in archive; no implicit stopped/unknown state success
+ok 266 - accepted build association recorded in archive; no implicit stopped/unknown state success
+  ---
+  duration_ms: 221.0455
+  ...
+# Subtest: wrong replay, invalid launch date and absent internal timestamps cannot fallback to newest files
+ok 267 - wrong replay, invalid launch date and absent internal timestamps cannot fallback to newest files
+  ---
+  duration_ms: 42.4504
+  ...
+# Subtest: CLI default validates only; missing filesystem roots do not trigger collection
+ok 268 - CLI default validates only; missing filesystem roots do not trigger collection
+  ---
+  duration_ms: 917.0948
+  ...
+# Subtest: current PDR policy requires Agentic applicability and matched receipt, missing reasons remain visible
+ok 269 - current PDR policy requires Agentic applicability and matched receipt, missing reasons remain visible
+  ---
+  duration_ms: 0.9081
+  ...
+# Subtest: staged Iris diagnostic is bound to actual replay and receipt with RD Log filename
+ok 270 - staged Iris diagnostic is bound to actual replay and receipt with RD Log filename
+  ---
+  duration_ms: 89.5577
+  ...
+# Subtest: calendar-invalid replay and output inside source roots are rejected
+ok 271 - calendar-invalid replay and output inside source roots are rejected
+  ---
+  duration_ms: 37.5241
+  ...
+# Subtest: Source Repro ZIP preserves project member names/media paths and avoids duplicate project upload
+ok 272 - Source Repro ZIP preserves project member names/media paths and avoids duplicate project upload
+  ---
+  duration_ms: 46.9341
+  ...
+# Subtest: Iris checker derives actual build, quality and window from ZIP instead of trusting rehashed metadata
+ok 273 - Iris checker derives actual build, quality and window from ZIP instead of trusting rehashed metadata
+  ---
+  duration_ms: 806.2902
+  ...
+# Subtest: PDS cannot masquerade as an RD Log role and blank Agentic applicability references hold
+ok 274 - PDS cannot masquerade as an RD Log role and blank Agentic applicability references hold
+  ---
+  duration_ms: 51.1323
+  ...
+# Subtest: 1.5.0 Iris receipts without timezone metadata remain valid when archived launch facts agree
+ok 275 - 1.5.0 Iris receipts without timezone metadata remain valid when archived launch facts agree
+  ---
+  duration_ms: 143.0995
+  ...
+# Subtest: unknown logger build remains uncertain even with a declared association
+ok 276 - unknown logger build remains uncertain even with a declared association
+  ---
+  duration_ms: 72.2294
+  ...
+# Subtest: local publication bookkeeping preserves existing state and records Iris policy discrepancies without remote calls
+ok 277 - local publication bookkeeping preserves existing state and records Iris policy discrepancies without remote calls
+  ---
+  duration_ms: 859.2145
+  ...
+# Subtest: malformed new policy fields become explicit gaps without reading numeric file descriptors
+ok 278 - malformed new policy fields become explicit gaps without reading numeric file descriptors
+  ---
+  duration_ms: 0.359
+  ...
+# Subtest: two-ticket 10+12 rehearsal validates all bytes, text, labels and append-only histories
+ok 279 - two-ticket 10+12 rehearsal validates all bytes, text, labels and append-only histories
+  ---
+  duration_ms: 587.1694
+  ...
+# Subtest: source/report/download tampering and incomplete independent scope cannot pass
+ok 280 - source/report/download tampering and incomplete independent scope cannot pass
+  ---
+  duration_ms: 161.4435
+  ...
+# Subtest: only one history row/latest pointer may change; old data and old history stay exact
+ok 281 - only one history row/latest pointer may change; old data and old history stay exact
+  ---
+  duration_ms: 352.1565
+  ...
+# Subtest: summary mismatch and wrong expected labels remain explicit failures
+ok 282 - summary mismatch and wrong expected labels remain explicit failures
+  ---
+  duration_ms: 118.3386
+  ...
+# Subtest: current source identity changes and prior manifest fields cannot inherit a successful remote report
+ok 283 - current source identity changes and prior manifest fields cannot inherit a successful remote report
+  ---
+  duration_ms: 200.4257
+  ...
+# Subtest: offline acceptance rejects incomplete search and false independent-report state
+ok 284 - offline acceptance rejects incomplete search and false independent-report state
+  ---
+  duration_ms: 88.2128
+  ...
+# Subtest: current attachment identity and enum raw values must bind downloaded report
+ok 285 - current attachment identity and enum raw values must bind downloaded report
+  ---
+  duration_ms: 153.6337
+  ...
+# Subtest: missing or changed saved receipt cannot certify append-only writeback
+ok 286 - missing or changed saved receipt cannot certify append-only writeback
+  ---
+  duration_ms: 171.0328
+  ...
+# Subtest: readonly search/forms/download uses current membership, template mapping and independent hash
+ok 287 - readonly search/forms/download uses current membership, template mapping and independent hash
+  ---
+  duration_ms: 78.6096
+  ...
+# Subtest: read-only adapter rejects foreign origin, broad product scope and bad expected identities before network
+ok 288 - read-only adapter rejects foreign origin, broad product scope and bad expected identities before network
+  ---
+  duration_ms: 5.1146
+  ...
+# Subtest: HTTP 200 error envelopes and download error text/HTML never pass
+ok 289 - HTTP 200 error envelopes and download error text/HTML never pass
+  ---
+  duration_ms: 137.0115
+  ...
+# Subtest: pagination completes all pages, rejects cap/duplicates and never auto-downloads candidates
+ok 290 - pagination completes all pages, rejects cap/duplicates and never auto-downloads candidates
+  ---
+  duration_ms: 30.8078
+  ...
+# Subtest: shared 429 retry budget is bounded and token failures are not blindly retried
+ok 291 - shared 429 retry budget is bounded and token failures are not blindly retried
+  ---
+  duration_ms: 22.3562
+  ...
+# Subtest: field/hash mismatch is a gap; missing legacy form is unknown, not success
+ok 292 - field/hash mismatch is a gap; missing legacy form is unknown, not success
+  ---
+  duration_ms: 28.0028
+  ...
+# Subtest: missing current list, conflicting key and oversize/error credential bytes cannot certify delivery
+ok 293 - missing current list, conflicting key and oversize/error credential bytes cannot certify delivery
+  ---
+  duration_ms: 48.777
+  ...
+# Subtest: template definitions cached once per invocation and credentials omitted from reflected report text
+ok 294 - template definitions cached once per invocation and credentials omitted from reflected report text
+  ---
+  duration_ms: 13.0202
+  ...
+# Subtest: two forms share one template read and download coverage remains explicit without expectations
+ok 295 - two forms share one template read and download coverage remains explicit without expectations
+  ---
+  duration_ms: 15.5977
+  ...
+# Subtest: unsolicited partial content and wrong length fail download integrity
+ok 296 - unsolicited partial content and wrong length fail download integrity
+  ---
+  duration_ms: 39.9004
+  ...
+# Subtest: documented synthetic config executes with fake responses and does not claim independent success
+ok 297 - documented synthetic config executes with fake responses and does not claim independent success
+  ---
+  duration_ms: 14.4422
+  ...
+# Subtest: CLI missing token fails before any output or network admission
+ok 298 - CLI missing token fails before any output or network admission
+  ---
+  duration_ms: 757.2443
+  ...
+# Subtest: credential syntax and reflected credential in config are rejected before requests
+ok 299 - credential syntax and reflected credential in config are rejected before requests
+  ---
+  duration_ms: 4.321
+  ...
+# Subtest: current objectKey must agree with current fileURL even without history
+ok 300 - current objectKey must agree with current fileURL even without history
+  ---
+  duration_ms: 16.3864
+  ...
+# Subtest: previous form gaps remain in summary if a later attachment download fails
+ok 301 - previous form gaps remain in summary if a later attachment download fails
+  ---
+  duration_ms: 7.801
+  ...
+# Subtest: unknown selected option mapping is a gap rather than a fully mapped readback
+ok 302 - unknown selected option mapping is a gap rather than a fully mapped readback
+  ---
+  duration_ms: 6.9734
+  ...
+# Subtest: duplicate current file IDs cannot identify two different attachments
+ok 303 - duplicate current file IDs cannot identify two different attachments
+  ---
+  duration_ms: 7.7666
+  ...
+# Subtest: JSON query response length is bounded before parsing
+ok 304 - JSON query response length is bounded before parsing
+  ---
+  duration_ms: 7.4555
+  ...
+# Subtest: malformed condition operands and unstable search totals cannot claim complete search
+ok 305 - malformed condition operands and unstable search totals cannot claim complete search
+  ---
+  duration_ms: 12.4161
+  ...
+# Subtest: streamed oversized JSON and stream failures retain failed reports without verified files
+ok 306 - streamed oversized JSON and stream failures retain failed reports without verified files
+  ---
+  duration_ms: 23.0498
+  ...
+# Subtest: tampered completion readback cannot produce passed summary or return value
+ok 307 - tampered completion readback cannot produce passed summary or return value
+  ---
+  duration_ms: 15.5668
+  ...
+# Subtest: HasText checkbox custom strings remain valid source text, not unknown numeric mapping
+ok 308 - HasText checkbox custom strings remain valid source text, not unknown numeric mapping
+  ---
+  duration_ms: 9.4071
+  ...
+# Subtest: explicit existing token file supports BOM/Bearer safely without changing env or copying file
+ok 309 - explicit existing token file supports BOM/Bearer safely without changing env or copying file
+  ---
+  duration_ms: 7.0756
+  ...
+# Subtest: explicit missing token-file CLI does not fall back to an environment token
+ok 310 - explicit missing token-file CLI does not fall back to an environment token
+  ---
+  duration_ms: 777.2656
+  ...
+# Subtest: file credentials reject empty oversized directory and UTF16 inputs without env fallback
+ok 311 - file credentials reject empty oversized directory and UTF16 inputs without env fallback
+  ---
+  duration_ms: 9.2138
+  ...
+# Subtest: HTML attachments require independent exact bytes before persistence
+ok 312 - HTML attachments require independent exact bytes before persistence
+  ---
+  duration_ms: 24.4324
+  ...
+# Subtest: rule rendering uses headings/lists/code instead of one raw Markdown block
+ok 313 - rule rendering uses headings/lists/code instead of one raw Markdown block
+  ---
+  duration_ms: 2.7552
+  ...
+# Subtest: untrusted HTML and unsafe links are not executed and known rule links stay local
+ok 314 - untrusted HTML and unsafe links are not executed and known rule links stay local
+  ---
+  duration_ms: 1.3435
+  ...
+# Subtest: all current derived pages regenerate deterministically without changing Markdown sources
+ok 315 - all current derived pages regenerate deterministically without changing Markdown sources
+  ---
+  duration_ms: 96.0114
+  ...
+# Subtest: native range playback waits for metadata then exact seek and never fetches full asset
+ok 316 - native range playback waits for metadata then exact seek and never fetches full asset
+  ---
+  duration_ms: 15.2537
+  ...
+# Subtest: loaded native video seeks directly without changing original source
+ok 317 - loaded native video seeks directly without changing original source
+  ---
+  duration_ms: 3.3775
+  ...
+# Subtest: non-range external asset is fetched once, hash checked and cached for exact indexed playback
+ok 318 - non-range external asset is fetched once, hash checked and cached for exact indexed playback
+  ---
+  duration_ms: 62.135
+  ...
+# Subtest: metadata failure never seeks, fetches or plays and releases handlers
+ok 319 - metadata failure never seeks, fetches or plays and releases handlers
+  ---
+  duration_ms: 1.9081
+  ...
+# Subtest: hash mismatch cannot produce playable cached media
+ok 320 - hash mismatch cannot produce playable cached media
+  ---
+  duration_ms: 9.2419
+  ...
+# Subtest: oversized declared or streamed bytes fail before caching
+ok 321 - oversized declared or streamed bytes fail before caching
+  ---
+  duration_ms: 4.4104
+  ...
+# Subtest: foreign origin, query and unbound assets never trigger full read
+ok 322 - foreign origin, query and unbound assets never trigger full read
+  ---
+  duration_ms: 4.3887
+  ...
+# Subtest: partial or failed full-download response and length mismatch are rejected
+ok 323 - partial or failed full-download response and length mismatch are rejected
+  ---
+  duration_ms: 5.0999
+  ...
+# Subtest: browser clamping a seek never silently plays the wrong position
+ok 324 - browser clamping a seek never silently plays the wrong position
+  ---
+  duration_ms: 1.6787
+  ...
+# Subtest: back-forward cached pages retain their playable URLs until actual disposal
+ok 325 - back-forward cached pages retain their playable URLs until actual disposal
+  ---
+  duration_ms: 7.0694
+  ...
+# Subtest: failed cached media decode immediately revokes its URL, restores external source and can retry
+ok 326 - failed cached media decode immediately revokes its URL, restores external source and can retry
+  ---
+  duration_ms: 5.1206
+  ...
+# Subtest: page disposal aborts an in-flight read and prevents late Blob creation or playback
+ok 327 - page disposal aborts an in-flight read and prevents late Blob creation or playback
+  ---
+  duration_ms: 5.5196
+  ...
+# Subtest: page disposal releases a pending metadata event without waiting twenty seconds
+ok 328 - page disposal releases a pending metadata event without waiting twenty seconds
+  ---
+  duration_ms: 3.57
+  ...
+# Subtest: concurrent chapter requests share one full read and only the latest target plays
+ok 329 - concurrent chapter requests share one full read and only the latest target plays
+  ---
+  duration_ms: 3.8826
+  ...
+# Subtest: full-read timeout aborts the network request and never creates a cached URL
+ok 330 - full-read timeout aborts the network request and never creates a cached URL
+  ---
+  duration_ms: 2.6184
+  ...
+# Subtest: metadata timeout removes event listeners and leaves only the original download path
+ok 331 - metadata timeout removes event listeners and leaves only the original download path
+  ---
+  duration_ms: 2.2197
+  ...
+# Subtest: decode failure after metadata/play starts also revokes cache and supports external retry
+ok 332 - decode failure after metadata/play starts also revokes cache and supports external retry
+  ---
+  duration_ms: 4.7046
+  ...
+# Subtest: asynchronous later media error restores the original and invalidates successful cache
+ok 333 - asynchronous later media error restores the original and invalidates successful cache
+  ---
+  duration_ms: 5.446
+  ...
+# Subtest: autoplay policy rejection retains verified cache for another user gesture
+ok 334 - autoplay policy rejection retains verified cache for another user gesture
+  ---
+  duration_ms: 8.3715
+  ...
+# Subtest: autoplay denial followed by disposal revokes retained cache exactly once
+ok 335 - autoplay denial followed by disposal revokes retained cache exactly once
+  ---
+  duration_ms: 7.8554
+  ...
+# Subtest: media error after autoplay denial invalidates cache and retry acquires clean bytes
+ok 336 - media error after autoplay denial invalidates cache and retry acquires clean bytes
+  ---
+  duration_ms: 8.4296
+  ...
+# Subtest: autoplay rejection explains a gesture retry without falsely reporting corrupt media
+ok 337 - autoplay rejection explains a gesture retry without falsely reporting corrupt media
+  ---
+  duration_ms: 3.9484
+  ...
+# Subtest: late decode failure retains the recovery explanation instead of generic integrity failure
+ok 338 - late decode failure retains the recovery explanation instead of generic integrity failure
+  ---
+  duration_ms: 5.399
+  ...
+# Subtest: native autoplay denial asks for a gesture without claiming a runtime cache exists
+ok 339 - native autoplay denial asks for a gesture without claiming a runtime cache exists
+  ---
+  duration_ms: 2.5322
+  ...
+# Subtest: a later unrelated invalid chapter does not inherit a previous decode failure
+ok 340 - a later unrelated invalid chapter does not inherit a previous decode failure
+  ---
+  duration_ms: 13.7967
+  ...
+# Subtest: SubSR routes only to observed same-family/version/build Master TR
+ok 341 - SubSR routes only to observed same-family/version/build Master TR
+  ---
+  duration_ms: 2.4522
+  ...
+# Subtest: guide preserves complete source order and maps accelerated waits to original time
+ok 342 - guide preserves complete source order and maps accelerated waits to original time
+  ---
+  duration_ms: 1.5002
+  ...
+# Subtest: header distinguishes known records from eligible drafts and escapes account/target
+ok 343 - header distinguishes known records from eligible drafts and escapes account/target
+  ---
+  duration_ms: 0.7838
+  ...
+# Subtest: declared SubSR cannot omit Master receipt or disguise it as self-routing
+ok 344 - declared SubSR cannot omit Master receipt or disguise it as self-routing
+  ---
+  duration_ms: 0.4924
+  ...
+# Subtest: Launcher idle4x preserves context/input guards and recomputes downstream chapter times
+ok 345 - Launcher idle4x preserves context/input guards and recomputes downstream chapter times
+  ---
+  duration_ms: 0.5484
+  ...
+# Subtest: guide chapter/duration validation rejects a stale pre-Launcher index but tolerates frame rounding
+ok 346 - guide chapter/duration validation rejects a stale pre-Launcher index but tolerates frame rounding
+  ---
+  duration_ms: 2.7159
+  ...
+# Subtest: IF3 Actions submit accepts the intended ticket save, never a bare Save ambiguity
+ok 347 - IF3 Actions submit accepts the intended ticket save, never a bare Save ambiguity
+  ---
+  duration_ms: 3.6195
+  ...
+# Subtest: same-form Profile button cannot satisfy ticket save even when unique
+ok 348 - same-form Profile button cannot satisfy ticket save even when unique
+  ---
+  duration_ms: 0.4674
+  ...
+# Subtest: named Profile scope requires a verifiable fresh backup, not historical ticket data
+ok 349 - named Profile scope requires a verifiable fresh backup, not historical ticket data
+  ---
+  duration_ms: 12.8462
+  ...
+# Subtest: runtime booleans and malformed targets fail closed instead of accepting truthy strings
+ok 350 - runtime booleans and malformed targets fail closed instead of accepting truthy strings
+  ---
+  duration_ms: 0.5887
+  ...
+# Subtest: Profile Save rejects submit/reset controls, mixed Actions scope and absent Description form
+ok 351 - Profile Save rejects submit/reset controls, mixed Actions scope and absent Description form
+  ---
+  duration_ms: 16.2221
+  ...
+# Subtest: Profile backup checks actual file bytes, not only a plausible hash declaration
+ok 352 - Profile backup checks actual file bytes, not only a plausible hash declaration
+  ---
+  duration_ms: 15.5974
+  ...
+# Subtest: CLI resolves backup paths beside config and keeps historical/authorization gaps and failures
+ok 353 - CLI resolves backup paths beside config and keeps historical/authorization gaps and failures
+  ---
+  duration_ms: 4715.7035
+  ...
+# Subtest: empty or unknown save outcome is not a successful observation
+ok 354 - empty or unknown save outcome is not a successful observation
+  ---
+  duration_ms: 0.3137
+  ...
+# Subtest: unexpected Profile success is not ticket-save completion
+ok 355 - unexpected Profile success is not ticket-save completion
+  ---
+  duration_ms: 0.4011
+  ...
+# Subtest: zero/multiple/noninteger targets and disabled controls never form a unique usable Save
+ok 356 - zero/multiple/noninteger targets and disabled controls never form a unique usable Save
+  ---
+  duration_ms: 0.4807
+  ...
+# Subtest: Profile authorization and backup verification require literal true and preserve historical-source holds
+ok 357 - Profile authorization and backup verification require literal true and preserve historical-source holds
+  ---
+  duration_ms: 26.2991
+  ...
+# Subtest: real backup size limits are inclusive at 16 MiB and reject empty/oversized files without altering bytes
+ok 358 - real backup size limits are inclusive at 16 MiB and reject empty/oversized files without altering bytes
+  ---
+  duration_ms: 299.1584
+  ...
+# Subtest: every functional and UI/UX criterion maps to its documented level, not remote wording
+ok 359 - every functional and UI/UX criterion maps to its documented level, not remote wording
+  ---
+  duration_ms: 144.9646
+  ...
+# Subtest: highest supported impact wins and categories cannot be mixed
+ok 360 - highest supported impact wins and categories cannot be mixed
+  ---
+  duration_ms: 4.4172
+  ...
+# Subtest: insufficient evidence is separate from a provisional S3 and cannot pass filing
+ok 361 - insufficient evidence is separate from a provisional S3 and cannot pass filing
+  ---
+  duration_ms: 6.1668
+  ...
+# Subtest: mapping requires actual template/options, rationale and exact chosen label
+ok 362 - mapping requires actual template/options, rationale and exact chosen label
+  ---
+  duration_ms: 43.139
+  ...
+# Subtest: non-PDR mapping uses reviewed semantic rationale, not PDR numeric assumptions
+ok 363 - non-PDR mapping uses reviewed semantic rationale, not PDR numeric assumptions
+  ---
+  duration_ms: 2.0816
+  ...
+# Subtest: legacy/malformed assessments stay gaps without inventing a grade
+ok 364 - legacy/malformed assessments stay gaps without inventing a grade
+  ---
+  duration_ms: 0.5255
+  ...
+# Subtest: shareable dependency lock has registry integrity and no author workspace dependency
+ok 365 - shareable dependency lock has registry integrity and no author workspace dependency
+  ---
+  duration_ms: 3.9399
+  ...
+# Subtest: fresh recipient gets actionable blocked status before dependencies and no publication authority
+ok 366 - fresh recipient gets actionable blocked status before dependencies and no publication authority
+  ---
+  duration_ms: 211.9473
+  ...
+# Subtest: historical file denial does not poison current permitted private HTTPS
+ok 367 - historical file denial does not poison current permitted private HTTPS
+  ---
+  duration_ms: 4.3003
+  ...
+# Subtest: actual current denial, explicit same-operation restriction and unclear scope stay pending
+ok 368 - actual current denial, explicit same-operation restriction and unclear scope stay pending
+  ---
+  duration_ms: 0.5497
+  ...
+# Subtest: current unobserved HTTPS entry is inspected through tool, not guessed content permission
+ok 369 - current unobserved HTTPS entry is inspected through tool, not guessed content permission
+  ---
+  duration_ms: 0.5329
+  ...
+# Subtest: existing and uncertain registration never trigger duplicate create
+ok 370 - existing and uncertain registration never trigger duplicate create
+  ---
+  duration_ms: 0.3901
+  ...
+# Subtest: owner-private audience and tool-returned origin are required before source access
+ok 371 - owner-private audience and tool-returned origin are required before source access
+  ---
+  duration_ms: 0.59
+  ...
+# Subtest: actual http_extra_header is supported with memory-only authority; no forced work_proxy
+ok 372 - actual http_extra_header is supported with memory-only authority; no forced work_proxy
+  ---
+  duration_ms: 1.0526
+  ...
+# Subtest: human login does not block independent authorized source preparation/publication
+ok 373 - human login does not block independent authorized source preparation/publication
+  ---
+  duration_ms: 1.036
+  ...
+# Subtest: Site-only Git root/project validation rejects parent main repository and wrong identity
+ok 374 - Site-only Git root/project validation rejects parent main repository and wrong identity
+  ---
+  duration_ms: 3.3073
+  ...
+# Subtest: Site commit permission cannot become main-project permission
+ok 375 - Site commit permission cannot become main-project permission
+  ---
+  duration_ms: 0.7611
+  ...
+# Subtest: push uncertainty, pending and uncertain deployment reconcile without blind retries
+ok 376 - push uncertainty, pending and uncertain deployment reconcile without blind retries
+  ---
+  duration_ms: 0.7932
+  ...
+# Subtest: archive/source/deployment mismatches do not reach completion
+ok 377 - archive/source/deployment mismatches do not reach completion
+  ---
+  duration_ms: 0.3629
+  ...
+# Subtest: real access observations are separate from native deploy success
+ok 378 - real access observations are separate from native deploy success
+  ---
+  duration_ms: 0.2407
+  ...
+# Subtest: completion binds unique current page/dimension/digest screenshots; stale and duplicate evidence remains pending
+ok 379 - completion binds unique current page/dimension/digest screenshots; stale and duplicate evidence remains pending
+  ---
+  duration_ms: 0.6667
+  ...
+# Subtest: invalid booleans and matrices fail closed; results never echo secrets or mutate state
+ok 380 - invalid booleans and matrices fail closed; results never echo secrets or mutate state
+  ---
+  duration_ms: 0.6418
+  ...
+# Subtest: documented planner CLI uses synthetic observations only and refuses overwriting receipts
+ok 381 - documented planner CLI uses synthetic observations only and refuses overwriting receipts
+  ---
+  duration_ms: 2624.517
+  ...
+# Subtest: all relative production imports stay inside the single skill
+ok 382 - all relative production imports stay inside the single skill
+  ---
+  duration_ms: 219.6691
+  ...
+# Subtest: RD writeback preserves EOF original, assessment, routing and idempotence without a separate manifest
+ok 383 - RD writeback preserves EOF original, assessment, routing and idempotence without a separate manifest
+  ---
+  duration_ms: 88.6643
+  ...
+# Subtest: single-folder installation prepares attachments, validates Claims and records actual publication without legacy skills
+ok 384 - single-folder installation prepares attachments, validates Claims and records actual publication without legacy skills
+  ---
+  duration_ms: 8557.3379
+  ...
+# Subtest: receipts-v1 content review does not misclassify pending execution dedupe as a content gap; legacy gates stay
+ok 385 - receipts-v1 content review does not misclassify pending execution dedupe as a content gap; legacy gates stay
+  ---
+  duration_ms: 96.1417
+  ...
+# Subtest: Source review exposes independent size/member/hash expectations and does not leak control marker into summary
+ok 386 - Source review exposes independent size/member/hash expectations and does not leak control marker into summary
+  ---
+  duration_ms: 67.2296
+  ...
+# Subtest: current status retains and escapes held reason without altering immutable events
+ok 387 - current status retains and escapes held reason without altering immutable events
+  ---
+  duration_ms: 6.7316
+  ...
+1..387
+# tests 387
+# suites 0
+# pass 387
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 21732.9117

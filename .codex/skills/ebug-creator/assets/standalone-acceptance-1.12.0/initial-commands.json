@@ -1,0 +1,26 @@
+[
+  {
+    "command": "before-install",
+    "exit": 1
+  },
+  {
+    "command": "install",
+    "exit": 0
+  },
+  {
+    "command": "runtime",
+    "exit": 0
+  },
+  {
+    "command": "review",
+    "exit": 0
+  },
+  {
+    "command": "sites-plan",
+    "exit": 0
+  },
+  {
+    "command": "preflight",
+    "exit": 0
+  }
+]

@@ -1,0 +1,523 @@
+{
+  "version": "1.12.3",
+  "revision": "visual-r2",
+  "guide_sha256": "62ac94a5394d2bbd96c26997c16cf353c70b82010c22443631ce8282db770867",
+  "files": [
+    {
+      "path": "assets/codex-recognition-1.12.0/initialize-response.json",
+      "sha256": "aca7263a539b1152082abd4ddfa337984cc49210b84254f08ef32dabd7782aa9"
+    },
+    {
+      "path": "assets/codex-recognition-1.12.0/recognition-receipt.json",
+      "sha256": "d85e8b029e4558db8af513901316059708b67a5739b565ce320ee57b3e1e87e9"
+    },
+    {
+      "path": "assets/ebug-workflow-comparison.png",
+      "sha256": "b94aae3491de6c38253662426b894b1563d1cb7248400a772850a6411778127e"
+    },
+    {
+      "path": "assets/final-audit-1.12.0/audit-receipt.json",
+      "sha256": "1b57590ccdc63efebe742e8b28a4f3a66ba168e7fa7495ce6bc8a9cb1661a632"
+    },
+    {
+      "path": "assets/final-audit-1.12.0/npm-test-round3.log",
+      "sha256": "f74b6c98a689c002e41fbb8c9b8de490265cab75892a7205f3b9657bc3118419"
+    },
+    {
+      "path": "assets/final-audit-1.12.0/portable-scenario-verification.json",
+      "sha256": "0e751d269c0c105256d999fc0a3cf32f5193bb1abe7b6c98e13f05bd83b7321c"
+    },
+    {
+      "path": "assets/final-audit-1.12.0/scenario/batch.json",
+      "sha256": "425f54a59d7969b24f5663ff33b6b7f2a1b6791d3d7079e56e9572271ad8b47e"
+    },
+    {
+      "path": "assets/final-audit-1.12.0/scenario/review.assets/f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617.zip",
+      "sha256": "f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617"
+    },
+    {
+      "path": "assets/final-audit-1.12.0/scenario/review.html",
+      "sha256": "253b623f210c3d5591341aac29ad0cd4f4d94dd35397862e67f67be5319bc513"
+    },
+    {
+      "path": "assets/offline-invocation-1.12.0/invocation-receipt.json",
+      "sha256": "f20b270afe7ffded7843417f5624e1051034e4a08055be766961d4c59c5fbd16"
+    },
+    {
+      "path": "assets/offline-invocation-1.12.0/project/output/batch-r2.json",
+      "sha256": "d6eb0846b01d6b1aa820c4f58a26e5aaff0ed080667094c91de5e77676b924a6"
+    },
+    {
+      "path": "assets/offline-invocation-1.12.0/project/output/Description.txt",
+      "sha256": "45bacf4d57eed9c4f730bfa231bdce27e608a5810b69c3de6836e98828e08abc"
+    },
+    {
+      "path": "assets/offline-invocation-1.12.0/project/output/review-r2.assets/121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30.zip",
+      "sha256": "121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30"
+    },
+    {
+      "path": "assets/offline-invocation-1.12.0/project/output/review-r2.html",
+      "sha256": "9551561b614a3cb755a2c58b13b44baaede209bdaa23f741b62bef2d8859c0d2"
+    },
+    {
+      "path": "assets/severity-definitions.png",
+      "sha256": "4482008d6984762cb151277ae8fc3f990c008cf5388abe0756db5971a71bddb9"
+    },
+    {
+      "path": "assets/standalone-acceptance-1.12.0/standalone-results.json",
+      "sha256": "87750aa88171844537616fcf36fc0a3bbc082190a82deef46599d9dc9d7bbbc0"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/guide-narrow-section.jpg",
+      "sha256": "e91b113440cf412fb5dc452f6aca478184a5d564117ed8667e83ecb666063b50"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/receipts/acceptance-receipt.json",
+      "sha256": "c6175dad7851553930c8dacf3bf5c9b4281eceafc7b24c968151f75446a1bd33"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/receipts/anonymous-access.json",
+      "sha256": "a214b2d8ead657143df086af3c26b89cfc52aa3766b649a430e8c404b61557e9"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/receipts/browser/final-r2/interaction-checks.json",
+      "sha256": "f41a94d82d49dfb15d22e51cb63ffdaa93da6899f01ee37661dc6647f30a5bee"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/receipts/browser/final-r2/metrics.json",
+      "sha256": "0c1b4dbda8ff35937e9a3528d7dd7c85f90cb93bd8e0e8a052d2bc6f2240c5b8"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/receipts/final-source-manifest.json",
+      "sha256": "26527bac94d6ca00c1db671136c7b9341f563df422d37ecf9036b94813ef11dc"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/receipts/native-final-receipt.json",
+      "sha256": "9e3294a24ec5ca738c02e214f8a7b98183636d2e546bf0b347a65f5d440c9c28"
+    },
+    {
+      "path": "assets/visual-acceptance-1.12.0/sites-flow-desktop.jpg",
+      "sha256": "07cb6928af45bfbff9a7d5be7d95d0b4e17e7075dca5e5b65ccf88142a84406a"
+    },
+    {
+      "path": "assets/visual-acceptance-1.6.5/evidence-mobile-zoom-fixed.png",
+      "sha256": "c6da8e32fec535b6825562f43b6f3ce6a3c35045cf1195d34c2f7f82c4f18c88"
+    },
+    {
+      "path": "assets/visual-acceptance-1.6.5/guide-desktop-bottom-fixed.png",
+      "sha256": "d927c6cc3620832ddd185929d14c85623b99fba329d848f3922b86e45e0e4fa2"
+    },
+    {
+      "path": "assets/visual-acceptance-1.6.5/guide-mobile-flow-end-final.png",
+      "sha256": "42bbc6f9fd9588f901e260de55efa833bf7e07242c61b56c4bd3707c9993f15d"
+    },
+    {
+      "path": "assets/visual-acceptance-1.6.5/review-mobile-final.png",
+      "sha256": "a2242e950d690bc6eada22c0f5e301cb8fbb4cf2ca5a311ad7f0c2859c812b22"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/browser-metrics.json",
+      "sha256": "9bf5baf449067205fe8645f813c1b499cd5d9602af3035d5e78a28e6ee863e13"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/evidence-mobile-zoom.jpg",
+      "sha256": "c6da8e32fec535b6825562f43b6f3ce6a3c35045cf1195d34c2f7f82c4f18c88"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/guide-desktop.jpg",
+      "sha256": "17e3adf836f77e1b30f68bfaaff0d2c45d16abffe585b3d4f054665dd844b0ab"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/guide-mobile-390.jpg",
+      "sha256": "8123eafbd9922cc058b6caabd0a57309651068cc740a57c2247e3dc293a2adcb"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/review-desktop-checks.jpg",
+      "sha256": "35c42cfd74638171dd69b3d8db45387e2026fa76c923275d7b880f7f36140563"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/review-mobile-header.jpg",
+      "sha256": "de56921bfaca101b55bdb7b0c8f5701a1f4724f3ac192c403f9663f01041a254"
+    },
+    {
+      "path": "assets/visual-acceptance-1.7.2/video-mobile.jpg",
+      "sha256": "d49a71d535d66866429b4b658bb806017ebf5afadf7f3fe89862b092c0292d68"
+    },
+    {
+      "path": "assets/visual-acceptance-1.8.0/browser-metrics.json",
+      "sha256": "e57cf30acc9a09f0340469bd3a7983456b75963f1fc5db8ba26318e2b63b79bc"
+    },
+    {
+      "path": "assets/visual-acceptance-1.8.0/final-r3/browser-metrics.json",
+      "sha256": "863658d2420a1a46b1cef49046d3cd996c9b266633cca5b6e83e8bbd7ea38c28"
+    },
+    {
+      "path": "assets/visual-acceptance-1.8.0/final-r3/english-360-original.png",
+      "sha256": "a5288638b4fa42191104be2f1bcb5bbc9b9be35fb66738f5fefe18b2dd5515f1"
+    },
+    {
+      "path": "assets/visual-acceptance-1.8.0/final-r3/english-390-top.png",
+      "sha256": "41578957bcfceb914980383260aef45630342027b85db94c9f5d8b7b3b9e53f1"
+    },
+    {
+      "path": "assets/visual-acceptance-1.8.0/final-r3/guide-1440-cards.png",
+      "sha256": "d4b6f014d36165ced3612b5ed10bb3d5915e0447798521bcc2cec0c113e9854c"
+    },
+    {
+      "path": "assets/visual-acceptance-1.8.0/final-r3/guide-360-top.png",
+      "sha256": "7e50316d65a3603407c2412e631d0610dce13726ad37e5c6cacc7688c0d0dbc8"
+    },
+    {
+      "path": "assets/visual-acceptance-1.9.0/final-r2/browser-metrics.json",
+      "sha256": "9f579fbb694169384b4b7e838801c51daec65ae1a9b0aa465236fdb20e10333d"
+    },
+    {
+      "path": "assets/visual-acceptance-1.9.0/final-r2/guide-390-source-policy.png",
+      "sha256": "52e6ec2ecdd281f8c0ee548ca22bad26946747a69b1ab48489df1ac88d2a925f"
+    },
+    {
+      "path": "assets/visual-acceptance-1.9.0/final-r2/source-1440-package.png",
+      "sha256": "45a7635f74d816e1961ef7338af38a60c6d1aeba5eee4b4b7159944daaad80c2"
+    },
+    {
+      "path": "assets/visual-acceptance-1.9.0/final-r2/source-390-members.png",
+      "sha256": "ede3227a59c0a42788080b786fc5ec8046a3ed22f1de9830bece8a64218d4ad8"
+    },
+    {
+      "path": "assets/visual-acceptance-1.9.0/final-r2/status-1440-top.png",
+      "sha256": "4b825d2a34093d22303e9953ada0f38bce19949fe2b2c389fd7d07c08ca95b91"
+    },
+    {
+      "path": "assets/visual-acceptance-1.9.0/final-r2/status-360-history.png",
+      "sha256": "8aff775e4324f03fbdc9642f0d563e9b53d97abc6f4b9ef4dc07d41c763dbfd4"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "2d11cc675542cdb58e9e8e24fc7b2dd7a0375e2ce9a6b6b1731dcc0229388538"
+    },
+    {
+      "path": "examples/batch.sample.json",
+      "sha256": "b13d561510dd776661d2c3298c9176c9bec92b01f7b953344a1097a0de211fac"
+    },
+    {
+      "path": "examples/bf045-publication.md",
+      "sha256": "0ef4f51be6167c8046e8652f861fccee06e679c5ba1e226f7a0cf6194f32802c"
+    },
+    {
+      "path": "examples/browser-lifecycle-checklist.md",
+      "sha256": "407c25368b00f618eff78755df475a5f02dbdf45def6e96f76fd14672098fe36"
+    },
+    {
+      "path": "examples/human-delivery-english.sample.json",
+      "sha256": "fb9118bd12f9f8929fd21f28b4c5cff1f1822673f7c57fbc7ef3c0a468c41c8f"
+    },
+    {
+      "path": "examples/linked-readback-related.sample.json",
+      "sha256": "cd99338041c5eb4876f8326e77183ebcc42267fb9cab1a9de45b537da24f632f"
+    },
+    {
+      "path": "examples/linked-readback.sample.json",
+      "sha256": "db548957ea9c35464b39c693b8fb30710ee506df06ba89a490a8bb8d3a43c0fc"
+    },
+    {
+      "path": "examples/offline-review-writeback.sample.json",
+      "sha256": "a3864919c5b45082eab70a5c5a8cd4522120a0ba44a545393b9bb578b95454a5"
+    },
+    {
+      "path": "examples/profile-save-maintenance.md",
+      "sha256": "ba9bc5ed85ae4b1e04ce9abd453530d9a9ba1746049349cebfab96219653a251"
+    },
+    {
+      "path": "examples/readonly-api-live-0057-0058.md",
+      "sha256": "d209a88df93dbd4242fc9e92bfff78605b2a49e8df358bb3d8a3ca511793b8ac"
+    },
+    {
+      "path": "examples/readonly-api-live-acceptance.sample.json",
+      "sha256": "5611c53330b48ef1a36a6d8fd7c51c1b6a9cbb426f4a206c611cc5073f55fdf1"
+    },
+    {
+      "path": "examples/readonly-api.sample.json",
+      "sha256": "b2ef18d29dbee5c8cfa003734606ab2f5cbf516da1cc9816dc0cab1cb99b6b03"
+    },
+    {
+      "path": "examples/save-profile-historical.sample.json",
+      "sha256": "fc94489fb07a462dd6a3859554ed6adbf147540f4bebae159171f6c278a3ed55"
+    },
+    {
+      "path": "examples/save-target.sample.json",
+      "sha256": "ab4f9db924095dff8fad8eadb9e0523ba2bbe8841470b3cf90ce9f2475b5678e"
+    },
+    {
+      "path": "examples/source-bundle.sample.json",
+      "sha256": "5eb5526d9346518b8f865e9f541d3a5597e4f165a99d9fe21bbd40ee93356613"
+    },
+    {
+      "path": "examples/ui-04-comparison-preview.html",
+      "sha256": "0145ec02293d318078c48ab834e5e16de458d5ded5897ddef50b88eaa155e5e2"
+    },
+    {
+      "path": "examples/workflow.sample.json",
+      "sha256": "cb9d17d0495dc3f172b3cc255d811724941a44dc39d6c17d8d322856625668c2"
+    },
+    {
+      "path": "examples/writing-functional.sample.json",
+      "sha256": "f0b0fce55fcd7227c436dff9c106bd1f6737fb013bd9045a1ee616f76749493b"
+    },
+    {
+      "path": "examples/writing.sample.json",
+      "sha256": "f6b6f105de93b439e9726311e5a33d3322b3b86b7fdf45fb5f6407cf78b72e93"
+    },
+    {
+      "path": "index.html",
+      "sha256": "430505aa5c5a13a03bf8b1b715c8163787c98c804565d86971bb6c618c9782d8"
+    },
+    {
+      "path": "Quick-Guide.html",
+      "sha256": "62ac94a5394d2bbd96c26997c16cf353c70b82010c22443631ce8282db770867"
+    },
+    {
+      "path": "references/ai-installation.md",
+      "sha256": "9073cfdd32c6607b8caeed6609d134176f028061e4e722ba504e0990d6ca39c3"
+    },
+    {
+      "path": "references/attachment-delivery.md",
+      "sha256": "6a7292801b201234e28eeeb379f822be896d738dd7c56102000f6c89e3bba980"
+    },
+    {
+      "path": "references/batch-format.md",
+      "sha256": "61e788691f5b18f5cc58e4644c2711dad9e7ad9272287e89fae23c0a7d6bfd90"
+    },
+    {
+      "path": "references/before-after.md",
+      "sha256": "330c31e411953c96c41fd5cca9c87ae2e344262931da76e186d69a31a26631f2"
+    },
+    {
+      "path": "references/browser-routing.html",
+      "sha256": "1c4e9f52b6d4fcd603d7485b38d1a85febbc10a7dc91db139ba0ee9fd0ec4000"
+    },
+    {
+      "path": "references/browser-routing.md",
+      "sha256": "91a1e7c5dc445db3e4a2d26da7b7b0b543ee2c191dc20f633bb24abadcb7f5a4"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.10.1.md",
+      "sha256": "c9384f41127613d31c9aaef29bdbbaf3b5ddfe218d0bfa0497be95d5d2e17e52"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.11.0.md",
+      "sha256": "0f9a035f927ad8901ce7f32a8758d976bacdfd71f25516e978632466ab361987"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.11.1.md",
+      "sha256": "3a2f86654a576116d585f71bceae588c90333d5faa8e74ff929cfec5ca7b612c"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.12.0.md",
+      "sha256": "e646d5fe6cd752be54356669ff6ce76442036de956dae2e14cf0a642c0c383c0"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.6.5.md",
+      "sha256": "4e92a50c8500731414fe0404a7141bb7d5bc73ac344c8e4acecb209aff896f0f"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.7.2.md",
+      "sha256": "8a954424618ee35dabb04cb833a373d31503354f4f9d4945e099cbc336335ba4"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.8.0.md",
+      "sha256": "dbc6afbaeb4ad17e7c165876406f7c274bd51f1d51073d8fa2981dfff8511a7e"
+    },
+    {
+      "path": "references/browser-visual-acceptance-1.9.0.md",
+      "sha256": "aba3d5b1cee7b64988679191a642f93469870f94cd1e53f86bfe76c295acf4c1"
+    },
+    {
+      "path": "references/capabilities.md",
+      "sha256": "e6874687f92d2c47989eb05163bad2d924a3cb670138a33da5e67a52138f4a6e"
+    },
+    {
+      "path": "references/codex-recognition-1.12.0.md",
+      "sha256": "da8b56a0dbf27d9da4edb37f000db27572a9aff92e20e342e677af4e659b018f"
+    },
+    {
+      "path": "references/delivery-audit-1.12.0.md",
+      "sha256": "95024f0d8915c09e50943c9219533b8512a1b927e3c2112aa65f832a35303865"
+    },
+    {
+      "path": "references/filing-checks.md",
+      "sha256": "57e9ba38bbb62e50c4cfc6495556c4bd4e4ccfef0692a35ba5430b73ee6a9893"
+    },
+    {
+      "path": "references/filing-integrity.md",
+      "sha256": "9112584360b96a8631483ef51fa46623ab0d9d0d5025efb92fe7f86190d7285d"
+    },
+    {
+      "path": "references/final-audit-1.12.0.md",
+      "sha256": "aaaf8a11605f81b9ece3de34bf43a49a9f8f20678a4fa52bfa463bcdc7d28753"
+    },
+    {
+      "path": "references/guide-sync.md",
+      "sha256": "8aafc1472d642cae5a949f2714afaaaf737c32b893ea69c97b3fa07ec664257b"
+    },
+    {
+      "path": "references/human-delivery.md",
+      "sha256": "3afcda39788da81e49ab8e89fae9a1d662dd31cbd9be92134762ed1fc024ae3c"
+    },
+    {
+      "path": "references/local-tools.md",
+      "sha256": "5d4257379a5cd2fe82aae1ebb76de1adb6c318efe44f2c4b271229ddcda1d91d"
+    },
+    {
+      "path": "references/maintenance-1.10.md",
+      "sha256": "f0c58f03721a80b61d99188fcecbdec5f243245230453c36d8a53e240d1d251f"
+    },
+    {
+      "path": "references/offline-invocation-1.12.0.md",
+      "sha256": "56b6e982a64cda22965a51a42f7ad18c42abd5026e381607de71485316d8883e"
+    },
+    {
+      "path": "references/offline-review-audit.md",
+      "sha256": "a6a58ef909b3ec0b334330330197323969fe519fc13265278e285cebd3688344"
+    },
+    {
+      "path": "references/owner-handoff-1.9.md",
+      "sha256": "993ca94451f1de77ad677990710b3b32e6d7d38748fd4896a6f23189beb97ec4"
+    },
+    {
+      "path": "references/pdr-diagnostics.md",
+      "sha256": "ac08c57a33b9eeb093f5af75f9614c6a6e98169e4a28efe132602ea1a7229d41"
+    },
+    {
+      "path": "references/pdr-verifier-handoff.md",
+      "sha256": "8eed8bf0e636d20bddd91463f7b422309802e750aa95dc85fd547c9596acc3c8"
+    },
+    {
+      "path": "references/policy-scope-correction.html",
+      "sha256": "2f37905038270937738383d4b997bfc0881e2e71d8367acb676c927f037bee66"
+    },
+    {
+      "path": "references/policy-scope-correction.md",
+      "sha256": "006fde1d26d031f1685cb269243f28b2cb64de3e97ad79633647ead5ca8550fa"
+    },
+    {
+      "path": "references/private-visual.html",
+      "sha256": "db2efbcff60d699bbfa9e561ced23149e6a514230c4858899f2fce06714a56df"
+    },
+    {
+      "path": "references/private-visual.md",
+      "sha256": "4eef250495d982b6be285f70ac0d869e356e029f131b1752d1b899bdd01589f6"
+    },
+    {
+      "path": "references/profiles.md",
+      "sha256": "1a44af1f3b60c3ce8dafbeeb9110f3a7cfaaba22c485148dde2be754ee2317b3"
+    },
+    {
+      "path": "references/publication.md",
+      "sha256": "0525d5b2c931d8ef5e62cfb3f378e97bae396b96f3d28367c07f15e72ba78b65"
+    },
+    {
+      "path": "references/rd-evidence.md",
+      "sha256": "5eafaba54f7c5e6643474816ebe97b8b9076449562db5a349ec0fd351eca0a81"
+    },
+    {
+      "path": "references/rd-transfer.md",
+      "sha256": "f0255f1f147d214cc32f0f525e93f8e6442464be617454c40329f155d517ce58"
+    },
+    {
+      "path": "references/readonly-api.md",
+      "sha256": "d26bc3bbc71220984185dd88dd8ca60d8d8310dc9fd4b70b49194046cd4a2de7"
+    },
+    {
+      "path": "references/repository-rules-1.12.0.md",
+      "sha256": "06e9c3468e400a03fbf80a077e31b0ed8a1a9f46fb30667d9e8f90568350de5d"
+    },
+    {
+      "path": "references/reproduction.md",
+      "sha256": "ffd1354c60bee1dfef559897fe41cf9031e75d373d396a12a4637f22c664ed58"
+    },
+    {
+      "path": "references/severity.md",
+      "sha256": "ec6ddf532032c1b672a5220cacbb95c702be167e4a53a173a29fedd94a179885"
+    },
+    {
+      "path": "references/sharing.md",
+      "sha256": "029fd1aeed5400548b06a1581ea67a4d1df4c14e7d72f10b145242afb8897f00"
+    },
+    {
+      "path": "references/sites-live-auth-1.11.1.md",
+      "sha256": "a68d4718c9c8cd29373f980c42821df1ab47fb41db3f10692c1a1e840cafa3fe"
+    },
+    {
+      "path": "references/sites-visual-workflow.html",
+      "sha256": "165d81be0e1ba98ecf00daae293721393b46045fe8cd618d00206a0843d8baa0"
+    },
+    {
+      "path": "references/sites-visual-workflow.md",
+      "sha256": "6f8bd6a462f8a6c1000e987854605d29f753ee05f5973c8e841c3be60008bbe6"
+    },
+    {
+      "path": "references/standalone-acceptance-1.12.0.md",
+      "sha256": "354f05ca679370540f8bfa3473b9d7c3218d1a2062e663278f7790f8c761bf2e"
+    },
+    {
+      "path": "references/writing-format-spec.md",
+      "sha256": "8805d12b967beed955c166037df91691a7dbbbf18c427e59960884c268f90ca1"
+    },
+    {
+      "path": "references/writing-lessons-learned.md",
+      "sha256": "7da7dc90f648e5a95841d8de898787351df7d78052dbf7a613f17466fab904e1"
+    },
+    {
+      "path": "references/writing-worked-example.md",
+      "sha256": "b5199a4f2671a24b5a0f517042b5c79b689b7da7c8f9eff758b026fa505224b8"
+    },
+    {
+      "path": "references/writing.md",
+      "sha256": "29fd43264b3729ea17d4aa599f682359adf34a8002e92d2c390955ac7bea8970"
+    },
+    {
+      "path": "rules/browser-routing.html",
+      "sha256": "1c4e9f52b6d4fcd603d7485b38d1a85febbc10a7dc91db139ba0ee9fd0ec4000"
+    },
+    {
+      "path": "rules/browser-routing.md",
+      "sha256": "91a1e7c5dc445db3e4a2d26da7b7b0b543ee2c191dc20f633bb24abadcb7f5a4"
+    },
+    {
+      "path": "rules/browser-visual-acceptance-1.11.1.md",
+      "sha256": "3a2f86654a576116d585f71bceae588c90333d5faa8e74ff929cfec5ca7b612c"
+    },
+    {
+      "path": "rules/policy-scope-correction.html",
+      "sha256": "2f37905038270937738383d4b997bfc0881e2e71d8367acb676c927f037bee66"
+    },
+    {
+      "path": "rules/policy-scope-correction.md",
+      "sha256": "006fde1d26d031f1685cb269243f28b2cb64de3e97ad79633647ead5ca8550fa"
+    },
+    {
+      "path": "rules/private-visual.html",
+      "sha256": "db2efbcff60d699bbfa9e561ced23149e6a514230c4858899f2fce06714a56df"
+    },
+    {
+      "path": "rules/private-visual.md",
+      "sha256": "4eef250495d982b6be285f70ac0d869e356e029f131b1752d1b899bdd01589f6"
+    },
+    {
+      "path": "rules/sites-live-auth-1.11.1.md",
+      "sha256": "a68d4718c9c8cd29373f980c42821df1ab47fb41db3f10692c1a1e840cafa3fe"
+    },
+    {
+      "path": "rules/sites-visual-workflow.html",
+      "sha256": "165d81be0e1ba98ecf00daae293721393b46045fe8cd618d00206a0843d8baa0"
+    },
+    {
+      "path": "rules/sites-visual-workflow.md",
+      "sha256": "6f8bd6a462f8a6c1000e987854605d29f753ee05f5973c8e841c3be60008bbe6"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "27973088a116359d457a611ed2c2bee22f447e9f2af8c6342cb6142b705bddf9"
+    }
+  ]
+}

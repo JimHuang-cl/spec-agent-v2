@@ -1,0 +1,28 @@
+{
+  "plan": {
+    "schemaVersion": 1,
+    "bugCode": "VDE260101P0001",
+    "before": [
+      {
+        "id": "synthetic-evidence",
+        "name": "[Evidence] sample.html",
+        "bytes": 1,
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      {
+        "id": "synthetic-history",
+        "name": "[History] sample.json",
+        "bytes": 1,
+        "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+      }
+    ],
+    "removeIds": [
+      "synthetic-history"
+    ],
+    "approval": {
+      "message": "SYNTHETIC ONLY: replace with actual exact scoped approval",
+      "messageRef": "synthetic-not-authority"
+    }
+  },
+  "events": []
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "new-only-preview",
+    "sha256": "09cc531803e2cbb4e4ba12dacd8eed9ad240d2896af59e8067ad5497581c7cf2",
+    "bytes": 89240
+  },
+  {
+    "name": "reference-preview",
+    "sha256": "0b4b5aa861c32cfb57506c77866ad4c7fe0da18cd73b3c81fb58b584459671dc",
+    "bytes": 113088
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "firstControls": [
+    {
+      "control": "放大＋",
+      "percent": "101%"
+    },
+    {
+      "control": "縮小−",
+      "percent": "81%"
+    },
+    {
+      "control": "原始大小 100%",
+      "percent": "100%"
+    },
+    {
+      "control": "適合視窗",
+      "percent": "81%"
+    }
+  ],
+  "offState": {
+    "thumbnail": false,
+    "viewer": true
+  },
+  "persisted": false,
+  "mobileBefore": {
+    "clientWidth": 375,
+    "height": 844,
+    "pairColumns": "319.2px",
+    "scrollWidth": 375,
+    "width": 390
+  },
+  "detailsBefore": {
+    "clientWidth": 375,
+    "detailsWidth": 351.20001220703125,
+    "expanded": true,
+    "scrollWidth": 2850
+  },
+  "mobileViewerBefore": {
+    "dialog": {
+      "bottom": 824,
+      "height": 804,
+      "left": 0.21250000596046448,
+      "right": 374.9874939024448,
+      "top": 20,
+      "width": 374.7749938964844,
+      "x": 0.21250000596046448,
+      "y": 20
+    },
+    "dialogClient": 802,
+    "dialogScroll": 877,
+    "height": 844,
+    "image": {
+      "bottom": 674.8620300292969,
+      "height": 187.239990234375,
+      "left": 29.00001335144043,
+      "right": 331.00001335144043,
+      "top": 487.6220397949219,
+      "width": 302,
+      "x": 29.00001335144043,
+      "y": 487.6220397949219
+    },
+    "percent": "30%",
+    "rail": {
+      "bottom": 483.93760681152344,
+      "height": 159.9995880126953,
+      "left": 29.00001335144043,
+      "right": 331.00001335144043,
+      "top": 323.9380187988281,
+      "width": 302,
+      "x": 29.00001335144043,
+      "y": 323.9380187988281
+    },
+    "railClient": 530,
+    "railScroll": 2165,
+    "viewport": {
+      "bottom": 773.7000427246094,
+      "height": 548.6000366210938,
+      "left": 17.012500762939453,
+      "right": 342.9875068664551,
+      "top": 225.1000061035156,
+      "width": 325.9750061035156,
+      "x": 17.012500762939453,
+      "y": 225.1000061035156
+    },
+    "width": 390
+  }
+}

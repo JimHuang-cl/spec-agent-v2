@@ -1,0 +1,3 @@
+interface:
+  display_name: "PowerDirector Bug 驗證"
+  short_description: "操作 PDR 驗證修復、評估高影響延伸範圍，整理證據與繁中留言及 QR 草稿"

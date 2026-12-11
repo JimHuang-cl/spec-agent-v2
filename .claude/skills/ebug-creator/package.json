@@ -1,0 +1,23 @@
+{
+  "name": "ebug-creator",
+  "version": "1.18.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
+  },
+  "scripts": {
+    "check": "node scripts/check-runtime.mjs",
+    "review": "node --import tsx scripts/batch.ts review",
+    "audit": "node --import tsx scripts/offline-review-audit.ts",
+    "check-draft": "node --import tsx scripts/check-draft.ts",
+    "check-transfer": "node --import tsx scripts/check-transfer.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "check-new-work": "node --import tsx scripts/check-new-work.ts",
+    "figma-compare": "node --import tsx scripts/figma-comparison.ts"
+  },
+  "dependencies": {
+    "tsx": "4.23.0",
+    "yaml": "2.9.0"
+  }
+}

@@ -1,0 +1,74 @@
+Current browser routing: [internal-first-v1](browser-routing.md). Read-only API remains explicitly selected, never an automatic fallback for browser policy denial. This rule grants no token access.
+
+# Read-only eBug API adapter
+
+This bundled client queries and downloads only. It has no create, upload, comment, edit, status transition or Profile endpoint. Human conversation approval and all existing publication gates remain unchanged; a successful API report is neither approval, no-duplicate certification nor product replay. It does not update canonical batch/manifests automatically.
+
+Documentation authority: https://ecl.cyberlink.com/IF3/ebug/BPM/Start/Request/PublicAPIDocumentation (read 2026-10-27), sections 2, 4, 5, 15, 16 and general rules. The initial implementation was fixture-tested; on 2026-10-27, an explicitly authorized live readback of VDE261021P0057/0058 passed for two forms and22 current attachments. That run did not exercise live Search or mutation endpoints, all products, large-file capacity or browser rendering. Reconfirm documentation before using against a changed deployment.
+
+當前欄位、DueDate 未決差異及分離寫入 adapter 見 [動態欄位／API 規則](live-fields-api.md)。本 client 仍嚴格唯讀。附件一律由 API 取得；失敗列缺項，不以瀏覽器下載補足。
+
+## Command
+
+Use the existing Node/tsx runtime. Default to the per-machine ECL_TOKEN_FILE setting; never hard-code or search for its path. Explicit --token-file takes the explicitly selected source; failure must not fall back. EBUG_API_TOKEN (or tokenEnv naming another environment variable) remains an explicitly selected compatible mode. Never place token values in JSON, HTML, source, command arguments, reports or chat. This tool neither creates nor manages tokens and does not grant new access. When the user explicitly identifies an existing token file, use --token-file; no broad credential search, token issuance or permission change is implied.
+
+```text
+node --import tsx <skill-root>/scripts/readonly-api.ts readonly-api.config.json
+# Alternative: explicitly authorized existing file; path only, never the token value
+node --import tsx <skill-root>/scripts/readonly-api.ts readonly-api.config.json --token-file C:/secure/ebug-token.txt
+```
+
+See ../examples/readonly-api.sample.json. It is synthetic, not authority or a real independent manifest. JSON paths (outputDir) resolve relative to the config file. Use a fresh dedicated output directory; existing paths are refused. baseUrl is restricted to https://ecl.cyberlink.com. Transport cannot silently change after browser-policy denial; explicit authorized API use and permitted authentication/network tools are required.
+
+## Scope
+
+- search is optional, requires a nonempty explicit ProductID/ProductName term/match and documented fields. All conditions must use the documented query grammar. Pagination is bounded (pageSize 1–100, maxPages 1–100, default 20), totals must stay consistent, duplicate/missing results or cap exhaustion fail. Search includes old and IF3 records; candidates need semantic review, including closed/cancelled issues where applicable. Do not copy a sample status filter and accidentally exclude duplicates. FormCode/queryModel/pageIndex semantics follow the current API documentation.
+- bugCodes explicitly selects at most 100 ticket readbacks. Search candidates are NOT automatically promoted to this scope. Form readback requires FormCode conditions and parses DataJSON; missing legacy/unsupported forms produce gaps, never success with an empty ticket. The custom form API covers IF3, not legacy ASP bodies. Form fields preserve exact text and numbers in reports.
+- Template definitions are parsed through both JSON layers and cached by IF3TemplateID for one invocation. Active visible select/radio/checkbox fields expose raw values plus labels, including unknown/hidden option information. Use this for mapping evidence, not automatic severity grading or classification edits.
+- Current DataJSON.UploadFiles is authoritative membership. The historical Attachments endpoint is used only to recover/check objectKey by fileID; removed historical attachments are never added back. Duplicate names, ambiguous fileID matches or conflicting keys fail instead of guessing.
+- Download uses only /IF3/ebug/Data/DownloadByToken?o=, with Bearer in the header. Browser fileURL is not a token download endpoint. Only current same-origin object keys beginning iForm/ are accepted. Downloads are stored as <BugCode>/001.bin etc.; report records original displayName/objectKey/path. Bytes are unchanged, never transcoded or renamed remotely. The neutral local names prevent remote filename traversal.
+- expected optionally provides an independent approved per-ticket attachment inventory {name,bytes,sha256} and exact fields (e.g. ShortDescription, DescribeIssue, ParentTRCode, Severity). Supply the complete intended current inventory, including preserved old attachments. Missing/extra/changed files or unequal fields produce gaps. Do not derive expected hashes from the new download itself. Per-file independentlyMatched and summary independentlyMatchedDownloads distinguish verified bytes from downloads without independent expectations. passed means operation checks passed, not all bytes independently verified when expected is absent.
+
+## Errors, bounded work and reports
+
+Read-only POSTs are restricted to three documented query routes; GETs to attachment inventory and token download. No arbitrary request URL or write route is accepted. HTTP 200 bodies status:fail, Status:Error or success:false fail. JSON must have JSON content type. Attachment downloads reject redirects, unapproved or independently mismatched HTML/JSON responses, No Permission/No found file, empty files, unsolicited partial206, declared-length mismatches and streamed data beyond maxDownloadBytes. Default local per-file bound is 104857600 bytes; this is a client resource bound, not a newly tested server capacity. Range/resume is documented by the server but not implemented in this version. Redirects are deliberately not followed, avoiding cross-origin credential forwarding; deployments needing redirects remain failed until a separately reviewed safe design exists.
+
+Requests are sequential with 150ms spacing. 429 has at most two retries and Retry-After up to10 seconds; longer waits stop for later rerun. HTTP401 and other HTTP errors are not retried. Each request has a30-second abort signal; there is no create retry or remote mutation. Total time depends on explicitly bounded pages/tickets and current attachment count; large runs should be split. Templates are cached only within the current run, no stale persistent mappings.
+
+Outputs: summary.json and readonly-api-report.json plus actual downloaded files. Summary is read back from the saved full report; includes result, candidate count, download/independently-matched count, gaps and full-report path. Remote mutation is always false; browser visual acceptance remains pending. Failures after output admission save partial progress with status failed; never relabel incomplete downloads as success or automatically retry the whole run. Use a fresh outputDir for a later attempt and reconcile existing remote records without writes. No automatic manifest/history mutation occurs. Exact credential reflection is redacted from report JSON, and an attachment reflecting the active credential is not persisted; never log request headers. Raw authorized eBug data/files remain internal evidence.
+
+CLI exit0 = no operation/comparison gaps; exit1 = failure or comparison gaps. A completed search still yields candidates rather than a semantic dedupe decision. A report is dated remote readback, not browser visual evidence or publication authorization.
+
+
+Offline acceptance refinements (2026-10-27): require RFC6750-compatible token syntax and refuse credential reflection in config/output paths; current objectKey and fileURL must agree (same-origin attachment path, unique o); reject duplicate/invalid current file IDs. Query operands are validated, JSON is bounded to16MiB, and the run caps1000 requests/1000 current attachments per ticket. Unknown selected option mappings remain explicit gaps. Aggregate all form gaps even when a later operation fails. Saved full report and summary are reread and compared; completion-readback failures cannot return passed results and leave failed reports. API tests remain synthetic; no browser or remote pass is inferred.
+
+Selected numeric values missing a template option are gaps; checkbox HasText=true custom strings remain explicitly marked customText and retain their original value. A failed later download does not erase earlier form gaps from the summary. The client does not automatically resolve or publish these gaps.
+
+
+## Live readback lessons and local-only completion
+
+Read [the dated worked example](../examples/readonly-api-live-0057-0058.md). The live run used an existing user-specified credential file, loaded its BOM/whitespace-trimmed value (optional Bearer prefix removed) only into the executing process; it did not provision a credential or persist it in the report. The bundled --token-file option now reads that explicitly named existing file directly into process memory without setting global environment variables or copying it. A missing/invalid explicit file fails instead of falling back to another token. The file is read-only and its path is not written to the API report; process-memory erasure is not guaranteed by JavaScript. The environment mode remains supported. File load is bounded to64KiB and validates Bearer syntax before any network/output admission. All CLI errors remain credential-free.
+
+Build expected.fields and the complete expected attachment list from approved local text/manifests before downloading; rehash the staged original bytes first. The successful live cases had10 and12 attachments, not a universal count. Current UploadFiles defines membership; historical Attachments supplies/checks object keys only. Read back raw fields and selected labels (including Priority/ProblemType), never infer label meanings from another template. Rehash the saved .bin files after API completion and verify summary/full report counts and gaps. No publication approval, collection or remote edit follows automatically.
+
+Optional bundled `verifyReadonlyApiAcceptance` in scripts/readonly-api-acceptance.ts takes ApiConfig, saved reportPath/summaryPath, optional LocalAuditChange[] and expectedLabels. It performs offline read/hash checks only and writes nothing. It requires complete independent scope, exact approved ShortDescription/DescribeIssue and expected fields, current inventory, all downloaded bytes/hashes and zoned declared download times inside the API interval. Optional expectedLabels compares actual template labels. Times and file hashes check recorded consistency; they do not independently authenticate server observation, freshness, authorization or a user-message source.
+
+For explicitly authorized local bookkeeping, snapshot each manifest, append attachmentAuditHistory with report identity/hash, code, count, downloaded count, passed state and pending-browser/non-mutating markers, and update latestAttachmentAudit to the new receipt path. Preserve every other field and the exact old history prefix. LocalAuditChange supplies before/after objects, manifestDir and receiptPath to verify exactly one appended row and unchanged source upload bytes. The checker verifies objects supplied to it; Agent must additionally read back the actual saved manifest and receipt. It neither writes the objects nor provides transaction/rollback guarantees. If a later write is uncertain, inspect saved state instead of blindly appending again. Prior failed/pending receipts and published creation receipts remain immutable. A human-readable published-record addendum may state the new dated result without replacing creation text/state.
+
+Do not promote logs/videos merely because all selected attachments passed. In the live cases the approved layout was screenshots/spec/fixtures, originals remained local-only, the reproduction-matched user log remained documented missing, and dump remained not applicable for non-crash behavior. Preserve these limitations and the pending browser visual acceptance. Internal API timing is the dated startedAt→finishedAt interval before final report serialization/readback and later manifest updates; it is not full conversation or process wall time.
+
+
+Offline acceptance additionally requires completed search state, independent expectations in both reports, current attachment objectKey/URL agreement with downloaded identity, and mapped raw values matching form data. This checks saved evidence consistency; it does not authenticate server freshness or replace conversational approval.
+
+When local changes are supplied, receiptPath must exist and its parsed JSON must equal the appended history row. The checker rereads the receipt; the caller must still reread the canonical manifest and supply its saved before/after state. Missing or divergent receipts fail acceptance.
+
+HTML evidence attachment exception (2026-10-30): text/html is accepted only for a current .html/.htm filename with an independently supplied expected size and SHA256. Both must match before persistence. Unlisted HTML, login/error pages and mismatched HTML still fail; JSON responses remain rejected except for the independently hash-bound .json evidence exception below. Existing schema and non-HTML behavior remain supported; no migration required.
+
+JSON evidence attachment exception (2026-11-02): application/json is accepted only for a current .json attachment independently listed by name, size and SHA256. Exact bytes must match before persistence; unmatched JSON error envelopes remain rejected. This extends the HTML exception without changing the schema.
+
+Option mappings include present to distinguish an absent raw field from null, an empty string or an empty selection. Preserve raw data for this distinction. API query success certifies retrieval consistency only. Apply the separate [Create API and UI field rules](publication.md) when assessing publication.
+
+
+Empty current inventory accepts explicit `UploadFiles: null` and `[]` while preserving the raw value. Both skip the historical list request; independent expected files still produce missing-file gaps. A missing key, undefined or invalid type remains unresolved and cannot be replaced by historical membership. See [current API observations](live-fields-api.md) for the new-ticket missing-key and DueDate limitations.
+
+The narrowly scoped `initialEmptyAttachments` create-journal proof exception is documented in [current API policy](live-fields-api.md). General missing membership still fails. Post-upload acceptance requires actual current inventory, never historical substitution.

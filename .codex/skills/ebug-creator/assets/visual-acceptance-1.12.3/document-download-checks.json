@@ -1,0 +1,177 @@
+[
+  {
+    "href": "references/pdr-verifier-handoff.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\pdr-verifier-handoff (1).md",
+    "sha256": "8eed8bf0e636d20bddd91463f7b422309802e750aa95dc85fd547c9596acc3c8",
+    "expected": "8eed8bf0e636d20bddd91463f7b422309802e750aa95dc85fd547c9596acc3c8",
+    "matched": true
+  },
+  {
+    "href": "references/owner-handoff-1.9.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\owner-handoff-1.9.md",
+    "sha256": "993ca94451f1de77ad677990710b3b32e6d7d38748fd4896a6f23189beb97ec4",
+    "expected": "993ca94451f1de77ad677990710b3b32e6d7d38748fd4896a6f23189beb97ec4",
+    "matched": true
+  },
+  {
+    "href": "references/browser-visual-acceptance-1.9.0.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\browser-visual-acceptance-1.9.0.md",
+    "sha256": "aba3d5b1cee7b64988679191a642f93469870f94cd1e53f86bfe76c295acf4c1",
+    "expected": "aba3d5b1cee7b64988679191a642f93469870f94cd1e53f86bfe76c295acf4c1",
+    "matched": true
+  },
+  {
+    "href": "references/filing-integrity.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\filing-integrity.md",
+    "sha256": "9112584360b96a8631483ef51fa46623ab0d9d0d5025efb92fe7f86190d7285d",
+    "expected": "9112584360b96a8631483ef51fa46623ab0d9d0d5025efb92fe7f86190d7285d",
+    "matched": true
+  },
+  {
+    "href": "CHANGELOG.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\CHANGELOG.md",
+    "sha256": "2d11cc675542cdb58e9e8e24fc7b2dd7a0375e2ce9a6b6b1731dcc0229388538",
+    "expected": "2d11cc675542cdb58e9e8e24fc7b2dd7a0375e2ce9a6b6b1731dcc0229388538",
+    "matched": true
+  },
+  {
+    "href": "references/browser-visual-acceptance-1.8.0.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\browser-visual-acceptance-1.8.0.md",
+    "sha256": "dbc6afbaeb4ad17e7c165876406f7c274bd51f1d51073d8fa2981dfff8511a7e",
+    "expected": "dbc6afbaeb4ad17e7c165876406f7c274bd51f1d51073d8fa2981dfff8511a7e",
+    "matched": true
+  },
+  {
+    "href": "references/ai-installation.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\ai-installation.md",
+    "sha256": "9073cfdd32c6607b8caeed6609d134176f028061e4e722ba504e0990d6ca39c3",
+    "expected": "9073cfdd32c6607b8caeed6609d134176f028061e4e722ba504e0990d6ca39c3",
+    "matched": true
+  },
+  {
+    "href": "SKILL.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\SKILL (1).md",
+    "sha256": "27973088a116359d457a611ed2c2bee22f447e9f2af8c6342cb6142b705bddf9",
+    "expected": "27973088a116359d457a611ed2c2bee22f447e9f2af8c6342cb6142b705bddf9",
+    "matched": true
+  },
+  {
+    "href": "references/attachment-delivery.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\attachment-delivery.md",
+    "sha256": "6a7292801b201234e28eeeb379f822be896d738dd7c56102000f6c89e3bba980",
+    "expected": "6a7292801b201234e28eeeb379f822be896d738dd7c56102000f6c89e3bba980",
+    "matched": true
+  },
+  {
+    "href": "references/profiles.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\profiles.md",
+    "sha256": "1a44af1f3b60c3ce8dafbeeb9110f3a7cfaaba22c485148dde2be754ee2317b3",
+    "expected": "1a44af1f3b60c3ce8dafbeeb9110f3a7cfaaba22c485148dde2be754ee2317b3",
+    "matched": true
+  },
+  {
+    "href": "references/pdr-diagnostics.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\pdr-diagnostics.md",
+    "sha256": "ac08c57a33b9eeb093f5af75f9614c6a6e98169e4a28efe132602ea1a7229d41",
+    "expected": "ac08c57a33b9eeb093f5af75f9614c6a6e98169e4a28efe132602ea1a7229d41",
+    "matched": true
+  },
+  {
+    "href": "references/offline-review-audit.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\offline-review-audit.md",
+    "sha256": "a6a58ef909b3ec0b334330330197323969fe519fc13265278e285cebd3688344",
+    "expected": "a6a58ef909b3ec0b334330330197323969fe519fc13265278e285cebd3688344",
+    "matched": true
+  },
+  {
+    "href": "references/sharing.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\sharing.md",
+    "sha256": "029fd1aeed5400548b06a1581ea67a4d1df4c14e7d72f10b145242afb8897f00",
+    "expected": "029fd1aeed5400548b06a1581ea67a4d1df4c14e7d72f10b145242afb8897f00",
+    "matched": true
+  },
+  {
+    "href": "references/publication.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\publication.md",
+    "sha256": "0525d5b2c931d8ef5e62cfb3f378e97bae396b96f3d28367c07f15e72ba78b65",
+    "expected": "0525d5b2c931d8ef5e62cfb3f378e97bae396b96f3d28367c07f15e72ba78b65",
+    "matched": true
+  },
+  {
+    "href": "references/before-after.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\before-after.md",
+    "sha256": "330c31e411953c96c41fd5cca9c87ae2e344262931da76e186d69a31a26631f2",
+    "expected": "330c31e411953c96c41fd5cca9c87ae2e344262931da76e186d69a31a26631f2",
+    "matched": true
+  },
+  {
+    "href": "references/rd-evidence.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\rd-evidence.md",
+    "sha256": "5eafaba54f7c5e6643474816ebe97b8b9076449562db5a349ec0fd351eca0a81",
+    "expected": "5eafaba54f7c5e6643474816ebe97b8b9076449562db5a349ec0fd351eca0a81",
+    "matched": true
+  },
+  {
+    "href": "references/reproduction.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\reproduction.md",
+    "sha256": "ffd1354c60bee1dfef559897fe41cf9031e75d373d396a12a4637f22c664ed58",
+    "expected": "ffd1354c60bee1dfef559897fe41cf9031e75d373d396a12a4637f22c664ed58",
+    "matched": true
+  },
+  {
+    "href": "references/severity.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\severity.md",
+    "sha256": "ec6ddf532032c1b672a5220cacbb95c702be167e4a53a173a29fedd94a179885",
+    "expected": "ec6ddf532032c1b672a5220cacbb95c702be167e4a53a173a29fedd94a179885",
+    "matched": true
+  },
+  {
+    "href": "references/writing.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\writing.md",
+    "sha256": "29fd43264b3729ea17d4aa599f682359adf34a8002e92d2c390955ac7bea8970",
+    "expected": "29fd43264b3729ea17d4aa599f682359adf34a8002e92d2c390955ac7bea8970",
+    "matched": true
+  },
+  {
+    "href": "references/batch-format.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\batch-format.md",
+    "sha256": "61e788691f5b18f5cc58e4644c2711dad9e7ad9272287e89fae23c0a7d6bfd90",
+    "expected": "61e788691f5b18f5cc58e4644c2711dad9e7ad9272287e89fae23c0a7d6bfd90",
+    "matched": true
+  },
+  {
+    "href": "examples/readonly-api-live-0057-0058.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\readonly-api-live-0057-0058.md",
+    "sha256": "d209a88df93dbd4242fc9e92bfff78605b2a49e8df358bb3d8a3ca511793b8ac",
+    "expected": "d209a88df93dbd4242fc9e92bfff78605b2a49e8df358bb3d8a3ca511793b8ac",
+    "matched": true
+  },
+  {
+    "href": "references/readonly-api.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\readonly-api.md",
+    "sha256": "d26bc3bbc71220984185dd88dd8ca60d8d8310dc9fd4b70b49194046cd4a2de7",
+    "expected": "d26bc3bbc71220984185dd88dd8ca60d8d8310dc9fd4b70b49194046cd4a2de7",
+    "matched": true
+  },
+  {
+    "href": "references/human-delivery.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\human-delivery.md",
+    "sha256": "3afcda39788da81e49ab8e89fae9a1d662dd31cbd9be92134762ed1fc024ae3c",
+    "expected": "3afcda39788da81e49ab8e89fae9a1d662dd31cbd9be92134762ed1fc024ae3c",
+    "matched": true
+  },
+  {
+    "href": "references/filing-checks.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\filing-checks.md",
+    "sha256": "57e9ba38bbb62e50c4cfc6495556c4bd4e4ccfef0692a35ba5430b73ee6a9893",
+    "expected": "57e9ba38bbb62e50c4cfc6495556c4bd4e4ccfef0692a35ba5430b73ee6a9893",
+    "matched": true
+  },
+  {
+    "href": "references/maintenance-1.10.md",
+    "path": "C:\\Users\\bill_kuo\\Downloads\\maintenance-1.10.md",
+    "sha256": "f0c58f03721a80b61d99188fcecbdec5f243245230453c36d8a53e240d1d251f",
+    "expected": "f0c58f03721a80b61d99188fcecbdec5f243245230453c36d8a53e240d1d251f",
+    "matched": true
+  }
+]

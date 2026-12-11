@@ -1,0 +1,157 @@
+{
+  "batch": {
+    "schemaVersion": 1,
+    "id": "synthetic-review-example",
+    "creator": "SIMULATED-NOT-A-USER",
+    "creatorProvenance": "Synthetic documentation example; no live account checked",
+    "method": "browser",
+    "maxAttachmentBytes": 5242880,
+    "limitSource": "Conservative offline default; live limit not verified",
+    "findings": [
+      {
+        "id": "F-01",
+        "sourceRefs": [
+          "synthetic example only"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "id": "DEMO-01",
+        "findingIds": [
+          "F-01"
+        ],
+        "source": "ad-hoc",
+        "disposition": "draft",
+        "reason": "Demonstrate a reviewable draft whose evidence is incomplete",
+        "title": "MyEdit 1.0 - [AIAgent] Synthetic offline workflow",
+        "description": "Repro Steps:\n1. Read synthetic fixture.\n\nResult:\nSynthetic result\n<Codex Reviewed>",
+        "feature": "Timeline",
+        "fullBuild": "SIMULATED-25.0.11.1007",
+        "severity": "3 Normal",
+        "owner": "RD",
+        "problemType": "UILayout",
+        "bugSource": "QA",
+        "previousBuild": "Unknown",
+        "target": {
+          "product": "MyEdit",
+          "productId": "SIMULATED",
+          "project": "SIMULATED",
+          "templateId": "SIMULATED-TEMPLATE",
+          "version": "1.0",
+          "buildNo": "1007",
+          "trCode": "SIMULATED-NOT-A-TR"
+        },
+        "expectedSourceRefs": [
+          "This tool example, not a product requirement"
+        ],
+        "attachments": [
+          {
+            "path": "source-media.sample.txt",
+            "group": "actual",
+            "sourceRefs": [
+              "synthetic actual bytes, not native evidence"
+            ]
+          }
+        ],
+        "requiredFixturePaths": [],
+        "dedupe": {
+          "beforeDraft": [
+            "synthetic query fixture"
+          ],
+          "beforeFile": [],
+          "matches": [],
+          "resolution": "synthetic only"
+        },
+        "generatedTestCase": false,
+        "reproduction": {
+          "status": "verified",
+          "descriptionSha256": "e35772422248990da77cdeebfb766499d4f50c0ffa76b77ff171d7d3eeed8f74",
+          "build": "SIMULATED-25.0.11.1007",
+          "executable": "SYNTHETIC-NOT-A-PRODUCT",
+          "sourceRefs": [
+            "SYNTHETIC lifecycle fixture, not native evidence"
+          ],
+          "stepSources": {
+            "1": [
+              "synthetic fixture"
+            ]
+          },
+          "preconditionSources": [
+            "synthetic fixture"
+          ],
+          "startingState": {
+            "kind": "fresh-project",
+            "details": "Synthetic offline fixture only",
+            "evidenceRefs": [
+              "synthetic fixture"
+            ]
+          },
+          "replay": {
+            "reproduced": true,
+            "result": "Synthetic symptom only; no real product run",
+            "evidenceRefs": [
+              "synthetic fixture"
+            ]
+          },
+          "requiredFiles": [],
+          "limitations": [
+            "All verified declarations are synthetic inputs for validator tests, not usable real filing evidence."
+          ]
+        },
+        "severityAssessment": {
+          "policy": "severity-definitions-2026-10-21",
+          "category": "ui-ux",
+          "level": "S3",
+          "criteria": [
+            "ui-ux.minor-visual-inconsistency"
+          ],
+          "rationale": "Synthetic example: a small spacing inconsistency does not block the demonstrated task and has low user impact.",
+          "evidence": {
+            "status": "sufficient",
+            "refs": [
+              "SYNTHETIC screenshot and successful task receipt; not native evidence"
+            ],
+            "limitations": [
+              "Documentation example only; no real issue or template verified"
+            ]
+          },
+          "remote": {
+            "field": "Severity(QA)",
+            "value": "SIMULATED-OPTION-3",
+            "label": "3 Normal",
+            "templateId": "SIMULATED-TEMPLATE",
+            "confirmed": true,
+            "observedRefs": [
+              "SYNTHETIC template receipt"
+            ],
+            "rationale": "Synthetic S3 maps to the displayed ordinal 3; remote label Normal is distinct from rubric Minor UI/UX."
+          }
+        },
+        "pdrDiagnostics": {
+          "incident": "other",
+          "replay": {
+            "startedAt": "2026-10-21T10:00:00+08:00",
+            "endedAt": "2026-10-21T10:01:00+08:00",
+            "build": "SIMULATED-25.0.11.1007",
+            "sourceRefs": [
+              "SYNTHETIC replay receipt"
+            ]
+          },
+          "userLog": {
+            "status": "missing",
+            "reason": "Synthetic example: no native PDR process was executed; no log was produced",
+            "sourceRefs": [
+              "SYNTHETIC inventory"
+            ]
+          }
+        },
+        "reproduce": {
+          "observed": 1,
+          "attempts": 1
+        }
+      }
+    ],
+    "executionPolicy": "receipts-v1"
+  }
+}

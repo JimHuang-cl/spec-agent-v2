@@ -1,0 +1,14 @@
+[
+  {
+    "name": "reference-preview",
+    "sha256": "685052c4134f1089177fbc324c5d2b39789bd11f8b9cc3fd34a8a2bc3a2d4903"
+  },
+  {
+    "name": "reference-long-preview",
+    "sha256": "c0000a39a76cea16df88e9b57db9dcfc730b446e9b15fa2d9403cab8bf897ebb"
+  },
+  {
+    "name": "new-only-preview",
+    "sha256": "ae1c1e6623b6d2af6dccdfae803fb05d2450d72444d3e621dc8d4bb0d2315d09"
+  }
+]

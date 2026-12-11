@@ -1,0 +1,163 @@
+{
+  "skillVersion": "1.8.0",
+  "status": "passed-scoped-local-browser",
+  "scope": [
+    "Quick Guide",
+    "generated English synthetic example",
+    "responsive desktop 1440x900",
+    "responsive 390x844 and 360x800",
+    "zoom/original-size/close",
+    "actual local MD downloads and byte comparison"
+  ],
+  "notCovered": [
+    "physical mobile/touch",
+    "real screenshot detail or Before/After scale",
+    "full batch review",
+    "video",
+    "remote eBug/API",
+    "PDR"
+  ],
+  "policyBlocked": false,
+  "remoteMutation": false,
+  "productExecution": false,
+  "commit": false,
+  "sourceIdentities": [
+    {
+      "path": ".codex/skills/ebug-creator/Quick-Guide.html",
+      "bytes": 35941,
+      "sha256": "249ee181a170c5a7cf8aa3fe91356fc498561ca1ab31db4d45991029e6206998"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/examples/human-delivery-english.sample.json",
+      "bytes": 2568,
+      "sha256": "fb9118bd12f9f8929fd21f28b4c5cff1f1822673f7c57fbc7ef3c0a468c41c8f"
+    },
+    {
+      "path": ".scratch/ebug-creator-upgrade-1.8.0/browser-english/SYNTHETIC-Evidence.html",
+      "bytes": 11038,
+      "sha256": "4ff1f5bc7f52acebaea158fc4f77bda68d9094d228e98d29bece796a3f9e6c11"
+    },
+    {
+      "path": ".scratch/ebug-creator-upgrade-1.8.0/browser-english/[For AI] SYNTHETIC-Reproduction.md",
+      "bytes": 2679,
+      "sha256": "92a822ac4fa0c4e4a8ed6b853f63c157c93be8845c6d469c885a8511b4e3bc52"
+    }
+  ],
+  "evidenceIdentities": [
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-1440-original.png",
+      "bytes": 44651,
+      "sha256": "8f285cd45e68075b6d9edcb1d10981e5f4a2e80d91d405a0a982ca6c71eeead6"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-1440-scope.png",
+      "bytes": 46789,
+      "sha256": "a1572a0a5d9cd88f30399ae16f971effde5dd09bb7f2fc49316d0e4332976549"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-1440-top.png",
+      "bytes": 51213,
+      "sha256": "192e97740aa9f9a21b9cd0d0125bdcadbea69cb821cf541c5b6fe254cb41fb0c"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-1440-zoom.png",
+      "bytes": 44143,
+      "sha256": "ec23ce1f51d9f74c3e7fb4ef603ed0fcf9f521db4ffac72289c3476b96b35a2b"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-360-original.png",
+      "bytes": 31147,
+      "sha256": "a5288638b4fa42191104be2f1bcb5bbc9b9be35fb66738f5fefe18b2dd5515f1"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-360-scope.png",
+      "bytes": 32128,
+      "sha256": "919f071ada1ba8fb97dbacd9d9c91a46aec14ff1d6745fc4438f72790bde94a5"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-360-top.png",
+      "bytes": 38152,
+      "sha256": "1d64d23148b1476b5b1561cd6998b92c7785ba6b946d2c6265ed686f5759a284"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-360-zoom.png",
+      "bytes": 30698,
+      "sha256": "0514b3f0f6774207492e981e72e4f5226ed9554df822932342b2f64fdc0149e9"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-390-original.png",
+      "bytes": 33868,
+      "sha256": "c1bbcd1704d716374cfdae4822cd906f4d0583dc6a839b87ae3d3e8d4451f336"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-390-scope.png",
+      "bytes": 35627,
+      "sha256": "d1fde4e63a7893ba684fe9b9f41730f35690fa2b3611538f91dc26c8170d2785"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-390-top.png",
+      "bytes": 39400,
+      "sha256": "41578957bcfceb914980383260aef45630342027b85db94c9f5d8b7b3b9e53f1"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/english-390-zoom.png",
+      "bytes": 33972,
+      "sha256": "eb0a7aea11f1b3d5f9d7cdaa5247a9fa096f3dd2bc0dcbd9b5feb0ed723f0324"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-1440-cards.png",
+      "bytes": 92786,
+      "sha256": "d4b6f014d36165ced3612b5ed10bb3d5915e0447798521bcc2cec0c113e9854c"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-1440-integrity.png",
+      "bytes": 147983,
+      "sha256": "676d836f98d15d44a4cfd5759409a4b569878ddcedc563008811bf58d03c8dfd"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-1440-top.png",
+      "bytes": 99124,
+      "sha256": "6e850ea905fb8b2df397185167a71e4a6aeb3524377a2028a5bea08cb79a4af5"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-360-cards.png",
+      "bytes": 42064,
+      "sha256": "0945581627c0640f385d281a91a4d731cd41869ee7dff4a3c68a6c7df60d29bc"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-360-integrity.png",
+      "bytes": 52169,
+      "sha256": "81d8d851b645d94e70736f495954add453f61738438cc14c4a8d18dac7c04559"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-360-top.png",
+      "bytes": 51387,
+      "sha256": "7e50316d65a3603407c2412e631d0610dce13726ad37e5c6cacc7688c0d0dbc8"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-390-cards.png",
+      "bytes": 44918,
+      "sha256": "6baa2589b6a636b96771606d7d6b8842a3e940db3818ed2249d1291a7a26809b"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-390-integrity.png",
+      "bytes": 58084,
+      "sha256": "24cb580708e0ba5c16573333ba4e79b6cd9e89944d33ccd2457b40020358b163"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/guide-390-top.png",
+      "bytes": 58084,
+      "sha256": "40155cc894a05281df2e5b2837f4fe0194f5ccec75cb895db9d8ad12677c5796"
+    },
+    {
+      "path": ".codex/skills/ebug-creator/assets/visual-acceptance-1.8.0/final-r3/browser-metrics.json",
+      "bytes": 10196,
+      "sha256": "863658d2420a1a46b1cef49046d3cd996c9b266633cca5b6e83e8bbd7ea38c28"
+    }
+  ],
+  "tests": {
+    "affected": "14/14 passed",
+    "repositoryTypeScript": "npx tsc --noEmit --pretty false: passed"
+  },
+  "completedAt": "2026-10-30T09:28:34.116614+00:00"
+}

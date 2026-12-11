@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": "synthetic-review-example",
+  "creator": "SIMULATED-NOT-A-USER",
+  "creatorProvenance": "Synthetic documentation example; no live account checked",
+  "method": "browser",
+  "maxAttachmentBytes": 5242880,
+  "limitSource": "Conservative offline default; live limit not verified",
+  "findings": [
+    {
+      "id": "F-01",
+      "sourceRefs": [
+        "synthetic example only"
+      ]
+    },
+    {
+      "id": "F-02",
+      "sourceRefs": [
+        "synthetic unresolved observation"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "id": "DEMO-01",
+      "findingIds": [
+        "F-01"
+      ],
+      "source": "spec",
+      "disposition": "draft",
+      "reason": "Demonstrate a reviewable draft whose evidence is incomplete",
+      "title": "PDR25.0.11 - [AIAgent][UI] Timeline: Synthetic review example",
+      "description": "Environment:\nSIMULATED-25.0.11.1007; offline documentation; no live TR verified.\n\nSummary:\n實際：這是離線示例，尚未收集原生測試結果。\n預期：證據不足時應暫緩發單。\n\nPreconditions:\nSynthetic demonstration; no product was run.\n\nRepro Steps:\n1. Read the synthetic \"Timeline\" example.\n2. Inspect the synthetic \"Evidence gaps\" list.\n\nResult:\nNo native result has been collected.\n\nExpect Result:\nMissing evidence keeps the issue on hold.\n\nReproducibility / Scope:\nNo native attempt claimed; this example is not a verified product bug.\n\nTechnical Notes:\nOffline demonstration only.\n<Codex Reviewed>",
+      "feature": "Timeline",
+      "fullBuild": "SIMULATED-25.0.11.1007",
+      "severity": "Not assessed",
+      "owner": "RD",
+      "problemType": "UILayout",
+      "bugSource": "QA",
+      "previousBuild": "Unknown",
+      "target": {
+        "product": "PowerDirector",
+        "productId": "SIMULATED",
+        "project": "SIMULATED",
+        "templateId": "SIMULATED",
+        "version": "25.0.11",
+        "buildNo": "1007",
+        "trCode": "SIMULATED-NOT-A-TR"
+      },
+      "expectedSourceRefs": [
+        "This tool example, not a product requirement"
+      ],
+      "attachments": [],
+      "requiredFixturePaths": [],
+      "dedupe": {
+        "beforeDraft": [],
+        "beforeFile": [],
+        "matches": [],
+        "resolution": "Live dedupe has not run"
+      },
+      "generatedTestCase": false,
+      "reproduction": {
+        "status": "unverified",
+        "sourceRefs": [],
+        "stepSources": {},
+        "preconditionSources": [],
+        "startingState": {
+          "kind": "fresh-project",
+          "details": "Synthetic state only",
+          "evidenceRefs": []
+        },
+        "requiredFiles": [],
+        "limitations": [
+          "No native replay, screenshots or video"
+        ]
+      },
+      "severityAssessment": {
+        "policy": "severity-definitions-2026-10-21",
+        "category": "ui-ux",
+        "level": "undetermined",
+        "criteria": [],
+        "rationale": "Synthetic draft: impact evidence has not been collected; no final grade assigned.",
+        "evidence": {
+          "status": "insufficient",
+          "refs": [],
+          "limitations": [
+            "Missing native task-impact observations"
+          ]
+        },
+        "remote": {
+          "field": "Severity(QA)",
+          "value": "",
+          "label": "",
+          "templateId": "SIMULATED",
+          "confirmed": false,
+          "observedRefs": [],
+          "rationale": "No live option mapping has been selected or confirmed; this incomplete example remains undetermined and on hold."
+        }
+      },
+      "descriptionLayout": "qa-v2",
+      "pdrDiagnostics": {
+        "incident": "other",
+        "replay": {
+          "startedAt": "2026-10-21T10:00:00+08:00",
+          "endedAt": "2026-10-21T10:01:00+08:00",
+          "build": "SIMULATED-25.0.11.1007",
+          "sourceRefs": [
+            "SYNTHETIC replay receipt"
+          ]
+        },
+        "userLog": {
+          "status": "missing",
+          "reason": "Synthetic example: no native PDR process was executed; no log was produced",
+          "sourceRefs": [
+            "SYNTHETIC inventory"
+          ]
+        }
+      }
+    },
+    {
+      "id": "DEMO-02",
+      "findingIds": [
+        "F-02"
+      ],
+      "source": "ad-hoc",
+      "disposition": "hold",
+      "reason": "Awaiting evidence and QA verdict; not a non-bug conclusion",
+      "generatedTestCase": false,
+      "attachments": [],
+      "requiredFixturePaths": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "version": "1.12.3",
+  "revision": "visual-verified-r2",
+  "receipt": "assets/visual-acceptance-1.12.3/acceptance-receipt.json",
+  "guideSha256": "62ac94a5394d2bbd96c26997c16cf353c70b82010c22443631ce8282db770867",
+  "scope": "Quick Guide only; supplement to historical development-stage pending records."
+}

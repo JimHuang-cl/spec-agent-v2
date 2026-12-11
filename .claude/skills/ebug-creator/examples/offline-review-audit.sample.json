@@ -1,0 +1,5 @@
+{
+  "batchPath": "batch.sample.json",
+  "reviewPath": "review.html",
+  "outputDir": "offline-acceptance"
+}

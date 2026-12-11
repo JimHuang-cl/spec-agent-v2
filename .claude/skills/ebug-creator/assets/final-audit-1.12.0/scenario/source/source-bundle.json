@@ -1,0 +1,50 @@
+{
+  "policy": "source-zip-v1",
+  "status": "prepared-not-approved",
+  "sourceBytes": 45,
+  "deliveredBytes": 595,
+  "limitBytes": 100000000,
+  "limitMeaning": "local packaging threshold; remote maximum unknown",
+  "uploadAdmission": "pending actual server capacity/readback",
+  "deliveredPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\source\\[Source] PORTABLE-1120-Repro.zip",
+  "sha256": "f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617",
+  "members": [
+    {
+      "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\input\\source.txt",
+      "member": "fixture/source.txt",
+      "sourceRefs": [
+        "synthetic input"
+      ],
+      "sha256": "3ed236e937ffe4f64df2ea5144aa95faae812fa522435950ef4d4d766c200483",
+      "bytes": 45
+    }
+  ],
+  "singleFileException": null,
+  "remoteMutation": false,
+  "attachments": [
+    {
+      "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\source\\[Source] PORTABLE-1120-Repro.zip",
+      "role": "source",
+      "group": "fixture",
+      "sourceRefs": [
+        "generated from explicit Source inventory"
+      ],
+      "taggedSource": {
+        "role": "source-project",
+        "originalPath": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\source\\[Source] PORTABLE-1120-Repro.zip",
+        "originalSha256": "f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617"
+      }
+    },
+    {
+      "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\input\\source.txt",
+      "group": "fixture",
+      "sourceRefs": [
+        "synthetic input"
+      ],
+      "archivedIn": {
+        "path": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario\\source\\[Source] PORTABLE-1120-Repro.zip",
+        "member": "fixture/source.txt"
+      }
+    }
+  ]
+}

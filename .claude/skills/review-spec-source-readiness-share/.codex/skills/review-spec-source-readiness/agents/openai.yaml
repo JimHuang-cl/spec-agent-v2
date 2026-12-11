@@ -1,0 +1,6 @@
+interface:
+  display_name: "Spec 來源準備度審查"
+  short_description: "生成 Contract 與 Test Case 前，檢查來源準備度並整理 PM 待確認決策"
+  default_prompt: "Use $review-spec-source-readiness to assess specification source readiness by journey and branch before generating Contracts or Test Cases."
+policy:
+  allow_implicit_invocation: false

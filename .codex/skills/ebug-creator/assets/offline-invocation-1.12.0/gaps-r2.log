@@ -1,0 +1,42 @@
+{
+  "batchDigest": "5da2aa3cac1fc4652622cf0cbc83e82872c2923d3d8522c0be604aa1827f9caf",
+  "gaps": {
+    "SYNTHETIC-INVOKE-1120": [
+      "Severity policy missing/outdated",
+      "Severity category must be functional or ui-ux",
+      "Severity level invalid",
+      "Severity grading rationale missing",
+      "Severity criterion missing",
+      "Severity evidence status missing",
+      "Severity evidence insufficient or unresolved; do not downgrade to S3",
+      "Severity evidence references missing",
+      "Severity evidence limitations must be an explicit string list",
+      "Severity remote mapping field missing",
+      "Severity remote mapping value missing",
+      "Severity remote mapping label missing",
+      "Severity remote mapping templateId missing",
+      "Severity remote mapping rationale missing",
+      "Severity remote options/mapping not confirmed from live template",
+      "Severity mapping template mismatch",
+      "Severity field differs from reviewed remote mapping",
+      "PDR severity mapping field must be Severity(QA)",
+      "PDR mapped ordinal differs from assessment level or explicit human decision",
+      "PDR diagnostic replay time/build evidence missing or mismatched",
+      "Linked eBug assessment/search missing",
+      "Before-draft remote dedupe not observed",
+      "Before-file remote dedupe not observed",
+      "Actual reproduction N/M unresolved",
+      "Missing evidence group: spec",
+      "Agentic Editor applicability/reason/source refs required",
+      "Linked eBug assessment/search missing",
+      "Final-text replay not verified",
+      "Description replay hash mismatch",
+      "Replay build/executable mismatch or missing",
+      "Replay/precondition source refs missing",
+      "Every ordered numbered step needs provenance",
+      "Starting-state provenance/evidence missing",
+      "Replay symptom/result evidence missing",
+      "Fixture not bound to replay: ../input/source.txt"
+    ]
+  }
+}

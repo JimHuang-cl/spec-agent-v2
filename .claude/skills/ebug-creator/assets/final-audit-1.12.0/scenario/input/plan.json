@@ -1,0 +1,87 @@
+{
+  "id": "PORTABLE-1120",
+  "source": "spec",
+  "environment": "Synthetic documentation only; no build/TR verified.",
+  "actual": "按鈕未對齊。",
+  "expected": "按鈕應對齊。",
+  "preconditions": "- Open the synthetic fixture; no product execution is authorized.",
+  "steps": [
+    "Open \"Generator\".",
+    "Inspect \"Apply\"."
+  ],
+  "scope": "- Not measured; build unverified; synthetic wording only.",
+  "limitations": [
+    "沒有重播證據、沒有遠端授權。"
+  ],
+  "detailedReproduction": "1. Synthetic complete ordered action source.\n2. No actual product replay performed.",
+  "technicalNotes": "Build / severity / diagnostic source details unavailable: synthetic example only.",
+  "images": [
+    {
+      "path": "synthetic.png",
+      "tag": "Result",
+      "caption": "合成示意用 1px 圖片，非產品證據。",
+      "sourceRefs": [
+        "synthetic fixture"
+      ],
+      "annotation": {
+        "width": 1,
+        "height": 1,
+        "boxes": [
+          {
+            "x": 0,
+            "y": 0,
+            "width": 1,
+            "height": 1
+          }
+        ],
+        "visuallyChecked": true,
+        "sourceRefs": [
+          "synthetic reviewed 1px region; not product evidence"
+        ]
+      }
+    }
+  ],
+  "codexReview": {
+    "sourceRefs": [
+      "Synthetic wording reviewed for documentation only; not a product review or filing approval"
+    ]
+  },
+  "filingChecks": {
+    "minimal": {
+      "status": "not-checked",
+      "reason": "合成範例，未執行 PDR；不能宣稱已簡化重現。",
+      "sourceRefs": []
+    },
+    "bilingual": {
+      "actualEnglish": "The button is misaligned.",
+      "actualChinese": "按鈕未對齊。",
+      "expectedEnglish": "The button should align.",
+      "expectedChinese": "按鈕應對齊。",
+      "reviewed": true,
+      "sourceRefs": [
+        "synthetic text review only"
+      ]
+    },
+    "routing": {
+      "category": "function",
+      "proposedOwner": "RD",
+      "reason": "合成功能實作問題；僅示範分派。",
+      "liveOptionRefs": [
+        "synthetic option; not a real form"
+      ]
+    },
+    "linked": {
+      "status": "unknown",
+      "searchRefs": [],
+      "reason": "Offline-only example; live search has not run.",
+      "items": [],
+      "policy": "recent-similar-v1",
+      "asOf": "2026-10-30T00:00:00Z"
+    }
+  },
+  "languagePolicy": {
+    "policy": "english-v1"
+  },
+  "presentationPolicy": "concise-zh-v1",
+  "tagPolicy": "attachment-tags-v1"
+}

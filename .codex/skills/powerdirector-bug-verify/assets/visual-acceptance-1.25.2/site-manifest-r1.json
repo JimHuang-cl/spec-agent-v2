@@ -1,0 +1,16 @@
+{
+  "files": [
+    {
+      "path": "pdr-verifier/link-target.html",
+      "sha256": "fed9fdb426694227263ee846ee4cb4099282c5d3dbd36f5a8d1baf01efa592b3"
+    },
+    {
+      "path": "pdr-verifier/visual-gap.html",
+      "sha256": "11beddba1aa9514f3fbf0022ac31094f3689dc65bd45a6db97fe7ef66dd9f6f1"
+    },
+    {
+      "path": "pdr-verifier/visual-main.html",
+      "sha256": "121f5230aaa0d817b006b21dd5ddc51dca99f8d0f40c7856266ead4cb019cdfd"
+    }
+  ]
+}

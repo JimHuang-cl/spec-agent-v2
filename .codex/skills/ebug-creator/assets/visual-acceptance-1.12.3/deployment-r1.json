@@ -1,0 +1,15 @@
+{
+  "id": "appgdep_6ae827f055f88191ab011c693776c9a9",
+  "project_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b",
+  "title": "eBug Creator 1.11.1 Private Visual Acceptance",
+  "version_id": "appgprj_6ae7e992ac108191adf68eb814c2a77b~appgver_6dab68558fb081918af744b86db6052e",
+  "type": "publish",
+  "status": "succeeded",
+  "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site",
+  "has_mcp": false,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": "site---6ae7e992ac108191adf68eb814c2a77b",
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-11-02T06:04:49.386118+00:00"
+}

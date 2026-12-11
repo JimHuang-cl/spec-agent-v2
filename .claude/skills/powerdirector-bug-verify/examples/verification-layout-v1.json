@@ -1,0 +1,25 @@
+{
+  "title": "SYNTHETIC-LAYOUT｜新版 verification 排版範例（非產品證據）",
+  "overview": {
+    "problem": "純排版示例，圖片為既有合成素材，不代表產品缺陷。",
+    "expected": "同測項左舊右新，手機舊上新下；加測及版本圖分區。",
+    "verdict": "未執行",
+    "result": "僅示範排版，不提供 QA 判定或發布授權。",
+    "limitations": "合成圖片，非產品證據；缺新版 v3 結果契約，不可採作新發布證明。",
+    "provenance": "此分享包的相對路徑合成素材；與四筆真實歷史驗收封存分開。"
+  },
+  "comparison": [{"item":"合成測項 A","baseline":"僅示例","old":"合成舊狀態","new":"合成新狀態","basis":"不宣稱修復或實測"}],
+  "images": [
+    {"id":"old","path":"browser-visual-1.25.2/synthetic-before.png","title":"合成舊狀態","explanation":"非產品證據：合成示例舊圖。"},
+    {"id":"new","path":"browser-visual-1.25.2/synthetic-after.png","title":"合成新狀態","explanation":"非產品證據：合成示例新圖。"},
+    {"id":"extension","path":"browser-visual-1.25.2/synthetic-after.png","title":"合成新版加測","explanation":"僅示範沒有舊版對照時的獨立加測區。"},
+    {"id":"environment","path":"browser-visual-1.25.2/synthetic-portrait.png","title":"合成環境圖","explanation":"純排版素材，不是真實 About 畫面。"}
+  ],
+  "evidence_groups": [
+    {"title":"同測項 A","scope":"original","conditions":"合成同一測項，並非真實產品操作。","conclusion":"預設由明列角色排為左舊右新；未指定 layout。","images":[{"id":"old","label":"合成舊版","side":"old"},{"id":"new","label":"合成新版","side":"new"}]},
+    {"title":"獨立加測示例","scope":"extension","conclusion":"只提供新版示例，預設單圖，不補造舊版。","images":[{"id":"extension","label":"合成新版加測"}]},
+    {"title":"版本與環境示例","scope":"environment","conclusion":"環境證據置於原案與加測之後。","images":[{"id":"environment","label":"合成環境圖，非 About"}]}
+  ],
+  "videos": [],
+  "video_note": "純排版示例，不需要影片，也未完成任何動態證據驗收。"
+}

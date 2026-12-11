@@ -1,0 +1,8 @@
+{
+  "at": "2026-11-02T04:00:39.136Z",
+  "guideAnchor": true,
+  "flowLink": true,
+  "returnQuickGuide": true,
+  "narrowImagesLoaded": true,
+  "note": "Earlier immediate post-reload images false resolved after normal page rendering; no source fix required."
+}

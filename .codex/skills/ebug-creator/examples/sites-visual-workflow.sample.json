@@ -1,0 +1,82 @@
+{
+  "policy": "sites-private-visual-v1",
+  "currentDenied": false,
+  "sameOperationProhibited": false,
+  "scopeUnclear": false,
+  "historicalFileDenied": true,
+  "authority": {
+    "publication": true,
+    "siteRepositoryCommitPush": true,
+    "memoryOnlySitesCredential": true,
+    "messageRef": "SYNTHETIC scoped authority only; not live permission"
+  },
+  "site": {
+    "projectId": "SYNTHETIC-SITE-NOT-A-REAL-ID",
+    "registration": "confirmed",
+    "audience": "owner-private",
+    "expectedOrigin": "https://private.example.invalid",
+    "sourceRefs": [
+      "SYNTHETIC native Site metadata; replace with actual observations"
+    ]
+  },
+  "route": {
+    "state": "login-required",
+    "sourceRefs": [
+      "SYNTHETIC permitted private HTTPS normal login gate"
+    ]
+  },
+  "source": {
+    "authMode": "unknown",
+    "checkoutPath": "/synthetic/site/source",
+    "observedGitRoot": null,
+    "mainRepositoryRoot": "/synthetic/main",
+    "manifestProjectId": null,
+    "dirty": true,
+    "localCommit": null,
+    "pushedCommit": null,
+    "pushOutcome": "not-started",
+    "archiveCommit": null
+  },
+  "deployment": {
+    "state": "not-started",
+    "commit": null,
+    "receiptRef": ""
+  },
+  "access": {
+    "verified": false,
+    "contentDigest": "",
+    "sourceRefs": []
+  },
+  "contentDigest": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "browser": {
+    "policy": "internal-first-v1",
+    "operation": "SYNTHETIC private visual task",
+    "policyDenied": false,
+    "outcome": "not-started",
+    "internal": {
+      "login": "needs-human",
+      "functionality": "supported",
+      "sourceRefs": [
+        "SYNTHETIC current tool observation"
+      ]
+    },
+    "chrome": {
+      "authorized": false,
+      "loginReady": false,
+      "functionalitySupported": false
+    }
+  },
+  "required": [
+    {
+      "page": "/Quick-Guide",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "page": "/Quick-Guide",
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "observations": []
+}

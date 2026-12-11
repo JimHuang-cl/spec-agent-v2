@@ -1,0 +1,4 @@
+interface:
+  display_name: "eBug 發單"
+  short_description: "整合 Spec Agent 與探索發現的 eBug 草稿、批次審核、查重、發單與回寫"
+  default_prompt: "使用 $ebug-creator，將指定問題整理為可審核的 eBug 批次，依目前授權完成發單與回寫。"

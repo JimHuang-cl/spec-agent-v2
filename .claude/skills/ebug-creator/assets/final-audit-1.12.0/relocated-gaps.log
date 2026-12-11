@@ -1,0 +1,33 @@
+{
+  "batchDigest": "45f909345259ecf94bafcfc1099357e7f272c71f90227ec4440681032386a5b4",
+  "gaps": {
+    "PORTABLE-1120": [
+      "Severity undetermined; keep on hold",
+      "Severity criterion missing",
+      "Severity evidence insufficient or unresolved; do not downgrade to S3",
+      "Severity evidence references missing",
+      "Severity remote mapping value missing",
+      "Severity remote mapping label missing",
+      "Severity remote options/mapping not confirmed from live template",
+      "Severity field differs from reviewed remote mapping",
+      "PDR mapped ordinal differs from assessment level or explicit human decision",
+      "PDR diagnostic replay time/build evidence missing or mismatched",
+      "Linked eBug assessment/search missing",
+      "Before-draft remote dedupe not observed",
+      "Before-file remote dedupe not observed",
+      "Actual reproduction N/M unresolved",
+      "Missing evidence group: spec",
+      "Agentic Editor applicability/reason/source refs required",
+      "Linked eBug assessment/search missing",
+      "Final-text replay not verified",
+      "Description replay hash mismatch",
+      "Replay build/executable mismatch or missing",
+      "Replay/precondition source refs missing",
+      "Every ordered numbered step needs provenance",
+      "Starting-state provenance/evidence missing",
+      "Replay symptom/result evidence missing",
+      "Starting attachment hashes missing",
+      "Fixture not bound to replay: input/source.txt"
+    ]
+  }
+}

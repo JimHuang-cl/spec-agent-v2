@@ -1,0 +1,535 @@
+{
+  "requests": 132,
+  "denied": 132,
+  "results": [
+    {
+      "path": "/",
+      "status": 401
+    },
+    {
+      "path": "/Quick-Guide",
+      "status": 401
+    },
+    {
+      "path": "/references/sites-visual-workflow",
+      "status": 401
+    },
+    {
+      "path": "/assets/codex-recognition-1.12.0/initialize-response.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/codex-recognition-1.12.0/recognition-receipt.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/ebug-workflow-comparison.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/final-audit-1.12.0/audit-receipt.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/final-audit-1.12.0/npm-test-round3.log",
+      "status": 401
+    },
+    {
+      "path": "/assets/final-audit-1.12.0/portable-scenario-verification.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/final-audit-1.12.0/scenario/batch.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/final-audit-1.12.0/scenario/review.assets/f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617.zip",
+      "status": 401
+    },
+    {
+      "path": "/assets/final-audit-1.12.0/scenario/review.html",
+      "status": 401
+    },
+    {
+      "path": "/assets/offline-invocation-1.12.0/invocation-receipt.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/offline-invocation-1.12.0/project/output/batch-r2.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/offline-invocation-1.12.0/project/output/Description.txt",
+      "status": 401
+    },
+    {
+      "path": "/assets/offline-invocation-1.12.0/project/output/review-r2.assets/121b1c7df41b8936ec24ed886468ae530d2b63980a07d9a766791e044624af30.zip",
+      "status": 401
+    },
+    {
+      "path": "/assets/offline-invocation-1.12.0/project/output/review-r2.html",
+      "status": 401
+    },
+    {
+      "path": "/assets/severity-definitions.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/standalone-acceptance-1.12.0/standalone-results.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/guide-narrow-section.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/receipts/acceptance-receipt.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/receipts/anonymous-access.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/receipts/browser/final-r2/interaction-checks.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/receipts/browser/final-r2/metrics.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/receipts/final-source-manifest.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/receipts/native-final-receipt.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.12.0/sites-flow-desktop.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.6.5/evidence-mobile-zoom-fixed.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.6.5/guide-desktop-bottom-fixed.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.6.5/guide-mobile-flow-end-final.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.6.5/review-mobile-final.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/browser-metrics.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/evidence-mobile-zoom.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/guide-desktop.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/guide-mobile-390.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/review-desktop-checks.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/review-mobile-header.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.7.2/video-mobile.jpg",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.8.0/browser-metrics.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.8.0/final-r3/browser-metrics.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.8.0/final-r3/english-360-original.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.8.0/final-r3/english-390-top.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.8.0/final-r3/guide-1440-cards.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.8.0/final-r3/guide-360-top.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.9.0/final-r2/browser-metrics.json",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.9.0/final-r2/guide-390-source-policy.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.9.0/final-r2/source-1440-package.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.9.0/final-r2/source-390-members.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.9.0/final-r2/status-1440-top.png",
+      "status": 401
+    },
+    {
+      "path": "/assets/visual-acceptance-1.9.0/final-r2/status-360-history.png",
+      "status": 401
+    },
+    {
+      "path": "/CHANGELOG.md",
+      "status": 401
+    },
+    {
+      "path": "/examples/batch.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/bf045-publication.md",
+      "status": 401
+    },
+    {
+      "path": "/examples/browser-lifecycle-checklist.md",
+      "status": 401
+    },
+    {
+      "path": "/examples/human-delivery-english.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/linked-readback-related.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/linked-readback.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/offline-review-writeback.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/profile-save-maintenance.md",
+      "status": 401
+    },
+    {
+      "path": "/examples/readonly-api-live-0057-0058.md",
+      "status": 401
+    },
+    {
+      "path": "/examples/readonly-api-live-acceptance.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/readonly-api.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/save-profile-historical.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/save-target.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/source-bundle.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/ui-04-comparison-preview.html",
+      "status": 401
+    },
+    {
+      "path": "/examples/workflow.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/writing-functional.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/examples/writing.sample.json",
+      "status": 401
+    },
+    {
+      "path": "/index.html",
+      "status": 401
+    },
+    {
+      "path": "/Quick-Guide.html",
+      "status": 401
+    },
+    {
+      "path": "/references/ai-installation.md",
+      "status": 401
+    },
+    {
+      "path": "/references/attachment-delivery.md",
+      "status": 401
+    },
+    {
+      "path": "/references/batch-format.md",
+      "status": 401
+    },
+    {
+      "path": "/references/before-after.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-routing.html",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-routing.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.10.1.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.11.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.11.1.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.6.5.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.7.2.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.8.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/browser-visual-acceptance-1.9.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/capabilities.md",
+      "status": 401
+    },
+    {
+      "path": "/references/codex-recognition-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/delivery-audit-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/filing-checks.md",
+      "status": 401
+    },
+    {
+      "path": "/references/filing-integrity.md",
+      "status": 401
+    },
+    {
+      "path": "/references/final-audit-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/guide-sync.md",
+      "status": 401
+    },
+    {
+      "path": "/references/human-delivery.md",
+      "status": 401
+    },
+    {
+      "path": "/references/local-tools.md",
+      "status": 401
+    },
+    {
+      "path": "/references/maintenance-1.10.md",
+      "status": 401
+    },
+    {
+      "path": "/references/offline-invocation-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/offline-review-audit.md",
+      "status": 401
+    },
+    {
+      "path": "/references/owner-handoff-1.9.md",
+      "status": 401
+    },
+    {
+      "path": "/references/pdr-diagnostics.md",
+      "status": 401
+    },
+    {
+      "path": "/references/pdr-verifier-handoff.md",
+      "status": 401
+    },
+    {
+      "path": "/references/policy-scope-correction.html",
+      "status": 401
+    },
+    {
+      "path": "/references/policy-scope-correction.md",
+      "status": 401
+    },
+    {
+      "path": "/references/private-visual.html",
+      "status": 401
+    },
+    {
+      "path": "/references/private-visual.md",
+      "status": 401
+    },
+    {
+      "path": "/references/profiles.md",
+      "status": 401
+    },
+    {
+      "path": "/references/publication.md",
+      "status": 401
+    },
+    {
+      "path": "/references/rd-evidence.md",
+      "status": 401
+    },
+    {
+      "path": "/references/rd-transfer.md",
+      "status": 401
+    },
+    {
+      "path": "/references/readonly-api.md",
+      "status": 401
+    },
+    {
+      "path": "/references/repository-rules-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/reproduction.md",
+      "status": 401
+    },
+    {
+      "path": "/references/severity.md",
+      "status": 401
+    },
+    {
+      "path": "/references/sharing.md",
+      "status": 401
+    },
+    {
+      "path": "/references/sites-live-auth-1.11.1.md",
+      "status": 401
+    },
+    {
+      "path": "/references/sites-visual-workflow.html",
+      "status": 401
+    },
+    {
+      "path": "/references/sites-visual-workflow.md",
+      "status": 401
+    },
+    {
+      "path": "/references/standalone-acceptance-1.12.0.md",
+      "status": 401
+    },
+    {
+      "path": "/references/writing-format-spec.md",
+      "status": 401
+    },
+    {
+      "path": "/references/writing-lessons-learned.md",
+      "status": 401
+    },
+    {
+      "path": "/references/writing-worked-example.md",
+      "status": 401
+    },
+    {
+      "path": "/references/writing.md",
+      "status": 401
+    },
+    {
+      "path": "/rules/browser-routing.html",
+      "status": 401
+    },
+    {
+      "path": "/rules/browser-routing.md",
+      "status": 401
+    },
+    {
+      "path": "/rules/browser-visual-acceptance-1.11.1.md",
+      "status": 401
+    },
+    {
+      "path": "/rules/policy-scope-correction.html",
+      "status": 401
+    },
+    {
+      "path": "/rules/policy-scope-correction.md",
+      "status": 401
+    },
+    {
+      "path": "/rules/private-visual.html",
+      "status": 401
+    },
+    {
+      "path": "/rules/private-visual.md",
+      "status": 401
+    },
+    {
+      "path": "/rules/sites-live-auth-1.11.1.md",
+      "status": 401
+    },
+    {
+      "path": "/rules/sites-visual-workflow.html",
+      "status": 401
+    },
+    {
+      "path": "/rules/sites-visual-workflow.md",
+      "status": 401
+    },
+    {
+      "path": "/SKILL.md",
+      "status": 401
+    }
+  ],
+  "scope": "Fresh r2 anonymous GETs; no cookies/auth; response bodies not retained."
+}

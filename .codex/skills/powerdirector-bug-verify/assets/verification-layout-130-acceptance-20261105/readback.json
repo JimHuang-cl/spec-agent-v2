@@ -1,0 +1,271 @@
+{
+  "version": "1.30.0",
+  "observed_at": "2026-11-05T09:10:31.442Z",
+  "site_access": {
+    "mode": "custom",
+    "allowed_accounts": 1,
+    "allowed_groups": 0,
+    "external_visitors": 0,
+    "role": "owner"
+  },
+  "configured_sizes": {
+    "desktop": [
+      1365,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "cases": [
+    {
+      "template": "new_only",
+      "mode": "desktop",
+      "client_width": 1350,
+      "single_or_reference_order_passed": true,
+      "old_not_executed_notice": true,
+      "old_result_column": false,
+      "whole_page_overflow": false,
+      "all_images_loaded": true,
+      "image_count": 3,
+      "viewer_all_images": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "56%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "90%",
+        "plus": "113%",
+        "minus": "90%",
+        "actual": "100%",
+        "fit": "90%",
+        "closed": true
+      }
+    },
+    {
+      "template": "new_only",
+      "mode": "mobile",
+      "client_width": 375,
+      "single_or_reference_order_passed": true,
+      "old_not_executed_notice": true,
+      "old_result_column": false,
+      "whole_page_overflow": false,
+      "all_images_loaded": true,
+      "image_count": 3,
+      "viewer_all_images": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "53%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "30%",
+        "plus": "38%",
+        "minus": "30%",
+        "actual": "100%",
+        "fit": "30%",
+        "closed": true
+      }
+    },
+    {
+      "template": "reference",
+      "mode": "desktop",
+      "client_width": 1350,
+      "single_or_reference_order_passed": true,
+      "old_not_executed_notice": true,
+      "old_result_column": false,
+      "whole_page_overflow": false,
+      "all_images_loaded": true,
+      "image_count": 4,
+      "viewer_all_images": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "90%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 4,
+          "actual": "100%",
+          "fit": "56%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "90%",
+        "plus": "113%",
+        "minus": "90%",
+        "actual": "100%",
+        "fit": "90%",
+        "closed": true
+      }
+    },
+    {
+      "template": "reference",
+      "mode": "mobile",
+      "client_width": 375,
+      "single_or_reference_order_passed": true,
+      "old_not_executed_notice": true,
+      "old_result_column": false,
+      "whole_page_overflow": false,
+      "all_images_loaded": true,
+      "image_count": 4,
+      "viewer_all_images": [
+        {
+          "index": 1,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 2,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 3,
+          "actual": "100%",
+          "fit": "30%",
+          "loaded": true,
+          "closed": true
+        },
+        {
+          "index": 4,
+          "actual": "100%",
+          "fit": "53%",
+          "loaded": true,
+          "closed": true
+        }
+      ],
+      "first_image_zoom": {
+        "before": "30%",
+        "plus": "38%",
+        "minus": "30%",
+        "actual": "100%",
+        "fit": "30%",
+        "closed": true
+      }
+    }
+  ],
+  "reference_geometry": {
+    "desktop": {
+      "x": [
+        109,
+        684
+      ],
+      "y": [
+        1114,
+        1114
+      ],
+      "card_width": 557
+    },
+    "mobile": {
+      "x": [
+        28,
+        28
+      ],
+      "y": [
+        -1031,
+        -599
+      ],
+      "card_width": 319
+    },
+    "note": "Viewport-relative rectangles; negative y means the page was scrolled, not clipped content."
+  },
+  "limits": [
+    "Synthetic layout evidence, not PDR product verification or publication-v3 lifecycle proof.",
+    "Browser dimensions simulated; physical phone/touch gestures not tested.",
+    "Plus/minus tested on first image per variant and viewport; all 7 image cards opened, 100%, fit and closed in both sizes (14 image-viewer runs).",
+    "Screenshots inspected in actual CUA outputs; not saved locally as browser screenshot files."
+  ],
+  "nonblocking_observation": "Baseline source row adds height above the left image on desktop; card tops align, image tops differ slightly. Labels remain readable; no clipping/overflow.",
+  "preview_commit": "1dd984938bd501e27638b860097e197741c91867",
+  "temporary_cleanup": {
+    "confirmed": true,
+    "browser_observed_at": "2026-11-05T09:12:57.166Z",
+    "server_updated_at": "2026-11-05T09:13:02.226293+00:00",
+    "blank_commit": "3644e7652550c7858b67e16067bdfa4cdd7946fc",
+    "routes": [
+      "/",
+      "/new-only-preview",
+      "/reference-preview",
+      "/VDE261101P0004",
+      "/VDE261020P0009",
+      "/VDE261027P0018",
+      "/VDE260903-0040"
+    ],
+    "all_blank": true,
+    "private_history_may_remain": true,
+    "clock_note": "Browser and server clocks recorded independently; browser readback executed after successful blank deployment response."
+  },
+  "ebug_attachment_comment_qr_changes": 0,
+  "automation_incident": "Chrome connection changed while normal owner sign-in completed; recovered same Bill Chrome profile and confirmed signed-in private page. No bypass token or access weakening used.",
+  "acceptance_scope": "Two synthetic 1.30.0 HTML variants, four viewport cases, 14 per-image viewer runs; first image per variant/viewport also plus/minus.",
+  "tested_artifacts": [
+    {
+      "name": "new-only-preview",
+      "sha256": "09cc531803e2cbb4e4ba12dacd8eed9ad240d2896af59e8067ad5497581c7cf2",
+      "bytes": 89240
+    },
+    {
+      "name": "reference-preview",
+      "sha256": "0b4b5aa861c32cfb57506c77866ad4c7fe0da18cd73b3c81fb58b584459671dc",
+      "bytes": 113088
+    }
+  ]
+}

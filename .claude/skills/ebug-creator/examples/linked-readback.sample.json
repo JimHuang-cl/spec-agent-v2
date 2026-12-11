@@ -1,0 +1,36 @@
+{
+  "filingChecks": {
+    "minimal": {
+      "status": "not-checked",
+      "reason": "合成範例，未執行 PDR；不能宣稱已簡化重現。",
+      "sourceRefs": []
+    },
+    "bilingual": {
+      "actualEnglish": "The button is misaligned.",
+      "actualChinese": "按鈕未對齊。",
+      "expectedEnglish": "The button should align.",
+      "expectedChinese": "按鈕應對齊。",
+      "reviewed": true,
+      "sourceRefs": [
+        "synthetic text review only"
+      ]
+    },
+    "routing": {
+      "category": "function",
+      "proposedOwner": "RD",
+      "reason": "合成功能實作問題；僅示範分派。",
+      "liveOptionRefs": [
+        "synthetic option; not a real form"
+      ]
+    },
+    "linked": {
+      "status": "none",
+      "searchRefs": [
+        "synthetic search; no remote query performed"
+      ],
+      "reason": "合成資料沒有關聯單，不代表真實查重。",
+      "items": []
+    }
+  },
+  "actualCodes": []
+}

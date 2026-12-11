@@ -1,0 +1,1 @@
+{"policy": "source-zip-v1", "id": "SYNTHETIC-INVOKE-1120", "files": [{"path": "source.txt", "member": "fixture/source.txt", "sourceRefs": ["Current offline synthetic input"]}]}

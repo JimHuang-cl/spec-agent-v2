@@ -1,0 +1,354 @@
+{
+  "batch": {
+    "schemaVersion": 1,
+    "id": "portable-share-audit-1120",
+    "creator": "SIMULATED-NOT-A-USER",
+    "creatorProvenance": "Synthetic documentation example; no live account checked",
+    "method": "browser",
+    "maxAttachmentBytes": 5242880,
+    "limitSource": "Conservative offline default; live limit not verified",
+    "findings": [
+      {
+        "id": "F-01",
+        "sourceRefs": [
+          "synthetic example only"
+        ]
+      }
+    ],
+    "issues": [
+      {
+        "id": "PORTABLE-1120",
+        "findingIds": [
+          "F-01"
+        ],
+        "source": "spec",
+        "disposition": "draft",
+        "reason": "Synthetic-only offline package validation",
+        "title": "PDR25.0.11 - [AIAgent][UI] Synthetic portable draft",
+        "description": "Environment:\nSynthetic documentation only; no build/TR verified.\n\nSummary:\n實際：按鈕未對齊。\n預期：按鈕應對齊。\n\nPreconditions:\n- Open the synthetic fixture; no product execution is authorized.\n\nRepro Steps:\n1. Open \"Generator\".\n2. Inspect \"Apply\".\n\nResult:\nThe button is misaligned.\n中文摘要：按鈕未對齊。\n\nExpect Result:\nThe button should align.\n中文摘要：按鈕應對齊。\n\nReproducibility / Scope:\n- Not measured; build unverified; synthetic wording only.\n\nAttachments:\nDetailed reproduction and technical notes (download from HTML):\"[For AI] PORTABLE-1120-Reproduction.md\"\nEvidence images and captions:\"[Evidence] PORTABLE-1120-Evidence.html\"\n\n<Codex Reviewed>\n",
+        "feature": "Timeline",
+        "fullBuild": "UNVERIFIED-SYNTHETIC",
+        "severity": "Not assessed",
+        "owner": "RD",
+        "problemType": "UILayout",
+        "bugSource": "QA",
+        "previousBuild": "Unknown",
+        "target": {
+          "product": "PowerDirector",
+          "productId": "SIMULATED",
+          "project": "SIMULATED",
+          "templateId": "SIMULATED",
+          "version": "25.0.11",
+          "buildNo": "1007",
+          "trCode": "SIMULATED-NOT-A-TR"
+        },
+        "expectedSourceRefs": [
+          "This tool example, not a product requirement"
+        ],
+        "attachments": [
+          {
+            "path": "human/[For AI] PORTABLE-1120-Reproduction.md",
+            "group": "diagnostic",
+            "embeddedIn": {
+              "path": "human/[Evidence] PORTABLE-1120-Evidence.html",
+              "kind": "html-md"
+            },
+            "sourceRefs": [
+              "generated from supplied reproduction source"
+            ]
+          },
+          {
+            "path": "human/[Evidence] PORTABLE-1120-Evidence.html",
+            "role": "evidence",
+            "group": "diagnostic",
+            "sourceRefs": [
+              "generated from source image bytes"
+            ]
+          },
+          {
+            "path": "human/[Result] 01-synthetic.png",
+            "embeddedIn": {
+              "path": "human/[Evidence] PORTABLE-1120-Evidence.html",
+              "kind": "html-image"
+            },
+            "group": "actual",
+            "sourceRefs": [
+              "synthetic fixture"
+            ]
+          },
+          {
+            "path": "source/[Source] PORTABLE-1120-Repro.zip",
+            "role": "source",
+            "group": "fixture",
+            "sourceRefs": [
+              "generated from explicit Source inventory"
+            ],
+            "taggedSource": {
+              "role": "source-project",
+              "originalPath": "source/[Source] PORTABLE-1120-Repro.zip",
+              "originalSha256": "f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617"
+            }
+          },
+          {
+            "path": "input/source.txt",
+            "group": "fixture",
+            "sourceRefs": [
+              "synthetic input"
+            ],
+            "archivedIn": {
+              "path": "source/[Source] PORTABLE-1120-Repro.zip",
+              "member": "fixture/source.txt"
+            }
+          }
+        ],
+        "requiredFixturePaths": [
+          "input/source.txt"
+        ],
+        "dedupe": {
+          "beforeDraft": [],
+          "beforeFile": [],
+          "matches": [],
+          "resolution": "Offline-only; no query performed"
+        },
+        "generatedTestCase": false,
+        "reproduction": {
+          "status": "unverified",
+          "sourceRefs": [],
+          "limitations": [
+            "No product execution or native replay."
+          ]
+        },
+        "severityAssessment": {
+          "policy": "severity-definitions-2026-10-21",
+          "category": "ui-ux",
+          "level": "undetermined",
+          "criteria": [],
+          "rationale": "Synthetic draft: impact evidence has not been collected; no final grade assigned.",
+          "evidence": {
+            "status": "insufficient",
+            "refs": [],
+            "limitations": [
+              "Missing native task-impact observations"
+            ]
+          },
+          "remote": {
+            "field": "Severity(QA)",
+            "value": "",
+            "label": "",
+            "templateId": "SIMULATED",
+            "confirmed": false,
+            "observedRefs": [],
+            "rationale": "No live option mapping has been selected or confirmed; this incomplete example remains undetermined and on hold."
+          }
+        },
+        "descriptionLayout": "qa-v3",
+        "pdrDiagnostics": {
+          "incident": "other",
+          "replay": {
+            "startedAt": "2026-10-21T10:00:00+08:00",
+            "endedAt": "2026-10-21T10:01:00+08:00",
+            "build": "SIMULATED-25.0.11.1007",
+            "sourceRefs": [
+              "SYNTHETIC replay receipt"
+            ]
+          },
+          "userLog": {
+            "status": "missing",
+            "reason": "Synthetic example: no native PDR process was executed; no log was produced",
+            "sourceRefs": [
+              "SYNTHETIC inventory"
+            ]
+          }
+        },
+        "originPolicy": "exclusive-v1",
+        "presentationPolicy": "concise-zh-v1",
+        "tagPolicy": "attachment-tags-v1",
+        "languagePolicy": {
+          "policy": "english-v1"
+        },
+        "filingPolicy": "review-v1",
+        "filingChecks": {
+          "minimal": {
+            "status": "not-checked",
+            "reason": "合成範例，未執行 PDR；不能宣稱已簡化重現。",
+            "sourceRefs": []
+          },
+          "bilingual": {
+            "actualEnglish": "The button is misaligned.",
+            "actualChinese": "按鈕未對齊。",
+            "expectedEnglish": "The button should align.",
+            "expectedChinese": "按鈕應對齊。",
+            "reviewed": true,
+            "sourceRefs": [
+              "synthetic text review only"
+            ]
+          },
+          "routing": {
+            "category": "function",
+            "proposedOwner": "RD",
+            "reason": "合成功能實作問題；僅示範分派。",
+            "liveOptionRefs": [
+              "synthetic option; not a real form"
+            ]
+          },
+          "linked": {
+            "status": "unknown",
+            "searchRefs": [],
+            "reason": "Offline-only example; live search has not run.",
+            "items": [],
+            "policy": "recent-similar-v1",
+            "asOf": "2026-10-30T00:00:00Z"
+          }
+        },
+        "humanDelivery": {
+          "languagePolicy": {
+            "policy": "english-v1"
+          },
+          "filingChecks": {
+            "minimal": {
+              "status": "not-checked",
+              "reason": "合成範例，未執行 PDR；不能宣稱已簡化重現。",
+              "sourceRefs": []
+            },
+            "bilingual": {
+              "actualEnglish": "The button is misaligned.",
+              "actualChinese": "按鈕未對齊。",
+              "expectedEnglish": "The button should align.",
+              "expectedChinese": "按鈕應對齊。",
+              "reviewed": true,
+              "sourceRefs": [
+                "synthetic text review only"
+              ]
+            },
+            "routing": {
+              "category": "function",
+              "proposedOwner": "RD",
+              "reason": "合成功能實作問題；僅示範分派。",
+              "liveOptionRefs": [
+                "synthetic option; not a real form"
+              ]
+            },
+            "linked": {
+              "status": "unknown",
+              "searchRefs": [],
+              "reason": "Offline-only example; live search has not run.",
+              "items": [],
+              "policy": "recent-similar-v1",
+              "asOf": "2026-10-30T00:00:00Z"
+            }
+          },
+          "viewportStyle": "border-box-v1",
+          "codexReview": {
+            "sourceRefs": [
+              "Synthetic wording reviewed for documentation only; not a product review or filing approval"
+            ]
+          },
+          "deliveryPolicy": "rd-evidence-v1",
+          "primaryResultPath": "human/[Result] 01-synthetic.png",
+          "mdSpans": {
+            "detailed": {
+              "offset": 936,
+              "bytes": 83
+            },
+            "technical": {
+              "offset": 1046,
+              "bytes": 81
+            }
+          },
+          "viewer": "lightbox-v2",
+          "presentation": "cards-v1",
+          "descriptionSha256": "a57d5703e2d034459966f1572a269fd20f446fa09b4e2031aaae8739f09612df",
+          "detailedReproductionSha256": "fda858c6c6869d82982a9eca41d6f1262da2e778024e3fc8a95848715dbdfefc",
+          "technicalNotesSha256": "8bb18d0f83c90deceb1bb14a2a381a5a7ba74d198a888e62c90b3540b3f39ad0",
+          "mdPath": "human/[For AI] PORTABLE-1120-Reproduction.md",
+          "mdSha256": "cef8071ea1a03a8ab3af942e9749b1421d6e3cc4636ebd2473d5626d1606fe2b",
+          "htmlPath": "human/[Evidence] PORTABLE-1120-Evidence.html",
+          "htmlSha256": "f94ffac0dd5661f65abe6eba5d107f94760bea618974e59c38f4fc9274ae3347",
+          "images": [
+            {
+              "path": "human/[Result] 01-synthetic.png",
+              "sha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+              "originalPath": "input/synthetic.png",
+              "originalSha256": "f6d6acb2dcf66d4e1b6419962726cf72cb16371556bc7dbdfd4e66e2caee2b8c",
+              "annotation": {
+                "width": 1,
+                "height": 1,
+                "boxes": [
+                  {
+                    "x": 0,
+                    "y": 0,
+                    "width": 1,
+                    "height": 1
+                  }
+                ],
+                "visuallyChecked": true,
+                "sourceRefs": [
+                  "synthetic reviewed 1px region; not product evidence"
+                ]
+              },
+              "tag": "Result",
+              "caption": "合成示意用 1px 圖片，非產品證據。",
+              "sourceRefs": [
+                "synthetic fixture"
+              ]
+            }
+          ],
+          "presentationPolicy": "concise-zh-v1"
+        },
+        "sourcePolicy": "source-zip-v1",
+        "sourceBundle": {
+          "policy": "source-zip-v1",
+          "status": "prepared-not-approved",
+          "sourceBytes": 45,
+          "deliveredBytes": 595,
+          "limitBytes": 100000000,
+          "limitMeaning": "local packaging threshold; remote maximum unknown",
+          "uploadAdmission": "pending actual server capacity/readback",
+          "deliveredPath": "source/[Source] PORTABLE-1120-Repro.zip",
+          "sha256": "f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617",
+          "members": [
+            {
+              "path": "input/source.txt",
+              "member": "fixture/source.txt",
+              "sourceRefs": [
+                "synthetic input"
+              ],
+              "sha256": "3ed236e937ffe4f64df2ea5144aa95faae812fa522435950ef4d4d766c200483",
+              "bytes": 45
+            }
+          ],
+          "singleFileException": null,
+          "remoteMutation": false,
+          "attachments": [
+            {
+              "path": "source/[Source] PORTABLE-1120-Repro.zip",
+              "role": "source",
+              "group": "fixture",
+              "sourceRefs": [
+                "generated from explicit Source inventory"
+              ],
+              "taggedSource": {
+                "role": "source-project",
+                "originalPath": "source/[Source] PORTABLE-1120-Repro.zip",
+                "originalSha256": "f5d6504832b545b0aaaaee81409a178d2d88fc00e3b876431c187a627762f617"
+              }
+            },
+            {
+              "path": "input/source.txt",
+              "group": "fixture",
+              "sourceRefs": [
+                "synthetic input"
+              ],
+              "archivedIn": {
+                "path": "source/[Source] PORTABLE-1120-Repro.zip",
+                "member": "fixture/source.txt"
+              }
+            }
+          ]
+        },
+        "attachmentPolicy": "rd-evidence-v1"
+      }
+    ],
+    "executionPolicy": "receipts-v1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "purpose": "SYNTHETIC completion illustration; not actual timing or remote authority",
+  "summaryMatchesFullReport": true,
+  "allowedManifestChanges": ["offlineReviewAcceptanceHistory", "latestOfflineReviewAcceptance"],
+  "timing": {
+    "auditMs": 100,
+    "throughWritebackMs": 120,
+    "scope": "excludes Node/tsx startup and final report serialization/readback"
+  },
+  "externalWallMs": 150,
+  "browserVisualAcceptance": "pending",
+  "remoteMutation": false
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "href": "examples/source-bundle.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/source-bundle.sample.json",
+    "parsed": true,
+    "sha256": "5eb5526d9346518b8f865e9f541d3a5597e4f165a99d9fe21bbd40ee93356613",
+    "expected": "5eb5526d9346518b8f865e9f541d3a5597e4f165a99d9fe21bbd40ee93356613",
+    "matched": true
+  },
+  {
+    "href": "examples/workflow.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/workflow.sample.json",
+    "parsed": true,
+    "sha256": "cb9d17d0495dc3f172b3cc255d811724941a44dc39d6c17d8d322856625668c2",
+    "expected": "cb9d17d0495dc3f172b3cc255d811724941a44dc39d6c17d8d322856625668c2",
+    "matched": true
+  },
+  {
+    "href": "examples/save-target.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/save-target.sample.json",
+    "parsed": true,
+    "sha256": "ab4f9db924095dff8fad8eadb9e0523ba2bbe8841470b3cf90ce9f2475b5678e",
+    "expected": "ab4f9db924095dff8fad8eadb9e0523ba2bbe8841470b3cf90ce9f2475b5678e",
+    "matched": true
+  },
+  {
+    "href": "examples/batch.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/batch.sample.json",
+    "parsed": true,
+    "sha256": "b13d561510dd776661d2c3298c9176c9bec92b01f7b953344a1097a0de211fac",
+    "expected": "b13d561510dd776661d2c3298c9176c9bec92b01f7b953344a1097a0de211fac",
+    "matched": true
+  },
+  {
+    "href": "examples/offline-review-writeback.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/offline-review-writeback.sample.json",
+    "parsed": true,
+    "sha256": "a3864919c5b45082eab70a5c5a8cd4522120a0ba44a545393b9bb578b95454a5",
+    "expected": "a3864919c5b45082eab70a5c5a8cd4522120a0ba44a545393b9bb578b95454a5",
+    "matched": true
+  },
+  {
+    "href": "examples/readonly-api-live-acceptance.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/readonly-api-live-acceptance.sample.json",
+    "parsed": true,
+    "sha256": "5611c53330b48ef1a36a6d8fd7c51c1b6a9cbb426f4a206c611cc5073f55fdf1",
+    "expected": "5611c53330b48ef1a36a6d8fd7c51c1b6a9cbb426f4a206c611cc5073f55fdf1",
+    "matched": true
+  },
+  {
+    "href": "examples/readonly-api.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/readonly-api.sample.json",
+    "parsed": true,
+    "sha256": "b2ef18d29dbee5c8cfa003734606ab2f5cbf516da1cc9816dc0cab1cb99b6b03",
+    "expected": "b2ef18d29dbee5c8cfa003734606ab2f5cbf516da1cc9816dc0cab1cb99b6b03",
+    "matched": true
+  },
+  {
+    "href": "examples/human-delivery-english.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/human-delivery-english.sample.json",
+    "parsed": true,
+    "sha256": "fb9118bd12f9f8929fd21f28b4c5cff1f1822673f7c57fbc7ef3c0a468c41c8f",
+    "expected": "fb9118bd12f9f8929fd21f28b4c5cff1f1822673f7c57fbc7ef3c0a468c41c8f",
+    "matched": true
+  },
+  {
+    "href": "examples/linked-readback.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/linked-readback.sample.json",
+    "parsed": true,
+    "sha256": "db548957ea9c35464b39c693b8fb30710ee506df06ba89a490a8bb8d3a43c0fc",
+    "expected": "db548957ea9c35464b39c693b8fb30710ee506df06ba89a490a8bb8d3a43c0fc",
+    "matched": true
+  },
+  {
+    "href": "examples/linked-readback-related.sample.json",
+    "url": "https://ebug-creator-1111-private-visual-20261102.qa-lead905841.chatgpt.site/examples/linked-readback-related.sample.json",
+    "parsed": true,
+    "sha256": "cd99338041c5eb4876f8326e77183ebcc42267fb9cab1a9de45b537da24f632f",
+    "expected": "cd99338041c5eb4876f8326e77183ebcc42267fb9cab1a9de45b537da24f632f",
+    "matched": true
+  }
+]

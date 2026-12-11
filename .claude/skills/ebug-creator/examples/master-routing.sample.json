@@ -1,0 +1,14 @@
+{
+  "sourceSR": "VDE261005-02",
+  "sourceTR": "TR261021-0002",
+  "masterSR": "VDE261005-01",
+  "masterTR": "TR261021-0001",
+  "sourceVersion": "25.0.11",
+  "masterVersion": "25.0.11",
+  "sourceBuild": "1020",
+  "masterBuild": "1020",
+  "familyVerified": true,
+  "observedRefs": [
+    "HISTORICAL BF-045 Master TR family readback; resolve live values for new work"
+  ]
+}

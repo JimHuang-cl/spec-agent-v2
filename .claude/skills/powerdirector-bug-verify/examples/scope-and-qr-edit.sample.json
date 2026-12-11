@@ -1,0 +1,181 @@
+{
+  "notice": "SYNTHETIC only; not evidence or authority. Split result/edit subobjects into separate CLI inputs.",
+  "result": {
+    "schema": "pdr-result-v1",
+    "date": "2026/11/02",
+    "qr_short_description": "Synthetic QR only",
+    "run_id": "synthetic",
+    "tr": "TR-test",
+    "build": "25.1.1027.0",
+    "bugs": [
+      {
+        "bug": "BUG-test",
+        "build": "25.1.1027.0",
+        "status": "FAIL",
+        "attempts": 1,
+        "result": "Original action restored the clip",
+        "limitations": "Only declared project",
+        "old": {
+          "status": "reproduced",
+          "build": "25.1.1020.0",
+          "note": "Original reproduced once",
+          "evidence": [
+            "old-native.png"
+          ]
+        },
+        "steps": [
+          {
+            "id": "1",
+            "action": "Undo",
+            "completed": true,
+            "evidence": [
+              "action.log"
+            ]
+          }
+        ],
+        "checkpoints": [
+          {
+            "id": "clip",
+            "expected": "Clip restored",
+            "expected_refs": [
+              "published-expected"
+            ],
+            "status": "failed",
+            "observation": "Clip restored",
+            "evidence": [
+              "new-native.png"
+            ],
+            "step_ids": [
+              "1"
+            ]
+          }
+        ],
+        "published_evidence": [
+          {
+            "label": "① 合成測試報告（非真實證據）",
+            "url": "https://example.invalid/report.html",
+            "scope": "combined",
+            "readback_refs": [
+              "synthetic-readback"
+            ]
+          }
+        ],
+        "extension_status": "PASS",
+        "extension_result": "Synthetic fresh project endpoints preserved",
+        "extension_evidence": [
+          "extension-native.png"
+        ],
+        "acceptance_scope": {
+          "reviewer": "synthetic",
+          "reviewed_at": "2026-11-10",
+          "rationale": "Synthetic original issue excludes legacy project; fresh project is acceptance branch",
+          "basis": [
+            {
+              "id": "source-rule",
+              "source_ref": "SYNTHETIC issue comment",
+              "rule": "Legacy project excluded; fresh project accepted",
+              "owner": "synthetic owner",
+              "source_date": "2026-11-04"
+            }
+          ],
+          "branches": [
+            {
+              "observation_ref": "checkpoint:clip",
+              "membership": "excluded",
+              "basis_ids": [
+                "source-rule"
+              ],
+              "reason": "Original source scope",
+              "observation_sha256": "b25f32b79e5d956cfc567ff5394702254f4ac0fd1c8def4df0f1737f73911ee2"
+            },
+            {
+              "observation_ref": "extension",
+              "membership": "included",
+              "basis_ids": [
+                "source-rule"
+              ],
+              "reason": "Original source scope",
+              "observation_sha256": "cfbe9f910d7dd0d7582c84b9eb030f164d83ebae7552ec013737f83d65d607f7"
+            }
+          ],
+          "status": "PASS",
+          "correction": {
+            "from_status": "FAIL",
+            "authority_ref": "SYNTHETIC HUMAN ONLY",
+            "reason": "apply original scope",
+            "changed_at": "2026-11-10",
+            "previous_record_ref": "synthetic historical result"
+          }
+        }
+      }
+    ],
+    "acceptance_policy": "source-scope-v1"
+  },
+  "edit": {
+    "before": {
+      "qr_id": "QR-existing",
+      "tr": "TR-existing",
+      "run_id": "synthetic",
+      "source_ref": "synthetic actual UI",
+      "observed_at": "2026-11-10",
+      "fields": {
+        "test_result": "Bug Verify [OK=1 & NG=1] (OLD)",
+        "details": "old",
+        "short_description": "reuse OLD; NEXT untested",
+        "reasons": {
+          "BUG-a": "original full BUG-a",
+          "BUG-b": "original full BUG-b"
+        },
+        "bug_results": {
+          "BUG-a": "NG",
+          "BUG-b": "OK"
+        },
+        "bug_comments": {
+          "BUG-a": "",
+          "BUG-b": ""
+        }
+      },
+      "comments": {
+        "BUG-a": [
+          {
+            "id": "original-BUG-a",
+            "content": "original full BUG-a",
+            "kind": "current"
+          }
+        ],
+        "BUG-b": [
+          {
+            "id": "original-BUG-b",
+            "content": "original full BUG-b",
+            "kind": "current"
+          }
+        ]
+      }
+    },
+    "desired_fields": {
+      "test_result": "Bug Verify [OK=2] (OLD)",
+      "details": "corrected; NEXT untested",
+      "short_description": "reuse OLD; NEXT untested",
+      "reasons": {
+        "BUG-a": "corrected full BUG-a; legacy failure retained",
+        "BUG-b": "original full BUG-b"
+      },
+      "bug_results": {
+        "BUG-a": "OK",
+        "BUG-b": "OK"
+      },
+      "bug_comments": {
+        "BUG-a": "",
+        "BUG-b": ""
+      }
+    },
+    "observed_build": "OLD",
+    "target_build": "NEXT",
+    "authority_ref": "SYNTHETIC human edit grant",
+    "behavior": {
+      "operation": "edit_save",
+      "effect": "append_all",
+      "source_ref": "synthetic edit behavior observation"
+    }
+  }
+}

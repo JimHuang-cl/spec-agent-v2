@@ -1,0 +1,84 @@
+{
+  "id": "synthetic-log-maintenance",
+  "bugCode": "VDE261021P0042",
+  "bugUrl": "https://ecl.cyberlink.com/IF3/ebug/BPM/FormView/VDE261021P0042",
+  "descriptionBefore": "SYNTHETIC immutable Description",
+  "descriptionAfter": "SYNTHETIC immutable Description",
+  "before": [
+    {
+      "name": "Original.mkv",
+      "href": "https://example.invalid/original"
+    }
+  ],
+  "after": [
+    {
+      "name": "Original.mkv",
+      "href": "https://example.invalid/original"
+    },
+    {
+      "name": "user.log",
+      "href": "https://example.invalid/log"
+    }
+  ],
+  "added": {
+    "name": "user.log",
+    "path": "user.log",
+    "bytes": 17,
+    "sha256": "bd43878c64852db10058544f16a21297f6bc6ddeef16311b977ccb8a04ed6f4a"
+  },
+  "diagnostics": {
+    "incident": "other",
+    "replay": {
+      "startedAt": "2026-10-21T10:00:00+08:00",
+      "endedAt": "2026-10-21T10:01:00+08:00",
+      "build": "SIMULATED-25.0.1021.0",
+      "sourceRefs": [
+        "SYNTHETIC replay receipt"
+      ]
+    },
+    "userLog": {
+      "status": "attached",
+      "path": "user.log",
+      "sha256": "bd43878c64852db10058544f16a21297f6bc6ddeef16311b977ccb8a04ed6f4a",
+      "build": "SIMULATED-25.0.1021.0",
+      "observedBuild": "SIMULATED-25.0.1020.0",
+      "startedAt": "2026-10-21T09:59:00+08:00",
+      "endedAt": "2026-10-21T10:02:00+08:00",
+      "sourceRefs": [
+        "SYNTHETIC session correlation"
+      ],
+      "buildAssociation": {
+        "reason": "合成範例：操作時間與同次啟動憑據對應；log內部1020、執行檔1021差異分開記錄，不能宣稱版本完全一致。",
+        "sourceRefs": [
+          "SYNTHETIC replay identity"
+        ],
+        "acceptedByUserRefs": [
+          "SYNTHETIC human acceptance for this example only; not live authority"
+        ]
+      }
+    },
+    "dumpNotApplicable": {
+      "reason": "合成範例：UI初始值問題，原始incident記載無crash/hang且正常結束；FATAL日誌級別不等於crash。",
+      "sourceRefs": [
+        "SYNTHETIC incident and normal exit"
+      ]
+    }
+  },
+  "comment": {
+    "expected": "SYNTHETIC user.log: replay 2026-10-21 10:00-10:01+08, executable1021/log1020 accepted; dump not applicable; prior attachments retained.",
+    "observed": "SYNTHETIC user.log: replay 2026-10-21 10:00-10:01+08, executable1021/log1020 accepted; dump not applicable; prior attachments retained.",
+    "author": "SYNTHETIC",
+    "publishedAt": "2026-10-22T10:37:27+08:00",
+    "receiptRefs": [
+      "SYNTHETIC exact textContent"
+    ]
+  },
+  "download": {
+    "path": "download.log",
+    "downloadedAt": "2026-10-22T10:37:33+08:00",
+    "href": "https://example.invalid/log"
+  },
+  "receiptRefs": [
+    "SYNTHETIC Attachment table"
+  ]
+}

@@ -1,0 +1,15 @@
+
+> ebug-creator@1.12.0 check
+> node scripts/check-runtime.mjs
+
+{
+  "status": "ready",
+  "node": "22.14.0",
+  "packages": {
+    "tsx": "4.23.0",
+    "yaml": "2.9.0"
+  },
+  "gaps": [],
+  "scope": "Offline runtime prerequisites only; no token, browser, network or publication check",
+  "publicationAuthorized": false
+}

@@ -1,0 +1,198 @@
+{
+  "observed_at": "2026-11-05T08:23:17.391Z",
+  "mode": "actual Chrome browser through owner-private HTTPS Site",
+  "configured_sizes": {
+    "desktop": [
+      1365,
+      900
+    ],
+    "mobile": [
+      390,
+      844
+    ]
+  },
+  "results": [
+    {
+      "bug": "VDE261027P0018",
+      "mode": "desktop",
+      "client_width": 1350,
+      "comparison_pairs": 4,
+      "layout_ok": true,
+      "image_count": 10,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "69%",
+        "plus": "86%",
+        "minus": "69%",
+        "actual": "100%",
+        "fit": "69%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE261027P0018",
+      "mode": "mobile",
+      "client_width": 375,
+      "comparison_pairs": 4,
+      "layout_ok": true,
+      "image_count": 10,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "20%",
+        "plus": "24%",
+        "minus": "20%",
+        "actual": "100%",
+        "fit": "20%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE261101P0004",
+      "mode": "desktop",
+      "client_width": 1350,
+      "comparison_pairs": 3,
+      "layout_ok": true,
+      "image_count": 10,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "69%",
+        "plus": "86%",
+        "minus": "69%",
+        "actual": "100%",
+        "fit": "69%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE261101P0004",
+      "mode": "mobile",
+      "client_width": 375,
+      "comparison_pairs": 3,
+      "layout_ok": true,
+      "image_count": 10,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "20%",
+        "plus": "24%",
+        "minus": "20%",
+        "actual": "100%",
+        "fit": "20%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE261020P0009",
+      "mode": "desktop",
+      "client_width": 1350,
+      "comparison_pairs": 2,
+      "layout_ok": true,
+      "image_count": 6,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "69%",
+        "plus": "86%",
+        "minus": "69%",
+        "actual": "100%",
+        "fit": "69%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE261020P0009",
+      "mode": "mobile",
+      "client_width": 375,
+      "comparison_pairs": 2,
+      "layout_ok": true,
+      "image_count": 6,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "20%",
+        "plus": "24%",
+        "minus": "20%",
+        "actual": "100%",
+        "fit": "20%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE260903-0040",
+      "mode": "desktop",
+      "client_width": 1350,
+      "comparison_pairs": 2,
+      "layout_ok": true,
+      "image_count": 9,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "69%",
+        "plus": "86%",
+        "minus": "69%",
+        "actual": "100%",
+        "fit": "69%",
+        "closed": true
+      }
+    },
+    {
+      "bug": "VDE260903-0040",
+      "mode": "mobile",
+      "client_width": 375,
+      "comparison_pairs": 2,
+      "layout_ok": true,
+      "image_count": 9,
+      "all_images_loaded": true,
+      "whole_page_overflow": false,
+      "zoom": {
+        "sample": "first original-case image",
+        "before": "20%",
+        "plus": "25%",
+        "minus": "20%",
+        "actual": "100%",
+        "fit": "20%",
+        "closed": true
+      }
+    }
+  ],
+  "scope": "Layout geometry checked across all pairs and all 35 thumbnails; first-image viewer exercised per report at both sizes. Screenshots visually inspected in CUA tool outputs. No physical phone test.",
+  "product_retested": false,
+  "ebug_comment_qr_writes": 0,
+  "temporary_site_cleanup": {
+    "status": "confirmed blank on homepage and all four canonical report URLs",
+    "browser_observed_at": "2026-11-05T08:25:23.143Z",
+    "server_deployment_updated_at": "2026-11-05T08:25:46.875728+00:00",
+    "clock_note": "Browser and server clocks differ; recorded independently. Readback was performed after successful blank deployment returned.",
+    "private_history_may_remain": true,
+    "routes": [
+      "/",
+      "/VDE261101P0004",
+      "/VDE261020P0009",
+      "/VDE261027P0018",
+      "/VDE260903-0040"
+    ]
+  },
+  "automation_incidents": [
+    "A stale browser tab was replaced with a fresh tab in the same authorized browser.",
+    "One mobile Close click timed out; actual still-open dialog was reobserved and controls were exercised again successfully. Neither incident was classified as product failure."
+  ],
+  "local_reports_match_tested_upload_bytes": true,
+  "private_site_access": {
+    "access_mode": "custom",
+    "allowed_accounts": 1,
+    "allowed_groups": 0,
+    "external_visitors": 0,
+    "only_allowed_role": "owner"
+  },
+  "artifact_scope": "Original browser-tested 1.28.2 HTML bytes, not regenerated 1.29.0 receipts."
+}

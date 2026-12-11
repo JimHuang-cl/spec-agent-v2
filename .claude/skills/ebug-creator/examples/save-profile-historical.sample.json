@@ -1,0 +1,26 @@
+{
+  "intent": "profile-save",
+  "target": {
+    "locator": "observed Profile section > button[type=button], exact Save",
+    "matches": 1,
+    "visible": true,
+    "enabled": true,
+    "text": "Save",
+    "type": "button",
+    "localContext": "Profile Delete Save Save as New Profile",
+    "formHasDescription": true
+  },
+  "profile": {
+    "name": "Synthetic Profile",
+    "authorized": false,
+    "backup": {
+      "profileName": "Synthetic Profile",
+      "path": "profile-backup.synthetic.json",
+      "bytes": 81,
+      "sha256": "3295f4d9b23e34a9040a47bd66de71f5fdeace920da2b9129bafdfdada99f492",
+      "verified": false,
+      "freshnessVerified": false,
+      "source": "ticket-ProfileData"
+    }
+  }
+}

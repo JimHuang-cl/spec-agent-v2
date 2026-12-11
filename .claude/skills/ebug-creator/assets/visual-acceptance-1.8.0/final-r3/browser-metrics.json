@@ -1,0 +1,375 @@
+{
+  "scope": "Local synthetic HTML; responsive viewport only; no remote eBug or PDR",
+  "at": "2026-10-30T09:27:58.745Z",
+  "targetId": "5F19827554CB3218CB409D0EF42437E0",
+  "checks": [
+    {
+      "name": "guide",
+      "width": 1440,
+      "height": 900,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 1425,
+      "images": [
+        {
+          "alt": "既有流程與新版 ebug-creator 五項差異：獨立分享、批次審核、可選附件方案、PDR 路由與診斷、完成核對。完整文字對照如下。",
+          "complete": true,
+          "naturalWidth": 1422
+        },
+        {
+          "alt": "原尺寸比較圖；相同內容的文字表格在下方。",
+          "complete": true,
+          "naturalWidth": 1422
+        }
+      ],
+      "headings": [
+        "1.8.0：流程、語言與核對",
+        "直接請 Codex 的 AI 安裝",
+        "新版與既有發單工具，最大差異在哪裡？",
+        "第一次拿到這包，先做什麼？",
+        "先記住：準備 → 審核 → 確認 → 發單 → 核對",
+        "審核頁先看這三個地方",
+        "1.6.4：存問題單前，先認清 Save",
+        "1.6.2：先看操作前後差在哪裡",
+        "1.5.1：附件一眼就知道用途",
+        "讓 RD 快速看懂，也能確實重現",
+        "離線驗收：確認「看到的」和「實際檔案」一致",
+        "唯讀 API：查得快，也核對實際檔案",
+        "遇到這些情境，怎麼做？",
+        "新版：Description 簡短、細節有地方查",
+        "1.7：送出前，先把四件事說清楚"
+      ],
+      "overflow": [],
+      "links": []
+    },
+    {
+      "name": "guide-navigation",
+      "width": 1440,
+      "hash": "#integrity-180",
+      "targetTop": 20.34375
+    },
+    {
+      "name": "guide",
+      "width": 390,
+      "height": 844,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "alt": "既有流程與新版 ebug-creator 五項差異：獨立分享、批次審核、可選附件方案、PDR 路由與診斷、完成核對。完整文字對照如下。",
+          "complete": true,
+          "naturalWidth": 1422
+        },
+        {
+          "alt": "原尺寸比較圖；相同內容的文字表格在下方。",
+          "complete": true,
+          "naturalWidth": 1422
+        }
+      ],
+      "headings": [
+        "1.8.0：流程、語言與核對",
+        "直接請 Codex 的 AI 安裝",
+        "新版與既有發單工具，最大差異在哪裡？",
+        "第一次拿到這包，先做什麼？",
+        "先記住：準備 → 審核 → 確認 → 發單 → 核對",
+        "審核頁先看這三個地方",
+        "1.6.4：存問題單前，先認清 Save",
+        "1.6.2：先看操作前後差在哪裡",
+        "1.5.1：附件一眼就知道用途",
+        "讓 RD 快速看懂，也能確實重現",
+        "離線驗收：確認「看到的」和「實際檔案」一致",
+        "唯讀 API：查得快，也核對實際檔案",
+        "遇到這些情境，怎麼做？",
+        "新版：Description 簡短、細節有地方查",
+        "1.7：送出前，先把四件事說清楚"
+      ],
+      "overflow": [],
+      "links": []
+    },
+    {
+      "name": "guide-navigation",
+      "width": 390,
+      "hash": "#integrity-180",
+      "targetTop": 20.125
+    },
+    {
+      "name": "guide",
+      "width": 360,
+      "height": 800,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 345,
+      "images": [
+        {
+          "alt": "既有流程與新版 ebug-creator 五項差異：獨立分享、批次審核、可選附件方案、PDR 路由與診斷、完成核對。完整文字對照如下。",
+          "complete": true,
+          "naturalWidth": 1422
+        },
+        {
+          "alt": "原尺寸比較圖；相同內容的文字表格在下方。",
+          "complete": true,
+          "naturalWidth": 1422
+        }
+      ],
+      "headings": [
+        "1.8.0：流程、語言與核對",
+        "直接請 Codex 的 AI 安裝",
+        "新版與既有發單工具，最大差異在哪裡？",
+        "第一次拿到這包，先做什麼？",
+        "先記住：準備 → 審核 → 確認 → 發單 → 核對",
+        "審核頁先看這三個地方",
+        "1.6.4：存問題單前，先認清 Save",
+        "1.6.2：先看操作前後差在哪裡",
+        "1.5.1：附件一眼就知道用途",
+        "讓 RD 快速看懂，也能確實重現",
+        "離線驗收：確認「看到的」和「實際檔案」一致",
+        "唯讀 API：查得快，也核對實際檔案",
+        "遇到這些情境，怎麼做？",
+        "新版：Description 簡短、細節有地方查",
+        "1.7：送出前，先把四件事說清楚"
+      ],
+      "overflow": [],
+      "links": []
+    },
+    {
+      "name": "guide-navigation",
+      "width": 360,
+      "hash": "#integrity-180",
+      "targetTop": 20.3125
+    },
+    {
+      "name": "english",
+      "width": 1440,
+      "height": 900,
+      "title": "SYNTHETIC 圖片附件",
+      "scrollWidth": 1425,
+      "images": [
+        {
+          "alt": "[Result] 合成示意用 1px 圖片，非產品證據。",
+          "complete": true,
+          "naturalWidth": 1
+        },
+        {
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0
+        }
+      ],
+      "headings": [
+        "這是什麼問題",
+        "怎麼看到問題",
+        "看圖對照",
+        "這次確認到哪裡"
+      ],
+      "overflow": [],
+      "links": [
+        {
+          "download": "[For AI] SYNTHETIC-Reproduction.md",
+          "hrefType": "data"
+        }
+      ]
+    },
+    {
+      "name": "english-zoom",
+      "width": 1440,
+      "dialogs": [
+        {
+          "open": true,
+          "left": 43.203125,
+          "right": 1396.796875,
+          "width": 1353.59375
+        }
+      ],
+      "buttons": [
+        "原尺寸",
+        "關閉 ×"
+      ]
+    },
+    {
+      "name": "english-original-size",
+      "width": 1440,
+      "buttons": [
+        "適合視窗",
+        "關閉 ×"
+      ],
+      "open": true
+    },
+    {
+      "name": "english-escape",
+      "width": 1440,
+      "open": false
+    },
+    {
+      "name": "english-md-download",
+      "width": 1440,
+      "bytes": 2679,
+      "sha256": "92a822ac4fa0c4e4a8ed6b853f63c157c93be8845c6d469c885a8511b4e3bc52",
+      "matchesGenerated": true,
+      "hasEnglishSteps": true,
+      "hasEnglishAttachmentProse": true,
+      "limitationsRetained": true
+    },
+    {
+      "name": "english-close-button",
+      "width": 1440,
+      "open": false,
+      "srcCleared": true
+    },
+    {
+      "name": "english",
+      "width": 390,
+      "height": 844,
+      "title": "SYNTHETIC 圖片附件",
+      "scrollWidth": 375,
+      "images": [
+        {
+          "alt": "[Result] 合成示意用 1px 圖片，非產品證據。",
+          "complete": true,
+          "naturalWidth": 1
+        },
+        {
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0
+        }
+      ],
+      "headings": [
+        "這是什麼問題",
+        "怎麼看到問題",
+        "看圖對照",
+        "這次確認到哪裡"
+      ],
+      "overflow": [],
+      "links": [
+        {
+          "download": "[For AI] SYNTHETIC-Reproduction.md",
+          "hrefType": "data"
+        }
+      ]
+    },
+    {
+      "name": "english-zoom",
+      "width": 390,
+      "dialogs": [
+        {
+          "open": true,
+          "left": 11.703125,
+          "right": 378.296875,
+          "width": 366.59375
+        }
+      ],
+      "buttons": [
+        "原尺寸",
+        "關閉 ×"
+      ]
+    },
+    {
+      "name": "english-original-size",
+      "width": 390,
+      "buttons": [
+        "適合視窗",
+        "關閉 ×"
+      ],
+      "open": true
+    },
+    {
+      "name": "english-escape",
+      "width": 390,
+      "open": false
+    },
+    {
+      "name": "english-md-download",
+      "width": 390,
+      "bytes": 2679,
+      "sha256": "92a822ac4fa0c4e4a8ed6b853f63c157c93be8845c6d469c885a8511b4e3bc52",
+      "matchesGenerated": true,
+      "hasEnglishSteps": true,
+      "hasEnglishAttachmentProse": true,
+      "limitationsRetained": true
+    },
+    {
+      "name": "english-close-button",
+      "width": 390,
+      "open": false,
+      "srcCleared": true
+    },
+    {
+      "name": "english",
+      "width": 360,
+      "height": 800,
+      "title": "SYNTHETIC 圖片附件",
+      "scrollWidth": 345,
+      "images": [
+        {
+          "alt": "[Result] 合成示意用 1px 圖片，非產品證據。",
+          "complete": true,
+          "naturalWidth": 1
+        },
+        {
+          "alt": "",
+          "complete": true,
+          "naturalWidth": 0
+        }
+      ],
+      "headings": [
+        "這是什麼問題",
+        "怎麼看到問題",
+        "看圖對照",
+        "這次確認到哪裡"
+      ],
+      "overflow": [],
+      "links": [
+        {
+          "download": "[For AI] SYNTHETIC-Reproduction.md",
+          "hrefType": "data"
+        }
+      ]
+    },
+    {
+      "name": "english-zoom",
+      "width": 360,
+      "dialogs": [
+        {
+          "open": true,
+          "left": 10.796875,
+          "right": 349.1875,
+          "width": 338.390625
+        }
+      ],
+      "buttons": [
+        "原尺寸",
+        "關閉 ×"
+      ]
+    },
+    {
+      "name": "english-original-size",
+      "width": 360,
+      "buttons": [
+        "適合視窗",
+        "關閉 ×"
+      ],
+      "open": true
+    },
+    {
+      "name": "english-escape",
+      "width": 360,
+      "open": false
+    },
+    {
+      "name": "english-md-download",
+      "width": 360,
+      "bytes": 2679,
+      "sha256": "92a822ac4fa0c4e4a8ed6b853f63c157c93be8845c6d469c885a8511b4e3bc52",
+      "matchesGenerated": true,
+      "hasEnglishSteps": true,
+      "hasEnglishAttachmentProse": true,
+      "limitationsRetained": true
+    },
+    {
+      "name": "english-close-button",
+      "width": 360,
+      "open": false,
+      "srcCleared": true
+    }
+  ],
+  "viewportReset": true,
+  "completedAt": "2026-10-30T09:28:17.932Z"
+}

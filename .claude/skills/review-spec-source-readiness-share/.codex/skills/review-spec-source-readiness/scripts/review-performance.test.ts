@@ -1,0 +1,23 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {Script} from 'node:vm';
+import {planReview} from './review-source-index.ts';
+import {dedupeImages} from './review-performance.ts';
+const index=()=>({schema_version:'completeness_trial_source_index/v1',review_completed:true,manifest_scope_sha256:'scope',analysis_sha256:'analysis',graph_complete:true,observations_sha256:null,pages:[{id:'doc:1',markdown:'1.md',markdown_sha256:'a',image_sha256:'i',metadata_sha256:'m',related_pages:['doc:2']},{id:'doc:2',markdown:'2.md',markdown_sha256:'b',image_sha256:'i',metadata_sha256:'m',related_pages:['doc:1']},{id:'doc:3',markdown:'3.md',markdown_sha256:'c',image_sha256:'i',metadata_sha256:'m',related_pages:[]}],questions:[{id:'Q1',sha256:'q1',source_markdowns:['1.md'],depends_on:[]},{id:'Q2',sha256:'q2',source_markdowns:['2.md'],depends_on:['Q1']}]});
+test('first review is full, unchanged confirmed baseline can be reused',()=>{const i=index();assert.equal(planReview(i,null).mode,'full');assert.equal(planReview(i,i).mode,'reuse');assert.equal(planReview(i,i).review_performed,false);});
+test('changed original without refreshed pages cannot reuse baseline',()=>{const b:any=index(),i:any=index();b.originals_sha256='old';i.originals_sha256='new';assert.equal(planReview(i,b).mode,'full');});
+test('changed page includes connected pages and downstream questions',()=>{const b=index(),i=index();i.pages[0].image_sha256='changed';const p=planReview(i,b);assert.equal(p.mode,'incremental');assert.deepEqual(p.recheck_pages,['doc:1','doc:2']);assert.deepEqual(p.recheck_questions,['Q1','Q2']);assert.deepEqual(p.reuse_pages,['doc:3']);});
+test('incomplete graphs, changed scope and removed pages fail back to full review',()=>{const b=index(),i=index();i.pages[0].markdown_sha256='changed';i.graph_complete=false;assert.equal(planReview(i,b).mode,'full');i.graph_complete=true;i.manifest_scope_sha256='new';assert.equal(planReview(i,b).mode,'full');i.manifest_scope_sha256='scope';i.pages.pop();assert.equal(planReview(i,b).mode,'full');});
+test('PM updates retain source review but include dependent questions',()=>{const b=index(),i=index();i.questions[0].sha256='changed';const p=planReview(i,b);assert.equal(p.mode,'question_update');assert.deepEqual(p.recheck_questions,['Q1','Q2']);});
+test('changed interpretations and lost question history cannot silently reuse',()=>{const b=index(),i=index();i.analysis_sha256='new';assert.equal(planReview(i,b).mode,'full');i.analysis_sha256='analysis';i.questions.pop();assert.equal(planReview(i,b).mode,'full');});
+test('deduplication preserves all placements and resolves to original pixels',()=>{
+ const uri='data:image/png;base64,'+Buffer.alloc(100,1).toString('base64');
+ const result=dedupeImages(`<img src="${uri}" alt="first"><img src="${uri}" alt="second"><script>const untouched=true;</script>`);
+ assert.equal(result.placements,2);assert.equal(result.unique,1);assert.equal(result.html.split(uri).length-1,1);
+ const assets=JSON.parse(result.html.match(/id="image-assets">(.*?)<\/script>/)![1]);
+ assert.equal(assets['asset-0'],uri);assert.equal((result.html.match(/data-image-key="asset-0"/g)||[]).length,2);
+ const images=[{dataset:{imageKey:'asset-0'},src:''},{dataset:{imageKey:'asset-0'},src:''}];
+ const code=result.html.match(/<script>(.*?)<\/script>/)![1];
+ new Script(code).runInNewContext({document:{getElementById:()=>({textContent:JSON.stringify(assets)}),querySelectorAll:()=>images}});
+ assert.ok(images.every(img=>img.src===uri));
+});

@@ -1,0 +1,249 @@
+{
+  "guideMobile390": {
+    "cards": [
+      {
+        "title": "操作能再簡單嗎？",
+        "top": 156.03125,
+        "width": 301,
+        "x": 37
+      },
+      {
+        "title": "結果看得懂",
+        "top": 362.421875,
+        "width": 301,
+        "x": 37
+      },
+      {
+        "title": "交給對的人",
+        "top": 597.609375,
+        "width": 301,
+        "x": 37
+      },
+      {
+        "title": "相關單分清楚",
+        "top": 861.59375,
+        "width": 301,
+        "x": 37
+      }
+    ],
+    "height": 844,
+    "scrollWidth": 375,
+    "width": 390
+  },
+  "guideMobile360": {
+    "cards": [
+      {
+        "left": 37,
+        "right": 308,
+        "width": 271
+      },
+      {
+        "left": 37,
+        "right": 308,
+        "width": 271
+      },
+      {
+        "left": 37,
+        "right": 308,
+        "width": 271
+      },
+      {
+        "left": 37,
+        "right": 308,
+        "width": 271
+      }
+    ],
+    "height": 800,
+    "scrollWidth": 345,
+    "width": 360
+  },
+  "desktopFilters": [
+    {
+      "label": "有缺口",
+      "ids": [
+        "DEMO-01",
+        "DEMO-03"
+      ]
+    },
+    {
+      "label": "已知問題",
+      "ids": [
+        "DEMO-02"
+      ]
+    },
+    {
+      "label": "本地無缺口草稿",
+      "ids": []
+    },
+    {
+      "label": "全部",
+      "ids": [
+        "DEMO-01",
+        "DEMO-02",
+        "DEMO-03"
+      ]
+    }
+  ],
+  "reviewDesktopMetrics": {
+    "comparisonGap": false,
+    "creator": true,
+    "height": 900,
+    "inputs": 0,
+    "pageWidth": 1425,
+    "selects": 1,
+    "width": 1440
+  },
+  "desktopPlayback": {
+    "status": [
+      "已從外置原檔完成大小及 SHA256 核對，時間索引已就緒。",
+      "已從外置原檔完成大小及 SHA256 核對，時間索引已就緒。"
+    ],
+    "videos": [
+      {
+        "blob": true,
+        "duration": 12.48,
+        "id": "video-DEMO-01-0",
+        "paused": true,
+        "readyState": 4,
+        "time": 12.48
+      },
+      {
+        "blob": true,
+        "duration": 20,
+        "id": "video-DEMO-01-1",
+        "paused": false,
+        "readyState": 4,
+        "time": 19.501277
+      }
+    ]
+  },
+  "mobileFilters390": [
+    {
+      "label": "有缺口",
+      "ids": [
+        "DEMO-01",
+        "DEMO-03"
+      ]
+    },
+    {
+      "label": "已知問題",
+      "ids": [
+        "DEMO-02"
+      ]
+    },
+    {
+      "label": "本地無缺口草稿",
+      "ids": []
+    },
+    {
+      "label": "全部",
+      "ids": [
+        "DEMO-01",
+        "DEMO-02",
+        "DEMO-03"
+      ]
+    }
+  ],
+  "mobileReviewMetrics": {
+    "height": 800,
+    "inputs": 0,
+    "pageWidth": 345,
+    "preOverflow": false,
+    "width": 360
+  },
+  "mobileGuidePlayback": [
+    {
+      "duration": 12.48,
+      "id": "video-DEMO-01-0",
+      "paused": false,
+      "readyState": 4,
+      "time": 5.169079
+    },
+    {
+      "duration": 20,
+      "id": "video-DEMO-01-1",
+      "paused": true,
+      "readyState": 4,
+      "time": 20
+    }
+  ],
+  "mobilePlayback": {
+    "statuses": [
+      "已從外置原檔完成大小及 SHA256 核對，時間索引已就緒。",
+      "已從外置原檔完成大小及 SHA256 核對，時間索引已就緒。"
+    ],
+    "videos": [
+      {
+        "duration": 12.48,
+        "id": "video-DEMO-01-0",
+        "paused": false,
+        "readyState": 4,
+        "time": 12.049025
+      },
+      {
+        "duration": 20,
+        "id": "video-DEMO-01-1",
+        "paused": false,
+        "readyState": 4,
+        "time": 14.073845
+      }
+    ],
+    "width": 360
+  },
+  "mobileEvidenceZoom": {
+    "dialog": {
+      "actualSize": true,
+      "left": 10.796875,
+      "numbers": [
+        "2"
+      ],
+      "open": true,
+      "right": 349.1875,
+      "toggleText": "適合視窗",
+      "width": 338.390625
+    },
+    "width": 360
+  },
+  "desktopComparison": {
+    "figures": [
+      {
+        "caption": "1 · [Before] 操作前｜合成參考值 50%，不是正式規格。",
+        "width": 506,
+        "x": 197.5,
+        "y": 522.140625
+      },
+      {
+        "caption": "2 · [After] 操作後｜合成示範值 0%；紅框指出閱讀重點。",
+        "width": 506,
+        "x": 721.5,
+        "y": 522.140625
+      }
+    ],
+    "pageWidth": 1425,
+    "timeLabels": [
+      "錄影位置（原片）：fast-original.mp4 · 00:00",
+      "專案位置：0 秒（合成）",
+      "預覽時間碼：00:00:00:00",
+      "錄影位置（原片）：fast-original.mp4 · 00:08",
+      "專案位置：8 秒（合成）",
+      "預覽時間碼：00:00:08:00"
+    ],
+    "width": 1440
+  },
+  "mobileComparison": {
+    "figures": [
+      {
+        "width": 283,
+        "x": 31,
+        "y": 472.5
+      },
+      {
+        "width": 283,
+        "x": 31,
+        "y": 865.03125
+      }
+    ],
+    "pageWidth": 345,
+    "width": 360
+  }
+}

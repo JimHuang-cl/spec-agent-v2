@@ -1,0 +1,38 @@
+{
+  "source": "original.mkv",
+  "sourceSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "durationSeconds": 20,
+  "segments": [
+    {
+      "start": 0,
+      "end": 5,
+      "speed": 1,
+      "kind": "operation",
+      "label": "Step 1 - Open Project",
+      "sourceRefs": [
+        "SYNTHETIC action"
+      ]
+    },
+    {
+      "start": 5,
+      "end": 15,
+      "speed": 4,
+      "kind": "wait",
+      "label": "Step 1 - Wait",
+      "sourceRefs": [
+        "SYNTHETIC frame review"
+      ],
+      "visuallyChecked": true
+    },
+    {
+      "start": 15,
+      "end": 20,
+      "speed": 1,
+      "kind": "result",
+      "label": "Step 2 - Inspect result",
+      "sourceRefs": [
+        "SYNTHETIC result"
+      ]
+    }
+  ]
+}

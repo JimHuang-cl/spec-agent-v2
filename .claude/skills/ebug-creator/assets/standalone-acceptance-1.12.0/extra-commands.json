@@ -1,0 +1,10 @@
+[
+  {
+    "command": "source",
+    "exit": 0
+  },
+  {
+    "command": "tests",
+    "exit": 0
+  }
+]

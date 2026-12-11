@@ -1,0 +1,140 @@
+{
+  "phase": "initial",
+  "startedAt": "2026-10-30T10:36:09.290Z",
+  "scope": "Local synthetic pages only; responsive viewport, not physical mobile/touch; no credentials or remote eBug access",
+  "checks": [
+    {
+      "name": "guide",
+      "width": 1440,
+      "height": 900,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 1425,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 1440,
+      "hash": "#handoff-190",
+      "top": 20.34375,
+      "scrollWidth": 1425
+    },
+    {
+      "name": "guide",
+      "width": 390,
+      "height": 844,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 375,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 390,
+      "hash": "#handoff-190",
+      "top": 20.125,
+      "scrollWidth": 375
+    },
+    {
+      "name": "guide",
+      "width": 360,
+      "height": 800,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 345,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 360,
+      "hash": "#handoff-190",
+      "top": 19.5,
+      "scrollWidth": 345
+    },
+    {
+      "name": "source",
+      "width": 1440,
+      "height": 900,
+      "title": "eBug 批次審核 synthetic-review-example",
+      "scrollWidth": 1425,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [
+          "關閉圖片"
+        ],
+        "selects": 1
+      }
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "all",
+      "visible": [
+        "SYNTHETIC-SOURCE-REVIEW",
+        "SYNTHETIC-HELD",
+        "SYNTHETIC-KNOWN"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "gap",
+      "visible": [
+        "SYNTHETIC-SOURCE-REVIEW",
+        "SYNTHETIC-HELD"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "ready",
+      "visible": []
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "known",
+      "visible": [
+        "SYNTHETIC-KNOWN"
+      ]
+    },
+    {
+      "name": "source-members",
+      "width": 1440,
+      "text": "ZIP 成員與本地原檔（2 件；已封裝，不重複上傳）\nempty-project.sample.pds · fixture · 0 bytes\n\nZIP 成員：[Source] SYNTHETIC-SOURCE-Repro.zip / project/empty-project.pds；不用另外上傳原檔\n\n完整性與來源\nsource-media.sample.txt · fixture · 77 bytes\n\nZIP 成員：[Source] SYNTHETIC-SOURCE-Repro.zip / project/media/source.txt；不用另外上傳原檔\n\n完整性與來源",
+      "downloadLinks": 0,
+      "scrollWidth": 1425
+    }
+  ],
+  "policyBlocked": false,
+  "sources": [
+    {
+      "name": "guide",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.codex\\skills\\ebug-creator\\Quick-Guide.html",
+      "sha256": "a56dcde55a7116b9ff9a809d63990f44a134d599aa31dd2b3941a1fdb544842e"
+    },
+    {
+      "name": "source",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\source-review.html",
+      "sha256": "b9bfcc9e2966dbb337acf7ee77d2e8c8b8dc39f20f24e07d25c865bd2dee989c"
+    },
+    {
+      "name": "status",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\current-status.html",
+      "sha256": "7fe5acaeb904a07b80fb140c2673bbb0b5f9b921ce7108ecaa1b9fe4740416e2"
+    }
+  ],
+  "status": "pending-or-failed",
+  "error": "Error: ENOENT: no such file or directory, open 'D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\downloads-initial-1440\\[Source] SYNTHETIC-SOURCE-Repro.zip'",
+  "viewportReset": true,
+  "finishedAt": "2026-10-30T10:36:20.670Z"
+}

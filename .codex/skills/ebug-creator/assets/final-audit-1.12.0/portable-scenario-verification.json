@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "initialScenario": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\scenario",
+  "movedScenario": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug relocated tg0ebwcv\\scenario",
+  "runtime": "C:\\Users\\bill_kuo\\AppData\\Local\\Temp\\ebug 1120 re-audit r01_xba0\\project\\.agents\\skills\\ebug-creator",
+  "commands": [
+    {
+      "stage": "portable-review",
+      "exit": 0
+    },
+    {
+      "stage": "portable-review-check",
+      "exit": 0
+    },
+    {
+      "stage": "portable-gaps",
+      "exit": 2
+    },
+    {
+      "stage": "relocated-check-review",
+      "exit": 0
+    },
+    {
+      "stage": "relocated-gaps",
+      "exit": 2
+    },
+    {
+      "stage": "relocated-source-verify",
+      "exit": 0
+    }
+  ],
+  "sameDigestAndGapsAfterMove": true,
+  "mainProjectAndNetworkBlocked": true,
+  "originalLocationBlockedAfterMove": true,
+  "directRoleAddedWithoutManualPatch": true,
+  "publication": "held with actual missing native/live evidence",
+  "source": "container/member verification passed"
+}

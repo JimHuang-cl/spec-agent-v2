@@ -1,0 +1,218 @@
+{
+  "phase": "final",
+  "startedAt": "2026-10-30T10:43:41.989Z",
+  "scope": "Local synthetic pages only; responsive viewport, not physical mobile/touch; no credentials or remote eBug access",
+  "checks": [
+    {
+      "name": "guide",
+      "width": 1440,
+      "height": 900,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 1425,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 1440,
+      "hash": "#handoff-190",
+      "top": 20.34375,
+      "scrollWidth": 1425
+    },
+    {
+      "name": "guide",
+      "width": 390,
+      "height": 844,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 375,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 390,
+      "hash": "#handoff-190",
+      "top": 20.125,
+      "scrollWidth": 375
+    },
+    {
+      "name": "guide",
+      "width": 360,
+      "height": 800,
+      "title": "eBug Creator｜快速上手指南",
+      "scrollWidth": 345,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [],
+        "selects": 0
+      }
+    },
+    {
+      "name": "guide-navigation",
+      "width": 360,
+      "hash": "#handoff-190",
+      "top": 19.5,
+      "scrollWidth": 345
+    },
+    {
+      "name": "source",
+      "width": 1440,
+      "height": 900,
+      "title": "eBug 批次審核 synthetic-review-example",
+      "scrollWidth": 1425,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [
+          "關閉圖片"
+        ],
+        "selects": 1
+      }
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "all",
+      "visible": [
+        "SYNTHETIC-SOURCE-REVIEW",
+        "SYNTHETIC-HELD",
+        "SYNTHETIC-KNOWN"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "gap",
+      "visible": [
+        "SYNTHETIC-HELD"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "ready",
+      "visible": [
+        "SYNTHETIC-SOURCE-REVIEW"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 1440,
+      "value": "known",
+      "visible": [
+        "SYNTHETIC-KNOWN"
+      ]
+    },
+    {
+      "name": "source-package",
+      "width": 1440,
+      "text": "Source ZIP 預檢\n\n來源總量：77 bytes；交付成品：833 bytes。來源與 ZIP 成品須低於 100,000,000 bytes（100 MB，本地包裝門檻）。\n\n來源成員 2 件；含空檔 1 件。另附解壓說明與 SHA256SUMS；來源成員不重複上傳。\n\n遠端容量與送出前查重：待執行收據核對；本地包裝檢查不等於伺服器已接受或可立即送出。\n\nSource 預期容器與成員 hash\n{\n  \"containerSha256\": \"b57e140ae9f355f94f062457a32c125c1960f7c64e4755cc7a834fe39d49df11\",\n  \"members\": [\n    {\n      \"member\": \"project/empty-project.pds\",\n      \"bytes\": 0,\n      \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    },\n    {\n      \"member\": \"project/media/source.txt\",\n      \"bytes\": 77,\n      \"sha256\": \"17a1bbbe9df301973ad13b6f3f271e87f85ebaf59c345c412ae1afe404ef4a61\"\n    }\n  ]\n}",
+      "scrollWidth": 1425
+    },
+    {
+      "name": "source-members",
+      "width": 1440,
+      "text": "ZIP 成員與本地原檔（2 件；已封裝，不重複上傳）\nempty-project.sample.pds · fixture · 0 bytes\n\nZIP 成員：[Source] SYNTHETIC-SOURCE-Repro.zip / project/empty-project.pds；不用另外上傳原檔\n\n完整性與來源\nsource-media.sample.txt · fixture · 77 bytes\n\nZIP 成員：[Source] SYNTHETIC-SOURCE-Repro.zip / project/media/source.txt；不用另外上傳原檔\n\n完整性與來源",
+      "downloadLinks": 0,
+      "scrollWidth": 1425
+    },
+    {
+      "name": "source-zip-download",
+      "width": 1440,
+      "label": "[Source] SYNTHETIC-SOURCE-Repro.zip",
+      "actualDownloadedName": "b57e140ae9f355f94f062457a32c125c1960f7c64e4755cc7a834fe39d49df11.zip",
+      "directoryInitiallyEmpty": true,
+      "bytes": 833,
+      "sha256": "b57e140ae9f355f94f062457a32c125c1960f7c64e4755cc7a834fe39d49df11",
+      "gaps": []
+    },
+    {
+      "name": "source",
+      "width": 390,
+      "height": 844,
+      "title": "eBug 批次審核 synthetic-review-example",
+      "scrollWidth": 375,
+      "readonly": {
+        "inputs": 0,
+        "buttons": [
+          "關閉圖片"
+        ],
+        "selects": 1
+      }
+    },
+    {
+      "name": "source-filter",
+      "width": 390,
+      "value": "all",
+      "visible": [
+        "SYNTHETIC-SOURCE-REVIEW",
+        "SYNTHETIC-HELD",
+        "SYNTHETIC-KNOWN"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 390,
+      "value": "gap",
+      "visible": [
+        "SYNTHETIC-HELD"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 390,
+      "value": "ready",
+      "visible": [
+        "SYNTHETIC-SOURCE-REVIEW"
+      ]
+    },
+    {
+      "name": "source-filter",
+      "width": 390,
+      "value": "known",
+      "visible": [
+        "SYNTHETIC-KNOWN"
+      ]
+    },
+    {
+      "name": "source-package",
+      "width": 390,
+      "text": "Source ZIP 預檢\n\n來源總量：77 bytes；交付成品：833 bytes。來源與 ZIP 成品須低於 100,000,000 bytes（100 MB，本地包裝門檻）。\n\n來源成員 2 件；含空檔 1 件。另附解壓說明與 SHA256SUMS；來源成員不重複上傳。\n\n遠端容量與送出前查重：待執行收據核對；本地包裝檢查不等於伺服器已接受或可立即送出。\n\nSource 預期容器與成員 hash\n{\n  \"containerSha256\": \"b57e140ae9f355f94f062457a32c125c1960f7c64e4755cc7a834fe39d49df11\",\n  \"members\": [\n    {\n      \"member\": \"project/empty-project.pds\",\n      \"bytes\": 0,\n      \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    },\n    {\n      \"member\": \"project/media/source.txt\",\n      \"bytes\": 77,\n      \"sha256\": \"17a1bbbe9df301973ad13b6f3f271e87f85ebaf59c345c412ae1afe404ef4a61\"\n    }\n  ]\n}",
+      "scrollWidth": 375
+    },
+    {
+      "name": "source-members",
+      "width": 390,
+      "text": "ZIP 成員與本地原檔（2 件；已封裝，不重複上傳）\nempty-project.sample.pds · fixture · 0 bytes\n\nZIP 成員：[Source] SYNTHETIC-SOURCE-Repro.zip / project/empty-project.pds；不用另外上傳原檔\n\n完整性與來源\nsource-media.sample.txt · fixture · 77 bytes\n\nZIP 成員：[Source] SYNTHETIC-SOURCE-Repro.zip / project/media/source.txt；不用另外上傳原檔\n\n完整性與來源",
+      "downloadLinks": 0,
+      "scrollWidth": 375
+    }
+  ],
+  "policyBlocked": false,
+  "sources": [
+    {
+      "name": "guide",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.codex\\skills\\ebug-creator\\Quick-Guide.html",
+      "sha256": "cdbd632187fc6411dc956346c0add248969d2a1126e5f78f2ff738971289094f"
+    },
+    {
+      "name": "source",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\source-review-final.html",
+      "sha256": "6d4aadd483a29a1369c0da60d65590ef90a9787207ac65019610fa02186547b0"
+    },
+    {
+      "name": "status",
+      "file": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\current-status-final.html",
+      "sha256": "1e54f729bae36494a558fa548f18c66e8aa1448e040a9fe906d3f50b1a1541f9"
+    }
+  ],
+  "status": "pending-or-failed",
+  "error": "Error: Expected one fresh Source download in this attempt directory",
+  "viewportReset": true,
+  "finishedAt": "2026-10-30T10:43:57.448Z"
+}

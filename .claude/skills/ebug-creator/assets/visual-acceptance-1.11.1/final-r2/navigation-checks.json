@@ -1,0 +1,29 @@
+[
+  {
+    "clientWidth": 1425,
+    "hash": "#scope-correction-1111",
+    "path": "/Quick-Guide",
+    "scrollWidth": 1425,
+    "sectionHeading": "1.11.1：按實際範圍核對 policy 拒絕",
+    "label": "desktop",
+    "linkedRulePath": "/references/policy-scope-correction"
+  },
+  {
+    "clientWidth": 375,
+    "hash": "#scope-correction-1111",
+    "path": "/Quick-Guide",
+    "scrollWidth": 375,
+    "sectionHeading": "1.11.1：按實際範圍核對 policy 拒絕",
+    "label": "mobile",
+    "linkedRulePath": "/references/policy-scope-correction"
+  },
+  {
+    "clientWidth": 345,
+    "hash": "#scope-correction-1111",
+    "path": "/Quick-Guide",
+    "scrollWidth": 345,
+    "sectionHeading": "1.11.1：按實際範圍核對 policy 拒絕",
+    "label": "narrow",
+    "linkedRulePath": "/references/policy-scope-correction"
+  }
+]

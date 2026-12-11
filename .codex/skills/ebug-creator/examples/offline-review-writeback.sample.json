@@ -1,0 +1,14 @@
+{
+  "batchPath": "batch.json",
+  "reviewPath": "review.html",
+  "expectedAttachments": [
+    {
+      "issue": "SYNTHETIC-ISSUE",
+      "name": "user.log",
+      "bytes": 17,
+      "sha256": "bd43878c64852db10058544f16a21297f6bc6ddeef16311b977ccb8a04ed6f4a"
+    }
+  ],
+  "outputDir": "new-acceptance-folder",
+  "writebackManifest": "manifest.json"
+}

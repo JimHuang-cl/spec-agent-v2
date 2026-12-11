@@ -1,0 +1,14 @@
+{
+  "run_id": "example-only",
+  "tr": "example-TR",
+  "build": "example-observed-build",
+  "bugs": [
+    "example-bug"
+  ],
+  "authorization_source": "Replace with actual trusted user scope; example is not authority",
+  "publication_policy": "publication-v3",
+  "result_gate": "pdr-result-v1",
+  "evidence_policy": "semantic-v1",
+  "completion_target": "draft",
+  "authorizations": []
+}

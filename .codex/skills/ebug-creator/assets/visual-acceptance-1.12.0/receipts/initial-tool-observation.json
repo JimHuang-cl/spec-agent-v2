@@ -1,0 +1,9 @@
+{
+  "internalBrowser": "available in same browser fresh tab",
+  "oldHandleError": "browser.user is unavailable",
+  "recovery": "Documented same-browser fresh-tab route; DOM/evaluate/screenshot succeeded",
+  "policyDenied": false,
+  "site": "owner/custom allowlist1 groups0 version3",
+  "auth": "existing standard login reused",
+  "ChromeFallback": false
+}

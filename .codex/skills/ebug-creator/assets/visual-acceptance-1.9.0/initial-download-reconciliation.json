@@ -1,0 +1,9 @@
+{
+  "originalOutcome": "collector waited for the display label filename and reported ENOENT",
+  "status": "reconciled-success",
+  "source": "Unique actual ZIP produced by the sole observed Source link click in this run-owned directory, which was initially empty",
+  "actualPath": "D:\\codex-project\\qadm-pdr-pc-spec-contract-runner-agent\\.scratch\\ebug-creator-upgrade-1.9.0\\visual-fixtures\\downloads-initial-1440\\b57e140ae9f355f94f062457a32c125c1960f7c64e4755cc7a834fe39d49df11.zip",
+  "label": "[Source] SYNTHETIC-SOURCE-Repro.zip",
+  "bytes": 833,
+  "gaps": []
+}

@@ -1,0 +1,28 @@
+{
+  "tr": "TR-SYNTHETIC",
+  "build": "SYNTHETIC-BUILD",
+  "authorizations": [],
+  "bugs": [
+    {
+      "bug": "SYNTHETIC-UX-A",
+      "title": "[UX] Synthetic text change",
+      "old": {
+        "status": "not_run"
+      }
+    },
+    {
+      "bug": "SYNTHETIC-UX-B",
+      "title": "[UX] Synthetic stateful flow; consider old comparison",
+      "old": {
+        "status": "not_run"
+      }
+    },
+    {
+      "bug": "SYNTHETIC-UI-C",
+      "title": "[UI] Not automatically UX",
+      "old": {
+        "status": "not_run"
+      }
+    }
+  ]
+}
