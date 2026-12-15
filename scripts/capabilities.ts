@@ -60,7 +60,7 @@ const checks: Record<string, () => Check> = {
 
 // capability → the checks it needs (required) and those that only help (optional)
 const CAPS: { id: string; name: string; need: string[]; optional?: string[]; manual?: string[] }[] = [
-  { id: 'table', name: 'Test-case table from a spec (spec-agent-v2)', need: ['node', 'deps'], optional: ['macos', 'swift', 'figmaMcp', 'atlassianMcp'] },
+  { id: 'table', name: 'Test-case table or interactive PM question report from a spec (spec-agent-v2)', need: ['node', 'deps'], optional: ['macos', 'swift', 'figmaMcp', 'atlassianMcp'] },
   { id: 'run-android', name: 'Run a table on an Android phone', need: ['node', 'deps', 'adb', 'appium'], optional: ['python'] },
   { id: 'run-ios', name: 'Run a table on the QA iPhone', need: ['node', 'deps', 'macos', 'xcode', 'appium'], optional: ['python'] },
   { id: 'ebugs', name: 'Draft and file eBugs (ebug-draft-generator, ebug-tr-filer)', need: ['node', 'python', 'ecl'] },

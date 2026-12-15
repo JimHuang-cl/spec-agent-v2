@@ -793,7 +793,7 @@ current list.
 
 | Skill | Use |
 | --- | --- |
-| `spec-agent-v2` | Spec → reviewed table, updates, reuse; coverage passes, standing inputs, value check; on-device runs; MUI; reads Jira tickets |
+| `spec-agent-v2` | [Slide / DOCX grill → interactive PM HTML](.claude/skills/spec-agent-v2/references/pm-handoff.md) with filters, reply progress and JSON export. Spec → reviewed table, updates, reuse; coverage passes, standing inputs, value check; on-device runs; MUI; reads Jira tickets |
 | `ebug-draft-generator` | eBug drafts from failed cases |
 | `ebug-tr-filer` | Dedupe, format check, review page, filing through the IF3 API, read-back (needs `~/.ecl_token`) |
 | `qa-report` | Verify a TR's bugs on its build and file the QA Report (needs `~/.ecl_token`) |

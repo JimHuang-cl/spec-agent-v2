@@ -36,6 +36,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Group | Capability | Skill / page | Script id |
 |---|---|---|---|
 | Tables and analysis | Turn a spec (PM / Design / MX PDF, Figma link or Jira ticket) into a reviewed test-case table per platform; update it for a new spec; reuse an approved one | `spec-agent-v2` | `table` |
+| Tables and analysis | Grill slide / DOCX specs and deliver an interactive PM question report | `spec-agent-v2` | `table` |
 | Tables and analysis | Answer open questions, add a check or a standing rule, record a ruling | `spec-agent-v2` (request ledger) | `table` |
 | Tables and analysis | Add domain knowledge (terms, product rules, PM decisions, debug menus, quirks) | `domain-knowledge` | `knowledge` |
 | Tables and analysis | Compare the spec agent v2 with another tool's cases (on request only) | `spec-agent-v2` | `table` |
@@ -77,6 +78,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 - Say: "Prepare these findings with the imported creator", "Verify this desktop TR", or "Record this authorized reproduction".
 
 **Spec → table** (`spec-agent-v2`)
+- Slide / DOCX grill: bring the source files and feature scope. The portable PM HTML includes filters, answers and RD JSON export. See `spec-agent-v2/references/pm-handoff.md`.
 - Bring: the spec files (PM, Design, MX PDFs), the Figma links (a Kanban item: `SPEC:` is PM, `Guideline:` Design) or
   the Jira ticket link; the product and feature name; the platforms if not both (iOS + Android, or PC + Mac for
   desktop specs); for an MUI section, the implemented languages and the translation sheet. Each platform is its own

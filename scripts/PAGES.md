@@ -352,3 +352,5 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   leaves it out:** it is not in a card's 「Roadmap items without a table」 figure nor in the facts' `uncovered_items`
   (`skipped_items` names them, so the writer knows not to write a step for them), and marking one makes a summary
   that counted it out of date (「1 roadmap item marked skipped」).
+
+- **Spec questions from slides and DOCX (2026-12-15).** Use `scripts/pm-handoff.html.tpl` via `scripts/pm-handoff.ts` for the portable PM copy. Show priority totals, all-question progress, four combined dropdowns (priority, area, RD assistance, reply status), visible count, reset and synced quick links. Keep evidence and review details collapsed. Each question has a PM reply and an independent RD checkbox. Whitespace alone is unanswered. Update progress during typing and refresh the filtered list on blur. Restore drafts locally per feature and review. Support JSON round trips and a separate export of checked questions with references. Keep question IDs stable across revisions.

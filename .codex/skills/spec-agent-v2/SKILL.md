@@ -11,6 +11,8 @@ description: Turn a CyberLink product feature spec (PowerDirector, PhotoDirector
 Knowledge: every analysis and every run segment reads its brief and parks what it learns (*Domain knowledge*
 below, `references/analysis.md` › Standing inputs 6, `references/run.md` › *Knowledge during a run*).
 
+For a slide or DOCX spec grill or clarification report, follow `references/pm-handoff.md` for the default interactive HTML delivery. A question-only request ends at that delivery.
+
 Produces one reviewed test-case table per **feature × platform** (`ios`, `android`, `pc`, `mac`) from the feature's spec files.
 Everything for a feature lives in `library/<product>/<feature>/`; `library/<product>/product.json` holds the
 product's app ids and eBug product names:

@@ -65,3 +65,5 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   CyberLink, `KP-` product, `KF-` feature); generated or second-hand ones are `observed`; originals stay local.
   During a run knowledge is only parked (`knowledge.ts … inbox add`) and processed by a fresh subagent at the phase
   wrap-up (`domain-knowledge` skill).
+
+- **Slide / DOCX grill (2026-12-15).** After a spec question review, deliver the portable interactive PM HTML by default. Follow `.claude/skills/spec-agent-v2/references/pm-handoff.md` and `scripts/PAGES.md`.
