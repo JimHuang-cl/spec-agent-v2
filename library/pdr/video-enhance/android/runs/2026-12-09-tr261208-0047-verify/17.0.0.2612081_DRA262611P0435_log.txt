@@ -1,0 +1,67 @@
+# 17.0.0.2612081 DRA262611P0435 — Samsung SM-A5360, Recent after Enhance from the Launcher (logcat excerpt)
+# 18:01:19 Enhance → Recent, ‹ (btnBack); 18:01:40 Enhance → Recent, system Back; 18:01:54 Enhance → Recent, ⌂; 18:03:54 Enhance → notification prompt → Later → Recent, ‹
+2026-12-09 18:01:05.434  4201  5947 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28234
+2026-12-09 18:01:16.587  4201  5947 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28234
+2026-12-09 18:01:17.114  4201  5947 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28234
+2026-12-09 18:01:19.047  4201  4226 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28232
+2026-12-09 18:01:19.607  4201  4226 E Upload to S3: finish
+2026-12-09 18:01:29.286  4201  4201 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.feature.aivideoenhance.ui.VideoEnhanceRecentTasksActivity@d7a1ba4, caller=android.app.Activity.onBackPressed:4396 p74.access$001:1
+2026-12-09 18:01:29.318  4201  4201 I VRI[VideoEnhanceSetupActivity]@66eec69: stopped(false) old = true
+2026-12-09 18:01:29.727  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@913e3e8: handleAppVisibility mAppVisible = true visible = false
+2026-12-09 18:01:29.749  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@913e3e8: stopped(true) old = false
+2026-12-09 18:01:30.372  4201  4226 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28232
+2026-12-09 18:01:37.935  4201  4226 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28232
+2026-12-09 18:01:38.438  4201  4226 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28232
+2026-12-09 18:01:40.229  4201  5951 E Upload to S3: finish
+2026-12-09 18:01:40.367  4201  4228 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28230
+2026-12-09 18:01:43.497  4201  4201 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.feature.aivideoenhance.ui.VideoEnhanceRecentTasksActivity@97268bb, caller=android.app.Activity.onBackPressed:4396 p74.access$001:1
+2026-12-09 18:01:43.530  4201  4201 I VRI[VideoEnhanceSetupActivity]@66eec69: stopped(false) old = true
+2026-12-09 18:01:43.917  4201  5951 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28230
+2026-12-09 18:01:43.926  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@f957411: handleAppVisibility mAppVisible = true visible = false
+2026-12-09 18:01:43.927  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@f957411: stopped(true) old = false
+2026-12-09 18:01:52.594  4201  5947 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28230
+2026-12-09 18:01:53.042  4201  5947 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28230
+2026-12-09 18:01:54.818  4201  5947 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28228
+2026-12-09 18:01:55.142  4201  5947 E Upload to S3: finish
+2026-12-09 18:01:58.538  4201  4201 I VRI[Project2Activity]@182d7af: stopped(false) old = true
+2026-12-09 18:01:59.119  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@c6f5a40: handleAppVisibility mAppVisible = true visible = false
+2026-12-09 18:01:59.120  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@c6f5a40: stopped(true) old = false
+2026-12-09 18:02:15.208  4201  4201 I VRI[Project2Activity]@182d7af: stopped(false) old = true
+2026-12-09 18:02:22.438  4201  5946 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28228
+2026-12-09 18:02:36.278  4201  4201 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.feature.aivideoenhance.ui.VideoEnhanceRecentTasksActivity@5402063, caller=android.app.Activity.onBackPressed:4396 p74.access$001:1
+2026-12-09 18:02:36.311  4201  4201 I VRI[VideoEnhanceSetupActivity]@6bf83a8: stopped(false) old = true
+2026-12-09 18:02:36.702  4201  4226 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28228
+2026-12-09 18:02:36.720  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@5a9584d: handleAppVisibility mAppVisible = true visible = false
+2026-12-09 18:02:36.742  4201  4201 I VRI[VideoEnhanceRecentTasksActivity]@5a9584d: stopped(true) old = false
+2026-12-09 18:03:16.679  8134  8134 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.shortcut.ui.DemoShortcutActivity@be71106, caller=android.app.Activity.onBackPressed:4396 p74.access$001:1 p74$e.run:3 
+2026-12-09 18:03:16.702  8134  8134 I VRI[Project2Activity]@7ed05c7: stopped(false) old = true
+2026-12-09 18:03:40.695  8134  8134 I VRI[Project2Activity]@7ed05c7: stopped(false) old = true
+2026-12-09 18:03:48.058  8134  8247 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28228
+2026-12-09 18:03:52.850  8134  8247 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28228
+2026-12-09 18:03:53.225  8134  8247 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28228
+2026-12-09 18:03:54.897  8134  8247 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28226
+2026-12-09 18:03:55.638  8134  8247 E Upload to S3: finish
+2026-12-09 18:04:04.527  8134  8134 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.feature.aivideoenhance.ui.VideoEnhanceRecentTasksActivity@df64792, caller=android.app.Activity.onBackPressed:4396 p74.access$001:1
+2026-12-09 18:04:04.558  8134  8134 I VRI[VideoEnhanceSetupActivity]@b604611: stopped(false) old = true
+2026-12-09 18:04:04.946  8134  8134 I VRI[VideoEnhanceRecentTasksActivity]@2a3d54d: handleAppVisibility mAppVisible = true visible = false
+2026-12-09 18:04:04.971  8134  8134 I VRI[VideoEnhanceRecentTasksActivity]@2a3d54d: stopped(true) old = false
+2026-12-09 18:04:05.085  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28226
+2026-12-09 18:04:14.278  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28226
+2026-12-09 18:04:14.640  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28226
+2026-12-09 18:04:16.504  8134  8428 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28224
+2026-12-09 18:04:16.724  8134  8428 E Upload to S3: finish
+2026-12-09 18:04:28.555  8134  8134 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.feature.aivideoenhance.ui.VideoEnhanceRecentTasksActivity@acb311c, caller=android.app.Activity.onBackPressed:4396 p74.access$001:1
+2026-12-09 18:04:28.591  8134  8134 I VRI[VideoEnhanceSetupActivity]@b604611: stopped(false) old = true
+2026-12-09 18:04:28.977  8134  8134 I VRI[VideoEnhanceRecentTasksActivity]@a53be26: handleAppVisibility mAppVisible = true visible = false
+2026-12-09 18:04:29.002  8134  8134 I VRI[VideoEnhanceRecentTasksActivity]@a53be26: stopped(true) old = false
+2026-12-09 18:04:29.117  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28224
+
+## Segment C (18:27) — notifications off, relaunched: upload dialog closes, Recent opens with no 「Turn on notifications」 window (KF-020, prompt spent in segment B)
+2026-12-09 18:27:39.348 15223 15223 I WindowManager: WindowManagerGlobal#addView, ty=2, view=com.android.internal.policy.DecorView{785c851 V.E...... R.....I. 0,0-0,0}[VideoEnhanceSetupActivity], calle
+2026-12-09 18:27:41.945 15223 15260 E Upload to S3: start
+2026-12-09 18:27:43.442 15223 15317 D AIVideoAnime:  upload response code->200
+2026-12-09 18:27:43.442 15223 15259 E Upload to S3: finish
+2026-12-09 18:27:43.819 15223 15223 I WindowManager: WindowManagerGlobal#removeView, ty=2, view=com.android.internal.policy.DecorView{785c851 V.E...... R....... 0,0-1080,2400 aid=1073741824}[VideoEnha
+2026-12-09 18:27:43.917 15223 15223 V VideoEnhanceRecentTasksActivity: GDPRHandler.checkGDPRPrivacyPolicy: None
+2026-12-09 18:29:45.670 15223 15223 D Activity: onBackInvoked, activity=com.cyberlink.powerdirector.feature.aivideoenhance.ui.VideoEnhanceRecentTasksActivity@696d2f2, caller=android.app.Activity.onBac
+2026-12-09 18:29:45.696 15223 15223 I VRI[VideoEnhanceSetupActivity]@f9e163b: stopped(false) old = true

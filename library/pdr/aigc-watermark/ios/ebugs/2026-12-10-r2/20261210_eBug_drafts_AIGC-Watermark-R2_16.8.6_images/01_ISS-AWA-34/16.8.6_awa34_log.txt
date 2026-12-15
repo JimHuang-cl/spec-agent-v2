@@ -1,0 +1,6 @@
+cl_myedit (tokens and the rest of the request payload removed). Video Edit by Chat, Happy Horse 1080p, source IMG_2863 (5.77 s, shown 0:06), Launcher big shortcut, 2026-12-09:
+2026-12-09 15:09:57:524 [MyEditServerAPI] createSession, category: vgen ... "action_id":"genvideo_1_sec_alibaba_happyhorse1.0_enable_enable_1080p" ... "total_credit":108
+
+Credit pill: 1136 before Generate, 1028 after (15:09:52).
+On screen before Generate: 「Generate Video ◆ 108」 / 「Charge 8 credits per second」 (8 x 6 = 48; 108 = 18 x 6).
+Same clip, same page: Kling O3 ◆ 42 under 「Charge 7 credits per second」; PixVerse V6 ◆ 24 under 「Charge 4 credits per second」.

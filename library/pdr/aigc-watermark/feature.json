@@ -1,9 +1,10 @@
 {
   "logs": {
-    "files": "[_/](logcat-live|cl_credit)\\.txt$",
-    "failure": "(watermark|c2pa|aigc|provenance|cheetah).*(fail|error|exception)|status=fail|error=",
+    "files": "[_/](logcat-live|cl_credit|cl_myedit(_\\d+)?|pdr)\\.txt$",
+    "failure": "(watermark|c2pa|aigc|provenance|cheetah).*(fail|error|exception)|status=fail|status=Error|errorCode=|error=",
     "toast": "Toast|toast for",
-    "credit": "CreditSystemManager|credit=|refund|returned",
-    "timing": "(watermark|c2pa|aigc|provenance|cheetah)"
+    "credit": "CreditSystemManager|credit=|refund|returned|consumeTaskId=\\d|total_credit\"?:\\s*\\d",
+    "timing": "(watermark|c2pa|aigc|provenance|cheetah)",
+    "_note": "iOS (2026-12-09): the app logs to cl_myedit*.txt and pdr.txt; a generation's charge is its 「apply result … consumeTaskId=N」 line and its failure 「get status result, status=Error … errorCode=…」 (MyEditServerAPI). Android: logcat-live and cl_credit. Image to Video and other video tools charge in 「createSession, category: vgen … \"total_credit\":N」 (apply line consumeTaskId=nil)."
   }
 }

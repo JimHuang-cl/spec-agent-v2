@@ -1,6 +1,6 @@
 ---
 name: whats-next
-description: Refresh the Dashboard's 「To do / 待辦事項」 tab (formerly 「What's next」) - the summary, per product and platform, of the tasks to plan or do now for every agentic version under way and for the AT side, written by the agent from the library's current facts and saved for the pages server to show. Run it every time an agentic run completes (the last step of a phase wrap-up), after a table is saved, eBugs are filed, a QA Report is filed, a table is converted to AT or a new AT build is read, when a reader pressed 「Ask for an update」 or commented under a summary, and when the user asks to refresh, update or rewrite the dashboard summary or the next steps. Not for changing a table, a run or an eBug, and not for the Dashboard's layout.
+description: Refresh the Dashboard's 「To do / 待辦事項」 tab (formerly 「What's next」) - the summary, per product and platform, of the tasks to plan or do now for every agentic version under way and for the AT side, written by the agent from the library's current facts and saved for the pages server to show. Run it every time a test on a device completes (the last step of an agentic run's phase wrap-up, and of a recheck, an MUI run, a design check and a TR's bug verification), after a table is saved, eBugs are filed, a QA Report is filed, a table is converted to AT or a new AT build is read, when a reader pressed 「Ask for an update」 or commented under a summary, and when the user asks to refresh, update or rewrite the dashboard summary or the next steps. Not for changing a table, a run or an eBug, and not for the Dashboard's layout.
 ---
 
 # To do: the Dashboard's summary
@@ -14,7 +14,9 @@ the tab stays current: it runs at the end of the work that changes the figures.
 
 ## When
 
-- **Every time an agentic run completes**: the last step of a phase wrap-up (`spec-agent-v2/references/run.md`), in a
+- **Every time a test on a device completes** (user, 2026-12-10: the To do is updated each time a new on-device test
+  has run): the last step of an agentic run's phase wrap-up (`spec-agent-v2/references/run.md`), and equally of a
+  recheck, an MUI run, a design check's capture run (`figma`) and a TR's bug verification (`qa-report`), in a
   fresh subagent briefed "Refresh the To do summary of <product> <platform> per the whats-next skill", which
   replies with the save line. A stopped or failed segment is no reason to skip it: the summary says where the run
   stands.

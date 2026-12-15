@@ -6,6 +6,8 @@
 //   reinstall <version> <build>   uninstall the app, install exactly <version> (<build>) from TestFlight's
 //                                 Previous Builds, wait until installed, check the build, open the app.
 //                                 --check-only: keep the app, just confirm TestFlight still offers that build
+//   install <version> <build>     the same without the uninstall: TestFlight installs the build over the app that
+//                                 is there (its data kept), for a phone the app must never be uninstalled on
 //   first-launch                  clear first-launch screens until the Launcher shows: TestFlight build notes
 //                                 (Continue), tracking (Ask App Not to Track), GDPR (Get Started), photo access
 //                                 (Allow Full Access), IAP page (close), notifications (Allow)
@@ -37,7 +39,7 @@ const env = (k: string, old = k) => process.env[`SPEC_AGENT_V2_${k}`] ?? process
 const BASE = process.env.APPIUM_URL ?? 'http://127.0.0.1:4723';
 const TF = 'com.apple.TestFlight';
 const [runDir, cmd, ...rest] = process.argv.slice(2);
-if (!runDir || !cmd) { console.error('Usage: node scripts/app-setup.ts <run dir> build|reinstall|first-launch|server|devserver|fresh|credits|claim-daily|topup|pink-switch|pull-logs'); process.exit(2); }
+if (!runDir || !cmd) { console.error('Usage: node scripts/app-setup.ts <run dir> build|install|reinstall|first-launch|server|devserver|fresh|credits|claim-daily|topup|pink-switch|pull-logs'); process.exit(2); }
 const APP = env('APP_BUNDLE', 'BUNDLE') ?? productValue(runDir, p => p.ios?.bundle_id, 'APP_BUNDLE');
 const APP_NAME = env('APP_NAME') ?? productValue(runDir, p => p.ios?.testflight_name ?? p.name, 'APP_NAME');   // as TestFlight lists it
 const sid = readFileSync(join(runDir, '.session'), 'utf8').trim();
@@ -119,15 +121,17 @@ const LAUNCHER = 'name == "launcher.button.settings" OR (name == "launcher.UIBut
 switch (cmd) {
   case 'build': console.log(JSON.stringify(await installed())); break;
 
+  case 'install':
   case 'reinstall': {
     const [version, build] = rest;
-    if (!version || !build) throw new Error('reinstall <version> <build>, e.g. reinstall 16.9.0 189631');
-    const checkOnly = rest.includes('--check-only');
+    if (!version || !build) throw new Error(`${cmd} <version> <build>, e.g. ${cmd} 16.9.0 189631`);
+    const keep = cmd === 'install';   // install over the app that is there: nothing is uninstalled
+    const checkOnly = !keep && rest.includes('--check-only');
     // AGENTS.md (user, 2026-10-29): the app cannot be installed again for now, so uninstalling it is off unless the
     // user lifts that rule and the brief sets SPEC_AGENT_V2_ALLOW_REINSTALL=1.
-    if (!checkOnly && process.env.SPEC_AGENT_V2_ALLOW_REINSTALL !== '1') throw new Error(`Refusing to uninstall ${APP_NAME}: it cannot be installed again for now (AGENTS.md, "Never uninstall PowerDirector"). Record fresh-install cases Blocked --as test-data.`);
+    if (!keep && !checkOnly && process.env.SPEC_AGENT_V2_ALLOW_REINSTALL !== '1') throw new Error(`Refusing to uninstall ${APP_NAME}: it cannot be installed again for now (AGENTS.md, "Never uninstall PowerDirector"). Record fresh-install cases Blocked --as test-data.`);
     console.log('before:', JSON.stringify(await installed()));
-    if (!checkOnly) {
+    if (!keep && !checkOnly) {
       if (await mobile('isAppInstalled', { bundleId: APP })) { await mobile('removeApp', { bundleId: APP }); await sleep(3); }
       if (await mobile('isAppInstalled', { bundleId: APP })) throw new Error(`${APP_NAME} is still installed after removeApp`);
       console.log('uninstalled');
@@ -168,7 +172,7 @@ switch (cmd) {
     const end = Date.now() + 600_000; let done = false;
     while (Date.now() < end) {
       const busy = await find('name == "Installing" OR label == "Installing" OR name == "Cancel Download" OR label == "Cancel Download"');
-      if (!busy && await mobile('isAppInstalled', { bundleId: APP })) { done = true; break; }
+      if (!busy && await mobile('isAppInstalled', { bundleId: APP }) && (!keep || (await installed())?.build === build)) { done = true; break; }
       process.stdout.write('.'); await sleep(10);
     }
     console.log('');

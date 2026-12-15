@@ -92,6 +92,10 @@ currency the PM accepted) keeps that item off the eBug list; a quirk explains a 
 someone gives during a design check goes to the domain-knowledge skill afterwards; during a spec agent v2 run it is parked
 in the inbox (spec-agent-v2 `run.md`, *Knowledge during a run*).
 
+**After a design check on a device (2026-12-10).** Its last step, once its result is on the Design tab, is the
+`whats-next` refresh of that product and platform's 「To do」 summary (one fresh subagent briefed "Refresh the To do
+summary of <product> <platform> per the whats-next skill"), as after every test on a device.
+
 ## Before any Figma call
 
 1. **Design Figma links only** (user, 2026-10-30). The file is `files.design` (`fileKey`, `page`) in the spec set's

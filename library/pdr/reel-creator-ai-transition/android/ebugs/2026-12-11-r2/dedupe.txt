@@ -1,0 +1,28 @@
+# Dedupe — Reel Creator AI Transition Android R2 (17.0.0.2612101), 2026-12-11
+# Pool: PowerDirector Mobile for Android. `ecl_query.py dedupe upload/bodies.json` (full output: dedupe-query.txt; 191
+# candidates per entry, 78 open on 17.0.0 read) plus `ecl_query.py bugs --text` for "Reel Creator", "mute", "volume",
+# "minutes left", "progress", "processing time", "playhead", "Cinematic Reel", "AI Transition".
+#
+# Same-OS open matches — left off the drafts and the review page (overlay rule 7):
+DRA262612P0081	Launcher tile / AI Magic card still 「Cinematic Reel Creator」 (NEW badge: DRA262612P0118)	TC-001, TC-082
+DRA262612P0137	Only a Home row's first card plays; other cards stay on their cover (O-2)	TC-013
+DRA262612P0092	Black page before the preview cover (~0.06 s on 2612101, was 0.2–0.3 s)	TC-013
+DRA262612P0083	No panel / counter / Next at 0 picks — TRCreated 「fixed in 2612101」 but still seen: fail it at the TR's verification	TC-027, TC-033
+DRA262612P0090	Panel reads 「N clips selected」, no (n/max)	TC-028, TC-029, TC-033
+DRA262612P0089	Q-11 No 「Unsupported File Format」 mask; refuse dialog after the tap	TC-034
+DRA262612P0093	New task card shows 「Retry」 before 「Processing…」	TC-056, TC-084
+DRA262612P0097	「Share to」 lacks IG Reels / Instagram	TC-072, TC-076
+DRA262612P0098	Back from Add Text / Edit Music goes to Recent Task	TC-075
+DRA262612P0099	Send Feedback attaches no result screenshot	TC-079
+DRA262612P0100	「Try Different Content」 (Error null) for photos that generate on retry	TC-084
+DRA262612P0088	Q-21 Reel Creator first-layer on Photo / PIP Photo toolbars, not under Effects	TC-089, TC-092
+DRA262612P0087	Q-19 「Photos & Videos」 templates need 10 files (NAB)	TC-081, TC-083, TC-087, TC-090, TC-093
+DRA262612P0115	Q-17 Language reads 「English (United States)」 (design check)	TC-047
+#
+# Ranked candidates read and judged not duplicates:
+# ISS-RCAT2-01 (volume icon vs sound) — P0137 (cover until swipe), P0092 (black page), P0091 (drag lag): other preview defects; P0136 (example video keeps its sound on the preview page): another screen.
+# ISS-RCAT2-02 (no countdown on 「Photos & Videos」 cards) — P0094 (Micro Cinema countdown stood still at 7 min, half bar, 2612041): related, named on the card; P0093 (Retry flash), P0416 (length on the date line): other card states.
+# ISS-RCAT2-03 (12:51 average) — P0087 (10-file minimum, NAB), P0133 (thumbnails blank 9–18 s): not processing time. No performance ticket on generation time.
+# ISS-RCAT2-04 (editor time past the end) — P0341 / P0342 (cancelled, 16.9 toolbar names), P0018 / P0020 (foldable playhead on rotate / resize): other causes.
+#
+# Fixed on 2612101 (TRCreated 「fixed in 2612101」, confirmed by this run): P0080 (TC-052), P0082 (TC-019–021, TC-125), P0086 (TC-044), P0091 (TC-017), P0095 (TC-063), P0096 (TC-065), DRA262611P0422 (Shorts, TC-072 / TC-084 results).

@@ -67,6 +67,74 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   figure (`launchBand`); the suite's row stays the tests no table was converted into. Pass, Fail,
   Blocked and Skipped each have a colour (green, rose, apricot, indigo `--skip`): the figures above 0 in the
   table, the bar under a name and the heading's gauge (`stackGauge`) all use the same four.
+- **「Crashes & known bugs」, the Dashboard's last tab (user, 2026-12-10).** Right of Regression (AT) (tab id `live`),
+  for the product and platform chosen; no toolbar or legend of the Dashboard's own. **Crash rate first** (the figure
+  that matters most from iDelphiva): iDelphiva is an MCP connector of an agent's session, so the server cannot read
+  it; an agent reads the figures and saves them (`scripts/crash.ts … save`, the `crash-rate` skill, `lib/crash.ts`),
+  and the tab shows the newest reading: its period, when and by whom it was read and its source on the heading's
+  line (「Over a week old」 in apricot once the period ended more than 7 days ago). **It leads with crash-free users**
+  (user, 2026-12-10: "is there a better way to represent the crash rate?"; users with no crash ÷ users, as Firebase,
+  Play Console and App Store show it): tiles for the whole app, the version most users are on with its share of
+  sessions, the newest release when that is another version, and crashes ÷ sessions for the whole app, each with
+  its change since the reading before (a rise in crash-free users is green, a rise in the crash rate rose) or the
+  counts behind it. Then two line charts side by side (one column on a phone): crash-free users per day for the
+  whole app with a Week / Month / Year / All switch (2026-12-10; `crange`; Week and Month are days, Year and All
+  the source's own ISO weeks; days and weeks of every saved reading are merged, so the history grows), and the current release against the one before it by day since launch (`--s1` blue,
+  `--s2` orange, validated for colour-blind separation on both surfaces; legend and end labels; a crosshair tooltip
+  that lists both, also with ← →; 「Show as a table」 under each; a day far below the rest is drawn at the floor
+  with its figure, so one outage does not flatten the other days; a day under 1,000 users is left out). Then the
+  table, a row per version (and build): Share of sessions as a bar and a figure, Crash-free users, Crashes ÷
+  sessions, Sessions, Crashes, Users, change; versions under 1% of sessions are folded under 「N versions under 1%
+  of sessions」; under it the definition, the note and the query ids. A reading with no users shows by its crash
+  rate alone. No reading: one sentence saying how one is made.
+  **The eBug report** below it: the team's weekly eBug report, counted and laid out as that report is (user, 2026-12-11, with a page of
+  it: "dashboard's ebug report should be similar to this"). The current version is the next GM on the roadmap and its
+  project the eCL project whose name carries it (「Generic v17.0」, the report's 「current: 17.0」). Counted are the valid
+  S1 to S4 bugs that wait for RD, are with RD or are proposed to postpone, in the report's projects: the team's list
+  where the product has it (`product.json` › `<platform>` › `ecl_projects`), else, inferred from the report page, the
+  projects named like the current one of this major version and the one before, with the current version counted from
+  the day after the last GM before it (an inferred list is said on the page). A bug new in the current version is in
+  no figure, by the report's Moved-From and found-in-version checks; those are listed apart (`lib/known-bugs.ts`);
+  taken every Monday at 08:00 Taipei by the pages server, as the team's report runs (user, 2026-12-11: "the script snapshots the data every monday morning at 8am (so no need for refresh button), and the data should be the same day as the dot"); a server that was off on Monday takes it when it next runs, and a point sits on the day its data was read. There is no refresh button (`node scripts/known-bugs.ts all snapshot` takes a due one by hand; this computer's token,
+  reading only).
+  **In the report's format, a point a week** (user, 2026-12-10: "known bug should use the attached zip format, the
+  visual representation should be similar to the crash rate line graph (per week etc.). the full list should still
+  be accessible but shouldn't be the main point. the list maybe should be a snapshot of when the new point is added
+  on the graph?"): each read writes the ISO week's point (the report's 「2026W50」: total, s1_s2, s1_s2_rd, s3_s4,
+  long_open) and the list as it stood (the snapshot); a second read in a week replaces both; the team's own weekly
+  history is taken in with `known-bugs.ts <product> <platform> import <weekly.json>` (figures only, for the weeks
+  no read made). **Shown as the report's five sections, in its order and with its titles**: 「Open Bug Count
+  (S1+S2)(RD Only) Actual vs Forecast」, 「(S1+S2) Actual vs Forecast」, 「(> 3 Months)」, 「(S1+S2+S3+S4)」, 「(S3 +
+  S4)」, each with 「current: 17.0 (total: N)」, its weekly line chart on the left (counts from 0, the two S1+S2 charts
+  with the report's forecast as a dashed grey line over its weeks, `product.json` › `ecl_report`) and the report's
+  「eBug Info: N」 block on the right: Current, Others, Current_postpone and Others_postpone with their counts, each
+  with a folded 「eBug list (N)」 in the report's columns (BugCode, Status, RD Assigned, P, S, ShortDescription,
+  Project, Creator). Under them 「New in <version>」 with its own list, and the notes (first point, inferred list,
+  bugs kept unchecked). With more than one read week, a Snapshot menu (`kweek`) shows an earlier week's lists. The
+  chips, search and the single folded list of 2026-12-10 were replaced by this. Both kinds of data are fetched when the tab opens (`/live.json`), not
+  with the Dashboard's own, and stay on the pages computer (`~/.spec-agent-v2/crash/`, `known-bugs/`), never in
+  git (`renderLive` in `scripts/boards-page.tpl`, `scripts/test/live.test.ts`).
+- **「Released versions」, the tab right of Crashes & known bugs (user, 2026-12-11).** Tab id `rel`; quality after
+  release, built on every suggestion of the review 「PowerDirector Android Dashboard 加強建議」 the user linked ("all of
+  them"). From `/quality.json` (`lib/quality.ts`): every bug of the product filed in the last 400 days, read from eCL
+  with the Monday snapshot (and once when the tab is first opened with nothing read), kept on the pages computer.
+  **One row per version of the roadmap**, newest first, the next GM on top in grey, eight rows then 「Show all」:
+  GM day, the KPI light, found before GM, escaped (filed after the GM day), S1+S2 escaped in rose, [CS] (tickets of
+  the customer-service project), hotfixes (later patch versions of the same minor on the roadmap or in the crash
+  readings), DRE (found before ÷ (before + escaped)), the share of S1+S2 and of agent-found bugs (title tags) as
+  bars, and crash-free users over the first 7 and 30 days from launch. **The light** is a tag with words, never
+  colour alone: 「Missed」 red when a threshold is missed, 「Not all judged yet」 amber when none is missed but one
+  cannot be judged, 「All met」 green; its tooltip lists each check. Thresholds are `product.json` › `<platform>` ›
+  `kpi` (`escapes_s12_max`, `crash_not_below_previous`, optional `dre_min`, `crash_free_min`); with none set, the
+  review's two examples (no S1+S2 escape; crash-free users not below the version before) and the page says so.
+  **Under the table**, each version's escaped bugs folded (code, S, status, title, filed) with two menus per bug:
+  why it was missed (no case covered it / a case covered it and the run missed it / outside what is tested) and the
+  table that should have caught it (the one its title names is marked); set from this computer only, kept in git
+  (`library/<product>/escapes.<platform>.json`, also `scripts/quality.ts … tag`); the server never guesses a
+  reason. **Then one line chart**: the open bugs on each Monday of the last 26 weeks, all and S1+S2, rebuilt from
+  create and close times, with a note that it is not the eBug report's count. Notes under it state the definitions
+  and what is not available: FCS days and a hotfix record (the roadmap has GM days only), and fatal crashes apart
+  from ANRs (GA4 has no such field; Crashlytics and Play Console are not connected).
 - **AT pages and Confirm (user, 2026-12-01).** A table's conversion lives in `at/<platform>/<feature>/` at the repo root
   (moved out of the library 2026-12-04). Once its `conversion.json` exists the Dashboard lists the table under Regression (AT) as 「Waiting to be confirmed」
   while it stays under Agentic runs, where its AT cell is 「Confirm AT」 (this computer only): the checklist is
@@ -90,7 +158,7 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
 - **The name goes home (user, 2026-12-07).** 「Spec Agent v2」 in the Dashboard's top bar is a link to where the
   Dashboard starts: To do, with no version filter or search, on the product and platform shown.
 - **Dashboard (user, 2026-11-25).** The pages server's first page is the Dashboard: To do (2026-12-07, above), then two tabs, Agentic runs (tables
-  waiting for their conversion to AT) and Regression (AT) (converted), above them the product switch and then its platform switch (user, 2026-11-26: product first, then platform;
+  waiting for their conversion to AT) and Regression (AT) (converted), then Crashes & known bugs (2026-12-10, above) and Released versions (2026-12-11, above), above them the product switch and then its platform switch (user, 2026-11-26: product first, then platform;
   PowerDirector, PhotoDirector, Promeo, MyEdit Web · PC, Mac, Android, iOS, one without a table dimmed; platforms are
   never listed together), one toolbar (Version, Sort, Search), then per product and app version
   (16.9.0, never the build or the TR, and no build number anywhere on the page) one aligned line per feature: Cases,
@@ -173,7 +241,7 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   cases not created by the spec agent v2 (user, 2026-11-27):** a converted table's linked folder leaves its figures. Folders
   are not spec agent v2 features by name: `ai_video_upscaler` is AI Video Upscaler, not Video Enhance (KP-138).
 - **Settings: this computer and this browser (user, 2026-11-27).** The Settings page keeps this computer's settings
-  (seat size, saved outside the repo) apart from this browser's, which apply at once from any computer: Appearance
+  (the fixed 6.25× seat, stated as a fact since 2026-12-10) apart from this browser's, which apply at once from any computer: Appearance
   (System / Light / Dark on every page, `lib/page-shared.ts` sets it before the page draws), Language, the name signed
   under question answers, and 「Forget remembered views」 (never the language, theme, name or unsaved answers).
   **Rollback** — when the user asks to roll the Dashboard back: the earlier look is `scripts/boards-page.tpl` at commit
@@ -206,6 +274,15 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   2026-12-03):** a sheet row with only an OS (「iOS」, no GM date, no version) starts a block of that OS not scheduled
   yet, whose items are left out instead of joining the release above it; an item with its own OS goes only to that OS's
   release; a version listed again with no items keeps its GM date (`lib/roadmap.ts`, `scripts/test/roadmap.test.ts`).
+  **Links checked (user, 2026-12-09):** every table with a `cases.csv` needs its platform's entry in `release.json`
+  (each platform its own: its own roadmap's titles, never the other platform's), and `node scripts/roadmap.ts
+  <product|all> links` (`lib/roadmap-links.ts`) lists what would misplace one: no entry (with the item of that
+  platform's roadmap that fits), an item the roadmap does not have (with the closest one), items split over versions,
+  and a build tested for an earlier version still before its GM than the one linked (link that version's item: the
+  Dashboard then lists the table where its build is). A platform whose roadmap has no item for the feature keeps a
+  version, no items and a `note` saying why. Every roadmap read prints the same list, and `check.ts` warns on the table
+  it checks. An item the sheet rewrote is followed when one item alone shares at least three words and 3/4 of the
+  shorter title (`findItem`).
   An empty figure is 「–」 when it never had a value and 0 when it had one and is now none (questions all settled: 0).
 - **Design tab: filed eBugs where they came from (user, 2026-12-02).** Like Results shows a failed case's eBugs, each
   Design item shows the eBug it became once its batch is filed (「Filed as DRA…」, or 「Already filed as」 the ticket it was
@@ -246,9 +323,10 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   Progress, and the five usage tiles sit on one row (user, 2026-12-02: the box had grown to 1.5 screens).
 - **Page layout (user, 2026-11-06).** Every tab has the same page width and side gutter (`--gutter` in
   `scripts/page-shared.css.tpl`); Results shows each case in full by default, with Compact list as the option.
-- **Usage in a 6.25× seat (user, 2026-12-08).** Every usage strip and table (Progress, Design) gives its estimates and
-  account figures as % of a 6.25× Team seat, the big number; the 1× Pro figure is the small text under it
-  (`CB_SEAT` in `scripts/page-shared.js.tpl`; the calibration and `usage.jsonl` stay in 1× Pro units).
+- **Usage in a 6.25× seat only (user, 2026-12-10; replaces 2026-12-08).** Every usage strip, table and note (Progress,
+  Design) gives its figures as % of a 6.25× Team seat and in no other size: no figure for a smaller account beside it,
+  no Seat column, no seat picker in Settings (the seat is fixed; `CB_SEAT` in `scripts/page-shared.js.tpl`, `SEAT` in
+  `scripts/lib/settings.ts`). Stored rows keep their `proMultiplier` and are converted (plan-% × it ÷ 6.25).
 - **Design tab eBug list (user, 2026-12-08).** One 「[UI] eBugs」 list above the screens: those filed from the design
   check (the screens they came from as plain text, no links) and those filed from spec agent v2 runs; the Dashboard's
   Design bugs figure opens it unfolded (`design/?bugs=1`); open sections stay open across a redraw or reload.

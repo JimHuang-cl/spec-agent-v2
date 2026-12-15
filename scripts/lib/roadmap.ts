@@ -91,9 +91,23 @@ const daysAgo = (d: number) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asi
  *  whose GM is more than KEEP_DAYS past are left out (a table tested on one is placed by its version number). */
 const ITEM_DAYS = 90, KEEP_DAYS = 365;
 
+/** The words of a title that tell items apart: lower case, plural s dropped, filler and short words left out. */
+const FILLER = new Set('the a an of in to for and with add adds support supports new as on by from use using all more is be can into'.split(' '));
+export const wordsOf = (s: string) => new Set((norm(s).match(/[\p{L}\p{N}]+/gu) ?? []).map(w => w.replace(/(?<=..)s$/, '')).filter(w => w.length > 2 && !FILLER.has(w)));
+/** How alike two titles are: the shared words, and the share of the shorter title's words they make. */
+export function likeness(a: string, b: string): { shared: number; share: number } {
+  const x = wordsOf(a), y = wordsOf(b), shared = [...x].filter(w => y.has(w)).length;
+  return { shared, share: shared / Math.max(1, Math.min(x.size, y.size)) };
+}
+/** A renamed item (user, 2026-12-09): the sheet rewrote the title (「Swipe Collage supports Custom & Cutout」 →
+ *  「Swipe Collage: support Custom & Cutout when adding image」), so neither starts with the other. Taken only when one
+ *  item alone shares at least 3 words and 3/4 of the shorter title's words, and no other item comes as close. */
+const RENAMED = (l: { shared: number; share: number }) => l.shared >= 3 && l.share >= 0.75;
+
 /** A feature item matched to the roadmap: the same title, else one that starts with the other (a title the sheet
- *  later lengthened, 「… [Portrait] (Also support 雲控)」), when only one release item does. */
-function findItem(title: string, rels: Release[], prefer: string): { rel: Release; item: Item } | null {
+ *  later lengthened, 「… [Portrait] (Also support 雲控)」), when only one release item does, else one renamed item
+ *  (RENAMED, above). */
+export function findItem(title: string, rels: Release[], prefer: string): { rel: Release; item: Item } | null {
   const n = norm(title), all = rels.flatMap(rel => rel.items.map(item => ({ rel, item })));
   const pick = (hits: typeof all) => hits.find(h => h.rel.version === prefer) ?? hits.sort((a, b) => b.rel.gm.localeCompare(a.rel.gm))[0] ?? null;
   const exact = all.filter(h => norm(h.item.title) === n);
@@ -101,7 +115,11 @@ function findItem(title: string, rels: Release[], prefer: string): { rel: Releas
   if (n.length < 12) return null;
   const near = all.filter(h => { const m = norm(h.item.title); return m.startsWith(n) || n.startsWith(m) && m.length >= 12; });
   const titles = new Set(near.map(h => norm(h.item.title)));
-  return titles.size === 1 ? pick(near) : null;
+  if (titles.size === 1) return pick(near);
+  if (titles.size) return null;
+  const scored = all.map(h => ({ h, l: likeness(title, h.item.title) })).filter(x => RENAMED(x.l));
+  const best = new Set(scored.map(x => norm(x.h.item.title)));
+  return best.size === 1 ? pick(scored.map(x => x.h)) : null;
 }
 
 export type FeatureChange = { feature: string; platform: string; from?: string; to?: string; renamed: [string, string][]; missing: string[] };

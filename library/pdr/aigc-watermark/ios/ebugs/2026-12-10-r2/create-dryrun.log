@@ -1,0 +1,94 @@
+Filing as Creator: ETHAN_HSU
+  Creator verified — last filed DRA262612P0100 on 2026-12-07
+  Template 「PowerDirector iOS 16.8」 (23156) = the TR's template
+Format check: PDR-I 16.8.6
+
+3 bug(s) checked — 0 error(s), 0 warning(s)
+Format OK — clear to file.
+
+
+--- [AIGC-Watermark-R2-01] would POST /api/TSR/Ebug/Create ---
+{
+  "Creator": "ETHAN_HSU",
+  "ProductID": 261,
+  "ProductName": "PowerDirector Mobile for iOS",
+  "ProductCode": "DRI",
+  "TemplateID": 23156,
+  "TemplateName": "PowerDirector iOS 16.8",
+  "Version": "16.8.6",
+  "BuildNo": "190051",
+  "IsOEM": false,
+  "BugSource": "QA",
+  "ParentTRCode": "TR261208-0048",
+  "ParentSRCode": "",
+  "BugBelong": "RD",
+  "ReproduceOut": 3,
+  "ReproduceTimes": 3,
+  "IsHappened": "Unknown",
+  "IssueType": "",
+  "CustomerIssueID": "",
+  "DueDate": "2026-12-17",
+  "ShortDescription": "PDR-I 16.8.6 - [AIAgent] Video Edit by Chat: Happy Horse charges 108 for a 6 s clip under \"Charge 8 credits per second\"",
+  "IssueReproducer": "QA",
+  "Priority": 5,
+  "Severity": 2,
+  "DescribeIssue": "Repro Steps:\n1. Launch the APP\n2. Tap 「Video Edit by Chat」 on the Launcher\n3. Tap 「Try it now」\n4. Tap 「Import a Video」\n5. Tap a 6-second video\n6. Tap 「Next」\n7. Check the model, the Generate button and the line under it\n\nResult:\nHappy Horse shows 「Generate Video 108」 for a 6 s clip while the line below reads 「Charge 8 credits per second」.\n摘要：6 秒影片用 Happy Horse 顯示 108 點，下方卻寫每秒 8 點。\n{16.8.6_awa34_happy_horse_price.jpg} {16.8.6_awa34_happy_horse_price_aimagic.jpg} {16.8.6_awa34_log.txt}\n\nExpect Result:\nThe price equals the stated rate times the clip length (8 × 6 = 48), or the line states the rate actually charged.\n摘要：價格應等於標示的每秒點數乘以秒數，或標示實際收費的每秒點數。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nBasis: In-product — the page's own rate line; Kling O3 (7/s) and PixVerse V6 (4/s) on the same clip match theirs.\nSpec Link: Remove AIGC Watermark PM spec, scope board (Video Edit by Chat is one of the feature's tools) -\nhttps://www.figma.com/design/IgV9rMxI8bmutyVmQX1kUm/Remove-AIGC-Watermark?node-id=0-1\n<Claude Reviewed>"
+}
+
+--- [AIGC-Watermark-R2-02] would POST /api/TSR/Ebug/Create ---
+{
+  "Creator": "ETHAN_HSU",
+  "ProductID": 261,
+  "ProductName": "PowerDirector Mobile for iOS",
+  "ProductCode": "DRI",
+  "TemplateID": 23156,
+  "TemplateName": "PowerDirector iOS 16.8",
+  "Version": "16.8.6",
+  "BuildNo": "190051",
+  "IsOEM": false,
+  "BugSource": "QA",
+  "ParentTRCode": "TR261208-0048",
+  "ParentSRCode": "",
+  "BugBelong": "RD",
+  "ReproduceOut": 5,
+  "ReproduceTimes": 5,
+  "IsHappened": "Unknown",
+  "IssueType": "",
+  "CustomerIssueID": "",
+  "DueDate": "2026-12-17",
+  "ShortDescription": "PDR-I 16.8.6 - [AIAgent] AI Music Generator: Generated songs carry Google's C2PA manifest instead of CyberLink's",
+  "IssueReproducer": "QA",
+  "Priority": 5,
+  "Severity": 3,
+  "DescribeIssue": "Repro Steps:\n1. Launch the APP\n2. Tap 「AI Magic」\n3. Tap 「AI Music Generator」\n4. Type a description of the song\n5. Tap 「Generate Song」\n6. Wait for the songs in My AI Music\n7. Copy a song file from the app's AIMusic folder to a computer\n8. Read the song's Content Credentials with c2patool\n\nResult:\nEach song has one C2PA manifest signed by Google LLC and no CyberLink manifest, from every entry, switch On or Off.\n摘要：歌曲只帶 Google 簽章的 C2PA，沒有 CyberLink 的，各入口與開關皆同。\n{16.8.6_awa35_my_ai_music.jpg} {16.8.6_awa35_c2pa.txt}\n\nExpect Result:\nA saved song carries one CyberLink-signed C2PA manifest that replaces the provider's, as other AI results do.\n摘要：歌曲應帶一份 CyberLink 簽章的 C2PA，並取代供應商的簽章，與其他 AI 結果相同。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nSpec Link: Jira PDRIOS-722, C2PA scope (meta data always signed server side; every saved AI result signed by CyberLink, provider manifest replaced) -\nhttps://cyberlinkcorp.atlassian.net/browse/PDRIOS-722\n<Claude Reviewed>"
+}
+
+--- [AIGC-Watermark-R2-03] would POST /api/TSR/Ebug/Create ---
+{
+  "Creator": "ETHAN_HSU",
+  "ProductID": 261,
+  "ProductName": "PowerDirector Mobile for iOS",
+  "ProductCode": "DRI",
+  "TemplateID": 23156,
+  "TemplateName": "PowerDirector iOS 16.8",
+  "Version": "16.8.6",
+  "BuildNo": "190051",
+  "IsOEM": false,
+  "BugSource": "QA",
+  "ParentTRCode": "TR261208-0048",
+  "ParentSRCode": "",
+  "BugBelong": "PM",
+  "ReproduceOut": 23,
+  "ReproduceTimes": 27,
+  "IsHappened": "Unknown",
+  "IssueType": "",
+  "CustomerIssueID": "",
+  "DueDate": "2026-12-17",
+  "ShortDescription": "PDR-I 16.8.6 - [AIAgent][UX] Image to Video: Finished results are written to Photos without tapping Save",
+  "IssueReproducer": "QA",
+  "Priority": 5,
+  "Severity": 3,
+  "DescribeIssue": "Repro Steps:\n1. Launch the APP\n2. Tap 「New Project」\n3. Tap a video in Add Media\n4. Tap 「Next」\n5. Tap 「AI Magic」 on the toolbar\n6. Tap 「Image to Video」\n7. Add a photo\n8. Select the model 「Vidu Q3」\n9. Tap 「Generate」\n10. Close the Image to Video page to return to the editor\n11. Wait about one minute for the task to finish\n12. Open the iOS Photos app\n13. Check the newest item\n\nResult:\nThe finished video is already in Photos though Save was never tapped; four other video tools do the same.\n摘要：未按 Save，完成的影片已自動存入照片（文字轉影片等工具亦同）。\n{16.8.6_awa36_tasklist_download_hint.jpg} {16.8.6_awa36_autosaved_file_frames.jpg} {16.8.6_awa36_log.txt}\n\nExpect Result:\nProposal: a result is written to Photos only when the user taps Save or a share target (PM to confirm).\n摘要：建議：僅在使用者按 Save 或分享時才寫入照片（請 PM 確認）。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nSpec Link: Remove AIGC Watermark PM spec, My Artwork page, Video rules (「Save, Share: 會根據 Preference 設定來決定會不會有 watermark」) -\nhttps://www.figma.com/design/IgV9rMxI8bmutyVmQX1kUm/Remove-AIGC-Watermark?node-id=0-1\n<Claude Reviewed>"
+}
+
+Dry run — 3 bug(s) would be created. Nothing was sent.

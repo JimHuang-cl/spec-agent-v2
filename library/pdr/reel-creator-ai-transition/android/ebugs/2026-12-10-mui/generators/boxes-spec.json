@@ -1,0 +1,863 @@
+{
+ "17.0.0_rcat12_en_home_titles_cut.jpg": [
+  [
+   0.03,
+   0.105,
+   0.35,
+   0.14
+  ],
+  [
+   0.03,
+   0.432,
+   0.5,
+   0.468
+  ],
+  [
+   0.03,
+   0.76,
+   0.37,
+   0.795
+  ]
+ ],
+ "17.0.0_rcat12_deu_ubergange_cut.jpg": [
+  [
+   0.02,
+   0.08,
+   0.4,
+   0.45
+  ]
+ ],
+ "17.0.0_rcat12_vit_dien_anh_cut.jpg": [
+  [
+   0.01,
+   0.08,
+   0.76,
+   0.95
+  ]
+ ],
+ "17.0.0_rcat12_ara_title_cut.jpg": [
+  [
+   0.2,
+   0.1,
+   0.96,
+   0.98
+  ]
+ ],
+ "17.0.0_rcat12_hin_title_cut.jpg": [
+  [
+   0.01,
+   0.55,
+   0.34,
+   0.99
+  ]
+ ],
+ "17.0.0_rcat13_plk_name_cut.jpg": [
+  {
+   "lang": "pol",
+   "text": "Przesunięcie",
+   "grow": [
+    0.0,
+    0.75
+   ]
+  }
+ ],
+ "17.0.0_rcat13_plk_name_whole_on_preview.jpg": [
+  {
+   "lang": "pol",
+   "text": "Przesunięcie",
+   "fallback": [
+    0.1,
+    0.028,
+    0.97,
+    0.085
+   ]
+  }
+ ],
+ "17.0.0_rcat14_deu_use_6_photos.jpg": [
+  [
+   0.755,
+   0.855,
+   0.94,
+   0.906
+  ],
+  {
+   "lang": "eng",
+   "text": "6 Photos",
+   "fallback": [
+    0.03,
+    0.885,
+    0.27,
+    0.91
+   ]
+  }
+ ],
+ "17.0.0_rcat14_deu_select_6_photos.jpg": [
+  [
+   0.175,
+   0.047,
+   0.54,
+   0.095
+  ]
+ ],
+ "17.0.0_rcat14_jpn_min_toast.jpg": [
+  {
+   "lang": "eng",
+   "text": "At least 6",
+   "fallback": [
+    0.05,
+    0.8,
+    0.95,
+    0.84
+   ],
+   "grow": [
+    0.12,
+    0.9
+   ]
+  }
+ ],
+ "17.0.0_rcat14_kor_max_toast.jpg": [
+  {
+   "lang": "eng",
+   "text": "Up to 6",
+   "fallback": [
+    0.05,
+    0.79,
+    0.95,
+    0.83
+   ],
+   "grow": [
+    0.12,
+    0.9
+   ]
+  }
+ ],
+ "17.0.0_rcat14_deu_your_media_counter.jpg": [
+  {
+   "lang": "eng",
+   "text": "Your media",
+   "fallback": [
+    0.01,
+    0.425,
+    0.3,
+    0.455
+   ]
+  },
+  {
+   "lang": "eng",
+   "text": "6/6",
+   "fallback": [
+    0.9,
+    0.425,
+    0.99,
+    0.455
+   ]
+  },
+  {
+   "lang": "eng",
+   "text": "6 Photos",
+   "fallback": [
+    0.33,
+    0.07,
+    0.6,
+    0.1
+   ]
+  }
+ ],
+ "17.0.0_rcat14_ara_select_arabic_digits.jpg": [
+  [
+   0.175,
+   0.047,
+   0.54,
+   0.095
+  ]
+ ],
+ "17.0.0_rcat14_deu_demo_old_text.jpg": [
+  {
+   "lang": "deu",
+   "text": "Fotos in szenisches",
+   "fallback": [
+    0.1,
+    0.33,
+    0.9,
+    0.37
+   ],
+   "grow": [
+    0.1,
+    0.9
+   ]
+  }
+ ],
+ "17.0.0_rcat15_ara_feedback_markup.jpg": [
+  [
+   0.0,
+   0.19,
+   0.99,
+   0.23
+  ],
+  [
+   0.0,
+   0.325,
+   0.99,
+   0.36
+  ],
+  [
+   0.0,
+   0.455,
+   0.99,
+   0.495
+  ]
+ ],
+ "17.0.0_rcat15_trk_feedback_markup.jpg": [
+  {
+   "lang": "tur",
+   "text": "İletişim",
+   "grow": [
+    0.0,
+    0.99
+   ]
+  },
+  {
+   "lang": "tur",
+   "text": "1. AI",
+   "grow": [
+    0.0,
+    0.99
+   ],
+   "fallback": [
+    0.0,
+    0.303,
+    0.99,
+    0.336
+   ]
+  },
+  {
+   "lang": "tur",
+   "text": "2. Sorun",
+   "grow": [
+    0.0,
+    0.99
+   ]
+  }
+ ],
+ "17.0.0_rcat16_sve_white_asterisk.jpg": [
+  {
+   "lang": "swe",
+   "text": "Kontaktuppgifter"
+  },
+  {
+   "lang": "swe",
+   "text": "1. Namn på AI-funktionen",
+   "fallback": [
+    0.01,
+    0.303,
+    0.75,
+    0.336
+   ]
+  },
+  {
+   "lang": "swe",
+   "text": "2. Vad är problemet"
+  }
+ ],
+ "17.0.0_rcat16_heb_white_asterisk.jpg": [
+  [
+   0.5,
+   0.185,
+   0.99,
+   0.22
+  ],
+  [
+   0.45,
+   0.3,
+   0.99,
+   0.34
+  ],
+  [
+   0.5,
+   0.42,
+   0.99,
+   0.46
+  ]
+ ],
+ "17.0.0_rcat16_plk_white_asterisk.jpg": [
+  {
+   "lang": "pol",
+   "text": "Dane Kontaktowe",
+   "grow": [
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "lang": "pol",
+   "text": "1. Nazwa",
+   "grow": [
+    0.0,
+    0.6
+   ]
+  },
+  {
+   "lang": "pol",
+   "text": "2. Jaki",
+   "grow": [
+    0.0,
+    0.6
+   ]
+  }
+ ],
+ "17.0.0_rcat16_cht_red_asterisk_reference.jpg": [],
+ "17.0.0_rcat17_chs_feedback_ni_nin.jpg": [
+  {
+   "lang": "chi_sim",
+   "text": "请描述你的问题",
+   "grow": [
+    0.0,
+    0.97
+   ],
+   "fallback": [
+    0.01,
+    0.47,
+    0.97,
+    0.57
+   ]
+  },
+  {
+   "lang": "chi_sim",
+   "text": "3.你使用了",
+   "grow": [
+    0.0,
+    0.9
+   ]
+  },
+  {
+   "lang": "chi_sim",
+   "text": "提交即表示您同意",
+   "grow": [
+    0.0,
+    0.99
+   ],
+   "fallback": [
+    0.02,
+    0.845,
+    0.98,
+    0.91
+   ]
+  }
+ ],
+ "17.0.0_rcat18_esp_notice_usted.jpg": [
+  {
+   "lang": "spa",
+   "text": "Las tareas se",
+   "grow": [
+    0.0,
+    0.85
+   ],
+   "fallback": [
+    0.01,
+    0.05,
+    0.85,
+    0.11
+   ]
+  }
+ ],
+ "17.0.0_rcat18_esp_feedback_usted.jpg": [
+  {
+   "lang": "spa",
+   "text": "Al enviar, usted",
+   "grow": [
+    0.0,
+    0.99
+   ],
+   "fallback": [
+    0.02,
+    0.845,
+    0.98,
+    0.91
+   ]
+  }
+ ],
+ "17.0.0_rcat18_esp_leave_usted.jpg": [
+  {
+   "lang": "spa",
+   "text": "¿Seguro que desea",
+   "fallback": [
+    0.15,
+    0.455,
+    0.85,
+    0.505
+   ]
+  }
+ ],
+ "17.0.0_rcat19_kor_sheet_title.jpg": [
+  {
+   "lang": "kor",
+   "text": "시네마 릴",
+   "fallback": [
+    0.1,
+    0.42,
+    0.9,
+    0.46
+   ]
+  }
+ ],
+ "17.0.0_rcat19_kor_page_title.jpg": [
+  {
+   "lang": "kor",
+   "text": "시네마틱",
+   "fallback": [
+    0.08,
+    0.02,
+    0.7,
+    0.06
+   ]
+  }
+ ],
+ "17.0.0_rcat20_deu_reel_hyphen.jpg": [
+  {
+   "lang": "deu",
+   "text": "Was ist Reel-Creator",
+   "fallback": [
+    0.1,
+    0.42,
+    0.9,
+    0.46
+   ]
+  }
+ ],
+ "17.0.0_rcat21_fra_sheet_title.jpg": [
+  {
+   "lang": "fra",
+   "text": "Qu'est-ce que",
+   "grow": [
+    0.1,
+    0.9
+   ],
+   "fallback": [
+    0.1,
+    0.42,
+    0.9,
+    0.46
+   ]
+  }
+ ],
+ "17.0.0_rcat21_fra_auto_pass_automobile.jpg": [
+  {
+   "lang": "fra",
+   "text": "Réduction annuelle",
+   "grow": [
+    0.06,
+    0.94
+   ],
+   "fallback": [
+    0.06,
+    0.235,
+    0.94,
+    0.26
+   ]
+  }
+ ],
+ "17.0.0_rcat21_fra_field3_number.jpg": [
+  {
+   "lang": "fra",
+   "text": "Quel prompt",
+   "fallback": [
+    0.01,
+    0.648,
+    0.85,
+    0.682
+   ]
+  }
+ ],
+ "17.0.0_rcat22_ita_page_title.jpg": [
+  {
+   "lang": "ita",
+   "text": "Creatore di Reel",
+   "fallback": [
+    0.08,
+    0.02,
+    0.8,
+    0.06
+   ]
+  }
+ ],
+ "17.0.0_rcat22_ita_sheet_title.jpg": [
+  {
+   "lang": "ita",
+   "text": "Cos'è il",
+   "fallback": [
+    0.1,
+    0.42,
+    0.9,
+    0.46
+   ]
+  }
+ ],
+ "17.0.0_rcat23_rus_field3_case.jpg": [
+  {
+   "lang": "rus",
+   "text": "3. Какую Подсказку",
+   "fallback": [
+    0.01,
+    0.648,
+    0.9,
+    0.682
+   ],
+   "grow": [
+    0.0,
+    0.95
+   ]
+  }
+ ],
+ "17.0.0_rcat23_rus_select_imperative.jpg": [
+  {
+   "lang": "rus",
+   "text": "Выберите",
+   "fallback": [
+    0.8,
+    0.03,
+    0.99,
+    0.06
+   ]
+  }
+ ],
+ "17.0.0_rcat23_rus_template_name_case.jpg": [
+  {
+   "lang": "rus",
+   "text": "Встряхивание",
+   "grow": [
+    0.0,
+    0.6
+   ],
+   "fallback": [
+    0.01,
+    0.8,
+    0.6,
+    0.83
+   ]
+  }
+ ],
+ "17.0.0_rcat24_nld_details_pill.jpg": [
+  {
+   "lang": "nld",
+   "text": "Details Bekijken",
+   "fallback": [
+    0.66,
+    0.74,
+    0.95,
+    0.785
+   ]
+  }
+ ],
+ "17.0.0_rcat24_nld_dialog_title.jpg": [
+  {
+   "lang": "nld",
+   "text": "Probeer Andere",
+   "fallback": [
+    0.2,
+    0.4,
+    0.8,
+    0.44
+   ]
+  }
+ ],
+ "17.0.0_rcat24_nld_feedback_title.jpg": [
+  {
+   "lang": "nld",
+   "text": "Feedback Verzenden",
+   "fallback": [
+    0.1,
+    0.055,
+    0.7,
+    0.09
+   ]
+  }
+ ],
+ "17.0.0_rcat25_ind_title_prom.jpg": [
+  {
+   "lang": "ind",
+   "text": "Layanan Pelanggan",
+   "fallback": [
+    0.1,
+    0.055,
+    0.7,
+    0.09
+   ]
+  },
+  {
+   "lang": "ind",
+   "text": "3. Prom",
+   "fallback": [
+    0.01,
+    0.648,
+    0.85,
+    0.682
+   ]
+  }
+ ],
+ "17.0.0_rcat26_tha_order_tab.jpg": [
+  [
+   0.45,
+   0.12,
+   0.99,
+   0.157
+  ]
+ ],
+ "17.0.0_rcat27_may_home_english.jpg": [
+  {
+   "lang": "eng",
+   "text": "Cinematic",
+   "fallback": [
+    0.03,
+    0.105,
+    0.4,
+    0.14
+   ]
+  },
+  {
+   "lang": "eng",
+   "text": "Transitions",
+   "fallback": [
+    0.03,
+    0.432,
+    0.45,
+    0.468
+   ]
+  }
+ ],
+ "17.0.0_rcat27_may_template_english.jpg": [
+  {
+   "lang": "eng",
+   "text": "Selfie Shake",
+   "grow": [
+    0.0,
+    0.75
+   ],
+   "fallback": [
+    0.01,
+    0.8,
+    0.75,
+    0.88
+   ]
+  }
+ ],
+ "17.0.0_rcat27_may_consent_double_stop.jpg": [
+  {
+   "lang": "msa",
+   "text": "Dengan penyerahan",
+   "grow": [
+    0.0,
+    0.99
+   ],
+   "fallback": [
+    0.02,
+    0.845,
+    0.98,
+    0.91
+   ]
+  }
+ ],
+ "17.0.0_rcat28_esm_field1_english.jpg": [
+  {
+   "lang": "eng",
+   "text": "1. AI Feature Name",
+   "fallback": [
+    0.01,
+    0.303,
+    0.6,
+    0.336
+   ]
+  },
+  {
+   "lang": "spa",
+   "text": "Al enviar, acepta",
+   "grow": [
+    0.0,
+    0.99
+   ]
+  }
+ ],
+ "17.0.0_rcat28_esm_notice_usted.jpg": [
+  {
+   "lang": "spa",
+   "text": "Las tareas se",
+   "grow": [
+    0.0,
+    0.85
+   ],
+   "fallback": [
+    0.01,
+    0.05,
+    0.85,
+    0.11
+   ]
+  }
+ ],
+ "17.0.0_rcat29_ara_leave_no.jpg": [
+  {
+   "lang": "ara",
+   "text": "لا يوجد",
+   "fallback": [
+    0.13,
+    0.535,
+    0.5,
+    0.59
+   ]
+  }
+ ],
+ "17.0.0_rcat29_ara_expiry_plural.jpg": [
+  {
+   "lang": "ara",
+   "text": "ستنتهي",
+   "grow": [
+    0.3,
+    0.97
+   ],
+   "fallback": [
+    0.3,
+    0.195,
+    0.97,
+    0.225
+   ]
+  }
+ ],
+ "17.0.0_rcat30_vit_consent_english.jpg": [
+  {
+   "lang": "eng",
+   "text": "By submitting",
+   "grow": [
+    0.0,
+    0.99
+   ],
+   "fallback": [
+    0.02,
+    0.845,
+    0.98,
+    0.91
+   ]
+  }
+ ],
+ "17.0.0_rcat30_vit_leave_ko.jpg": [
+  {
+   "lang": "vie",
+   "text": "Ko",
+   "fallback": [
+    0.13,
+    0.535,
+    0.5,
+    0.59
+   ]
+  }
+ ],
+ "17.0.0_rcat30_vit_all_moi.jpg": [
+  {
+   "lang": "vie",
+   "text": "Mọi",
+   "fallback": [
+    0.03,
+    0.135,
+    0.2,
+    0.165
+   ]
+  }
+ ],
+ "17.0.0_rcat31_plk_leave_opuscic.jpg": [
+  {
+   "lang": "pol",
+   "text": "Czy na pewno",
+   "grow": [
+    0.15,
+    0.85
+   ],
+   "fallback": [
+    0.15,
+    0.455,
+    0.85,
+    0.505
+   ]
+  }
+ ],
+ "17.0.0_rcat32_trk_leave_medya_yok.jpg": [
+  {
+   "lang": "tur",
+   "text": "Medya yok",
+   "fallback": [
+    0.13,
+    0.535,
+    0.5,
+    0.59
+   ]
+  }
+ ],
+ "17.0.0_rcat33_dan_dialog_title_case.jpg": [
+  {
+   "lang": "dan",
+   "text": "Prøv Andet Indhold",
+   "fallback": [
+    0.2,
+    0.4,
+    0.8,
+    0.44
+   ]
+  }
+ ],
+ "17.0.0_rcat33_dan_template_name_case.jpg": [
+  {
+   "lang": "dan",
+   "text": "Selfie Rystelse",
+   "fallback": [
+    0.01,
+    0.8,
+    0.6,
+    0.83
+   ]
+  }
+ ],
+ "17.0.0_rcat34_nor_dialog_title_case.jpg": [
+  {
+   "lang": "nor",
+   "text": "Prøv Annet Innhold",
+   "fallback": [
+    0.2,
+    0.4,
+    0.8,
+    0.44
+   ]
+  }
+ ],
+ "17.0.0_rcat34_nor_template_name_case.jpg": [
+  {
+   "lang": "nor",
+   "text": "Selfie Rystelse",
+   "fallback": [
+    0.01,
+    0.8,
+    0.6,
+    0.83
+   ]
+  }
+ ],
+ "17.0.0_rcat35_ukr_page_title.jpg": [
+  [
+   0.05,
+   0.065,
+   0.75,
+   0.105
+  ]
+ ],
+ "17.0.0_rcat35_ukr_sheet_title.jpg": [
+  {
+   "lang": "ukr",
+   "text": "Що таке",
+   "grow": [
+    0.1,
+    0.9
+   ],
+   "fallback": [
+    0.1,
+    0.41,
+    0.9,
+    0.47
+   ]
+  }
+ ]
+}

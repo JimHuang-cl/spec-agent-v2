@@ -1,0 +1,39 @@
+{
+  "qr": "QR261210-0002",
+  "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261210-0002",
+  "tr": "TR261208-0047",
+  "tester": "ETHAN_HSU",
+  "created": "2026-12-10 (IF3 Standard Report, template 14564)",
+  "build": "17.0.0.2612081",
+  "shortDescription": "17.0.0.2612081 - Bug verify report (ETHAN_HSU)",
+  "testResult": "PDR-A - Bug verification [OK=8, Fail=0]",
+  "testingDate": "2026-12-09",
+  "os": "Android 15",
+  "osLanguage": "none ticked (English UI, plus Polish and Ukrainian checks; not in the draft)",
+  "readBack": "every field, State and Reason matched qr-text.txt; only the 8 ETHAN_HSU rows set, the other 6 rows left Not Yet Verified",
+  "rowsOK": [
+    "DRA262610P0385",
+    "DRA262611P0083",
+    "DRA262611P0089",
+    "DRA262611P0378",
+    "DRA262611P0379",
+    "DRA262611P0406",
+    "DRA262611P0426",
+    "DRA262611P0435"
+  ],
+  "evidenceOnBugs": "ecl_if3.py files: every file named in each Reason is on its eBug (uploaded 2026-12-10)",
+  "mismatch": null,
+  "ticketsAfter": {
+    "Close": [
+      "DRA262610P0385",
+      "DRA262611P0083",
+      "DRA262611P0089",
+      "DRA262611P0378",
+      "DRA262611P0379",
+      "DRA262611P0406",
+      "DRA262611P0426",
+      "DRA262611P0435"
+    ],
+    "note": "4 were Close at the first read-back, all 8 Close and verified a few minutes later"
+  }
+}

@@ -1,0 +1,8 @@
+cl_myedit (tokens, keys and the request parameters removed):
+2026-12-09 18:12:35:345 [MyEditServerAPI] [#119] createSession, category: vani, pTokenPresent: false, param: <redacted>
+2026-12-09 18:12:35:835 [MyEditServerAPI] [#268] createSession, httpResponse: 200
+2026-12-09 18:12:35 createSession consumption: category vani, feature VideoAIAnime, total_credit 40 (no task was applied afterwards: the trim page was left with ‹ at 18:12:58)
+
+Mine > Credits > Details (device.ts ledger):
+2026-12-09 18:12  AI Anime Video  -40  PowerDirector (iOS)
+2026-12-09 21:20  Generation failed, credits returned  +40  PowerDirector (iOS)  (read 2026-12-10 10:28)

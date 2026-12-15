@@ -1,0 +1,38 @@
+[
+ {
+  "time": "2026-12-09 10:16",
+  "credits": "-6",
+  "feature": "AI Art",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 10:15",
+  "credits": "+6",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 10:15",
+  "credits": "-6",
+  "feature": "AI Art",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 10:01",
+  "credits": "-3",
+  "feature": "Text to Image",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 10:00",
+  "credits": "-3",
+  "feature": "Text to Image",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 09:59",
+  "credits": "-3",
+  "feature": "Text to Image",
+  "product": "PowerDirector (iOS)"
+ }
+]

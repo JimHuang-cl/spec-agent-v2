@@ -1,0 +1,20 @@
+{
+ "tr": "TR261208-0048",
+ "build": "190051",
+ "trNote": "TR261208-0048 is 16.8.6.190051 (Deluxe), the build this run tested (REQ-027); confirm before filing.",
+ "lede": "Five cards from the R2 full run on PDR-I 16.8.6 (190051), iPhone 17 Air. All are new on iOS (no AIGC / C2PA ticket in the iOS pool). ISS-AWA-34 was rechecked at the wrap-up; ISS-AWA-37 and ISS-AWA-38 are held for a recheck before filing. The table questions (preview label Q-10, no music dialog KF-011, entries elsewhere, length rounding, missing models) go to the next table draft, not to eBugs.",
+ "why": {
+  "ISS-AWA-34": "RD, Functional: Happy Horse shows ◆ 108 for a 6 s clip under 「Charge 8 credits per second」 and charged 108; Kling O3 and PixVerse V6 match their lines. Rechecked 2026-12-10.",
+  "ISS-AWA-35": "RD, Functional (R-050 / R-056): every song carries one Google LLC manifest and no CyberLink one, 5/5, from every entry. May move to PM with the Android ISS-AWA-17 question.",
+  "ISS-AWA-36": "PM decision, Type UX: Image to Video, Text to Video, Video Object Removal, Character Motion Swap and Cinematic Reel Creator results land in Photos with no Save tap (23 files); the table expects it only for Video Edit by Chat, AI Anime Video and Talking Avatar.",
+  "ISS-AWA-37": "RD, Functional, NEEDS RECHECK: AI Cartoon Police ended silently twice after −1001 timeouts; applied fine on the 2026-12-10 recheck, so a forced timeout is needed.",
+  "ISS-AWA-38": "RD, Functional, NEEDS RECHECK: 40 credits taken at 「Generate for」, trim ‹ leaves 「Vivid#2 Error」 whose Retry does nothing; the 40 came back ~3 h later. Check for a warning dialog and the Continue path."
+ },
+ "related": {
+  "ISS-AWA-34": "O-19, O-35; TC-159 – TC-161. DRI261873-0003 (Close) is about clip length, not this rate.",
+  "ISS-AWA-35": "TC-117, TC-118, TC-310, TC-316, TC-322. Android ISS-AWA-17 (PM draft, songs unsigned there). KF-011 rules out the music dialog only.",
+  "ISS-AWA-36": "O-5, O-8, O-12, O-15, O-23, O-34; KP-079 (Android) for the three tools that are expected to write a copy.",
+  "ISS-AWA-37": "TC-259, O-27, O-35. Log excerpt attached (tokens removed).",
+  "ISS-AWA-38": "TC-219, O-24, O-26. DRI261882-0009 (Assigned, another Retry trigger). Log and ledger excerpt attached."
+ }
+}

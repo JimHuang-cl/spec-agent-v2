@@ -67,6 +67,8 @@
             agentic versions under way and for the AT side, with today's figures on each card, a mark when the figures
             moved on since it was written, 「Ask for an update」 and the readers' comments (lib/summary.ts,
             scripts/summary.ts). Every card folds to its heading and figures, one by one or all at once. No toolbar or legend there: it is read, not searched.
+   Live tab 「Crashes & known bugs」, right of Regression (AT) (user, 2026-12-10): the crash rates an agent read from
+            iDelphiva (lib/crash.ts) and the product's open eBugs read from eCL (lib/known-bugs.ts); renderLive.
    AT tab   one line per table in the regression suite (user, 2026-11-27): its latest completed Jenkins build as Tests,
             Pass, Fail, Blocked, Skipped, its [AT Found] eBugs (this run / open), and the build's own report (Allure or
             ReportPortal) last; read by 「Refresh AT」 (and once an hour on opening the tab), lib/at-results.ts. Above the
@@ -74,11 +76,11 @@
             converted table linked to one of its folders is its own line and leaves the suite's figures.
    Narrow   below 1060px each table is a card with each figure's column name in front; below 600px the gauge takes its
             own line and the two menus share one under the search. */
-:root { --bg: #f7f7f5; --panel: #fff; --line: #e6e5e1; --slash: #cfcdc6; --ink: #1a1a19; --muted: #6b6a65; --hover: #f7f7f4; --sel: #efeeea; --track: #ecebe7; --fail: #c2334d; --fail-bg: #fdedf0; --amber: #a8500e; --amber-bg: #fcefe1; --blue: #0068d6; --blue-bg: #e9f4ff; --accent: #1f9d6c; --accent-bg: #dcf3e8; --accent-ink: #157a53; --skip: #4f52b8; --skip-bg: #ececfb;
+:root { --bg: #f7f7f5; --panel: #fff; --line: #e6e5e1; --slash: #cfcdc6; --ink: #1a1a19; --muted: #6b6a65; --hover: #f7f7f4; --sel: #efeeea; --track: #ecebe7; --fail: #c2334d; --fail-bg: #fdedf0; --amber: #a8500e; --amber-bg: #fcefe1; --blue: #0068d6; --blue-bg: #e9f4ff; --accent: #1f9d6c; --accent-bg: #dcf3e8; --accent-ink: #157a53; --skip: #4f52b8; --skip-bg: #ececfb; --s1: #0068d6; --s2: #c2410c;
   --body: "DM Sans", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", "PingFang TC", "Noto Sans TC", sans-serif; --display: var(--body);
   --mono: var(--body) } /* figures: the body face with tabular numerals, not a typewriter face */
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111110; --panel: #191918; --line: #2c2b28; --slash: #4a4844; --ink: #ecebe6; --muted: #a09e96; --hover: #1f1f1d; --sel: #262523; --track: #2c2b28; --fail: #fb7185; --fail-bg: #3a1520; --amber: #f6b26b; --amber-bg: #38250f; --blue: #52a8ff; --blue-bg: #06193a; --accent: #3ccf91; --accent-bg: #10301f; --accent-ink: #6ee0ad; --skip: #a5a8f5; --skip-bg: #1f2040; color-scheme: dark } }
-:root[data-theme="dark"] { --bg: #111110; --panel: #191918; --line: #2c2b28; --slash: #4a4844; --ink: #ecebe6; --muted: #a09e96; --hover: #1f1f1d; --sel: #262523; --track: #2c2b28; --fail: #fb7185; --fail-bg: #3a1520; --amber: #f6b26b; --amber-bg: #38250f; --blue: #52a8ff; --blue-bg: #06193a; --accent: #3ccf91; --accent-bg: #10301f; --accent-ink: #6ee0ad; --skip: #a5a8f5; --skip-bg: #1f2040; color-scheme: dark }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111110; --panel: #191918; --line: #2c2b28; --slash: #4a4844; --ink: #ecebe6; --muted: #a09e96; --hover: #1f1f1d; --sel: #262523; --track: #2c2b28; --fail: #fb7185; --fail-bg: #3a1520; --amber: #f6b26b; --amber-bg: #38250f; --blue: #52a8ff; --blue-bg: #06193a; --accent: #3ccf91; --accent-bg: #10301f; --accent-ink: #6ee0ad; --skip: #a5a8f5; --skip-bg: #1f2040; --s1: #338ced; --s2: #d9772b; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #111110; --panel: #191918; --line: #2c2b28; --slash: #4a4844; --ink: #ecebe6; --muted: #a09e96; --hover: #1f1f1d; --sel: #262523; --track: #2c2b28; --fail: #fb7185; --fail-bg: #3a1520; --amber: #f6b26b; --amber-bg: #38250f; --blue: #52a8ff; --blue-bg: #06193a; --accent: #3ccf91; --accent-bg: #10301f; --accent-ink: #6ee0ad; --skip: #a5a8f5; --skip-bg: #1f2040; --s1: #338ced; --s2: #d9772b; color-scheme: dark }
 /* the shared scale with Signal's own values: 14px text, a 20px slash, 10px controls, 18px cards */
 :root { --fs-md: 14px; --fs-lg: 20px; --r-lg: 10px; --r-card: 18px }
 body { padding-bottom: 48px; font: var(--fs-md)/1.5 var(--body); -webkit-font-smoothing: antialiased }
@@ -207,7 +209,7 @@ h2 .fold:hover, h3 .fold:hover { background: var(--hover) }
 .dim, .c .no { color: var(--muted) } .x, .c a.x { color: var(--fail) }
 .at-in { color: var(--ink) }
 .badge { display: inline-flex; align-items: center; height: 22px; padding: 0 10px; border-radius: var(--r-pill); background: var(--sel); color: var(--muted); font: 500 var(--fs-xs)/1 var(--body); white-space: nowrap }
-.badge.blue { background: var(--blue-bg); color: var(--blue) } .badge.go { background: var(--accent-bg); color: var(--accent-ink) } .badge.amber { background: var(--amber-bg); color: var(--amber) }
+.badge.blue { background: var(--blue-bg); color: var(--blue) } .badge.go { background: var(--accent-bg); color: var(--accent-ink) } .badge.amber { background: var(--amber-bg); color: var(--amber) } .badge.fail { background: var(--fail-bg); color: var(--fail) }
 /* ghost buttons: Refresh eBugs in a card's footer, 「Mark as AT」 on a line (this computer only) */
 .ghost, .atb { height: 32px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--panel); color: var(--ink); font: 500 var(--fs-sm)/1 var(--body); white-space: nowrap; cursor: pointer }
 .atb { height: 28px; padding: 0 8px }
@@ -278,6 +280,47 @@ h3 { margin: 0; font-size: var(--fs-lg); font-weight: 700; letter-spacing: -0.03
 @media (max-width: 600px) { .sumtop .ghost { margin-left: 0 } .vhd .right { margin-left: 0; flex: 1 1 100% } .vcard { padding: 16px } }
 @media (pointer: coarse) { .cform input, .cm .who .ghost, .solid { min-height: 44px } }
 @media (max-width: 600px) { .cm { grid-template-columns: minmax(0, 1fr) } .cm .av { display: none } }
+/* 「Crashes & known bugs」 (user, 2026-12-10): the tab right of Regression (AT). Crash rate: the newest version's
+   rate as the headline figure, then a plain table, a row per version. Known bugs: counts as chips, the filters, then
+   one row per bug (title, one muted line of facts, its eCL status as the tag at the right). */
+.kpis { display: flex; flex-wrap: wrap; gap: 12px 32px }
+.kpi { display: grid; gap: 4px; min-width: 120px; max-width: 280px; align-content: start }
+.kpi .kl, .kpi .ks { color: var(--muted); font-size: var(--fs-sm) } .kpi .kv { font-size: var(--fs-xl); font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; font-variant-numeric: tabular-nums }
+.up { color: var(--fail) } .down { color: var(--accent-ink) }
+.qt { width: 100%; margin-top: 16px; border-collapse: collapse; font-variant-numeric: tabular-nums }
+.qt th, .qt td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap } .qt tbody tr:last-child > * { border-bottom: 0 }
+.qt thead th { font-size: var(--fs-xs); font-weight: 500; color: var(--muted) } .qt tbody th { font-weight: 600 }
+.qt .n { text-align: right } .qt td.r { font-weight: 600 }
+.qt th:first-child, .qt td:first-child { padding-left: 0 } .qt th:last-child, .qt td:last-child { padding-right: 0 }
+.lcs { --cb-min: 320px; --cb-gap: 16px 32px; margin-top: 20px } .lc { margin: 0; min-width: 0 } .lc figcaption { color: var(--muted); font-size: var(--fs-sm) }
+.lr { display: inline-flex; gap: 2px; margin-top: 8px; padding: 2px; border-radius: var(--r-md); background: var(--sel) } .lr button { min-height: 24px; padding: 0 10px; border: 0; border-radius: var(--r-sm); background: none; color: var(--muted); font: inherit; font-size: var(--fs-xs); cursor: pointer } .lr button[aria-pressed="true"] { background: var(--panel); color: var(--ink); font-weight: 600 }
+@media (pointer: coarse) { .lr button { min-height: var(--tap) } }
+.ll.sf { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 4 } i.sf { background: repeating-linear-gradient(90deg, var(--muted) 0 4px, transparent 4px 8px) } .le.lf { fill: var(--muted); font-weight: 400 }
+.lk { --cb-gap: 4px 16px; margin-top: 4px; color: var(--muted); font-size: var(--fs-xs) } .lk span { display: inline-flex; align-items: center; gap: 6px } .lk i, .ltr i { width: 14px; height: 2px; border-radius: var(--r-sm); flex: none }
+.lw { position: relative; margin-top: 8px; border-radius: var(--r-md) } .lw svg { display: block; width: 100%; height: auto; overflow: visible }
+.lg { stroke: var(--line); stroke-width: 1 } .lx { stroke: var(--slash); stroke-width: 1 } .lt, .le { fill: var(--muted); font-size: var(--fs-xs); font-variant-numeric: tabular-nums } .le { fill: var(--ink); font-weight: 600 } .lo { fill: var(--ink); font-size: var(--fs-xs); font-variant-numeric: tabular-nums }
+.ll { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round } .ld { stroke: var(--panel); stroke-width: 2 }
+.ll.s1 { stroke: var(--s1) } .ll.s2 { stroke: var(--s2) } .ld.s1 { fill: var(--s1) } .ld.s2 { fill: var(--s2) } i.s1 { background: var(--s1) } i.s2 { background: var(--s2) }
+.ltip { position: absolute; top: 0; z-index: 2; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--panel); box-shadow: 0 4px 16px rgb(0 0 0 / 0.12); font-size: var(--fs-xs); white-space: nowrap; pointer-events: none }
+.ltip .lth { color: var(--muted) } .ltr { display: flex; align-items: center; gap: 8px; margin-top: 4px; color: var(--muted) } .ltr b { color: var(--ink); font-size: var(--fs-sm); font-variant-numeric: tabular-nums }
+.qt .sh { min-width: 132px } .qt .sh > span { display: inline-block; vertical-align: middle } .shb { width: 72px; height: 6px; margin-right: 8px; border-radius: var(--r-sm); background: var(--track); overflow: hidden } .shb i { display: block; height: 100%; border-radius: var(--r-sm); background: var(--muted) }
+.rp { margin-top: 28px } .rp:first-child, .bar + .rp { margin-top: 0 } .rp h3 { margin: 0; font-size: var(--fs-md); font-weight: 600 } .rp .rpc { color: var(--muted); font-weight: 400 }
+.rpb { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 4fr); gap: 16px 32px; margin-top: 8px; align-items: start } .rpb .lc figcaption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.rpi { padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--r-lg); min-width: 0 } .rp > .rpi { margin-top: 8px } .rpi p { margin: 0 } .rpi ul { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 6px } .rpi .rpg { color: var(--muted) } .rpi .rpg b { color: var(--ink); font-weight: 600 }
+.vcard .rpl { margin: 2px 0 0; max-width: none } .rpt { margin-top: 8px; font-size: var(--fs-sm) } .rpt td.sd { white-space: normal; min-width: 280px } .rpt tbody th { font-weight: 500 }
+@media (max-width: 760px) { .rpb { grid-template-columns: minmax(0, 1fr) } }
+.rlt td.x { color: var(--fail); font-weight: 600 } .rlt tr.nx > * { color: var(--muted) } .rlt .sh { min-width: 116px } .rlt .sh .shb { width: 56px }
+.lcs > .lc:only-child { max-width: 640px } .resc { margin-top: 24px } .resc h3 { margin: 0 0 4px; font-size: var(--fs-md); font-weight: 600 } .rpt select { max-width: 220px }
+.vcard .st .cb-scroll { max-width: none } .vcard .kbd { max-width: none; margin-top: 20px } .vcard .kbd > .cb-facets { margin-top: 12px }
+.cb-chip i.f { background: var(--fail) } .cb-chip i.b { background: var(--amber) }
+.vcard .bar { margin-top: 16px } .vcard .bar + .fx { margin-top: 12px }
+.kbl { list-style: none; margin: 12px 0 0; padding: 0; border-top: 1px solid var(--line) }
+.kb { display: flex; align-items: flex-start; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid var(--line) } .kb:last-child { border-bottom: 0; padding-bottom: 0 }
+.kb .kt { flex: 1 1 auto; min-width: 0; display: grid; gap: 4px } .kb .kt > a { justify-self: start; font-weight: 600; overflow-wrap: anywhere }
+.kb .ks { color: var(--muted); font-size: var(--fs-sm) } .kb .badge { flex: none; margin-top: 2px }
+.kmore { margin: 16px 0 0 } .lwait { margin-top: 32px }
+@media (max-width: 600px) { .kb { flex-direction: column } .qt th, .qt td { padding-inline: 8px } }
+@media (pointer: coarse) { .kmore .ghost, .lwait .ghost { min-height: 44px } }
 /* narrow: a card per table, each figure with its column's name in front */
 @media (max-width: 1060px) {
   .feat { grid-template-columns: minmax(0, 1fr); gap: 8px }
@@ -568,15 +611,24 @@ const keep = () => { try { localStorage.setItem('spec-agent-v2-dash', JSON.strin
 // cases of the last run), or name.
 const SORTS = [['recent', 'Recent activity', '最近活動'], ['attention', 'Needs attention', '待處理'], ['name', 'Name', '名稱']];
 let SORT = 'recent'; try { SORT = SORTS.some(x => x[0] === localStorage.getItem('spec-agent-v2-sort')) ? localStorage.getItem('spec-agent-v2-sort') : 'recent'; } catch (e) {}
+// 「Crashes & known bugs」 (below): what /live.json answered per product/platform, and the known bugs' filters
+const LIVE = {}, LIVE_BUSY = {}; let LIVE_KEY = '';
+const KB = { week: '' };   // the week whose lists the eBug report shows ('' = the newest)
+const LOPEN = new Set();
+let CR = 'm';   // the period the crash trend shows: w, m, y or all
 // The view is also in the address (?prod=pdr&plat=android&tab=runs&ver=16.9.0&sort=name&q=…), so a link opens the same
 // view; a link's view wins over what this browser remembers, and is remembered only once the reader changes something.
 const fromUrl = () => { const u = new URLSearchParams(location.search), g = k => u.get(k) ?? '';
-  if (g('prod')) VIEW.prod = g('prod'); if (g('plat')) VIEW.plat = g('plat'); if (['next', 'runs', 'at'].includes(g('tab'))) VIEW.tab = g('tab');
+  if (g('prod')) VIEW.prod = g('prod'); if (g('plat')) VIEW.plat = g('plat'); if (['next', 'runs', 'at', 'live', 'rel'].includes(g('tab'))) VIEW.tab = g('tab');
+  KB.week = g('kweek');
+  CR = ['w', 'm', 'y', 'all'].includes(g('crange')) ? g('crange') : 'm';
   if (u.has('ver')) VIEW.ver = g('ver'); if (SORTS.some(x => x[0] === g('sort'))) SORT = g('sort'); if (g('q')) $('q').value = g('q'); };
 fromUrl();
 addEventListener('popstate', () => { VIEW.ver = ''; $('q').value = ''; fromUrl(); keep(); render(); });
 const toUrl = () => { const u = new URLSearchParams(), q = $('q').value.trim();
   for (const [k, v] of [['prod', VIEW.prod], ['plat', VIEW.plat], ['tab', VIEW.tab], ['ver', VIEW.ver], ['sort', SORT], ['q', q]]) if (v || k === 'ver') u.set(k, v);
+  // the known bugs' own filters, on their tab only
+  if (VIEW.tab === 'live') for (const [k, v] of [['kweek', KB.week], ['crange', CR === 'm' ? '' : CR]]) if (v) u.set(k, v);
   const next = `${location.pathname}?${u}`; if (next !== location.pathname + location.search) history.replaceState(null, '', next); };
 const draftAt = d => (d.match(/^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)(\d\d)/) ?? []).slice(1).reduce((a, x, i) => a + ['', '-', '-', 'T', ':', ':'][i] + x, '');
 const activity = f => f.platforms.flatMap(p => [p.last?.at, p.approved_at, ...p.drafts.map(draftAt)]).filter(Boolean).map(t => t.slice(0, 19)).sort().at(-1) ?? '';
@@ -748,6 +800,261 @@ $('list').addEventListener('click', async e => {
       toast(cbEsc(tx('Comment deleted.', '留言已刪除。')), async () => { const k = await sumPost('/summary/comment', { by: c.by, text: c.text, token: cid(), restore: c }); rememberMine(k.added); render(); }); }
     catch (err) { del.disabled = false; alert(tx(`Not deleted: ${err.message}`, `未刪除：${err.message}`)); } }
 });
+// ---- 「Crashes & known bugs」 (user, 2026-12-10): the tab right of Regression (AT), for this product and platform.
+// Crash rate first (the figure that matters most): what an agent read from iDelphiva and saved (lib/crash.ts), the
+// newest version's rate as the headline, a row per version, and how each moved since the reading before. Then the
+// known bugs: every eBug of the platform's eCL product still open (lib/known-bugs.ts), counted by severity and by
+// where it stands, one row per bug (title, then code · severity · build · filed, its eCL status as the tag), with
+// filters kept in the address. Fetched when the tab opens (/live.json), not with the Dashboard's own data.
+// a day of this year as 12-10, of another year in full: the known bugs reach a year back
+const liveDay = d => !d ? '' : d.slice(0, 4) === String(new Date().getFullYear()) ? md(d) : d;
+const livePct = v => `${v < 10 ? v.toFixed(2) : v.toFixed(1)}%`;
+async function loadLive(k) {
+  const [product, platform] = k.split('/'); LIVE_BUSY[k] = 'load';
+  try {
+    const r = await fetch(`/live.json?prod=${encodeURIComponent(product)}&plat=${encodeURIComponent(platform)}${/^\d{4}W\d{2}$/.test(KB.week) ? `&week=${KB.week}` : ''}`, { cache: 'no-store' });
+    const j = await r.json(); if (!r.ok || j.error) throw new Error(j.error ?? r.status);
+    LIVE[k] = { ...j, got: Date.now() };
+  } catch (e) { LIVE[k] = { failed: String(e.message ?? e), got: Date.now() }; }
+  delete LIVE_BUSY[k]; if (VIEW.tab === 'live') render();
+}
+// Line charts of the crash section (dataviz rules: one axis, 2px lines, recessive grid, a legend and direct labels for
+// two series, a crosshair tooltip that lists every series, a table view under each chart; --s1 / --s2 validated for
+// colour-blind separation on both surfaces). CHARTS keeps each chart's points for the hover layer.
+const CHARTS = {};
+const pct2 = v => `${v.toFixed(2)}%`;
+function lineChart(id, label, series, xText, opt = {}) {
+  const count = opt.kind === 'count', fmt = count ? v => num(v) : pct2;
+  const W = matchMedia('(max-width: 600px)').matches ? 340 : 560, H = 200, m = { l: 48, r: series.length > 1 ? 72 : 56, t: 12, b: 26 }, pw = W - m.l - m.r, ph = H - m.t - m.b;
+  const xs = [...new Set(series.flatMap(s => s.pts.map(p => p.x)))].sort((a, b) => a - b), ys = series.flatMap(s => s.pts.map(p => p.y));
+  if (!xs.length) return '';
+  const X = x => xs.length === 1 ? m.l + pw / 2 : m.l + (x - xs[0]) / (xs.at(-1) - xs[0]) * pw;
+  let Y, ticks = [], tick, offs = '';
+  if (count) {
+    // a count is read from 0, as the report draws it; the top is the next round step above the highest week
+    const top = Math.max(1, ...ys), step = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000].find(s => top / s <= 4) ?? 10000, hi = Math.ceil(top / step) * step;
+    Y = y => m.t + (1 - y / hi) * ph; for (let v = hi; v >= 0; v -= step) ticks.push(v); tick = v => num(v);
+  } else {
+    // the scale ends at 100% and starts a step under the lowest day: a crash-free share is read against 100, never from 0.
+    // One day far below the rest (an outage) would flatten every other day: the scale is set by the other days, and
+    // such a day is drawn at the floor with its own figure beside it (the tooltip and the table keep it too)
+    const gaps = ys.map(y => 100 - y).sort((a, b) => a - b), usual = gaps[Math.floor(gaps.length * 0.9)] || gaps.at(-1), off = y => 100 - y > Math.max(usual * 3, 0.5), low = Math.min(...ys.filter(y => !off(y)));
+    const step = [0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10].find(s => (100 - low) / s <= 4) ?? 20, lo = Math.max(0, 100 - Math.ceil((100 - low) / step + 1e-9) * step);
+    Y = y => m.t + Math.min(1, (100 - y) / (100 - lo || 1)) * ph; for (let v = 100; v >= lo - 1e-9; v -= step) ticks.push(Math.round(v * 100) / 100); tick = v => `${step < 1 ? v.toFixed(step < 0.1 ? 2 : 1) : v}%`;
+    offs = series.flatMap(s => s.pts.filter(p => off(p.y)).map(p => `<text class="lo" x="${X(p.x)}" y="${m.t + ph - 6}" text-anchor="${X(p.x) > W / 2 ? 'end' : 'start'}" dx="${X(p.x) > W / 2 ? -6 : 6}">▼ ${pct2(p.y)}</text>`)).slice(0, 3).join('');
+  }
+  const grid = ticks.map(v => `<line class="lg" x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}"/><text class="lt" x="${m.l - 8}" y="${Y(v)}" text-anchor="end" dominant-baseline="middle">${tick(v)}</text>`).join('');
+  const xt = (xs.length === 1 ? [xs[0]] : xs.length === 2 || W < 500 ? [xs[0], xs.at(-1)] : [xs[0], xs[Math.floor((xs.length - 1) / 2)], xs.at(-1)]).map((x, i, a) => `<text class="lt" x="${X(x)}" y="${H - 6}" text-anchor="${a.length === 1 ? 'middle' : i === 0 ? 'start' : i === a.length - 1 ? 'end' : 'middle'}">${cbEsc(xText(x))}</text>`).join('');
+  // end labels keep 14px apart so two lines that end close together stay readable
+  const ends = series.map(s => ({ s, p: s.pts.at(-1) })).sort((a, b) => Y(a.p.y) - Y(b.p.y)); let last = -99;
+  for (const e of ends) { e.y = Math.max(Y(e.p.y), last + 14); last = e.y; }
+  const lines = series.map(s => `<path class="ll ${s.cls}" d="${s.pts.map((p, i) => `${i ? 'L' : 'M'}${X(p.x).toFixed(1)} ${Y(p.y).toFixed(1)}`).join('')}"/>${s.dash ? '' : `<circle class="ld ${s.cls}" cx="${X(s.pts.at(-1).x)}" cy="${Y(s.pts.at(-1).y)}" r="4"/>`}`).join('')
+    + ends.map(e => `<text class="le${e.s.dash ? ' lf' : ''}" x="${X(e.p.x) + 8}" y="${e.y}" dominant-baseline="middle">${cbEsc(series.length > 1 ? e.s.name : fmt(e.p.y))}</text>`).join('');
+  CHARTS[id] = { series, xs, X: xs.map(X), Y, xText, W, H, m, fmt };
+  const legend = series.length > 1 ? `<div class="lk cb-cluster">${series.map(s => `<span><i class="${s.cls}" aria-hidden="true"></i>${cbEsc(s.name)}</span>`).join('')}</div>` : '';
+  const table = `<details class="st" data-k="tbl-${id}"><summary>${tx('Show as a table', '以表格顯示')}</summary><div class="cb-scroll" tabindex="0" role="region" aria-label="${cbEsc(label)}"><table class="qt"><thead><tr><th scope="col">${cbEsc(xText(null))}</th>${series.map(s => `<th scope="col" class="n">${cbEsc(s.name)}</th>`).join('')}</tr></thead><tbody>${xs.map(x => `<tr><th scope="row">${cbEsc(xText(x))}</th>${series.map(s => { const p = s.pts.find(q => q.x === x); return `<td class="n">${p ? fmt(p.y) : dash}</td>`; }).join('')}</tr>`).join('')}</tbody></table></div></details>`;
+  const real = series.filter(s => !s.dash);
+  return `<figure class="lc"><figcaption>${cbEsc(label)}</figcaption>${opt.tools ?? ''}${legend}<div class="lw" data-lc="${id}" tabindex="0" role="img" aria-label="${cbEsc(`${label}. ${real.map(s => `${s.name}: ${tx('latest', '最新')} ${fmt(s.pts.at(-1).y)}, ${tx('lowest', '最低')} ${fmt(Math.min(...s.pts.map(p => p.y)))}, ${tx('highest', '最高')} ${fmt(Math.max(...s.pts.map(p => p.y)))}`).join('; ')}`)}"><svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${grid}${xt}${lines}${offs}<line class="lx" y1="${m.t}" y2="${H - m.b}" hidden/><g class="lh"></g></svg><div class="ltip" hidden></div></div>${opt.note ? `<p class="fx">${opt.note}</p>` : ''}${table}</figure>`;
+}
+// the hover layer: the crosshair snaps to the nearest day and the tooltip lists every series there (also with ← →)
+function chartAt(box, i) {
+  const C = CHARTS[box.dataset.lc]; if (!C) return; const svg = box.querySelector('svg'), tip = box.querySelector('.ltip'), lx = box.querySelector('.lx'), lh = box.querySelector('.lh');
+  if (i == null) { tip.hidden = true; lx.setAttribute('hidden', ''); lh.replaceChildren(); delete box.dataset.i; return; }
+  i = Math.max(0, Math.min(C.xs.length - 1, i)); box.dataset.i = i; const x = C.xs[i];
+  lx.removeAttribute('hidden'); lx.setAttribute('x1', C.X[i]); lx.setAttribute('x2', C.X[i]);
+  const NS = 'http://www.w3.org/2000/svg'; lh.replaceChildren();
+  tip.replaceChildren(Object.assign(document.createElement('div'), { className: 'lth', textContent: C.xText(x) }));
+  for (const s of C.series) { const p = s.pts.find(q => q.x === x); if (!p) continue;
+    const dot = document.createElementNS(NS, 'circle'); dot.setAttribute('class', `ld ${s.cls}`); if (s.dash) dot.setAttribute('r', 0); dot.setAttribute('cx', C.X[i]); dot.setAttribute('cy', C.Y(p.y)); dot.setAttribute('r', 4); lh.append(dot);
+    const row = document.createElement('div'); row.className = 'ltr'; const key = document.createElement('i'); key.className = s.cls;
+    const v = document.createElement('b'); v.textContent = C.fmt(p.y); const nm = document.createElement('span'); nm.textContent = `${s.name}${p.sub ? ` · ${p.sub}` : ''}`;
+    row.append(key, v, nm); tip.append(row); }
+  tip.hidden = false; const r = svg.getBoundingClientRect(), px = C.X[i] / C.W * r.width;
+  tip.style.left = `${Math.min(Math.max(px + 12, 0), Math.max(0, r.width - tip.offsetWidth))}px`; if (px + 12 + tip.offsetWidth > r.width) tip.style.left = `${Math.max(0, px - 12 - tip.offsetWidth)}px`;
+}
+function chartEvent(e) {
+  const box = e.target.closest?.('[data-lc]'); if (!box) return; const C = CHARTS[box.dataset.lc]; if (!C) return;
+  if (e.type === 'pointerleave' || e.type === 'blur') return chartAt(box, null);
+  if (e.type === 'keydown') { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (!d) return; e.preventDefault(); return chartAt(box, (box.dataset.i == null ? C.xs.length - 1 : +box.dataset.i) + (box.dataset.i == null ? 0 : d)); }
+  if (e.type === 'focus') return chartAt(box, C.xs.length - 1);
+  const r = box.querySelector('svg').getBoundingClientRect(), px = (e.clientX - r.left) / r.width * C.W; let best = 0;
+  C.X.forEach((x, i) => { if (Math.abs(x - px) < Math.abs(C.X[best] - px)) best = i; }); chartAt(box, best);
+}
+function wireCharts() { document.querySelectorAll('[data-lc]').forEach(b => { if (b.dataset.w) return; b.dataset.w = 1; for (const t of ['pointermove', 'pointerdown', 'pointerleave', 'focus', 'blur', 'keydown']) b.addEventListener(t, chartEvent); }); }
+
+function crashHtml(X, where) {
+  const C = X.crash, head = meta => `<section><div class="sec"><h2>${tx('Crashes', '當機')}</h2><span class="meta cb-meta">${meta}</span></div>`;
+  if (!C) return `${head(`<span>${tx('From iDelphiva', '來自 iDelphiva')}</span>`)}<div class="card vcard"><p class="cnone">${tx(`No crash figures are saved for ${where} yet. An agent session with the iDelphiva connector reads them and saves them here: ask one to 「update the crash rates」 (the crash-rate skill, node scripts/crash.ts).`, `尚未儲存 ${where} 的當機數字。由已連上 iDelphiva connector 的 Agent 工作階段讀取並儲存：請它「更新當機率」（crash-rate skill，node scripts/crash.ts）。`)}</p></div></section>`;
+  // a rise in crash-free users is good (green ▲), a rise in the crash rate is bad (rose ▲): `good` says which way is better
+  const chg = (c, since, good = -1) => c == null ? '' : c === 0 ? `<span>${tx('no change', '無變化')}${since}</span>` : `<span class="${Math.sign(c) === good ? 'down' : 'up'}">${c > 0 ? '▲' : '▼'} ${Math.abs(c).toFixed(2)} ${tx('pt', '個百分點')}${since}</span>`;
+  const since = C.before ? tx(` since ${md(C.before.period.to)}`, `（相較 ${md(C.before.period.to)}）`) : '';
+  const kpi = (label, value, sub = '') => `<div class="kpi"><span class="kl">${label}</span><b class="kv">${value}</b>${sub ? `<span class="ks">${sub}</span>` : ''}</div>`;
+  const row = v => C.rows.find(r => r.version === v), lead = row(C.lead), cur = row(C.current), free = r => r?.crash_free_users != null;
+  const share = r => r.share == null ? '' : tx(`${r.share < 10 ? r.share.toFixed(1) : Math.round(r.share)}% of sessions`, `佔工作階段 ${r.share < 10 ? r.share.toFixed(1) : Math.round(r.share)}%`);
+  const hit = c => c?.users != null && c.affected_users != null ? tx(`${num(c.affected_users)} of ${num(c.users)} users had a crash`, `${num(c.users)} 位使用者中 ${num(c.affected_users)} 位遇到當機`) : '';
+  const vkpi = (r, what) => kpi(`${cbEsc(r.version)} · ${what}${share(r) ? ` · ${share(r)}` : ''}`, free(r) ? pct2(r.crash_free_users) : livePct(r.rate), free(r) ? (chg(r.free_change, since, 1) || hit(r)) : chg(r.change, since));
+  const kpis = C.app?.crash_free_users != null
+    ? [kpi(tx('Crash-free users · whole app', '無當機使用者 · 整體'), pct2(C.app.crash_free_users), chg(C.app.change, since, 1) || hit(C.app)),
+      ...(lead ? [vkpi(lead, tx('most used', '最多人使用'))] : []), ...(cur && cur !== lead ? [vkpi(cur, tx('newest release', '最新版本'))] : []),
+      ...(C.app.rate != null ? [kpi(tx('Sessions with a crash · whole app', '當機 ÷ 工作階段 · 整體'), livePct(C.app.rate), tx(`${num(C.app.crashes)} crashes in ${num(C.app.sessions)} sessions`, `${num(C.app.sessions)} 個工作階段中 ${num(C.app.crashes)} 次當機`))] : [])].join('')
+    : [...(lead ? [vkpi(lead, tx('most used', '最多人使用'))] : [kpi(tx(`${cbEsc(C.rows[0].version)} crash rate`, `${cbEsc(C.rows[0].version)} 當機率`), livePct(C.rows[0].rate), chg(C.rows[0].change, since))]),
+      ...(C.total ? [kpi(tx(C.total.partial ? 'Versions with counts' : 'All versions listed', C.total.partial ? '有次數的版本' : '所列全部版本'), livePct(C.total.rate)), kpi(tx('Sessions', '工作階段'), num(C.total.sessions)), kpi(tx('Crashes', '當機次數'), num(C.total.crashes))] : [])].join('');
+  // the trend of the whole app, and the two releases at the same days since their launch
+  const day = d => new Date(`${d}T00:00:00Z`).getTime() / 864e5, days = (C.daily ?? []).filter(d => d.crash_free_users != null);
+  // Week and Month are days; Year and All are the source's own weeks (a week's users are not the sum of its days)
+  const weeks = (C.weekly ?? []).filter(w => w.crash_free_users != null), RANGES = [['w', tx('Week', '週')], ['m', tx('Month', '月')], ['y', tx('Year', '年')], ['all', tx('All', '全部')]];
+  const byWeek = (CR === 'y' || CR === 'all') && weeks.length > 1, span = byWeek ? (CR === 'y' ? weeks.slice(-53) : weeks) : (CR === 'w' ? days.slice(-7) : CR === 'm' ? days.slice(-30) : days);
+  const full = d => liveDay(d), sub = c => tx(`${num(c.affected_users)} of ${num(c.users)} users`, `${num(c.users)} 位中 ${num(c.affected_users)} 位`);
+  const tools = `<div class="lr" role="group" aria-label="${cbEsc(tx('Period shown', '顯示期間'))}">${RANGES.map(([v, l]) => `<button type="button" data-cr="${v}" aria-pressed="${CR === v}">${l}</button>`).join('')}</div>`;
+  const trend = span.length > 1 ? lineChart('trend', byWeek ? tx(`Crash-free users per week, whole app, ${full(span[0].monday)} to ${full(span.at(-1).monday)}`, `每週無當機使用者（整體），${full(span[0].monday)} 至 ${full(span.at(-1).monday)}`)
+      : tx(`Crash-free users per day, whole app, ${full(span[0].date)} to ${full(span.at(-1).date)}`, `每日無當機使用者（整體），${full(span[0].date)} 至 ${full(span.at(-1).date)}`),
+    [{ name: tx('Whole app', '整體'), cls: 's1', pts: span.map(d => ({ x: day(byWeek ? d.monday : d.date), y: d.crash_free_users, sub: sub(d) })) }],
+    x => x == null ? (byWeek ? tx('Week of', '週（週一）') : tx('Day', '日期')) : full(new Date(x * 864e5).toISOString().slice(0, 10)),
+    { tools, note: (CR === 'y' || CR === 'all') && !byWeek ? tx('No weekly history is saved yet: the days saved are shown.', '尚未儲存每週歷史：顯示已儲存的每日資料。') : '' }) : '';
+  const rel = (C.releases ?? []).slice(0, 2).map((r, i) => ({ name: r.version, cls: i ? 's2' : 's1', pts: r.days.filter(d => d.n <= 27 && d.crash_free_users != null).map(d => ({ x: d.n, y: d.crash_free_users, sub: md(d.date) })) })).filter(s => s.pts.length > 1);
+  const cmp = rel.length ? lineChart('rel', rel.length > 1 ? tx(`Crash-free users by day since launch: ${rel[0].name} against ${rel[1].name}`, `上線後每日無當機使用者：${rel[0].name} 與 ${rel[1].name}`) : tx(`Crash-free users by day since launch: ${rel[0].name}`, `上線後每日無當機使用者：${rel[0].name}`),
+    rel, x => x == null ? tx('Day since launch', '上線後天數') : tx(`Day ${x + 1}`, `第 ${x + 1} 天`)) : '';
+  const charts = trend || cmp ? `<div class="lcs cb-grid">${trend}${cmp}</div>` : '';
+  const n = v => v == null ? dash : num(v), hasBuild = C.rows.some(r => r.build), hasUsers = C.rows.some(r => r.users != null), hasFree = C.rows.some(free), hasShare = C.rows.some(r => r.share != null), hasChg = C.rows.some(r => (hasFree ? r.free_change : r.change) != null);
+  const tr = r => `<tr><th scope="row">${cbEsc(r.version)}</th>${hasBuild ? `<td>${cbEsc(r.build ?? '') || dash}</td>` : ''}${hasShare ? `<td class="sh">${r.share == null ? dash : `<span class="shb" aria-hidden="true"><i style="width:${Math.max(2, Math.min(100, r.share))}%"></i></span><span>${r.share < 10 ? r.share.toFixed(1) : Math.round(r.share)}%</span>`}</td>` : ''}${hasFree ? `<td class="n r">${free(r) ? pct2(r.crash_free_users) : dash}</td>` : ''}<td class="n${hasFree ? '' : ' r'}">${livePct(r.rate)}</td><td class="n">${n(r.sessions)}</td><td class="n">${n(r.crashes)}</td>${hasUsers ? `<td class="n">${n(r.users)}</td>` : ''}${hasChg ? `<td class="n">${(hasFree ? chg(r.free_change, '', 1) : chg(r.change, '')) || dash}</td>` : ''}</tr>`;
+  const thead = `<thead><tr><th scope="col">${tx('Version', '版本')}</th>${hasBuild ? `<th scope="col">${tx('Build', '建置')}</th>` : ''}${hasShare ? `<th scope="col">${tx('Share of sessions', '工作階段佔比')}</th>` : ''}${hasFree ? `<th scope="col" class="n">${tx('Crash-free users', '無當機使用者')}</th>` : ''}<th scope="col" class="n">${tx('Crashes ÷ sessions', '當機 ÷ 工作階段')}</th><th scope="col" class="n">${tx('Sessions', '工作階段')}</th><th scope="col" class="n">${tx('Crashes', '當機次數')}</th>${hasUsers ? `<th scope="col" class="n">${tx('Users', '使用者')}</th>` : ''}${hasChg ? `<th scope="col" class="n">${tx(`Since ${md(C.before.period.to)}`, `相較 ${md(C.before.period.to)}`)}</th>` : ''}</tr></thead>`;
+  const tbl = (rows, label) => `<div class="cb-scroll" tabindex="0" role="region" aria-label="${cbEsc(label)}"><table class="qt">${thead}<tbody>${rows.map(tr).join('')}</tbody></table></div>`;
+  const major = C.rows.filter(r => !r.minor), minor = C.rows.filter(r => r.minor);
+  const table = tbl(major.length ? major : C.rows, tx('Crashes by version', '各版本當機'))
+    + (major.length && minor.length ? `<details class="st" data-k="crash-minor"><summary>${tx(`${minor.length} ${minor.length === 1 ? 'version' : 'versions'} under 1% of sessions`, `${minor.length} 個版本低於工作階段 1%`)}</summary>${tbl(minor, tx('Versions under 1% of sessions', '低於工作階段 1% 的版本'))}</details>` : '');
+  const notes = [C.definition ? `<p class="fx">${tt(C.definition)}</p>` : '', C.note ? `<p class="fx">${tt(C.note)}</p>` : '',
+    C.queries?.length ? `<p class="fx cb-meta"><span>${tx('Queries', '查詢')}</span>${C.queries.map(q => `<span>${cbEsc(q.id)}${q.scanned_mb != null ? tx(` (${num(q.scanned_mb)} MB scanned)`, `（掃描 ${num(q.scanned_mb)} MB）`) : ''}</span>`).join('')}</p>` : ''].join('');
+  const meta = `<span>${cbEsc(C.period.from)} → ${cbEsc(C.period.to)}</span><span>${tx(`read ${cbWhen(C.read_at)} by ${cbEsc(C.by)}`, `${cbWhen(C.read_at)} 由 ${cbEsc(C.by)} 讀取`)}</span><span>${cbEsc(C.source)}</span>${C.stale ? `<span class="cb-nodot"><span class="badge amber">${tx('Over a week old', '已超過一週')}</span></span>` : ''}`;
+  return `${head(meta)}<article class="card vcard"><div class="kpis">${kpis}</div>${charts}${table}${notes}</article></section>`;
+}
+// The eBug report (user, 2026-12-11: "dashboard's ebug report should be similar to this", the team's weekly report
+// page): its five sections in its order, each with its title and total, the weekly chart (the two S1+S2 ones against
+// the forecast) and the 「eBug Info」 block: Current, Others and each one's postponed, each with its eBug list.
+function knownHtml(X, where, k) {
+  const K = X.known;
+  const head = meta => `<section><div class="sec"><h2>${tx('eBug report', 'eBug 報告')}</h2><span class="meta cb-meta">${meta}</span></div>`;
+  if (!X.ecl_product) return `${head('')}<div class="card vcard"><p class="cnone">${tx(`${where} has no eCL product name yet (product.json › ${VIEW.plat} › ecl_product), so its eBugs cannot be read.`, `${where} 尚未設定 eCL 產品名稱（product.json › ${VIEW.plat} › ecl_product），無法讀取其 eBug。`)}</p></div></section>`;
+  const P = K?.points ?? [], read = P.filter(p => !p.imported), latest = read.at(-1);
+  if (!latest) return `${head(`<span>${cbEsc(X.ecl_product)}</span>`)}<div class="card vcard"><p class="cnone">${K?.error ? tx(`eCL was not read: ${cbEsc(K.error)}`, `未能讀取 eCL：${cbEsc(K.error)}`) : tx('No snapshot yet. The pages server takes one every Monday at 08:00 (Taipei), as the team\'s weekly eBug report runs, or when it next starts after that.', '尚無快照。頁面伺服器每週一 08:00（台北）擷取一次，與團隊每週 eBug 報告相同；若當時未執行，則於下次啟動時擷取。')}</p></div></section>`;
+  // the week whose lists are shown: the newest read, or an earlier one from the Snapshot menu
+  const sel = read.find(p => p.week === K.week) ?? latest, F = sel.figures, R = K.report, cur = sel.current, B = K.bugs.filter(b => b.where !== 'new'), fresh = K.bugs.filter(b => b.where === 'new');
+  const old = new Date(sel.at - 90 * 864e5).toISOString().slice(0, 10), curName = (cur.project.match(/\d+(?:\.\d+)+/) ?? [cur.name])[0];
+  const SECS = [['s1_s2_rd', 'Open Bug Count (S1+S2)(RD Only)', 'S1+S2(RD)', b => b.severity <= 2 && b.belong === 'RD'], ['s1_s2', 'Open Bug Count (S1+S2)', 'S1+S2', b => b.severity <= 2],
+    ['long_open', 'Open Bug Count (> 3 Months)', '>3 Months', b => b.severity <= 2 && !!b.created && b.created <= old], ['total', 'Open Bug Count (S1+S2+S3+S4)', 'S1+S2+S3+S4', () => true], ['s3_s4', 'Open Bug Count (S3 + S4)', 'S3+S4', b => b.severity > 2]];
+  const GROUPS = [['cur', 'Current'], ['oth', 'Others'], ['curp', 'Current_postpone'], ['othp', 'Others_postpone']];
+  const day = d => new Date(`${d}T00:00:00Z`).getTime() / 864e5, wk = d => tx(`week of ${liveDay(d)}`, `${liveDay(d)} 當週`);
+  const fc = monday => { if (!R) return null; const i = Math.round((day(monday) - day(R.start_day) + ((new Date(`${R.start_day}T00:00:00Z`).getUTCDay() + 6) % 7)) / 7); return i < 0 || i >= R.weeks ? null : Math.trunc(R.start_s1_s2 - (R.start_s1_s2 - R.final_s1_s2) * (i / (R.weeks - 1))); };
+  const mondays = R ? Array.from({ length: R.weeks }, (_, i) => new Date((day(R.start_day) - ((new Date(`${R.start_day}T00:00:00Z`).getUTCDay() + 6) % 7) + 7 * i) * 864e5).toISOString().slice(0, 10)) : [];
+  // the report's eBug list: BugCode, Status, RD Assigned, P, S, ShortDescription, Project, Creator
+  const table = (rows, label) => `<details class="st rpl" data-k="rp-${label}"><summary>${tx(`eBug list (${num(rows.length)})`, `eBug 清單（${num(rows.length)}）`)}</summary><div class="cb-scroll" tabindex="0" role="region" aria-label="${cbEsc(label)}"><table class="qt rpt"><thead><tr><th scope="col">BugCode</th><th scope="col">Status</th><th scope="col">${tx('RD Assigned', 'RD 負責人')}</th><th scope="col" class="n">P</th><th scope="col" class="n">S</th><th scope="col">ShortDescription</th><th scope="col">${tx('Project', '專案')}</th><th scope="col">${tx('Creator', '建立者')}</th></tr></thead><tbody>${rows.map(b => `<tr><th scope="row"><a class="cb-link" href="https://ecl.cyberlink.com/IF3/ebug/BPM/FormView/${encodeURIComponent(b.code)}" target="_blank" rel="noopener">${cbEsc(b.code)}</a></th><td>${cbEsc(b.status)}</td><td>${cbEsc(b.rd ?? '') || dash}</td><td class="n">${b.priority ?? dash}</td><td class="n">${b.severity}</td><td class="sd">${cbEsc(b.short)}</td><td>${cbEsc(b.project)}</td><td>${cbEsc(b.creator ?? '') || dash}</td></tr>`).join('')}</tbody></table></div></details>`;
+  const secs = SECS.map(([f, title, name, test]) => { const forecast = f.startsWith('s1_s2') && R, rows = B.filter(test);
+    const chart = lineChart(`kb-${f}`, forecast ? tx(`${name}: actual against forecast, per week`, `${name}：每週實際與預估`) : tx(`${name}, per week`, `${name}，每週`),
+      [{ name: forecast ? tx('Actual', '實際') : name, cls: 's1', pts: P.map(p => ({ x: day(p.day), y: p.figures[f], sub: p.imported ? tx('from the team\'s report', '來自團隊報告') : `${p.current.name} · ${tx(`read ${cbWhen(new Date(p.at).toISOString())}`, `${cbWhen(new Date(p.at).toISOString())} 讀取`)}` })) },
+        ...(forecast ? [{ name: tx('Forecast', '預估'), cls: 'sf', dash: true, pts: mondays.map(d => ({ x: day(d), y: fc(d) })) }] : [])],
+      x => x == null ? tx('Day', '日期') : liveDay(new Date(x * 864e5).toISOString().slice(0, 10)), { kind: 'count' });
+    const items = GROUPS.map(([g, label]) => { const list = rows.filter(b => b.where === g); return `<li><span class="rpg"><b>${label}</b> (${cbEsc(name)}: ${num(list.length)})</span>${list.length ? table(list, `${f}-${g}`) : ''}</li>`; }).join('');
+    return `<section class="rp"><h3>${title}${forecast ? ' Actual vs Forecast' : ''} <span class="rpc">current: ${cbEsc(curName)} (total: ${num(F[f])})</span></h3><div class="rpb">${chart}<div class="rpi"><p><b>eBug Info: ${num(rows.length)}</b></p><ul>${items}</ul></div></div></section>`; }).join('');
+  const snap = read.length > 1 ? `<select id="kweek" aria-label="${cbEsc(tx('Snapshot', '快照'))}">${[...read].reverse().map((p, i) => `<option value="${i ? p.week : ''}"${(sel === latest ? '' : sel.week) === (i ? p.week : '') ? ' selected' : ''}>${cbEsc(`${tx('Lists as of', '清單：')} ${liveDay(p.day)}${i ? '' : tx(' (latest)', '（最新）')}`)}</option>`).join('')}</select>` : '';
+  const notes = [
+    tx(`A snapshot is taken every Monday at 08:00 (Taipei), as the team's report runs; a dot sits on the day its data was read.${latest.day !== latest.monday ? ` This week's was taken on ${liveDay(latest.day)}, not on Monday ${liveDay(latest.monday)}: the server was not running then, or the report was set up after it.` : ''}${P.length === 1 ? ` This is the first point; the team's own weekly history can be taken in (node scripts/known-bugs.ts ${VIEW.prod} ${VIEW.plat} import &lt;weekly.json&gt;).` : ''}`,
+      `每週一 08:00（台北）擷取快照，與團隊報告相同；每個點位於其資料讀取的日期。${latest.day !== latest.monday ? `本週於 ${liveDay(latest.day)} 擷取，而非週一 ${liveDay(latest.monday)}：當時伺服器未執行，或報告尚未建立。` : ''}${P.length === 1 ? `這是第一個點；可匯入團隊的每週歷史（node scripts/known-bugs.ts ${VIEW.prod} ${VIEW.plat} import &lt;weekly.json&gt;）。` : ''}`),
+    cur.inferred ? tx(`The team's project list for ${where} is not in the repo, so it is inferred: projects named like 「${cbEsc(cur.project)}」 of this major version and the one before, with ${cbEsc(cur.name)} counted from ${liveDay(cur.start)} (the day after the last GM before it). The figures can differ from the team's report by that.`, `儲存庫中沒有 ${where} 的團隊專案清單，故為推定：與「${cbEsc(cur.project)}」同名系列、本主版本與前一主版本的專案，${cbEsc(cur.name)} 自 ${liveDay(cur.start)}（前一次 GM 的隔日）起算。數字可能因此與團隊報告不同。`) : '',
+    sel.unjudged ? tx(`${num(sel.unjudged)} bugs could not be checked for 「Moved From」 and were kept in the counts; the numbers may be slightly high.`, `${num(sel.unjudged)} 張無法檢查「Moved From」，仍計入；數字可能略高。`) : ''].filter(Boolean).map(t => `<p class="fx">${t}</p>`).join('');
+  const news = fresh.length ? `<section class="rp"><h3>${tx(`New in ${cbEsc(cur.name)}`, `${cbEsc(cur.name)} 的新問題`)} <span class="rpc">${tx(`${num(fresh.length)}, in no figure above (as in the team's report)`, `${num(fresh.length)} 張，不計入以上數字（同團隊報告）`)}</span></h3><div class="rpi"><ul><li><span class="rpg">${tx(`Filed since ${liveDay(cur.start)} or not moved in from another project`, `${liveDay(cur.start)} 起開立，或非由其他專案移入`)}</span>${table(fresh, 'new')}</li></ul></div></section>` : '';
+  const meta = `<span>${cbEsc(K.ecl_product)}</span><span>${tx(`current: ${cbEsc(curName)} (${cbEsc(cur.name)}, GM ${liveDay(cur.gm)})`, `目前版本：${cbEsc(curName)}（${cbEsc(cur.name)}，GM ${liveDay(cur.gm)}）`)}</span><span>${tx(`${cbEsc(sel.week)}, read ${cbWhen(new Date(sel.at).toISOString())}`, `${cbEsc(sel.week)}，${cbWhen(new Date(sel.at).toISOString())} 讀取`)}</span>${sel.complete ? '' : `<span class="cb-warn">${tx(`read back to ${liveDay(sel.reached)} only`, `僅讀到 ${liveDay(sel.reached)}`)}</span>`}${K.error ? `<span class="cb-warn" title="${cbEsc(K.error)}">${tx('last read failed', '上次讀取失敗')}</span>` : ''}`;
+  return `${head(meta)}<article class="card vcard">${snap ? `<div class="bar">${snap}</div>` : ''}${secs}${news}${notes}</article></section>`;
+}
+// 「Released versions」 (user, 2026-12-11, the review's suggestions): quality after release, one row per version of the
+// roadmap: found before its GM and escaped after it, customer-service tickets, the hotfixes that followed, DRE, the
+// share of S1+S2 and of agent-found bugs, crash-free users over the first 7 and 30 days, and a light from the KPI
+// thresholds; under it each version's escaped bugs with why they were missed, and the open bugs week by week rebuilt
+// from create and close times. From /quality.json (lib/quality.ts), fetched when the tab is opened.
+const QUAL = {}, QUAL_BUSY = {}; let QUAL_KEY = '', QUAL_ALL = false;
+async function loadQual(k) {
+  const [product, platform] = k.split('/'); QUAL_BUSY[k] = 1;
+  try { const r = await fetch(`/quality.json?prod=${encodeURIComponent(product)}&plat=${encodeURIComponent(platform)}`, { cache: 'no-store' }); const j = await r.json(); if (!r.ok || j.error) throw new Error(j.error ?? r.status); QUAL[k] = { ...j, got: Date.now() }; }
+  catch (e) { QUAL[k] = { failed: String(e.message ?? e), got: Date.now() }; }
+  delete QUAL_BUSY[k]; if (VIEW.tab === 'rel') render();
+}
+const REASONS = () => [['', tx('Not said yet', '尚未標示')], ['case', tx('No case covered it', 'Case 漏掉')], ['agent', tx('A case covered it, the run missed it', 'Agent 沒抓到')], ['scope', tx('Outside what is tested', '範圍外')]];
+function relHtml(Q, where) {
+  const head = meta => `<section><div class="sec"><h2>${tx('Released versions', '已發布版本')}</h2><span class="meta cb-meta">${meta}</span></div>`;
+  if (!Q.ecl_product) return `${head('')}<div class="card vcard"><p class="cnone">${tx(`${where} has no eCL product name yet (product.json › ${VIEW.plat} › ecl_product), so its eBugs cannot be read.`, `${where} 尚未設定 eCL 產品名稱（product.json › ${VIEW.plat} › ecl_product），無法讀取其 eBug。`)}</p></div></section>`;
+  if (!Q.read?.at) return `${head(`<span>${cbEsc(Q.ecl_product)}</span>`)}<div class="card vcard"><p class="cnone">${Q.read?.error ? tx(`eCL was not read: ${cbEsc(Q.read.error)}`, `未能讀取 eCL：${cbEsc(Q.read.error)}`) : tx('The bugs are not read from eCL yet. The pages server reads them with the Monday 08:00 snapshot.', '尚未從 eCL 讀取問題。頁面伺服器於每週一 08:00 的快照一併讀取。')}</p></div></section>`;
+  const p1 = v => v == null ? dash : `${v.toFixed(1)}%`, p2 = v => v == null ? dash : `${v.toFixed(2)}%`, K = Q.kpi;
+  const LIGHT = { green: ['go', tx('All met', '全部達標')], amber: ['amber', tx('Not all judged yet', '尚未全部可判定')], red: ['fail', tx('Missed', '未達標')], none: ['', tx('Not released', '尚未發布')] };
+  const KPI = { escapes_s12: c => tx(`S1+S2 escaped: ${c.value ?? '–'} (limit ${c.limit})`, `外漏 S1+S2：${c.value ?? '–'}（上限 ${c.limit}）`), crash_vs_previous: c => tx(`Crash-free users, first 7 days: ${c.value == null ? 'no data' : `${c.value.toFixed(2)}%`} against ${c.limit == null ? 'no earlier version to compare' : `${c.limit.toFixed(2)}% before`}`, `前 7 天無當機使用者：${c.value == null ? '無資料' : `${c.value.toFixed(2)}%`}，前版 ${c.limit == null ? '無可比較' : `${c.limit.toFixed(2)}%`}`),
+    dre: c => `DRE: ${c.value == null ? '–' : `${c.value}%`} (≥ ${c.limit}%)`, crash_free: c => tx(`Crash-free users, first 7 days: ${c.value == null ? 'no data' : `${c.value.toFixed(2)}%`} (≥ ${c.limit}%)`, `前 7 天無當機使用者：${c.value == null ? '無資料' : `${c.value.toFixed(2)}%`}（≥ ${c.limit}%）`) };
+  const mark = m => m === true ? '✓' : m === false ? '✕' : '…';
+  const light = r => `<span class="badge${LIGHT[r.light][0] ? ` ${LIGHT[r.light][0]}` : ''}" title="${cbEsc(r.checks.map(c => `${mark(c.met)} ${KPI[c.kpi](c)}`).join('\n'))}">${LIGHT[r.light][1]}</span>`;
+  const bar = v => v == null ? dash : `<span class="shb" aria-hidden="true"><i style="width:${Math.max(2, Math.min(100, v))}%"></i></span><span>${Math.round(v)}%</span>`;
+  const rows = QUAL_ALL ? Q.rows : Q.rows.slice(0, 8);
+  const tr = r => `<tr${r.released ? '' : ' class="nx"'}><th scope="row">${cbEsc(r.version)}${r.released ? '' : ` <span class="dim">${tx('(next)', '（下一版）')}</span>`}</th><td>${liveDay(r.gm)}</td><td>${light(r)}</td><td class="n">${num(r.before)}</td><td class="n${r.after + r.cs ? ' r' : ''}">${r.released ? num(r.after) : dash}</td><td class="n${r.escapes_s12 ? ' x' : ''}">${r.released ? num(r.escapes_s12) : dash}</td><td class="n">${r.released ? num(r.cs) : dash}</td><td>${r.hotfixes.length ? cbEsc(r.hotfixes.join(', ')) : dash}</td><td class="n">${r.dre == null ? dash : `${r.dre.toFixed(1)}%`}</td><td class="sh">${bar(r.s12_share)}</td><td class="sh">${bar(r.ai_share)}</td><td class="n">${p2(r.d7)}</td><td class="n">${p2(r.d30)}</td></tr>`;
+  const table = `<div class="cb-scroll" tabindex="0" role="region" aria-label="${cbEsc(tx('Released versions', '已發布版本'))}"><table class="qt rlt"><thead><tr><th scope="col">${tx('Version', '版本')}</th><th scope="col">GM</th><th scope="col">${tx('KPIs', 'KPI')}</th><th scope="col" class="n">${tx('Found before GM', 'GM 前發現')}</th><th scope="col" class="n">${tx('Escaped (after GM)', '外漏（GM 後）')}</th><th scope="col" class="n">${tx('S1+S2 escaped', '外漏 S1+S2')}</th><th scope="col" class="n">[CS]</th><th scope="col">${tx('Hotfixes', 'Hotfix')}</th><th scope="col" class="n">DRE</th><th scope="col">${tx('S1+S2 share', 'S1+S2 占比')}</th><th scope="col">${tx('Found by an agent', 'AI 發現占比')}</th><th scope="col" class="n">${tx('Crash-free D+7', '無當機 D+7')}</th><th scope="col" class="n">D+30</th></tr></thead><tbody>${rows.map(tr).join('')}</tbody></table></div>${Q.rows.length > rows.length ? `<p class="kmore"><button type="button" class="ghost" data-qall>${tx(`Show all ${Q.rows.length} versions`, `顯示全部 ${Q.rows.length} 個版本`)}</button></p>` : ''}`;
+  // each released version's escaped bugs, with why each was missed (set from this computer)
+  const o = (v, label, cur) => `<option value="${cbEsc(v)}"${cur === v ? ' selected' : ''}>${cbEsc(label)}</option>`, can = D.local ? '' : ' disabled';
+  const esc = rows.filter(r => r.escapes.length).map(r => { const said = r.escapes.filter(b => b.tag).length;
+    return `<details class="st rpl" data-k="esc-${cbEsc(r.version)}"><summary>${tx(`${cbEsc(r.version)}: ${num(r.escapes.length)} escaped (${num(r.escapes_s12)} S1+S2), ${num(said)} with a reason`, `${cbEsc(r.version)}：外漏 ${num(r.escapes.length)} 張（S1+S2 ${num(r.escapes_s12)} 張），已標示原因 ${num(said)} 張`)}</summary><div class="cb-scroll" tabindex="0" role="region" aria-label="${cbEsc(tx(`Escaped bugs of ${r.version}`, `${r.version} 的外漏問題`))}"><table class="qt rpt"><thead><tr><th scope="col">BugCode</th><th scope="col" class="n">S</th><th scope="col">Status</th><th scope="col">ShortDescription</th><th scope="col">${tx('Filed', '開立')}</th><th scope="col">${tx('Why it was missed', '外漏原因')}</th><th scope="col">${tx('Table that should have caught it', '應涵蓋的測試表')}</th></tr></thead><tbody>${r.escapes.map(b => `<tr><th scope="row"><a class="cb-link" href="https://ecl.cyberlink.com/IF3/ebug/BPM/FormView/${encodeURIComponent(b.code)}" target="_blank" rel="noopener">${cbEsc(b.code)}</a>${b.cs ? ' <span class="badge blue">CS</span>' : ''}</th><td class="n">${b.severity ?? dash}</td><td>${cbEsc(b.status)}</td><td class="sd">${cbEsc(b.short)}</td><td>${liveDay(b.created)}</td><td><select data-esc="${cbEsc(b.code)}" data-f="reason" aria-label="${cbEsc(tx(`Why ${b.code} was missed`, `${b.code} 的外漏原因`))}"${can}>${REASONS().map(([v, l]) => o(v, l, b.tag?.reason ?? '')).join('')}</select></td><td><select data-esc="${cbEsc(b.code)}" data-f="table" aria-label="${cbEsc(tx(`Table for ${b.code}`, `${b.code} 的測試表`))}"${can || (b.tag ? '' : ' disabled')}>${o('', tx('None named', '未指定'), b.tag?.table ?? '')}${Q.tables.map(t => o(t, `${t.split('/')[1]}${t === b.suggest ? tx(' (its title names it)', '（標題提及）') : ''}`, b.tag?.table ?? '')).join('')}</select></td></tr>`).join('')}</tbody></table></div></details>`; }).join('');
+  // the open bugs on each Monday, rebuilt from create and close times
+  const day = d => new Date(`${d}T00:00:00Z`).getTime() / 864e5;
+  const trend = Q.trend.length > 1 ? lineChart('q-open', tx('Open bugs by create and close time, per week', '依開立與結案時間回推的未結問題，每週'),
+    [{ name: tx('All open', '全部未結'), cls: 's1', pts: Q.trend.map(t => ({ x: day(t.monday), y: t.open })) }, { name: 'S1+S2', cls: 's2', pts: Q.trend.map(t => ({ x: day(t.monday), y: t.s12 })) }],
+    x => x == null ? tx('Week of', '週（週一）') : liveDay(new Date(x * 864e5).toISOString().slice(0, 10)), { kind: 'count', note: tx('Every bug open on that Monday by its create and close times, whatever its status was then: eCL keeps no status history, so this is not the eBug report\'s count (which leaves out bugs fixed and waiting for QA, and bugs new in the version).', '依開立與結案時間計算該週一仍未結的所有問題，不論當時狀態：eCL 不保留狀態歷史，故與 eBug 報告的數字不同（報告不含已修正待驗證與目前版本的新問題）。') }) : '';
+  const kpiLine = [tx(`S1+S2 escaped: at most ${K.escapes_s12_max}`, `外漏 S1+S2：至多 ${K.escapes_s12_max}`), ...(K.crash_not_below_previous ? [tx('crash-free users over the first 7 days: not below the version before', '前 7 天無當機使用者：不低於前一版')] : []), ...(K.dre_min != null ? [`DRE ≥ ${K.dre_min}%`] : []), ...(K.crash_free_min != null ? [tx(`crash-free users ≥ ${K.crash_free_min}%`, `無當機使用者 ≥ ${K.crash_free_min}%`)] : [])];
+  const notes = [
+    `<b>${tx('KPI thresholds', 'KPI 門檻')}</b> ${kpiLine.map(cbEsc).join('; ')}. ${Q.kpi_set ? '' : tx(`These are the review's two examples, used until the team sets its own (product.json › ${VIEW.plat} › kpi).`, `此為建議文件的兩個範例，待團隊自訂（product.json › ${VIEW.plat} › kpi）。`)} ${tx('A light is red when a threshold is missed, amber when none is missed but one cannot be judged yet, green when all are met; hover it for each check.', '任一門檻未達為紅燈；無未達但尚有無法判定者為黃燈；全部達標為綠燈。滑鼠移至燈號可看各項。')}`,
+    tx('A bug counts for the version its title names. Escaped = filed after that version\'s GM day; [CS] = a ticket of the customer-service project. DRE = found before GM ÷ (found before + escaped). The roadmap gives GM days, not FCS days, and no hotfix record: hotfixes are the later patch versions of the same minor seen on the roadmap or in the crash readings.', '問題依標題的版本計入。外漏＝該版 GM 日之後開立；[CS]＝客服專案的單。DRE＝GM 前發現 ÷（GM 前發現＋外漏）。Roadmap 只有 GM 日，沒有 FCS 日與 hotfix 紀錄：hotfix 為 roadmap 或當機讀數中同一 minor 的後續修補版本。'),
+    tx('Crash-free D+7 and D+30: users with no crash ÷ users over the first 7 and 30 days from the version\'s launch (the first day it had 1,000 users); empty until those days have passed or where no crash reading holds the version. Fatal crashes and ANRs cannot be told apart: the connected source (GA4) has no such field, and Crashlytics and Play Console are not connected.', '無當機 D+7、D+30：版本上線（首次達 1,000 位使用者之日）後前 7 天與 30 天，未遇當機的使用者 ÷ 使用者；天數未滿或當機讀數未含該版本時為空。無法區分 fatal crash 與 ANR：已連接的來源（GA4）沒有該欄位，Crashlytics 與 Play Console 尚未連接。')].map(t => `<p class="fx">${t}</p>`).join('');
+  const meta = `<span>${cbEsc(Q.ecl_product)}</span><span>${tx(`${num(Q.read.bugs)} bugs filed since ${liveDay(Q.read.since)}, read ${cbWhen(new Date(Q.read.at).toISOString())}`, `${liveDay(Q.read.since)} 起 ${num(Q.read.bugs)} 張，${cbWhen(new Date(Q.read.at).toISOString())} 讀取`)}</span>${Q.read.complete ? '' : `<span class="cb-warn">${tx(`read back to ${liveDay(Q.read.reached)} only`, `僅讀到 ${liveDay(Q.read.reached)}`)}</span>`}${Q.read.error ? `<span class="cb-warn" title="${cbEsc(Q.read.error)}">${tx('last read failed', '上次讀取失敗')}</span>` : ''}`;
+  return `${head(meta)}<article class="card vcard">${table}${esc ? `<div class="resc"><h3>${tx('Escaped bugs and why they were missed', '外漏問題與原因')}</h3>${D.local ? '' : `<p class="fx">${tx('Reasons are set on the computer that serves these pages.', '原因僅能在提供此頁面的電腦上設定。')}</p>`}${esc}</div>` : ''}${trend ? `<div class="lcs">${trend}</div>` : ''}${notes}</article></section>`;
+}
+function renderRel(prodName) {
+  $('none').hidden = true; document.querySelector('.bar').hidden = true;
+  const where = `${prodName} ${platName(VIEW.plat)}`, k = `${VIEW.prod}/${VIEW.plat}`;
+  $('f').textContent = tx('Bugs are read from eCL with the Monday snapshot and kept on the computer that serves these pages; why a bug was missed is kept in the repo. All times Taipei.', '問題隨每週一的快照從 eCL 讀取，保存在提供此頁面的電腦上；外漏原因保存在儲存庫中。時間皆為台北時間。');
+  toUrl();
+  if (!VIEW.plat) { QUAL_KEY = ''; $('list').innerHTML = ''; $('none').hidden = false; $('none').textContent = tx(`No table for ${prodName} yet.`, `${prodName} 還沒有表格。`); return; }
+  const Q = QUAL[k];
+  if ((!Q || Date.now() - Q.got > 300_000) && !QUAL_BUSY[k]) loadQual(k);
+  if (!Q) { QUAL_KEY = ''; $('list').innerHTML = `<p class="cnone lwait" role="status">${tx('Reading… (the first read of a product takes about a minute)', '讀取中…（產品首次讀取約需一分鐘）')}</p>`; return; }
+  if (Q.failed) { QUAL_KEY = ''; $('list').innerHTML = `<p class="cnone lwait" role="alert">${cbEsc(tx(`Not read: ${Q.failed}`, `未讀取：${Q.failed}`))} <button type="button" class="ghost" data-qre>${tx('Try again', '再試一次')}</button></p>`; return; }
+  const key = JSON.stringify([L, k, Q.got, QUAL_ALL, matchMedia('(max-width: 600px)').matches]);
+  if (key !== QUAL_KEY || !$('list').firstChild) { QUAL_KEY = key; $('list').innerHTML = relHtml(Q, where); }
+  document.querySelectorAll('#list details[data-k]').forEach(d => { if (d.dataset.w) return; d.dataset.w = 1; if (LOPEN.has(d.dataset.k)) d.open = true; d.addEventListener('toggle', () => d.open ? LOPEN.add(d.dataset.k) : LOPEN.delete(d.dataset.k)); });
+  wireCharts();
+}
+async function tagEscape(sel) {
+  const k = `${VIEW.prod}/${VIEW.plat}`, code = sel.dataset.esc, row = sel.closest('tr'), reason = row.querySelector('[data-f="reason"]').value, table = reason ? row.querySelector('[data-f="table"]').value : '';
+  try { const r = await fetch('/escapes/tag', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ product: VIEW.prod, platform: VIEW.plat, code, reason, table }) }); const j = await r.json(); if (!r.ok || j.error) throw new Error(j.error ?? r.status);
+    QUAL[k] = { ...j, got: Date.now() }; render(); document.querySelector(`[data-esc="${code}"][data-f="${sel.dataset.f}"]`)?.focus(); toast(cbEsc(reason ? tx(`Saved for ${code}.`, `已儲存 ${code}。`) : tx(`Cleared for ${code}.`, `已清除 ${code}。`))); }
+  catch (e) { alert(tx(`Not saved: ${e.message}`, `未儲存：${e.message}`)); render(); }
+}
+function renderLive(prodName) {
+  $('none').hidden = true; document.querySelector('.bar').hidden = true;
+  const where = `${prodName} ${platName(VIEW.plat)}`, k = `${VIEW.prod}/${VIEW.plat}`;
+  $('f').textContent = tx('Crash rates are read from iDelphiva by an agent and kept, like the known bugs read from eCL, on the computer that serves these pages. All times Taipei.', '當機率由 Agent 從 iDelphiva 讀取；與從 eCL 讀取的已知問題一樣，保存在提供此頁面的電腦上。時間皆為台北時間。');
+  toUrl();
+  if (!VIEW.plat) { LIVE_KEY = ''; $('list').innerHTML = ''; $('none').hidden = false; $('none').textContent = tx(`No table for ${prodName} yet.`, `${prodName} 還沒有表格。`); return; }
+  const X = LIVE[k];
+  // read when the tab opens, and again when what was read is over 5 minutes old (an agent may have saved a reading)
+  if ((!X || Date.now() - X.got > 300_000) && !LIVE_BUSY[k]) loadLive(k);
+  if (!X) { LIVE_KEY = ''; $('list').innerHTML = `<p class="cnone lwait" role="status">${tx('Reading…', '讀取中…')}</p>`; return; }
+  if (X.failed) { LIVE_KEY = ''; $('list').innerHTML = `<p class="cnone lwait" role="alert">${cbEsc(tx(`Not read: ${X.failed}`, `未讀取：${X.failed}`))} <button type="button" class="ghost" data-livere>${tx('Try again', '再試一次')}</button></p>`; return; }
+  const key = JSON.stringify([L, k, X.got, LIVE_BUSY[k] ?? '', CR, matchMedia('(max-width: 600px)').matches]);
+  if (key !== LIVE_KEY || !$('list').firstChild) { LIVE_KEY = key; const at = document.activeElement?.id; $('list').innerHTML = crashHtml(X, where) + knownHtml(X, where, k); if (at === 'kweek') $(at)?.focus(); }
+  // a folded part the reader opened (a chart's table, the bug list) stays open over a redraw
+  document.querySelectorAll('#list details[data-k]').forEach(d => { if (d.dataset.w) return; d.dataset.w = 1; if (LOPEN.has(d.dataset.k)) d.open = true; d.addEventListener('toggle', () => d.open ? LOPEN.add(d.dataset.k) : LOPEN.delete(d.dataset.k)); });
+  wireCharts();
+}
+$('list').addEventListener('change', e => { if (e.target.dataset?.esc) { tagEscape(e.target); return; }
+  if (e.target.id === 'kweek') { KB.week = e.target.value; toUrl(); loadLive(`${VIEW.prod}/${VIEW.plat}`); return; } });
+$('list').addEventListener('click', e => {
+  const k = `${VIEW.prod}/${VIEW.plat}`;
+  if (e.target.closest('[data-livere]')) { delete LIVE[k]; render(); return; }
+  if (e.target.closest('[data-qre]')) { delete QUAL[k]; render(); return; }
+  if (e.target.closest('[data-qall]')) { QUAL_ALL = true; render(); return; }
+  const cr = e.target.closest('[data-cr]'); if (cr) { CR = cr.dataset.cr; toUrl(); render(); document.querySelector(`[data-cr="${CR}"]`)?.focus(); return; }
+});
 function render() {
   document.documentElement.lang = L === 'zh' ? 'zh-Hant' : 'en';
   document.querySelectorAll('.cb-tabs [data-zh]').forEach(e => e.textContent = e.dataset[L]);
@@ -772,11 +1079,14 @@ function render() {
   if (!nPlat(VIEW.plat)) VIEW.plat = mine.length ? [...PLATS].sort((a, b) => nPlat(b) - nPlat(a))[0] : '';
   $('plats').innerHTML = (VIEW.plat ? '' : `<option value="" selected disabled hidden>${tx('No platform yet', '尚無平台')}</option>`) + PLATS.map(pl => `<option value="${pl}"${VIEW.plat === pl ? ' selected' : ''}${nPlat(pl) ? '' : ' disabled'}>${platName(pl)}</option>`).join('');
   const platted = mine.filter(x => x.p.platform === VIEW.plat), nAt = platted.filter(isAt).length;
-  $('tabs').innerHTML = [['next', tx('To do', '待辦事項'), 0, tx('Tasks to plan or do now for the versions under way and for AT, summarised by an agent', '進行中版本與 AT 現在該規劃或執行的工作，由 Agent 摘要')], ['runs', tx('Agentic runs', 'Agent 執行'), platted.length - nAt, tx('Tables tested by the agent, waiting for their conversion to AT', '由 Agent 測試、待轉成 AT 的表格')], ['at', tx('Regression (AT)', '回歸測試（AT）'), nAt, tx('Tables converted to automated tests', '已轉成自動化測試的表格')]]
+  $('tabs').innerHTML = [['next', tx('To do', '待辦事項'), 0, tx('Tasks to plan or do now for the versions under way and for AT, summarised by an agent', '進行中版本與 AT 現在該規劃或執行的工作，由 Agent 摘要')], ['runs', tx('Agentic runs', 'Agent 執行'), platted.length - nAt, tx('Tables tested by the agent, waiting for their conversion to AT', '由 Agent 測試、待轉成 AT 的表格')], ['at', tx('Regression (AT)', '回歸測試（AT）'), nAt, tx('Tables converted to automated tests', '已轉成自動化測試的表格')], ['live', tx('Crashes & known bugs', '當機與已知問題'), 0, tx('Crash rates from iDelphiva and the open eBugs of this product in eCL', '來自 iDelphiva 的當機率，以及此產品在 eCL 的未結 eBug')], ['rel', tx('Released versions', '已發布版本'), 0, tx('Quality after release: escaped bugs, customer tickets, hotfixes, DRE, crashes and the KPI lights, a row per version', '發布後品質：每版的外漏問題、客服單、hotfix、DRE、當機與 KPI 燈號')]]
     .map(([id, label, n, tip]) => `<button type="button" role="tab" id="tab-${id}" data-tab="${id}" aria-controls="list" aria-selected="${VIEW.tab === id}" tabindex="${VIEW.tab === id ? 0 : -1}" title="${cbEsc(tip)}">${label}</button>`).join('');
   $('list').setAttribute('aria-labelledby', `tab-${VIEW.tab}`);
-  document.querySelector('.legend').hidden = VIEW.tab === 'next';
+  document.querySelector('.legend').hidden = VIEW.tab === 'next' || VIEW.tab === 'live' || VIEW.tab === 'rel';
   if (VIEW.tab === 'next') { renderNext(prodName, mine.length); return; }
+  if (VIEW.tab === 'live') { NEXT_KEY = ''; renderLive(prodName); return; }
+  if (VIEW.tab === 'rel') { NEXT_KEY = ''; renderRel(prodName); return; }
+  LIVE_KEY = '';
   NEXT_KEY = '';
   // the version menu offers what this product, platform and tab hold; a choice that no longer exists falls back to All
   const tabbed = platted.filter(inTab), vOf = x => x.p.app || 'none';

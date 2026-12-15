@@ -1,0 +1,49 @@
+# Control walk of a 「Photos & Videos」 template's Add Media and preview page (TC-083 / 087 / 090 / 093 steps 4–6).
+# Starts: the template preview of Cover Story (Year-End Recap's first card, which plays from the Home, O-2) with the
+# video controls already exercised. Ends: the preview page 「10/40」 with Language back on English (United States).
+# Position taps where the playing cover keeps UiAutomator from going idle (`id` on the ＋ cell hung, KP-192). R2-d, 2026-12-11.
+tap 916 2064
+wait 3
+tap 763 343
+wait 2
+tap 198 760
+tap 540 760
+expect 2/40 files
+id mediaPickerStoryboardOK
+shot $1-4toast
+tap 880 760
+tap 198 1100
+tap 540 1100
+tap 880 1100
+tap 198 1440
+tap 540 1440
+tap 880 1440
+tap 198 1700
+expect 10/40 files
+id mediaPickerStoryboardOK
+wait 3
+expect 10/40
+tap 129 913
+wait 3
+expect 10/40 files
+tap 763 343
+wait 2
+tap 540 1700
+expect 11/40 files
+id mediaPickerStoryboardOK
+wait 3
+expect 11/40
+tap 395 842
+wait 2
+expect 10/40
+id reelCreatorDropdownSelectBox
+wait 1
+lbl 日本語 (日本)
+wait 1
+expect 日本語 (日本)
+shot $1-6ja
+id reelCreatorDropdownSelectBox
+wait 1
+lbl English (United States)
+wait 1
+expect English (United States)

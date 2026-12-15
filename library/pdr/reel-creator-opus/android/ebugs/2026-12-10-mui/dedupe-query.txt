@@ -1,0 +1,166 @@
+
+7 of 19 entries have a possible duplicate (overlap >= 34%, or a shared quoted label / rare phrase, marked !). Judge each one yourself — wording varies, so this ranks candidates, it does not decide.
+
+[Reel-Creator-Opus-MUI-01] PDR-A 17.0.0 - [AIAgent][CHS] Reel Creator: Pro page badge 「熱門」 is traditional Chinese
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-02] PDR-A 17.0.0 - [AIAgent][DEU] Reel Creator: Pro page subtitle 「Unbegrenze Assets」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-03] PDR-A 17.0.0 - [AIAgent][ITA] Reel Creator: Pro page subtitle article and capitals
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-04] PDR-A 17.0.0 - [AIAgent][NLD] Reel Creator: Pro page badge 「59% UIT」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-05] PDR-A 17.0.0 - [AIAgent][HIN] Reel Creator: Pro page subtitle 「असीमित गुण」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-06] PDR-A 17.0.0 - [AIAgent][ESM] Reel Creator: Pro page 「59% DESACTIVADO」 and 「Video Mejorar」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      40%  OPEN      DRA262612P0136  PDR-A 17.0.0 - [AIAgent] Reel Creator: example video keeps playing with sound on the pre
+      40%  closed    DRI261885-0043  PDR-I 16.8.0 - Cinematic Reel Creator: The template demo video stops playing after closi
+              why Close: old ASP ticket, no comment API — `bug DRI261885-0043 --log`
+      40%  closed    DRI261879-0010  PDR-I 16.7.0 - [iPad] Cinematic Reel Creator, Recent Tasks: On the preview page of a 16:
+              why Close: old ASP ticket, no comment API — `bug DRI261879-0010 --log`
+      40%  closed    DRA262607-0057  PDR-A 16.5.5 - Cinematic Reel Creator: Demo video's audio still play in analyzing page
+              why Close: old ASP ticket, no comment API — `bug DRA262607-0057 --log`
+
+[Reel-Creator-Opus-MUI-07] PDR-A 17.0.0 - [AIAgent][ARA] Reel Creator: Pro page badge 「59% إيقاف」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-08] PDR-A 17.0.0 - [AIAgent][VIT] Reel Creator: Pro page 「59% TẮT」 and three tiles
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-09] PDR-A 17.0.0 - [AIAgent][PLK] Reel Creator: Pro page benefit tiles grammar
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-10] PDR-A 17.0.0 - [AIAgent][TRK] Reel Creator: Pro page 「59% KAPALI」 and 「Video İyileştir」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-11] PDR-A 17.0.0 - [AIAgent][SVE] Reel Creator: Pro page subtitle case and 「Video förbättra」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-12] PDR-A 17.0.0 - [AIAgent][DAN] Reel Creator: Pro page tiles 「Ingen Vandmærke」, 「Video forbedring」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-13] PDR-A 17.0.0 - [AIAgent][NOR] Reel Creator: Pro page badge 「59% AV」 and 「Video forbedre」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      40%  OPEN      DRA262612P0136  PDR-A 17.0.0 - [AIAgent] Reel Creator: example video keeps playing with sound on the pre
+      40%  closed    DRI261885-0043  PDR-I 16.8.0 - Cinematic Reel Creator: The template demo video stops playing after closi
+              why Close: old ASP ticket, no comment API — `bug DRI261885-0043 --log`
+      40%  closed    DRI261879-0010  PDR-I 16.7.0 - [iPad] Cinematic Reel Creator, Recent Tasks: On the preview page of a 16:
+              why Close: old ASP ticket, no comment API — `bug DRI261879-0010 --log`
+      40%  closed    DRA262607-0057  PDR-A 16.5.5 - Cinematic Reel Creator: Demo video's audio still play in analyzing page
+              why Close: old ASP ticket, no comment API — `bug DRA262607-0057 --log`
+
+[Reel-Creator-Opus-MUI-14] PDR-A 17.0.0 - [AIAgent][UKR] Reel Creator: Pro page tiles 「100 Місячні кредити」, 「Покращення Відео」
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+      no likely duplicate
+
+[Reel-Creator-Opus-MUI-15] PDR-A 17.0.0 - [AIAgent][JPN] Reel Creator: Pro page footer link 「プライバシー ポリシー」 breaks mid-word
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+    ! 43%  closed    DRA262611P0318  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Danish photo tips caption 「Bevægels
+              shares phrase "breaks mid", phrase "mid word"
+              why Close: no reason recognised  (1 comment(s))
+                ▸ read the comments below and decide; record the reason on the card
+                2026-11-30 ETHAN_HSU: Verified OK with build (v16.9.0.2611271) on Samsung Galaxy A55 (SM-A5560) / Android 17 Evidence: {16.9.0.2611271_DRA262611P0318_02_da_fast_cut_sheet.png} {16.9.0.2611271_DRA262611…
+
+[Reel-Creator-Opus-MUI-16] PDR-A 17.0.0 - [AIAgent][DEU] Reel Creator: Pro page footer link 「Nutzungsbedingungen」 breaks mid-word
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+    ! 38%  closed    DRA262611P0318  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Danish photo tips caption 「Bevægels
+              shares phrase "breaks mid", phrase "mid word"
+              why Close: no reason recognised  (1 comment(s))
+                ▸ read the comments below and decide; record the reason on the card
+                2026-11-30 ETHAN_HSU: Verified OK with build (v16.9.0.2611271) on Samsung Galaxy A55 (SM-A5560) / Android 17 Evidence: {16.9.0.2611271_DRA262611P0318_02_da_fast_cut_sheet.png} {16.9.0.2611271_DRA262611…
+
+[Reel-Creator-Opus-MUI-17] PDR-A 17.0.0 - [AIAgent][RUS] Reel Creator: Pro page footer link 「Политика конфиденциальности」 breaks mid-word
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+    ! 43%  closed    DRA262611P0318  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Danish photo tips caption 「Bevægels
+              shares phrase "breaks mid", phrase "mid word"
+              why Close: no reason recognised  (1 comment(s))
+                ▸ read the comments below and decide; record the reason on the card
+                2026-11-30 ETHAN_HSU: Verified OK with build (v16.9.0.2611271) on Samsung Galaxy A55 (SM-A5560) / Android 17 Evidence: {16.9.0.2611271_DRA262611P0318_02_da_fast_cut_sheet.png} {16.9.0.2611271_DRA262611…
+
+[Reel-Creator-Opus-MUI-18] PDR-A 17.0.0 - [AIAgent][THA] Reel Creator: Pro page footer links break mid-word
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+    ! 29%  closed    DRA262611P0318  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Danish photo tips caption 「Bevægels
+              shares phrase "mid word"
+              why Close: no reason recognised  (1 comment(s))
+                ▸ read the comments below and decide; record the reason on the card
+                2026-11-30 ETHAN_HSU: Verified OK with build (v16.9.0.2611271) on Samsung Galaxy A55 (SM-A5560) / Android 17 Evidence: {16.9.0.2611271_DRA262611P0318_02_da_fast_cut_sheet.png} {16.9.0.2611271_DRA262611…
+
+[Reel-Creator-Opus-MUI-19] PDR-A 17.0.0 - [AIAgent][NOR] Reel Creator: Pro page footer link 「Personvernerklæring」 breaks mid-word
+      feature='Reel Creator'  terms=['Reel Creator']  searched 249 candidate(s)
+    ! 33%  closed    DRA262611P0318  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Danish photo tips caption 「Bevægels
+              shares phrase "breaks mid", phrase "mid word"
+              why Close: no reason recognised  (1 comment(s))
+                ▸ read the comments below and decide; record the reason on the card
+                2026-11-30 ETHAN_HSU: Verified OK with build (v16.9.0.2611271) on Samsung Galaxy A55 (SM-A5560) / Android 17 Evidence: {16.9.0.2611271_DRA262611P0318_02_da_fast_cut_sheet.png} {16.9.0.2611271_DRA262611…
+
+== Open in the pool on 17.0.0: 54 ticket(s) of 249 searched. Judge every entry against each one; the ranking above misses rewordings.
+      DRA262612P0080  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Generate always shows 「An error has occurred」 and starts no reel
+      DRA262612P0081  NewCreated   PM   2612041  PDR-A 17.0.0 - [AIAgent][UI] Launcher/AI Magic: Reel Creator shortcut and card still read 「Cinematic Reel Creator」
+      DRA262612P0082  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Long template description is cut with 「…」 but has no 「More」
+      DRA262612P0083  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media has no panel or counter until a file is picked
+      DRA262612P0086  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview page hides the ＋ cell at the file limit instead of fading it
+      DRA262612P0088  NewCreated   PM   2612041  PDR-A 17.0.0 - [AIAgent][UX] Timeline (Photo/PIP Photo): Reel Creator is on the first layer, not under Effects
+      DRA262612P0089  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Unsupported-file conditions undefined; 4K and very short clips are accepted
+      DRA262612P0090  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media panel reads 「N clips selected」, not 「Select … photos (n/max)」
+      DRA262612P0091  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent][UX][Performance] Reel Creator: Template preview frame does not follow a fast timeline drag
+      DRA262612P0092  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Template preview flashes a black page before the cover picture
+      DRA262612P0093  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: New task card shows 「Retry」 for about 1 s before 「Processing…」
+      DRA262612P0094  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Task card stays at 「7 minutes left…」 and half progress for 9.5 min
+      DRA262612P0095  NeedCodeRevi RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Leaving Recent Task during upload stops the task until Recent Task is reopened
+      DRA262612P0096  RDResolved   RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Offline task card never shows 「Retry」 and stays 「Processing…」 after reconnecting
+      DRA262612P0097  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」
+      DRA262612P0098  NewCreated   PM   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Back from 「Add Text」 / 「Edit Music」 goes to Recent Task, not the result page
+      DRA262612P0099  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Send Feedback from the result page attaches no result screenshot
+      DRA262612P0100  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent] Reel Creator: Generation error shows 「Try Different Content」 for photos that generate fine
+      DRA262612P0101  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media title is 20 sp Bold and 11 pt further right, not 18 pt Medium
+      DRA262612P0102  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media title reads the prompt (「Select 6 photos」), not 「Add Media」
+      DRA262612P0103  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media type buttons (All / Video / Photo) are 45 pt tall, not 54 pt
+      DRA262612P0104  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media draws a grey divider under the title bar
+      DRA262612P0105  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media selection number is 25 sp Bold 「1」, not 16 pt Medium 「01」
+      DRA262612P0106  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media 「Next」 is Regular (400), not Medium (500)
+      DRA262612P0107  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media limit messages show as system toasts at the bottom, not in-app
+      DRA262612P0108  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media grid video durations are 12 sp Regular, not 11 pt Medium
+      DRA262612P0109  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media tray thumbnail durations are 9 sp Regular, not 11 pt Medium
+      DRA262612P0110  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media tray counter is 15 sp white, not 12 pt grey
+      DRA262612P0111  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media grid shows no 「Unsupported File Format」 label on a refused file
+      DRA262612P0112  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UX] Reel Creator: Preview media ✕ has a 10 × 8 pt touch area; taps on it miss
+      DRA262612P0113  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Reel Creator credit pill is 62 pt wide, about 2 pt tighter around the number
+      DRA262612P0114  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview 「Generate」 label sits 4 pt right of the button's centre
+      DRA262612P0115  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview Language reads 「English (United States)」, not 「English」
+      DRA262612P0116  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview media grid tiles are 55 pt, not 60 pt; grid ends short of the margin
+      DRA262612P0117  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Recent Task card thumbnail is 88 pt, text column 12 pt left of the Design
+      DRA262612P0118  NewCreated   PM   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Launcher Reel Creator tile has no 「NEW」 badge
+      DRA262612P0119  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Completion banner shows a different, smaller icon; text starts 4 pt closer
+      DRA262612P0120  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result quick action tiles are 65 pt wide, not 72 pt; labels shift left
+      DRA262612P0121  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result quick action labels are white, not #CCD5E1
+      DRA262612P0122  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback consent drops 「us」: 「agree to send your feedback」
+      DRA262612P0123  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback fields have no border; text 11 pt from the edge, not 16 pt
+      DRA262612P0124  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback 「Attach Screenshots (Images)」 is 14 sp, not 16 pt
+      DRA262612P0125  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback 「Submit」 is 14 sp, not 17 pt; disabled grey #8C8C8C
+      DRA262612P0126  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback title and tabs are Bold (700), not Medium (500)
+      DRA262612P0127  Assigned     RD   2612041  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Credit page 「My Credits」 is Medium (500), not Regular (400)
+      DRA262612P0128  NewCreated   PM   2612041  PDR-A 17.0.0 - [AIFound][UX] Reel Creator: Minimum of 10 files is only revealed after tapping Next
+      DRA262612P0129  Assigned     RD   2612041  PDR-A 17.0.0 - [AIFound][UX] Reel Creator: Share > More shows the video as a numbered file with no preview
+      DRA262612P0130  NewCreated   PM   2612041  PDR-A 17.0.0 - [AIFound] Reel Creator: Selfie Shake inserts an invented person when photos contain no people
+      DRA262612P0131  Assigned     RD   2612041  PDR-A 17.0.0 - [AIFound] Reel Creator: Selfie Shake shots do not follow the media order and skip photos
+      DRA262612P0132  Assigned     RD   2612041  PDR-A 17.0.0 - Reel Creator(Template): The demo page doesn't support swiping left/right to switch templates.
+      DRA262612P0133  Assigned     RD   2612041  PDR-A 17.0.0 - [AIFound][Performance] Reel Creator: Template thumbnails stay blank for 9-18 s on first view
+      DRA262612P0134  RDResolved   RD   2612041  PDR-A 17.0.0 - [AIFound] Reel Creator: A later thumbnail appears before the upper-left thumbnail
+      DRA262612P0136  Assigned     RD   2612081  PDR-A 17.0.0 - [AIAgent] Reel Creator: example video keeps playing with sound on the preview page
+      DRA262612P0137  Assigned     RD   2612081  PDR-A 17.0.0 - [AIAgent] Reel Creator: template preview stays on its cover until the pager is swiped

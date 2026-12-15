@@ -93,3 +93,23 @@ with nothing selected it takes the main clip under the playhead and leaves it se
 The popup is not in the page source (`waitfor` cannot see it; tap 「Go to My AI Music」 by position, about 540,1524 on
 the Sony) and can take ~10 s to appear after 「Generate for ◆ N」: never tap Generate twice. The page's credit pill
 updates only at the next open.
+
+## KP-214 AI Music Generator on iOS 16.8.6
+- kind: fact · platform: ios · use: analysis · tags: ai-music, credits, entry-point
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-14, O-32, TC-054 – TC-058, TC-309 – TC-324 (inbox I-087, I-088, I-089, I-155, I-156, I-158) · verified: 16.8.6 build 190051 (2026-12-10)
+
+One Lyria 3 form (description, Vocal with Vocal Gender / Language, Genre / Mood / Theme, up to 10 images, length
+default 01:30, min 00:30, songs 1–5 at ◆ 5 each; the length does not change the price and a song can run longer). No
+AIGC dialog at 「Generate Song」. The editor opens it from Global › Audio, Global › AI Magic and Audio › Music's tab;
+it resets on every opening and takes nothing from the project; its ‹ from the Music tab returns to Music, or to the
+editor after a visit to My AI Music. Songs are MP3 in the container (`Library/Application Support/AIMusic/Audio/`), never
+in Photos or Files by themselves; My AI Music has no Download (⋮ = Share / Rename / Delete). A failed song shows 「An
+Error Has Occurred / The server may be busy, or your photo may not meet our terms…」 even with no photo; +5 refunded.
+
+## KP-216 Text to Speech entries on iOS
+- kind: fact · platform: ios · use: analysis · tags: text-to-speech, editor, entry-point
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-28, O-30, TC-271 – TC-281 (inbox I-094, I-141, I-149) · verified: 16.8.6 build 190051 (2026-12-10)
+
+Global › AI Magic, Text and Audio › Text to Speech first add a 「Tap to Edit」 text (its step has only ✓) and then
+open Select Voice; cancelling there leaves that empty text on the timeline. The Text clip toolbar's 「Text to Speech」
+opens Select Voice with the selected title as the script and leaves nothing on cancel. 2 credits per 1,000 characters.

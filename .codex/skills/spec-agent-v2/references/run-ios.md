@@ -16,9 +16,12 @@ and never start it by hand in a segment: one shared server per port, which `stat
 Taps are in points (screenshot pixels ÷ 3 on the 3× phones).
 **Keeping WDA alive (user, 2026-10-27):**
 - Before a run the user sets Auto-Lock to Never and keeps the phone on the USB cable; the run plan's setup records it.
-- **Every segment starts with `device.ts <run dir> restart`** (fresh WDA, the app back in front); `status`
-  prints WDA's uptime. Never use `useNewWDA` or uninstall WDA: removing the last app signed by the QA certificate
-  drops the phone's trust in it.
+- **Every segment starts with `device.ts <run dir> restart`**: it keeps a live WDA younger than 3 h (the app back in
+  front) and starts a fresh one otherwise (`--force` always does); `status` prints WDA's uptime and the WDA profile's
+  expiry. Never use `useNewWDA` or uninstall WDA: removing the last app signed by the QA certificate drops the
+  phone's trust in it. Each fresh start rebuilds and reinstalls WDA, and when its launch fails Appium uninstalls WDA
+  itself, so the trust is lost and the user re-trusts it on the phone with the passcode (2026-12-10): restart only as
+  often as that rule says.
 - `device.ts` recovers once per command when WDA vanishes (restart, re-activate, retry). When WDA cannot launch it
   prints `BLOCKER (device): …` with the fix and exits 75; the segment subagent stops with that line in its reply and
   the orchestrator pushes a notification to the user and waits.
@@ -29,8 +32,8 @@ Taps are in points (screenshot pixels ÷ 3 on the 3× phones).
   the exact cause.
 - **The WDA profile lasts 7 days (2026-10-30).** A team provisioning profile expires a week after the build; then
   xcodebuild fails (code 65, reported like an untrusted certificate), WDA ends up uninstalled, and the old build
-  cannot go back on ("This provisioning profile has expired"). Before a run, check the expiry of the newest build:
-  `security cms -D -i ~/Library/Developer/Xcode/DerivedData/WebDriverAgent-spec-agent-v2/Build/Products/Debug-iphoneos/WebDriverAgentRunner-Runner.app/embedded.mobileprovision | plutil -extract ExpirationDate raw -o - -`.
+  cannot go back on ("This provisioning profile has expired"). Before a run and at each segment start, read the expiry `device.ts <dir> status` prints for the newest build (it
+  warns within 24 h); `start` asks Appium to let xcodebuild renew it (`allowProvisioningUpdates`).
   Within a day of it, rebuild (renews the profile through the Apple developer account signed in to Xcode; the phone
   need not be connected), from `~/.appium/node_modules/appium-xcuitest-driver/node_modules/appium-webdriveragent`:
   `xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination

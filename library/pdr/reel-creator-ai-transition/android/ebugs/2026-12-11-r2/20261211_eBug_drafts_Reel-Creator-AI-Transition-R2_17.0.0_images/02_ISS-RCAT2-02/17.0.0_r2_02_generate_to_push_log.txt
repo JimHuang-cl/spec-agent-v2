@@ -1,0 +1,6 @@
+Memory Quest (「Photos & Videos」, CreativeReel ◆70), ten photos; Generate tapped 12:26:42. Excerpt from logcat (app pid 6487); between Generate and the push the app logs no create-session, upload, apply or progress line for this task.
+2026-12-11 12:26:42.581 D CreditSystemManager: getMemberCreditRemain … totalRemain=107
+2026-12-11 12:26:42.781 D CreditSystemManager: checkFeatureCredit, Exception: java.lang.IllegalStateException: getCreditSystemFeatureListByFeature, Exception: com.google.gson.JsonSyntaxException …
+2026-12-11 12:38:58.494 D FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed. Tap here to view your results.
+2026-12-11 12:39:06.166 D DownloadUriTask: doInBackground
+2026-12-11 12:39:09.598 D DownloadUriTask: call mCallback.complete()

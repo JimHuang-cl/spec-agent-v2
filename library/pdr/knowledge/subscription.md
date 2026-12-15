@@ -107,7 +107,7 @@ visible effect.
 
 ## KP-074 The Pro paywall opens by itself on a Free account
 - kind: quirk · platform: android · use: run · tags: paywall, tier, export
-- source: AIGC Watermark Android run 2026-11-17-r1-full O-2, O-21, O-23; AIGC Watermark Android run 2026-11-23-r3-full O-7, O-8; corrected by AIGC Watermark Android run 2026-11-26-r4-changed O-4; Video Enhance Android run 2026-11-26-r4-full O-25; AIGC Watermark Android run 2026-12-01-r5-full O-33 (inbox I-053) · verified: 16.9.0 build 2611301 (2026-12-02)
+- source: AIGC Watermark Android run 2026-11-17-r1-full O-2, O-21, O-23; AIGC Watermark Android run 2026-11-23-r3-full O-7, O-8; corrected by AIGC Watermark Android run 2026-11-26-r4-changed O-4; Video Enhance Android run 2026-11-26-r4-full O-25; AIGC Watermark Android run 2026-12-01-r5-full O-33 (inbox I-053); Reel Creator AI Transition Android run 2026-12-11-r2-full O-7 (paywall at the R2-d relaunch on Free) · verified: 17.0.0 build 2612101 (2026-12-11)
 
 On a Free account the 「PowerDirector Pro」 paywall can open at a launch, and opens at 「Produce」 (2611201: right away,
 before 「Saved to Gallery」). Some exports show a 「Your video is awesome!」 rating dialog (「Not now」 / 「Rate now」) instead.
@@ -135,3 +135,20 @@ bought. So whether it blocks depends on the build: try the CTA once before marki
 After a fresh install or `pm clear`, the first 「Restore Purchase」 › OK opens Google's 「Get a list of Google accounts
 on the device」 permission; after Allow the app shows no result (log: GoogleAuthUtil `NEED_PERMISSION`). Only a second
 tap gives the result (「Your current Google Play Store account has no purchases.」). Tap it twice before judging.
+
+## KP-241 The Pro paywall's footer and badges in other languages
+- kind: risk · platform: android · use: run, ebug · tags: mui, paywall, iap, footer, line-break
+- source: Reel Creator Opus Android run 2026-12-10-mui O-1 (TC-102, TC-105, TC-108, TC-112, TC-124; ISS-RCO-18 – 36; inbox I-184) · verified: 17.0.0 build 2612041 (2026-12-10)
+
+The 「PowerDirector Pro」 paywall's footer gives each link a third of the width and wraps by character, so a long link
+breaks mid-word (JPN 「プライバシー ポリシー」, DEU 「Nutzungsbedingung / en」, RUS, THA, NOR; short CHT / CHS / HEB / SVE / DAN
+links fit). Its badge and tile strings are translated word for word: '59% OFF' becomes a switch's Off (NLD UIT, ESM
+DESACTIVADO, ARA إيقاف, VIT TẮT, TRK KAPALI, NOR AV). Walk it on Free below a tool's price (KF-005).
+
+## KP-243 Paywall eBugs name the feature 「IAP page」
+- kind: rule · platform: android · use: ebug · tags: ebug, paywall, iap, short-description · authority: team
+- source: user 2026-12-11 (chat, REQ-023 of pdr/reel-creator-opus; inbox I-185); given on Android bugs, iOS not stated
+
+An eBug about the 「PowerDirector Pro」 subscription paywall (the IAP page) names the feature 「IAP page」 in its Short
+Description, never the feature whose flow opened it (DRA262612P0167 – P0185 were retitled from 「Reel Creator: Pro page
+…」 to 「… IAP page: …」). This holds for every feature that reaches the paywall.

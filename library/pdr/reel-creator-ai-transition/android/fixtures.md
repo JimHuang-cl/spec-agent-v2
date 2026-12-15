@@ -3,6 +3,7 @@
 None of this can be committed. Check it before the first segment; a new row that needs something new adds it here.
 
 ## Phone, app and account
+- **R2 build (user, 2026-12-11, REQ-008):** 17.0.0 (2612101), TR261210-0057 (`CL_Deluxe.17.0.0.2612101_DRA261203-01_R3.zip`, MD5 checked), installed with `adb install -r` on the A55 over 2612041 on 2026-12-11 11:27 (data kept, release-signed). Stage config present.
 - **Phone change (user, 2026-12-07):** R1-a ran on the A53; from R1-b on the run uses the Samsung Galaxy A55
   (SM-A5560), adb serial R5CXA1FBTFJ, Android 17, 1080 × 2340, signed in as PDRA (qaapp.pdra@gmail.com), build 17.0.0
   (2612041) release-signed (timings count), Stage. The A53 could not be signed in again after R1-a's `pm clear` resets:
@@ -30,6 +31,9 @@ None of this can be committed. Check it before the first segment; a new row that
   videos are hidden on a photo template).
 - TC-034: unusual photos (a very large one over 8000 px, a panorama, a tiny one, HEIC, a GIF): the run makes or pushes
   them into `/sdcard/Pictures/spec-agent-v2/` and rescans; note which were added in the checkpoint.
+  Between runs the seven `rc-unusual-*` files are kept hidden on the A55 in
+  `/sdcard/.casebook-hidden/Pictures__spec-agent-v2`: `phone-settings.ts gallery restore|hide Pictures/spec-agent-v2`
+  brings them back and hides them again (2026-12-11, inbox I-190).
 - Editor entries (R1-d): a saved project with one photo on the main track and one photo on an overlay track, made by
   the first editor row if none exists.
 - TC-066: a photo the moderation refuses (from RD): not available, Blocked.

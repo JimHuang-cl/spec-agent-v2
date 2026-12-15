@@ -31,13 +31,14 @@ and a spec-addition candidate. On 2611301 the same split for Text to Image and A
 
 ## KF-007 CLC2PA signs CyberLink only and replaces the provider's manifest
 - kind: rule · authority: team · platform: both · use: analysis, run, ebug · tags: c2pa, clc2pa, provider, switch
-- source: RD Sean Kao on DRA262611P0220 / P0221 (NAB, 2026-11-19/20); Pike via Remus Chiang on Jira PDRA-649; AIGC Watermark Android run 2026-11-23-r2-changed (every R2 save); AIGC Watermark Android run 2026-12-01-r5-full O-3, O-15, O-16 · verified: 16.9.0 build 2611301 (2026-12-02)
+- source: RD Sean Kao on DRA262611P0220 / P0221 (NAB, 2026-11-19/20); Pike via Remus Chiang on Jira PDRA-649; AIGC Watermark Android run 2026-11-23-r2-changed (every R2 save); AIGC Watermark Android run 2026-12-01-r5-full O-3, O-15, O-16; AIGC Watermark iOS run 2026-12-09-r2-full (every image and video save, KF-021) · verified: 16.9.0 build 2611301 (2026-12-02); iOS 16.8.6 build 190051 (2026-12-10)
 
 Since CLC2PA 1.0.1012 the app signs every saved AI result with CyberLink's manifest alone: one `c2pa.created` action
 with `digitalSourceType`, no ingredient and no provenance chain; a manifest the provider's file already carries
 (Google, Kling, BytePlus…) is replaced. This holds for effects the sheet marks 無簽章 too, and 「Remove AIGC
 Watermark」 does not change it (the switch is UI only). On 2611193 Text to Image and AI Art saved On still kept Google's
-manifest; 2611301 re-signs them too (KF-001). A save that keeps a provider's manifest is a finding. Supersedes the reading in KF-001 that the sheet decides whether a save is signed.
+manifest; 2611301 re-signs them too (KF-001). A save that keeps a provider's manifest is a finding. On iOS 16.8.6 AI Music
+songs keep Google's manifest (KF-023). Supersedes the reading in KF-001 that the sheet decides whether a save is signed.
 
 ## KF-008 AI Music Generator songs carry no C2PA manifest
 - kind: fact · platform: android · use: analysis, run, ebug · tags: c2pa, ai-music, audio
@@ -65,3 +66,29 @@ Each editor timeline AI tool keeps its generated asset as a readable file (paths
 「the asset stays inside the project」 no longer holds. c2patool on 2611301: AI Anime Video, AI Cartoon and AI Sketch
 assets (`compositeWithTrainedAlgorithmicMedia`) and AI Text to Speech (`trainedAlgorithmicMedia`) carry one CyberLink
 manifest (「CyberLink C2PA」, Valid); the AI Voice Changer m4a has none (「No claim found」, TC-126 Fail, candidate eBug).
+
+## KF-021 iOS saved results carry one CyberLink manifest
+- kind: fact · platform: ios · use: analysis, ebug · tags: c2pa, save, digitalsourcetype
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-5, O-8, O-11, O-12, O-15, O-21, O-23, O-33 (inbox I-071, I-073, I-076) · verified: 16.8.6 build 190051 (2026-12-10)
+
+Every saved image and video result (Text to Image, AI Art, Image to Video, Text to Video, Video Edit by Chat, Character
+Motion Swap, Cinematic Reel, AI Anime Video, Talking Avatar, Video Object Removal) has one valid manifest, claim
+generator 「PowerDirector」 16.8.6, one `c2pa.created`, no ingredient, switch Off and On. Save-button files say
+`trainedAlgorithmicMedia`; automatic Photos copies (KP-200) said `compositeWithTrainedAlgorithmicMedia` in R2-d and
+`trainedAlgorithmicMedia` later; Video Object Removal's On 「Save Result」 and the AI Storytelling export say composite.
+
+## KF-022 iOS editor exports: a manifest only with AI content
+- kind: fact · platform: ios · use: analysis, ebug · tags: c2pa, editor, export, switch
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-14, O-17, TC-060, TC-334 (inbox I-092) · verified: 16.8.6 build 190051 (2026-12-09)
+
+An export holding AI content (Text to Speech, AI Voice Changer, AI Anime Video, AI Style Transfer, an AI song) carries
+one CyberLink manifest, `compositeWithTrainedAlgorithmicMedia`, switch Off and On; a project with no AI content (video
++ text + sticker) exports with none (「No claim found」). Each signed file has a new signing-certificate serial number.
+
+## KF-023 iOS AI Music songs keep Google's manifest
+- kind: fact · platform: ios · use: analysis, ebug · tags: c2pa, ai-music, audio, provider
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-14, O-32, TC-117, TC-118 (inbox I-087) · verified: 16.8.6 build 190051 (2026-12-10)
+
+A song (MP3 in the app container, KP-214) carries one manifest signed by Google LLC (「Created by Google Generative AI.」
++ 「Applied imperceptible SynthID watermark.」, `trainedAlgorithmicMedia`) and no CyberLink manifest, switch Off and On;
+no audible clip or other label. Unlike KF-007's replace rule; Android songs have no manifest at all (KF-008).

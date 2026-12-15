@@ -1,0 +1,8 @@
+{
+ "TC-048": { "label": "No template with Aspect Ratio on Stage", "note": "No template on Stage offers an Aspect Ratio row on 2612101 (Cinematic, Transitions and Photos & Videos surveyed: Memory Quest, Cover Story show Language only); CMS data, retest when one exists." },
+ "TC-131": { "label": "No template with Aspect Ratio on Stage", "note": "Needs the Aspect Ratio menu (TC-048)." },
+ "TC-053": { "label": "No template with Aspect Ratio on Stage", "note": "Needs 16:9 on a range template with Language; Language templates generate on 2612101 (TC-052, TC-054 pass)." },
+ "TC-055": { "label": "No template with Aspect Ratio on Stage", "note": "Needs Traditional Chinese and 16:9; Traditional Chinese alone generates (TC-054)." },
+ "TC-057": { "label": "No template with Aspect Ratio on Stage", "note": "Needs 16:9 on a 1-photo template; Cinematic 1-photo templates show no settings card." },
+ "TC-066": { "group": "need:moderation", "label": "No photo the moderation refuses", "note": "Blocked up front by policy (phases.json unavailable): RD has not provided a moderation fixture." }
+}

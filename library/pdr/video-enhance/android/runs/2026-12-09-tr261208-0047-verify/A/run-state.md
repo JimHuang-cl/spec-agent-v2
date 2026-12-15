@@ -1,0 +1,2 @@
+BLOCKER A 2026-12-09 17:12 (phone proxy 127.0.0.1:8877, no network)
+CHECKPOINT A done 2026-12-09 17:46

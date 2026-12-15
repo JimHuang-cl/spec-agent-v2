@@ -1,0 +1,63 @@
+{
+  "checked_at": "2026-12-11T03:23:16.347Z",
+  "set": "2026-12-04",
+  "boards": [
+    {
+      "board": "pm-add-media",
+      "id": "899:2/pm-add-media",
+      "group": "pm-d",
+      "baseline": "figma-snapshot",
+      "added": [
+        {
+          "text": "依Template的最低需求要求user import數量",
+          "inPhone": false,
+          "reqs": []
+        },
+        {
+          "text": "結果頁（不變）",
+          "inPhone": false,
+          "reqs": []
+        },
+        {
+          "text": "Template 預覽 · 照片類 template（1 張或多張）",
+          "inPhone": false,
+          "reqs": []
+        },
+        {
+          "text": "Template 預覽 · 照片 + 影片 template",
+          "inPhone": false,
+          "reqs": []
+        },
+        {
+          "text": "上下滑切換同主題 template；有聲音；說明文字一句（CMS）",
+          "inPhone": false,
+          "reqs": []
+        },
+        {
+          "text": "上下滑切換同主題 template；有聲音；說明文字一句（CMS）",
+          "inPhone": false,
+          "reqs": []
+        }
+      ],
+      "removed": [
+        {
+          "text": "最少 1 個素材",
+          "reqs": [
+            "R-042",
+            "R-043"
+          ]
+        }
+      ],
+      "reqs": [
+        "R-050",
+        "R-045",
+        "R-048",
+        "R-046",
+        "R-042",
+        "R-044",
+        "R-043"
+      ]
+    }
+  ],
+  "no_texts": []
+}

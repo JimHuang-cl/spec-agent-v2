@@ -1,0 +1,5 @@
+FrameLayout | description_area |  |  | 45,1800,990,211
+ViewGroup | regenerate_area |  |  | 45,1800,990,211
+TextView | description_title | Description |  | 79,1834,199,53
+TextView | description_content | A red balloon floats over a quiet park at sunset |  | 79,1896,632,79
+TextView | regenerate_button | Regenerate |  | 756,1834,245,79

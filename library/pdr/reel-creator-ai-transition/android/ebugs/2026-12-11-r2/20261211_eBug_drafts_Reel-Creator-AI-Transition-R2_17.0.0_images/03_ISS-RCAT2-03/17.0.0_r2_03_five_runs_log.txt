@@ -1,0 +1,7 @@
+Five Memory Quest generations (「Photos & Videos」 1:00, ◆70), same ten photos, Wi-Fi CL-WiFi (ping 0 % loss, 12–29 ms), release-signed build 2612101, Samsung SM-A5560. Time = Generate tap → FCM completion push (logcat 「FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed.」).
+Run 1  Generate 12:26:42  push 12:38:58  12 min 16 s  (English)
+Run 2  Generate 12:46:28  push 13:00:16  13 min 48 s  (Language 中文 (台灣))
+Run 3  Generate 13:17:10  push 13:30:41  13 min 31 s
+Run 4  Generate 13:31:57  push 13:45:25  13 min 28 s  (app in background)
+Run 5  Generate 13:47:01  push 13:58:11  11 min 10 s
+Average 12 min 51 s. For comparison, four Travel Recap (Transitions) reels on the same build took 3 min 45 s – 4 min 20 s.

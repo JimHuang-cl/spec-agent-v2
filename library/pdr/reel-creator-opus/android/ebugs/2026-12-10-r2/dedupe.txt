@@ -1,0 +1,18 @@
+# Dedupe — Reel Creator Opus Android R2 (17.0.0.2612041), 2026-12-10. Read only; no ticket commented on.
+# Same-OS tickets from R1 (TR261204-0027) that R2 failed again; status read 2026-12-10 with ecl_query.py bug.
+DRA262612P0081	Launcher shortcut and AI Magic card still read 「Cinematic Reel Creator」 (NewCreated)	TC-001, TC-086
+DRA262612P0082	Long template description cut with 「…」 but no 「More」 (Assigned)	TC-018, TC-019, TC-020, TC-129
+DRA262612P0083	Add Media has no panel or counter until a file is picked (Assigned)	TC-024
+DRA262612P0088	Q-21 Reel Creator is a first-layer toolbar button, not under Effects (NewCreated)	TC-093, TC-096
+# Ruled (closed NAB 2026-12-08, comments read): not raised.
+# DRA262612P0084	No Recents / My Cloud: iOS-only feature, Android not supported (NAB)	TC-024, TC-042
+# DRA262612P0085	Stock sources on Video / Photo: Android = Local + 3rd party (NAB)	TC-024
+# DRA262612P0087	Q-19 10-file minimum: spec changed to the template minimum (NAB)	TC-025, TC-029
+# DRA262612P0080	Photos & Videos Generate error (NeedCodeReview): not rechecked, no Photos & Videos template (ISS-RCO-16)	TC-055
+DRA262612P0096	Offline task card never shows 「Retry」, stays 「Processing…」 after reconnecting (Assigned)	TC-070
+DRA262612P0097	Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」 (Assigned)	TC-077, TC-081
+DRA262612P0098	Back from 「Add Text」 / 「Edit Music」 goes to Recent Task, not the result page (NewCreated)	TC-080
+DRA262612P0099	Send Feedback from the result page attaches no result screenshot (Assigned)	TC-083
+DRA262612P0093	New task card shows 「Retry」 for about 1 s before 「Processing…」 (O-4) (NeedCodeReview)	TC-055
+DRA262612P0100	Generation error 「Try Different Content」 for photos that generate fine (O-10, O-11) (Assigned)	TC-070, TC-095
+# Searched 165 candidates (ecl_query.py dedupe, full output dedupe-query.txt); 52 open on 17.0.0 read against both cards: ISS-RCO-15 (Free → Pro page) and ISS-RCO-16 (no Photos & Videos template on Stage) match none (P0127 is the credit page font only).

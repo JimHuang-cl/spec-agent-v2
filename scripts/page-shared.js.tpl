@@ -11,20 +11,21 @@ const cbEsc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<':
 const cbHm = ms => `${Math.floor(ms / 3600000)}h ${String(Math.round(ms / 60000) % 60).padStart(2, '0')}m`;
 const cbTok = n => n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n);
 const cbPct = v => v < 9.95 ? `${v.toFixed(1)}%` : `${Math.round(v)}%`;
-// Usage figures in a 6.25× Team seat (user, 2026-12-08): every usage strip and table gives its estimates and account
-// figures as a share of a 6.25× seat, the seat the team works on, as the big number; the same figure in 1× Pro units
-// (what the calibration and usage.jsonl hold) is the small text beside it. The meters fill to the 6.25× share.
+// Usage figures in a 6.25× Team seat only (user, 2026-12-10; replaces 2026-12-08's small figure for a smaller account
+// beside it): every usage strip, table and note gives its estimates and account figures as a share of a 6.25× seat, the
+// seat the team works on, and no other size is shown. The values handed in are in the stored unit (plan-% × the
+// reading's proMultiplier, what the calibration and usage.jsonl hold), so each is divided by CB_SEAT before it is shown.
 const CB_SEAT = 6.25;
 // The usage strip: time, tokens, the two estimates, then the account's shared total, muted.
 // o: { wall, test, idle, gaps, tokens, tokensTitle, wt, est5, estW, noTokens, acct5, acctW, approx, out5, outW, outLabel }
 function cbUsageTiles(o, lang) {
   const zh = lang === 'zh', tx = (en, z) => zh ? z : en;
-  const pctA = v => v == null ? '—' : `${o.approx ? '≈' : ''}${cbPct(v / CB_SEAT)}`, pct1 = v => v == null ? '—' : `${o.approx ? '≈' : ''}${cbPct(v)}`;
+  const pctA = v => v == null ? '—' : `${o.approx ? '≈' : ''}${cbPct(v / CB_SEAT)}`;
   const est = (label, v, approx, title) => {
     const none = v == null ? `<span class="uv unone" style="font-size:var(--fs-md, 15px)">${o.noTokens ? tx('no token data yet', '尚無 token 資料') : '—'}</span>` : '';
     const share = v != null ? v / CB_SEAT : null;
     return `<div class="ut" title="${cbEsc(title)}"><span class="ul">${label}</span>${none || `<span class="uv est">${approx ? '~' : ''}${cbPct(share)}</span>`}`
-      + (v != null ? `<span class="us">${tx(`of a ${CB_SEAT}× seat · ${cbPct(v)} of 1× Pro`, `${CB_SEAT}× 席位 · 1× Pro 的 ${cbPct(v)}`)}</span><span class="um"><span style="width:${Math.min(100, share)}%"></span></span>` : '') + '</div>';
+      + (v != null ? `<span class="us">${tx(`of a ${CB_SEAT}× seat`, `${CB_SEAT}× 席位`)}</span><span class="um"><span style="width:${Math.min(100, share)}%"></span></span>` : '') + '</div>';
   };
   const on = o.wall ? Math.min(100, o.test / o.wall * 100) : 0;
   return `<div class="ustrip">
@@ -35,6 +36,6 @@ function cbUsageTiles(o, lang) {
     ${est(tx('5-hour estimate', '5 小時估計'), o.est5, false, tx('Weighted tokens × the calibrated rate', '加權 token × 校準後的比率'))}
     ${est(tx('Weekly estimate (rough)', '每週估計（粗估）'), o.estW, true, tx('5-hour estimate × the weekly ÷ 5-hour ratio', '5 小時估計 × 每週 ÷ 5 小時比'))}
     <div class="ut acct" title="${cbEsc(tx('Snapshot increments while this was active, including other users of the account', '這段期間帳號用量快照的增加量，包含帳號的其他使用者'))}"><span class="ul">${tx('Account total (shared)', '帳號合計（共用）')}</span>
-      <span class="uv">${o.acct5 == null && o.acctW == null ? tx('no readings', '無讀數') : `${pctA(o.acct5)} / ${pctA(o.acctW)}`}</span><span class="us">${o.acct5 == null && o.acctW == null ? '' : tx(`5-hour / weekly of a ${CB_SEAT}× seat · ${pct1(o.acct5)} / ${pct1(o.acctW)} of 1× Pro`, `${CB_SEAT}× 席位的 5 小時 / 每週 · 1× Pro 的 ${pct1(o.acct5)} / ${pct1(o.acctW)}`)}${o.out5 != null || o.outW != null ? `${o.acct5 == null && o.acctW == null ? '' : ' · '}${cbEsc(o.outLabel)}: ${pctA(o.out5)} / ${pctA(o.outW)}` : ''}</span></div>
+      <span class="uv">${o.acct5 == null && o.acctW == null ? tx('no readings', '無讀數') : `${pctA(o.acct5)} / ${pctA(o.acctW)}`}</span><span class="us">${o.acct5 == null && o.acctW == null ? '' : tx(`5-hour / weekly of a ${CB_SEAT}× seat`, `${CB_SEAT}× 席位的 5 小時 / 每週`)}${o.out5 != null || o.outW != null ? `${o.acct5 == null && o.acctW == null ? '' : ' · '}${cbEsc(o.outLabel)}: ${pctA(o.out5)} / ${pctA(o.outW)}` : ''}</span></div>
   </div>`;
 }

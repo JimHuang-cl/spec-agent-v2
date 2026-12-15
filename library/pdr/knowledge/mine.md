@@ -26,10 +26,11 @@ chevron respond; the label and row centre do nothing (ISS-MP-26). Tap the balanc
 
 ## KP-032 My Artwork switches tab
 - kind: quirk · platform: ios · use: run · tags: mine, navigation
-- source: exploration KB mine-page.md (deep dive 2026-09-01, 16.8.0 build 188407, TestFlight, Developer Server, VIP)
+- source: exploration KB mine-page.md (deep dive 2026-09-01, 16.8.0 build 188407, TestFlight, Developer Server, VIP); AIGC Watermark iOS run 2026-12-09-r2-full R2-m (inbox I-159: Home ☰ Menu › 「My Artwork」 does the same) · verified: 16.8.6 build 190051 (2026-12-10)
 
 Mine › 「My Artwork >」 does not push a page: it switches to the AI Magic tab with its 「AI Magic | My Artwork」 control
 on My Artwork, with no back control (ISS-MP-05). Return by tapping Mine. 「Demo Videos >」 does push a page with ‹.
+Home ☰ Menu › 「My Artwork」 does the same (16.8.6).
 
 ## KP-033 Demo Videos open a throw-away project
 - kind: quirk · platform: ios · use: analysis, run · tags: mine, demo, editor, credits
@@ -117,3 +118,10 @@ list and result page showed the result. Judge results inside the group, not by i
 
 When the account has no creations My Artwork shows 「No creations yet」 and no category rows at all, so a tool's row
 can only be checked after one of its tasks exists.
+
+## KP-228 My Artwork tiles can stay 「Processing...」 on iOS
+- kind: quirk · platform: ios · use: run · tags: my-artwork, ai-task
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-9, TC-038 · verified: 16.8.6 build 190051 (2026-12-09)
+
+A finished AI Anime Video or Cinematic Reel tile still read 「Processing...」 while its task list showed 「View」. Judge
+completion in the tool's task list.

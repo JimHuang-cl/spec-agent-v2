@@ -1,0 +1,24 @@
+# MUI truncation walk of Reel Creator (TC-096 … TC-121), one language, part 1 of 2. $1 = case ID (capture prefix).
+# Part 1 ends on Recent Task (captured). Read the y of the failed card's 「View Details」 pill there (`els action_pill`,
+# the wide one starting x 711; it moves with the cloud notice's line count), then run mui-walk-2.steps $1 <y>.
+# Starts: the Launcher Home right after `launch --lang <code>` (Stage). Ends: the preview page of Walking Shift (6/6)
+# after leaving the credit page. One `texts` (strings + screenshot) per screen; toasts as `shot` / a screen recording.
+# ONLY with a credit balance below Walking Shift's price (◆54): the last 「Generate」 tap must open the credit page,
+# never start a generation (mui.md §2). Check the pill first (22 on 2026-12-10).
+# Positions are the SM-A5560's (1080 × 2340) and the PDRA account's Recent Task of 2026-12-10 (4th card = the failed
+# Selfie Shake 09 with 「View Details」); tabs and buttons are tapped by place because their labels change per language.
+# Taps on the playing template preview / preview page go by coordinates (an element click there can hang ~2 min, KF-011).
+# Written 2026-12-10 (MUI-CHT-KOR, TC-097) on 17.0.0 (2612041).
+waitfor Stage_Server --timeout 25
+wait 3
+texts $1-launcher
+tap 325 2150
+wait 4
+texts $1-aimagic
+id tv_my_artwork_title
+wait 4
+texts $1-myartwork
+tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+waitfor btnMultiselect --timeout 15
+wait 2
+texts $1-recenttask

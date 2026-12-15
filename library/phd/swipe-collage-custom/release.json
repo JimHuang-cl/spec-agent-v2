@@ -1,11 +1,11 @@
 {
   "_note": "Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.",
   "source": "user, 2026-12-02 (「請把這份放進PHDA 20.20.0」); roadmap item title taken from the PM Figma page name, not read from the sheet",
-  "read": "2026-12-02",
+  "read": "2026-12-09",
   "android": {
     "version": "20.20.0",
     "items": [
-      "Swipe Collage supports Custom & Cutout"
+      "Swipe Collage: support Custom & Cutout when adding image"
     ]
   }
 }

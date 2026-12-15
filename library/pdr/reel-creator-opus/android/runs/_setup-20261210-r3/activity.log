@@ -1,0 +1,12 @@
+2026-12-10T03:52:41.067Z build 
+2026-12-10T03:52:45.309Z restart 
+2026-12-10T03:52:51.993Z do launch --lang en-US ;; ?waitfor "cancel_button|IAP_Back|Cinematic Reel Creator" 
+2026-12-10T03:52:51.996Z launch --lang en-US
+2026-12-10T03:52:53.049Z waitfor cancel_button|IAP_Back|Cinematic Reel Creator --timeout 25
+2026-12-10T03:52:57.142Z tapif [AID]IAP_Back
+2026-12-10T03:52:57.699Z waitfor Cinematic Reel Creator --timeout 15
+2026-12-10T03:52:58.161Z lbl Cinematic Reel Creator
+2026-12-10T03:52:58.659Z waitfor image_template_card --timeout 20
+2026-12-10T03:52:59.986Z waitfor Trending --timeout 8
+2026-12-10T03:53:09.644Z texts 
+2026-12-10T03:53:10.009Z shot r3-setup-home

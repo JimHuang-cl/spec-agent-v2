@@ -18,7 +18,7 @@ superseded by the 2026-09-16 recheck.
 
 ## KP-026 Try Now back lands on Home
 - kind: risk · platform: ios · use: analysis, run · tags: notification, navigation, deeplink
-- source: exploration KB home-notification.md (2026-09-04, 2/2)
+- source: exploration KB home-notification.md (2026-09-04, 2/2); AIGC Watermark iOS run 2026-12-09-r2-full O-18, TC-156 (a 「You might also like」 card's intro ‹ lands on Launcher Home) · verified: 16.8.6 build 190051 (2026-12-09)
 
 ISS-PDRI-N02 (Medium): 「Try Now」 into an in-app page, then ‹, lands on Home instead of the Notification list, losing
 the open rows. Returning from Safari with 「◀ PowerDirector」 keeps them. The same back-stack gap shows on the AI result
@@ -37,3 +37,10 @@ mark or warning (ISS-PDRI-N03). Only 2 of about 12 were sampled.
 
 No Design sheet covers the notification centre. Open for PM/Design: what 「Try Now」 may open (external sites, a mark
 or confirmation), per-entry unread state, multi-open accordions, refresh frequency and paging.
+
+## KP-229 Grouped PowerDirector pushes open only on their own row
+- kind: quirk · platform: android · use: run · tags: notification, push, shade, automation
+- source: Reel Creator Opus Android run 2026-12-10-r3-full R3-d TC-074, TC-076, TC-081, TC-083 (SM-A5560; inbox I-164); Reel Creator AI Transition Android run 2026-12-11-r2-full TC-074 · verified: 17.0.0 build 2612101 (2026-12-11)
+
+With several PowerDirector completion pushes in the shade they are grouped (a count shows); a tap on the group's text
+only expands the group. Tap the wanted notification's own row (find it by its time) to open its result.

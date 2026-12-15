@@ -1,0 +1,99 @@
+# MUI truncation walk of Reel Creator (TC-096 … TC-121), one language, part 2 of 2. $1 = case ID, $2 / $3 = the y of the
+# failed card's 「View Details」 pill and of the first card's 「View」 pill on Recent Task (part 1 ends there; Starts there).
+# $4 = the Reel Creator shortcut's label as this language's Launcher shows it (part 1's launcher capture; the
+# Launcher layout and the shortcut's place differ per language, e.g. KOR has no big tiles and puts it 4th).
+# $5 = the shortcut's label in the Launcher's other CMS layout (REQUIRED; pass $4 again when both read the same): the
+# Launcher can come back from Recent Task in the other layout (DEU 2026-12-10: 「Reel Creator」 in the grid layout of
+# part 1, 「Reel-Creator」 in the big-tile layout after Back), so both labels are tried; never leave $5 empty (an empty
+# `lbl` matches any element).
+# Ends: the preview page of Walking Shift (6/6)
+# after leaving the credit page. One `texts` (strings + screenshot) per screen; toasts as `shot` / a screen recording.
+# ONLY with a credit balance below Walking Shift's price (◆54): the last 「Generate」 tap must open the credit page,
+# never start a generation (mui.md §2). Check the pill first (22 on 2026-12-10).
+# Positions are the SM-A5560's (1080 × 2340) and the PDRA account's Recent Task of 2026-12-10 (4th card = the failed
+# Selfie Shake 09 with 「View Details」); tabs and buttons are tapped by place because their labels change per language.
+# Taps on the playing template preview / preview page go by coordinates (an element click there can hang ~2 min, KF-011).
+# Written 2026-12-10 (MUI-CHT-KOR, TC-097) on 17.0.0 (2612041); $5 added 2026-12-10 (MUI-DEU-PTB, TC-101); failed pill tapped at x 900 (HIN 「विवरण देखें」 starts at x 769), 2026-12-10 (MUI-NLD-ESM, TC-110); `?expect 6/6` may fail without stopping (ARA / FAR show the counter in Arabic-Indic / Persian digits 「٦/٦」, 「۶/۶」), 2026-12-10 (MUI-ARA-FAR, TC-112).
+tap 900 $2 --on action_pill
+wait 3
+texts $1-failed-details
+id action1Button
+wait 1
+tap 916 $3 --on action_pill
+waitfor iv_feedback --timeout 15
+wait 1
+texts $1-result
+id iv_feedback
+wait 3
+texts $1-feedback
+back
+wait 2
+texts $1-feedback-leave
+id action2Button
+wait 2
+id iv_back
+waitfor btnMultiselect --timeout 10
+back
+wait 3
+tap 107 2150
+wait 3
+?lbl $4
+?lbl $5
+waitfor image_template_card --timeout 25
+wait 2
+texts $1-home
+id iv_tutorial
+wait 3
+texts $1-demo
+id iv_close
+wait 2
+tap 200 1330 --on image_template_card
+waitfor tv_use --timeout 15
+wait 1
+texts $1-tplpreview
+drag 540 1600 540 400 250
+wait 4
+drag 540 1600 540 400 250
+wait 4
+drag 540 1600 540 400 250
+wait 4
+drag 540 1600 540 400 250
+wait 4
+texts $1-tplpreview-6
+tap 916 2064 --on tv_use
+waitfor Select --timeout 15
+tap 180 800
+wait 2
+texts $1-addmedia-panel
+tap 934 1862
+wait 0.6
+shot $1-addmedia-mintoast
+tap 520 800
+tap 860 800
+tap 180 1140
+tap 520 1140
+tap 860 1140
+wait 1
+tap 180 1480
+wait 0.6
+shot $1-addmedia-maxtoast
+wait 2.5
+tap 934 1862
+waitfor reelCreatorPreviewGenerateLabel --timeout 15
+texts $1-preview
+record start 20
+tap 198 842 --on reelCreatorPreviewMediaDelete
+wait 3.5
+record stop $1-preview-del
+tap 129 913 --on reelCreatorPreviewAddCell
+waitfor Select --timeout 10
+tap 180 1480
+wait 1
+tap 934 1862
+waitfor reelCreatorPreviewGenerateLabel --timeout 15
+?expect 6/6
+tap 540 2100
+wait 5
+texts $1-creditpage
+back
+waitfor reelCreatorPreviewGenerateLabel --timeout 15

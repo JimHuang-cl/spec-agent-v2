@@ -1,0 +1,6 @@
+{
+ "tr": "TR261204-0027",
+ "build": "2612041",
+ "trNote": "TR of the build this run tested (17.0.0 build 2612041, the R1 batch's TR); confirm its header before filing.",
+ "lede": "Third full run (R3, old-format control run, REQ-018) of Reel Creator (Opus5.5 templates) on 17.0.0.2612041, Samsung SM-A5560, Stage, Free account; generations on photo templates (REQ-017). No new card: R3's one new Fail (TC-016, the template preview's timeline drag freezes on one dimmed frame on a photo template) is the open same-OS ticket DRA262612P0091 (fix in code review). R2's two unfiled cards reproduced (ISS-RCO-15 Free → Pro page, ISS-RCO-16 no Photos & Videos template on Stage): file them from ebugs/2026-12-10-r2. Every other Fail repeats an open same-OS ticket (P0081, P0082, P0088, P0096 – P0100): dedupe.txt."
+}

@@ -2,7 +2,7 @@
   "_note": "Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.",
   "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
   "tab": "PDRM Roadmap",
-  "read": "2026-11-26",
+  "read": "2026-12-09",
   "android": {
     "version": "16.9.0",
     "items": [
@@ -10,9 +10,10 @@
     ]
   },
   "ios": {
-    "version": "17.0.0",
+    "version": "16.9.0",
     "items": [
-      "Result video, image with AIGC Watermark (visible) + 掛上 meta data"
-    ]
+      "Add AIGC (C2PA) for GenAI features"
+    ],
+    "note": "2026-12-09: TR261208-0048 (16.8.6.190051) ships the C2PA signing and the AI badge with the 「Remove AIGC Watermark」 switch, so the iOS table is tested on 16.8.6. The roadmap still lists 「Result video, image with AIGC Watermark (visible) + 掛上 meta data」 under iOS 17.0.0; a feature sits under one version, so that item is not linked here."
   }
 }

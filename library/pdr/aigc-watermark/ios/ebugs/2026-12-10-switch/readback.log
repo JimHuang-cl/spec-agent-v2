@@ -1,0 +1,11 @@
+==============================================================================
+DRI261900P0008  —  PDR-I 16.8.6 - [AIAgent] Settings: "Remove AIGC Watermark" switch is shown in Menu though 16.8.6 adds C2PA metadata only
+==============================================================================
+  Status     BugNeedReview
+  Product    PowerDirector Mobile for iOS  ·  PowerDirector iOS 16.8
+  Version    16.8.6 / build 190051
+  Severity   2   Priority 5   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-10T15:29:09
+  TR         TR261208-0048
+  Reproduce  3/3   previous build: Unknown
+

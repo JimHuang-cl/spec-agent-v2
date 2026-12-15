@@ -130,6 +130,36 @@ Sources: [GOV.UK Design System, Tag](https://design-system.service.gov.uk/compon
 (one-, two- and three-line items); [NN/g, formatting long-form content](https://www.nngroup.com/articles/formatting-long-form-content/);
 [Carbon, structured list](https://carbondesignsystem.com/components/structured-list/usage/).
 
+## Count chips that filter (user, 2026-12-10)
+
+Counts shown above a list they describe (bugs by severity, by status) were first drawn as one wrapping run of plain
+pills split by hairlines: they looked like buttons and did nothing, the groups ran into each other, and the last one
+wrapped alone onto a second line. No rule covered it, so these come from published guidance (Material Design's
+filter chips, eBay Playbook's filter chip, Red Hat's chip guidelines, Visa's filter pattern, Algolia's facet
+guidance, UX4G's chip group) and apply to every figure that counts the rows of a list on the same page:
+
+- **A count above its list is a filter.** A figure that counts rows of the list below it is a button that narrows
+  the list to those rows; a count that does nothing is not drawn as a pill (put it in the `.cb-meta` line instead).
+- **One labelled group per dimension, one line each.** Each dimension (severity, status) is a `.cb-facet`: a short
+  label at the left in the muted colour, then its chips, with `role="group"` and the label as its `aria-label`. The
+  groups stack on one left edge inside `.cb-facets`; never several dimensions in one run split by dividers. On a
+  phone the label moves above its chips.
+- **One choice per group, 「All」 first.** A group is single-select: 「All」 is its first chip and is the one pressed
+  when nothing is chosen; pressing the chosen chip again returns to 「All」. A group is never part single, part
+  multi-select.
+- **Selected is unmistakable and not colour alone:** `aria-pressed="true"` with the inverted fill (ink on panel
+  becomes panel on ink); a severity or result colour is a small dot before the label, never the chip's fill, so a
+  coloured chip is not mistaken for the selected one.
+- **The count is in the chip and stays true.** Label first, then the count in tabular figures; it is what choosing
+  that chip would list with every other filter (other groups, menus, search) as it is now, so it changes as they
+  change. A chip that would list nothing is disabled, unless it is the chosen one.
+- **Chips or a menu, by how many values.** Up to about eight values with counts: chips. More (versions, builds), or
+  values with no counts: a menu on the tool row below. One dimension never has both a chip group and a menu.
+- **The rest is the general rules:** the choice is kept in the address, the result count under the tools is a
+  `role="status"` line, focus stays on the chip pressed after the redraw, 28 px high with a mouse and `--tap` on
+  touch. The component is shared (`.cb-facets`, `.cb-facet`, `.cb-facet-l`, `.cb-chip` in
+  `scripts/page-shared.css.tpl`); a page places it and adds only the dot's colour.
+
 ## Foundations: responsive design and general practice (user, 2026-12-03)
 
 Every page also gets a base from `scripts/page-shared.css.tpl` (*Foundations*), so these hold without each page

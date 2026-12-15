@@ -1,27 +1,23 @@
 {
   "product": "phd",
   "platform": "android",
-  "written_at": "2026-12-08T09:58:07.829Z",
+  "written_at": "2026-12-10T01:06:26.334Z",
   "by": "Claude",
-  "fingerprint": "919162368f17e0ff",
+  "fingerprint": "d98d8b749a7bc1f1",
   "facts": {
     "product": "phd",
     "product_name": "PhotoDirector",
     "platform": "android",
-    "today": "2026-12-08",
+    "today": "2026-12-10",
     "versions": [
       {
-        "version": "20.19.5",
-        "gm": "2026-12-09",
+        "version": "20.19.7",
+        "gm": "2026-12-23",
         "stage": "next",
         "ongoing": true,
-        "days_to_gm": 1,
+        "days_to_gm": 13,
         "uncovered_items": [
-          "AI Edit Agent: switch I2I model to GPT Image 2.5 sunburst medium",
-          "AI Enhance: all scenarios migrate to GPT Image 2.5 sunburst (medium quality)",
-          "My Artwork: Handle AI Removal result errors",
-          "AI Hairstyle: add category",
-          "Launcher: support different ratio in trending banner"
+          "Log events: sunset Mixpanel and move data to Uma"
         ],
         "tables": []
       },
@@ -30,11 +26,11 @@
         "gm": "2027-01-13",
         "stage": "later",
         "ongoing": true,
-        "days_to_gm": 36,
+        "days_to_gm": 34,
         "uncovered_items": [
           "AI Edit Agent (Edit by Chat) Phase 3: guide users to native feature room",
-          "Swipe Collage: support Custom & Cutout when adding image",
           "Foldable Phone Support: Phase 1 (Google Play Requirement)",
+          "AI-Generated Content Labels",
           "Artwork: proccessing tasks should be shown in Recent category",
           "Swipe Collage: support animated thumbnails",
           "Image to Video: sample photo support localization",
@@ -42,39 +38,6 @@
           "Filter: UI/UX optimzation"
         ],
         "tables": [
-          {
-            "feature": "phd/ai-creative-studio-inspiration",
-            "title": "AI Creative Studio Inspiration",
-            "cases": 26,
-            "ran": 0,
-            "pass": 0,
-            "fail": 0,
-            "blocked": 0,
-            "not_run": 26,
-            "last_run": "",
-            "tested_on": "",
-            "running": false,
-            "drafts": 0,
-            "questions_open": 5,
-            "answers_to_apply": 0,
-            "notes_open": 0,
-            "bugs": {
-              "filed": 0,
-              "open": 0
-            },
-            "design_bugs": {
-              "filed": 0,
-              "open": 0
-            },
-            "mui_bugs": {
-              "filed": 0,
-              "open": 0
-            },
-            "mui": "none",
-            "design": "none",
-            "at": "waiting",
-            "blocked_why": []
-          },
           {
             "feature": "phd/batch-editing-phase2",
             "title": "Batch Editing Phase 2",
@@ -122,6 +85,56 @@
             "running": false,
             "drafts": 0,
             "questions_open": 12,
+            "answers_to_apply": 0,
+            "notes_open": 0,
+            "bugs": {
+              "filed": 0,
+              "open": 0
+            },
+            "design_bugs": {
+              "filed": 0,
+              "open": 0
+            },
+            "mui_bugs": {
+              "filed": 0,
+              "open": 0
+            },
+            "mui": "none",
+            "design": "none",
+            "at": "waiting",
+            "blocked_why": []
+          }
+        ]
+      },
+      {
+        "version": "20.21.0",
+        "gm": "2027-03-03",
+        "stage": "later",
+        "ongoing": true,
+        "days_to_gm": 83,
+        "uncovered_items": [
+          "Makeup: Engine upgrade & content refinement",
+          "AI Removal: Add Passerby segmentation",
+          "AI Creative Studio: support inspiration",
+          "Foldable Phone Support: Phase 2 (Google Play Requirement)",
+          "Settings: add option for users to clear download contents",
+          "Artwork: Video result auto save"
+        ],
+        "tables": [
+          {
+            "feature": "phd/ai-creative-studio-inspiration",
+            "title": "AI Creative Studio Inspiration",
+            "cases": 26,
+            "ran": 0,
+            "pass": 0,
+            "fail": 0,
+            "blocked": 0,
+            "not_run": 26,
+            "last_run": "",
+            "tested_on": "",
+            "running": false,
+            "drafts": 0,
+            "questions_open": 5,
             "answers_to_apply": 0,
             "notes_open": 0,
             "bugs": {
@@ -226,108 +239,68 @@
   "comments_read": [],
   "agentic": {
     "headline": {
-      "en": "20.19.5 goes GM on 12-09 with no table: AI Enhance's model change was checked on 12-01, but whether its Standard scenarios should change too is open, and the other four roadmap items have not been checked. 20.20.0 (GM on 01-13) has three tables written and none run.",
-      "zh": "20.19.5 於 12-09 GM，沒有任何表：AI Enhance 換模型已在 12-01 檢查，但 Standard 情境是否也要換仍待確認，其他四個路線圖項目都還沒檢查。20.20.0（01-13 GM）已有三張表，都還沒執行。"
+      "en": "20.19.7 goes GM on 12-23 with one roadmap item and no table: the move of log events from Mixpanel to UMA, which needs PM's list of events and a check on the 20.19.7 build. 20.20.0 (GM on 01-13) has Batch Editing Phase 2 and Swipe Collage Custom written and not run; AI Creative Studio Inspiration has moved to 20.21.0 (GM on 03-03).",
+      "zh": "20.19.7 於 12-23 GM，只有一個路線圖項目且沒有表：把 log event 從 Mixpanel 移到 UMA，需要 PM 提供事件清單，並在 20.19.7 的 build 上檢查。20.20.0（01-13 GM）的 Batch Editing Phase 2 與 Swipe Collage Custom 已寫好、尚未執行；AI Creative Studio Inspiration 已改排到 20.21.0（03-03 GM）。"
     },
     "versions": [
       {
-        "version": "20.19.5",
+        "version": "20.19.7",
         "status": {
-          "en": "GM is on 12-09 and no table covers this version. Of its five roadmap items, only the AI Enhance model change has been checked: on 12-01 all seven Advanced scenarios generated on GPT Image 2.5 sunburst, while the two Standard scenarios did not call that model at all. The AI Edit Agent model change, AI Removal error handling in My Artwork, the AI Hairstyle category and the trending banner ratios have not been checked.",
-          "zh": "GM 在 12-09，這個版本目前沒有任何表。五個路線圖項目中只有 AI Enhance 換模型檢查過：12-01 七個 Advanced 情境都已用 GPT Image 2.5 sunburst 生成，但兩個 Standard 情境完全沒有呼叫這個模型。AI Edit Agent 換模型、My Artwork 的 AI Removal 錯誤處理、AI Hairstyle 分類、首頁趨勢 banner 比例都還沒檢查。"
+          "en": "GM is on 12-23 and no table covers this version. Its only roadmap item is sunsetting Mixpanel and moving the log events to UMA. There is no spec in the repo saying which events move, whether their names or parameters change, or whether Mixpanel stops logging altogether. The app already writes both kinds of event to logcat (tags 「[PHD-A][Mixpanel]」 and 「[PHD-A][UMA]」), so a log capture on the build can show the result without a dashboard.",
+          "zh": "GM 在 12-23，這個版本沒有任何表。唯一的路線圖項目是停用 Mixpanel、把 log event 移到 UMA。repo 裡沒有 spec 說明哪些事件要搬、名稱或參數會不會改、Mixpanel 是否完全停止記錄。App 已把這兩種事件都寫進 logcat（標籤「[PHD-A][Mixpanel]」與「[PHD-A][UMA]」），所以在 build 上抓 log 就能看出結果，不需要後台。"
         },
         "next": [
           {
             "do": {
-              "en": "Confirm whether AI Enhance's Standard scenarios (General, Portrait) are meant to move to GPT Image 2.5 sunburst too.",
-              "zh": "確認 AI Enhance 的 Standard 情境（General、Portrait）是否也應改用 GPT Image 2.5 sunburst。"
+              "en": "Ask PM for the list of events that move from Mixpanel to UMA in 20.19.7, with their names and parameters, and whether Mixpanel must stop logging entirely.",
+              "zh": "向 PM 取得 20.19.7 從 Mixpanel 移到 UMA 的事件清單（含名稱與參數），並確認 Mixpanel 是否要完全停止記錄。"
             },
             "why": {
-              "en": "The roadmap item says all scenarios, but on 20.19.5 only the Advanced ones use the new model; if Standard should too, it is a bug to file before GM on 12-09.",
-              "zh": "路線圖寫的是所有情境，但 20.19.5 上只有 Advanced 使用新模型；若 Standard 也該換，就是要在 12-09 GM 前提報的 bug。"
+              "en": "Without the list there is nothing to compare the log against, and a missing event only shows up in the data after release.",
+              "zh": "沒有清單就無從比對 log；漏掉的事件要到上架後才會在數據裡發現。"
             },
             "who": "PM",
             "when": "now"
           },
           {
             "do": {
-              "en": "Check in the logs that AI Edit Agent's image-to-image edits use GPT Image 2.5 sunburst medium on 20.19.5.",
-              "zh": "在 20.19.5 上從 log 確認 AI Edit Agent 的圖生圖編輯使用 GPT Image 2.5 sunburst medium。"
+              "en": "Hand the agent that list as a spec, for a short check list of the event move.",
+              "zh": "把這份清單當成 spec 交給 agent，整理成事件搬移的簡短檢查清單。"
             },
             "why": {
-              "en": "It is the same kind of model switch as AI Enhance and can be checked the same way, one generation and its log, before GM.",
-              "zh": "這和 AI Enhance 是同一類換模型，可以用同樣方式在 GM 前檢查：生成一次並看 log。"
+              "en": "With GM on 12-23 a short check list fits better than a full table.",
+              "zh": "GM 在 12-23，簡短的檢查清單比完整的表更合適。"
             },
-            "who": "Agent",
-            "when": "now"
+            "who": "QA",
+            "when": "plan",
+            "by": "2026-12-16"
           },
           {
             "do": {
-              "en": "Hand the agent the specs of My Artwork's AI Removal error handling, the AI Hairstyle category and the trending banner ratios, for a quick check on 20.19.5.",
-              "zh": "把 My Artwork 的 AI Removal 錯誤處理、AI Hairstyle 分類、首頁趨勢 banner 比例的 spec 交給 agent，在 20.19.5 上快速檢查。"
+              "en": "On the 20.19.7 build, capture the log while using the main features and check each listed event arrives under UMA with its parameters, and none is still sent to Mixpanel.",
+              "zh": "在 20.19.7 的 build 上操作主要功能並抓 log，確認清單上的每個事件都以正確參數送到 UMA，且不再送到 Mixpanel。"
             },
             "why": {
-              "en": "None of the three has a spec in the repo; with GM on 12-09 a short check is what fits, not a full table.",
-              "zh": "這三項在 repo 裡都沒有 spec；GM 在 12-09，來得及做的是簡短檢查，而不是完整的表。"
+              "en": "It waits on the 20.19.7 build and PM's list, and must be done before the GM on 12-23.",
+              "zh": "要等 20.19.7 的 build 與 PM 的清單，且必須在 12-23 GM 前完成。"
             },
-            "who": "QA",
-            "when": "now"
+            "who": "Agent",
+            "when": "plan",
+            "by": "2026-12-22"
           }
         ]
       },
       {
         "version": "20.20.0",
         "status": {
-          "en": "GM is on 01-13. Three tables are written and none has been run: Batch Editing Phase 2 (100 cases), Swipe Collage Custom (79) and AI Creative Studio Inspiration (26), with 23 open PM questions between them. The roadmap now lists eight items without a table; one of them is Swipe Collage Custom under a title that was reworded on the roadmap, so seven really have no table. The roadmap has also moved 「Batch Editing Phase 2: support Text, Filter, Backgound, Stickers」 out of 20.20.0 to 20.22.0 (GM on 04-07), leaving only 「Batch editing UX Refinement」 here, while the Batch Editing Phase 2 table is still listed under 20.20.0.",
-          "zh": "GM 在 01-13。三張表已寫好但都還沒執行：Batch Editing Phase 2（100 個 case）、Swipe Collage Custom（79 個）、AI Creative Studio Inspiration（26 個），合計有 23 個問題等 PM 回覆。Roadmap 目前顯示八個項目沒有表，其中一項其實就是 Swipe Collage Custom，只是 roadmap 上的標題改寫過；真正沒有表的是七項。另外，roadmap 已把「Batch Editing Phase 2: support Text, Filter, Backgound, Stickers」從 20.20.0 移到 20.22.0（04-07 GM），20.20.0 只剩「Batch editing UX Refinement」，但 Batch Editing Phase 2 這張表仍掛在 20.20.0 底下。"
+          "en": "GM is on 01-13. Two tables are written and none has been run: Batch Editing Phase 2 (100 cases, 6 open PM questions) and Swipe Collage Custom (79 cases, 12). The roadmap again lists Batch Editing Phase 2 under 20.20.0 and links Swipe Collage Custom to its item, so both questions from the last summary are settled. Eight roadmap items have no table, among them the new AI-Generated Content Labels and Foldable Phone Support Phase 1.",
+          "zh": "GM 在 01-13。兩張表已寫好但都還沒執行：Batch Editing Phase 2（100 個 case，6 個問題待 PM 回覆）與 Swipe Collage Custom（79 個 case，12 個）。Roadmap 已重新把 Batch Editing Phase 2 排回 20.20.0，Swipe Collage Custom 也已對應到它的項目，上一次摘要的兩個疑問都已解決。有八個路線圖項目沒有表，包括新加入的 AI-Generated Content Labels 與 Foldable Phone Support Phase 1。"
         },
         "next": [
           {
             "do": {
-              "en": "Confirm with PM which version Batch Editing Phase 2 (text, filter, background, stickers) ships in: 20.20.0 or 20.22.0.",
-              "zh": "向 PM 確認 Batch Editing Phase 2（文字、濾鏡、背景、貼圖）要在哪個版本推出：20.20.0 還是 20.22.0。"
-            },
-            "why": {
-              "en": "The roadmap moved that item to 20.22.0 (GM on 04-07) and kept only 「Batch editing UX Refinement」 in 20.20.0. If Phase 2 really moved, most of the table's 100 cases have no 20.20.0 build to run on and the table belongs under 20.22.0.",
-              "zh": "Roadmap 把這一項移到 20.22.0（04-07 GM），20.20.0 只留下「Batch editing UX Refinement」。如果 Phase 2 真的延後，這張表 100 個 case 中大部分在 20.20.0 的 build 上無法執行，表也應該改掛到 20.22.0。"
-            },
-            "who": "PM",
-            "when": "now",
-            "feature": "phd/batch-editing-phase2",
-            "link": "cases"
-          },
-          {
-            "do": {
-              "en": "Answer the 12 open questions of Swipe Collage Custom.",
-              "zh": "回覆 Swipe Collage Custom 的 12 個待解問題。"
-            },
-            "why": {
-              "en": "It has the most open questions of the three tables, and each one is a case whose expected result is only an assumption until PM answers.",
-              "zh": "三張表中它的待解問題最多，在 PM 回覆前，每一題對應的 case 預期結果都只是假設。"
-            },
-            "who": "PM",
-            "when": "now",
-            "feature": "phd/swipe-collage-custom",
-            "link": "cases"
-          },
-          {
-            "do": {
-              "en": "Link Swipe Collage Custom to its roadmap item under the item's current title (「Swipe Collage: support Custom & Cutout when adding image」).",
-              "zh": "把 Swipe Collage Custom 依 roadmap 目前的標題（「Swipe Collage: support Custom & Cutout when adding image」）重新對應到它的項目。"
-            },
-            "why": {
-              "en": "The table is linked under an older wording of the title, so the Dashboard counts the item as having no table.",
-              "zh": "這張表對應的是舊的標題寫法，所以 Dashboard 把這一項算成沒有表。"
-            },
-            "who": "Agent",
-            "when": "now",
-            "feature": "phd/swipe-collage-custom",
-            "link": "coverage"
-          },
-          {
-            "do": {
-              "en": "Hand the agent the specs for the seven items with no table: AI Edit Agent (Edit by Chat) Phase 3, Foldable Phone Support Phase 1, Artwork processing tasks in the Recent category, Swipe Collage animated thumbnails, Image to Video sample photo localization, AI Agent I2V dialog refinement for video duration, and Filter UI/UX optimization.",
-              "zh": "把七個沒有表的項目的 spec 交給 agent 建表：AI Edit Agent (Edit by Chat) Phase 3、Foldable Phone Support Phase 1、Artwork 處理中的任務顯示在 Recent 分類、Swipe Collage 動態縮圖、Image to Video 範例照片在地化、AI Agent I2V 對話框的影片長度調整、Filter UI/UX 優化。"
+              "en": "Hand the agent the specs for the eight items with no table: AI Edit Agent (Edit by Chat) Phase 3, Foldable Phone Support Phase 1, AI-Generated Content Labels, Artwork processing tasks in the Recent category, Swipe Collage animated thumbnails, Image to Video sample photo localization, AI Agent I2V dialog refinement for video duration, and Filter UI/UX optimization.",
+              "zh": "把八個沒有表的項目 spec 交給 agent 建表：AI Edit Agent (Edit by Chat) Phase 3、Foldable Phone Support Phase 1、AI-Generated Content Labels、Artwork 處理中的任務顯示在 Recent 分類、Swipe Collage 動態縮圖、Image to Video 範例照片在地化、AI Agent I2V 對話框的影片長度調整、Filter UI/UX 優化。"
             },
             "why": {
               "en": "Foldable Phone Support is a Google Play requirement and needs a foldable phone, so it is the one to start earliest.",
@@ -338,12 +311,12 @@
           },
           {
             "do": {
-              "en": "Answer the 6 open questions of Batch Editing Phase 2 and the 5 of AI Creative Studio Inspiration.",
-              "zh": "回覆 Batch Editing Phase 2 的 6 個與 AI Creative Studio Inspiration 的 5 個待解問題。"
+              "en": "Answer the 12 open questions of Swipe Collage Custom and the 6 of Batch Editing Phase 2.",
+              "zh": "回覆 Swipe Collage Custom 的 12 個與 Batch Editing Phase 2 的 6 個待解問題。"
             },
             "why": {
-              "en": "Answers given before the first run of these tables save a second run of the same cases; the run needs a 20.20.0 build and time before the GM on 01-13.",
-              "zh": "在這兩張表第一次執行前拿到答案，就不必為同一批 case 再跑一次；執行要等 20.20.0 的 build，並且要在 01-13 GM 前留出時間。"
+              "en": "Answers before the first run keep those cases from being judged against assumptions and save a second run.",
+              "zh": "在第一次執行前拿到答案，這些 case 就不必依假設判定，也省下第二次執行。"
             },
             "who": "PM",
             "when": "plan",
@@ -351,16 +324,68 @@
           },
           {
             "do": {
-              "en": "Give the agent the first 20.20.0 build that contains Batch Editing Phase 2, Swipe Collage Custom and AI Creative Studio Inspiration, so the first run of their 205 cases can start.",
-              "zh": "拿到第一個包含 Batch Editing Phase 2、Swipe Collage Custom、AI Creative Studio Inspiration 的 20.20.0 build 後交給 agent，開始這 205 個 case 的第一次執行。"
+              "en": "Give the agent the first 20.20.0 build that contains Batch Editing Phase 2 and Swipe Collage Custom, so the first run of their 179 cases can start.",
+              "zh": "拿到第一個包含 Batch Editing Phase 2 與 Swipe Collage Custom 的 20.20.0 build 後交給 agent，開始這 179 個 case 的第一次執行。"
             },
             "why": {
-              "en": "All three tables are approved and wait only for a 20.20.0 build that contains them; 205 cases need a few weeks of running and fixing before the GM on 01-13.",
-              "zh": "三張表都已核准，只差一個包含它們的 20.20.0 build；205 個 case 的執行與修正需要幾週，必須在 01-13 GM 前完成。"
+              "en": "Both tables are approved and wait only for a build that contains them; the run and RD's fixes need time before the GM on 01-13.",
+              "zh": "兩張表都已核准，只差包含它們的 build；執行與 RD 修正都需要時間，必須在 01-13 GM 前完成。"
             },
             "who": "QA",
             "when": "plan",
             "by": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "version": "20.21.0",
+        "status": {
+          "en": "GM is on 03-03. AI Creative Studio Inspiration (26 cases, 5 open PM questions) moved here from 20.20.0 on the roadmap and has not been run. The other five roadmap items, among them Foldable Phone Support Phase 2 and the Makeup engine upgrade, have no table.",
+          "zh": "GM 在 03-03。AI Creative Studio Inspiration（26 個 case，5 個問題待 PM 回覆）在 roadmap 上從 20.20.0 移到這個版本，還沒執行過。其餘五個路線圖項目（包括 Foldable Phone Support Phase 2 與 Makeup 引擎升級）都還沒有表。"
+        },
+        "next": [
+          {
+            "do": {
+              "en": "Answer the 5 open questions of AI Creative Studio Inspiration.",
+              "zh": "回覆 AI Creative Studio Inspiration 的 5 個待解問題。"
+            },
+            "why": {
+              "en": "Answers before its first run save a second run of the same cases.",
+              "zh": "在第一次執行前拿到答案，就不必為同一批 case 再跑一次。"
+            },
+            "who": "PM",
+            "when": "plan",
+            "by": "2027-02-03",
+            "feature": "phd/ai-creative-studio-inspiration",
+            "link": "cases"
+          },
+          {
+            "do": {
+              "en": "Hand the agent the specs of the five 20.21.0 items with no table, starting with Foldable Phone Support Phase 2 and the Makeup engine upgrade.",
+              "zh": "把 20.21.0 五個沒有表的項目 spec 交給 agent，先從 Foldable Phone Support Phase 2 與 Makeup 引擎升級開始。"
+            },
+            "why": {
+              "en": "Tables need time to be written and reviewed before the first 20.21.0 build arrives.",
+              "zh": "表需要時間撰寫與審查，最好在第一個 20.21.0 build 出來前完成。"
+            },
+            "who": "QA",
+            "when": "plan",
+            "by": "2027-01-27"
+          },
+          {
+            "do": {
+              "en": "Run AI Creative Studio Inspiration for the first time on a 20.21.0 build.",
+              "zh": "在 20.21.0 的 build 上第一次執行 AI Creative Studio Inspiration。"
+            },
+            "why": {
+              "en": "It waits for a 20.21.0 build that contains the feature; the run and fixes must fit before the GM on 03-03.",
+              "zh": "要等包含這個功能的 20.21.0 build；執行與修正都要在 03-03 GM 前完成。"
+            },
+            "who": "Agent",
+            "when": "plan",
+            "by": "2027-02-17",
+            "feature": "phd/ai-creative-studio-inspiration",
+            "link": "progress"
           }
         ]
       }

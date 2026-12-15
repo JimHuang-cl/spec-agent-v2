@@ -3,7 +3,7 @@
 // Usage:
 //   node scripts/capabilities.ts               every capability: Ready, or what is missing on this computer
 //   node scripts/capabilities.ts <id>          one capability (ids below: table, run-ios, run-android, ebugs, qr, design,
-//                                              figma-data, knowledge, at, dashboard, mui, whats-next, rules, roadmap, upkeep)
+//                                              figma-data, knowledge, at, dashboard, mui, whats-next, crash, rules, roadmap, upkeep)
 //   node scripts/capabilities.ts --json        the same as JSON (for the skill)
 // What each capability needs from the person (files, decisions, sign-ins) is in .claude/skills/capabilities/SKILL.md;
 // this script only answers "is this computer ready".
@@ -56,15 +56,13 @@ const checks: Record<string, () => Check> = {
   xcode: () => { const v = mac ? has('xcrun', ['--version']) : null; return { id: 'xcode', label: 'Xcode command line (iPhone runs)', ok: !!v, detail: v ?? 'not found', fix: 'Install Xcode (README › Setup 4)' }; },
   atCreds: () => { const ok = file(ROOT, 'config', 'at-credentials.json') || file(STATE_HOME, 'at-credentials.json') || !!process.env.JENKINS_TOKEN;
     return { id: 'atCreds', label: 'Jenkins / ReportPortal credentials (AT results)', ok, detail: ok ? 'present' : 'none', fix: 'Copy config/at-credentials.example.json to config/at-credentials.json and fill it' }; },
-  seat: () => { let ok = false; try { ok = (JSON.parse(readFileSync(process.env.SPEC_AGENT_V2_SETTINGS || join(STATE_HOME, 'settings.json'), 'utf8')).seats ?? []).length > 0; } catch {}
-    return { id: 'seat', label: 'Seat size set (usage estimates)', ok, detail: ok ? 'set' : 'not set', fix: 'node scripts/settings.ts seat <N>, or the Settings page (asked once at the first run)' }; },
 };
 
 // capability → the checks it needs (required) and those that only help (optional)
 const CAPS: { id: string; name: string; need: string[]; optional?: string[]; manual?: string[] }[] = [
   { id: 'table', name: 'Test-case table from a spec (spec-agent-v2)', need: ['node', 'deps'], optional: ['macos', 'swift', 'figmaMcp', 'atlassianMcp'] },
-  { id: 'run-android', name: 'Run a table on an Android phone', need: ['node', 'deps', 'adb', 'appium'], optional: ['seat', 'python'] },
-  { id: 'run-ios', name: 'Run a table on the QA iPhone', need: ['node', 'deps', 'macos', 'xcode', 'appium'], optional: ['seat', 'python'] },
+  { id: 'run-android', name: 'Run a table on an Android phone', need: ['node', 'deps', 'adb', 'appium'], optional: ['python'] },
+  { id: 'run-ios', name: 'Run a table on the QA iPhone', need: ['node', 'deps', 'macos', 'xcode', 'appium'], optional: ['python'] },
   { id: 'ebugs', name: 'Draft and file eBugs (ebug-draft-generator, ebug-tr-filer)', need: ['node', 'python', 'ecl'] },
   { id: 'qr', name: 'Verify a TR\'s bugs and file its QA Report (qa-report)', need: ['node', 'python', 'ecl', 'adb', 'appium'] },
   { id: 'creator', name: 'Imported drafting and publication workflow (ebug-creator)', need: ['node', 'creatorDeps'], manual: ['Verify current agent browser tools and scoped live access needed by the task; load its product profile'] },
@@ -76,7 +74,8 @@ const CAPS: { id: string; name: string; need: string[]; optional?: string[]; man
   { id: 'knowledge', name: 'Domain knowledge: add to it, read a brief, check it (domain-knowledge, knowledge.ts)', need: ['node'] },
   { id: 'at', name: 'Convert a table to AT checklist and code; read an AT repo into the AT reference (at-conversion)', need: ['node', 'deps', 'python'], optional: ['atCreds'] },
   { id: 'whats-next', name: 'Refresh the Dashboard\'s To do summary (whats-next)', need: ['node'] },
-  { id: 'dashboard', name: 'Page servers: Dashboard, each table\'s pages, Settings, Rules and knowledge (pages.ts)', need: ['node', 'deps'], optional: ['ecl', 'atCreds', 'seat'] },
+  { id: 'crash', name: 'Crash rates from iDelphiva, the weekly eBug report and the released versions\' quality, on the Dashboard\'s last two tabs (crash-rate, crash.ts, known-bugs.ts, quality.ts)', need: ['node'], optional: ['ecl'] },
+  { id: 'dashboard', name: 'Page servers: Dashboard, each table\'s pages, Settings, Rules and knowledge (pages.ts)', need: ['node', 'deps'], optional: ['ecl', 'atCreds'] },
   { id: 'rules', name: 'Rules and product profiles: see them, add one, add a product (AGENTS.md, preferences/, profile.ts)', need: ['node'] },
   { id: 'roadmap', name: 'Roadmap and entry points from the team\'s sheets (roadmap.ts, entry-points.ts); skip a roadmap item (skip.ts)', need: ['node'] },
   { id: 'upkeep', name: 'Upkeep: disk use, checks before a push, skills kept in sync (runs-storage.ts, pr-check.ts, skill-lint.ts)', need: ['node', 'deps'] },

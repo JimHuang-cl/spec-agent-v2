@@ -36,3 +36,19 @@ test('a version listed again with no items keeps its GM date', () => {
   assert.equal(r.gm, '2027-02-10');
   assert.deepEqual(r.items.map(i => i.title), ['iOS item C']);
 });
+
+// A title the sheet rewrote is still found (user, 2026-12-09), but only when one item alone fits.
+import { findItem } from '../lib/roadmap.ts';
+const rel = (version: string, gm: string, ...titles: string[]) => ({ platform: 'android', version, gm, items: titles.map(title => ({ category: 'Feature', title })) });
+
+test('an item the sheet renamed is followed', () => {
+  const rels = [rel('20.20.0', '2027-01-13', 'Swipe Collage: support Custom & Cutout when adding image', 'Swipe Collage: support animated thumbnails'),
+    rel('20.19.0', '2026-11-25', 'Swipe Collage: support Adjustment & Filter in canvas')];
+  assert.equal(findItem('Swipe Collage supports Custom & Cutout', rels, '20.20.0')?.item.title, 'Swipe Collage: support Custom & Cutout when adding image');
+});
+
+test('a renamed item is not guessed when two items fit, nor from two shared words', () => {
+  const rels = [rel('20.19.0', '2027-04-14', 'Batch editing: AI enhance, crop & rotate, adjustments', 'Batch Editing: AI Enhance, Crop/Rotate, Adjustments, Text, Filter, Backgound, Stickers')];
+  assert.equal(findItem('Batch Editing Phase 1: AI enhance, crop & rotate, adjustments', rels, ''), null);
+  assert.equal(findItem('Swipe Collage supports video', [rel('20.23.0', '2027-05-12', 'Swipe Collage: support animated thumbnails')], ''), null);
+});

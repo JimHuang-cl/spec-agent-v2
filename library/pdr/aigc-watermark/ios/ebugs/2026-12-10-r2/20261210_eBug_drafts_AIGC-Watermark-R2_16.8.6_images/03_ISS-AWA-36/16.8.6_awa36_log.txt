@@ -1,0 +1,7 @@
+cl_myedit (tokens and the request payload removed): Image to Video Custom 11, Vidu Q3, 12 credits, started from the editor's Global > AI Magic
+2026-12-10 12:43:14:676 [MyEditServerAPI] [#291] 28633341 createSession, ptoken: <redacted>
+2026-12-10 12:43:15:644 [MyEditServerAPI] [#1105] 28633341 apply result, taskId=1, consumeTaskId=nil, estimatedTime=5, pollingDelay=5.0, pollingFreq=10.0
+2026-12-10 12:43:57:992 [MyEditServerAPI] [#1239] 28633341 get status result, status=Done, progress=nil, files=mediaId=2,nsfw=false, detail=nil
+2026-12-10 12:43:59:077 [MyEditServerAPI] [#2176] 28633341 downloadFile, category: vgen
+
+Camera roll (AFC /DCIM/104APPLE): IMG_4598.MP4 created 2026-12-10 12:44:04, 3,128,405 bytes - no Save was tapped; the phone was in the editor.

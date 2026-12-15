@@ -2,7 +2,7 @@
  "_note": "The GM date of each app version per platform and its roadmap items (priority, category, title as on the sheet), read from the Kanban roadmap by scripts/roadmap.ts (user, 2026-12-02; the pages server re-reads it every few hours). Items are kept for releases whose GM is at most 90 days past, releases up to a year past. Do not edit by hand: the next read replaces it.",
  "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
  "tab": "PhDM Roadmap",
- "read": "2026-12-08",
+ "read": "2026-12-11",
  "releases": [
   {
    "platform": "android",
@@ -530,8 +530,8 @@
     },
     {
      "priority": "1",
-     "category": "GAI",
-     "title": "AI Creative Studio: support inpiration"
+     "category": "Photo",
+     "title": "Batch Editing Phase 2: support Text, Filter, Backgound, Stickers"
     },
     {
      "priority": "1",
@@ -542,6 +542,16 @@
      "priority": "1",
      "category": "UI",
      "title": "Foldable Phone Support: Phase 1 (Google Play Requirement)"
+    },
+    {
+     "priority": "1",
+     "category": "UX",
+     "title": "AI-Generated Content Labels"
+    },
+    {
+     "priority": "1",
+     "category": "UX",
+     "title": "Image to video: new CMS type for template (action ID remote config)"
     },
     {
      "priority": "2",
@@ -572,6 +582,11 @@
      "priority": "2",
      "category": "UX",
      "title": "Filter: UI/UX optimzation"
+    },
+    {
+     "priority": "2",
+     "category": "UX",
+     "title": "Content dialog sunset"
     }
    ]
   },
@@ -583,17 +598,32 @@
     {
      "priority": "1",
      "category": "Photo",
-     "title": "AI Removal: Add Passerby segmentation"
+     "title": "Makeup: Engine upgrade & content refinement"
     },
     {
      "priority": "1",
      "category": "Photo",
-     "title": "Makeup: Engine upgrade & content refinement"
+     "title": "AI Removal: Add Passerby segmentation"
+    },
+    {
+     "priority": "1",
+     "category": "GAI",
+     "title": "AI Creative Studio: support inspiration"
     },
     {
      "priority": "1",
      "category": "UI",
      "title": "Foldable Phone Support: Phase 2 (Google Play Requirement)"
+    },
+    {
+     "priority": "2",
+     "category": "UX",
+     "title": "Settings: add option for users to clear download contents"
+    },
+    {
+     "priority": "2",
+     "category": "UX",
+     "title": "Artwork: Video result auto save"
     }
    ]
   },
@@ -605,12 +635,12 @@
     {
      "priority": "1",
      "category": "Photo",
-     "title": "Batch Editing Phase 2: support Text, Filter, Backgound, Stickers"
+     "title": "AI Removal: Add Text segmentation"
     },
     {
      "priority": "1",
      "category": "Photo",
-     "title": "AI Removal: Add Text segmentation"
+     "title": "Photo Grid (Basic collage) (TBD)"
     },
     {
      "priority": "1",
@@ -635,7 +665,7 @@
     {
      "priority": "2",
      "category": "GAI",
-     "title": "LLM Celebrity check for TTI"
+     "title": "LLM Celebrity & NSFW check for TTI"
     },
     {
      "priority": "2",
@@ -667,12 +697,7 @@
     {
      "priority": "1",
      "category": "Photo",
-     "title": "Swipe Collage: support video input (TBD)"
-    },
-    {
-     "priority": "1",
-     "category": "Photo",
-     "title": "Collage: support video input (TBD)"
+     "title": "Swipe Collage: support video input"
     },
     {
      "priority": "2",
@@ -710,11 +735,6 @@
      "title": "Edit room: adjust the animation for entering feature, phase 2"
     }
    ]
-  },
-  {
-   "platform": "ios",
-   "version": "20.8.5",
-   "gm": "2025-12-10"
   },
   {
    "platform": "ios",
@@ -789,19 +809,7 @@
   {
    "platform": "ios",
    "version": "20.16.1",
-   "gm": "2026-09-09",
-   "items": [
-    {
-     "priority": "1",
-     "category": "MX",
-     "title": "Refine Free Trial Page after Opening Intro"
-    },
-    {
-     "priority": "1",
-     "category": "MX",
-     "title": "Save Page: Xpromo PDR App after video generation"
-    }
-   ]
+   "gm": "2026-09-09"
   },
   {
    "platform": "ios",
@@ -889,14 +897,19 @@
      "title": "Xmas & NY Sale"
     },
     {
+     "priority": "1",
+     "category": "RD",
+     "title": "Log events: AP send data to Uma for Mixpanel sunset project"
+    },
+    {
      "priority": "2",
      "category": "GAI",
      "title": "AI Enhance: switch default mode to non GAI version"
     },
     {
-     "priority": "1",
-     "category": "RD",
-     "title": "Log events: AP send data to Uma for Mixpanel sunset project"
+     "priority": "2",
+     "category": "GAI",
+     "title": "Remove GAI first time free trial"
     }
    ]
   },
@@ -919,11 +932,6 @@
      "priority": "1",
      "category": "GAI",
      "title": "AI Replace: custom prompt upgrade to GPT image 2"
-    },
-    {
-     "priority": "1",
-     "category": "GAI",
-     "title": "AI Background: Upgrade model (GPT Image 2.5 Flare)"
     },
     {
      "priority": "1",
@@ -956,14 +964,24 @@
      "title": "AI Creative Studio: support customized age, user name"
     },
     {
-     "priority": "2",
+     "priority": "1",
      "category": "UX",
-     "title": "AI Edit Agent: support image tag"
+     "title": "AI-Generated Content Labels"
+    },
+    {
+     "priority": "1",
+     "category": "UX",
+     "title": "Image to video: new CMS type for template (action ID remote config)"
     },
     {
      "priority": "2",
      "category": "UX",
-     "title": "Portrait: Move AI Glow Up into Beautify"
+     "title": "AI Replace: Ref. Image UX Flow Refinement"
+    },
+    {
+     "priority": "2",
+     "category": "UX",
+     "title": "AI Edit Agent: support image tag"
     },
     {
      "priority": "2",
@@ -997,6 +1015,11 @@
     },
     {
      "priority": "2",
+     "category": "UX",
+     "title": "Content dialog sunset"
+    },
+    {
+     "priority": "2",
      "category": "RD",
      "title": "Update Firebase SDK"
     },
@@ -1004,16 +1027,6 @@
      "priority": "2",
      "category": "MX",
      "title": "I2V & I2I Model List set up free/paid models"
-    },
-    {
-     "priority": "2",
-     "category": "MX",
-     "title": "Optimize Rating Dialog (UX+MX)"
-    },
-    {
-     "priority": "2",
-     "category": "MX",
-     "title": "Premium IAP: Increase Price Font Size"
     }
    ]
   },
@@ -1022,16 +1035,6 @@
    "version": "20.18.0",
    "gm": "2027-03-17",
    "items": [
-    {
-     "priority": "1",
-     "category": "UX",
-     "title": "Refine Prompt input dialog size and behavior"
-    },
-    {
-     "priority": "1",
-     "category": "Video",
-     "title": "【Release】Support Video Editing (add text/music/stickers) in CineStory, I2V, AI Edit Agent, Motion Swap"
-    },
     {
      "priority": "1",
      "category": "GAI",
@@ -1055,6 +1058,11 @@
     {
      "priority": "1",
      "category": "GAI",
+     "title": "AI Background: Upgrade model (GPT Image 2.5 Flare)"
+    },
+    {
+     "priority": "1",
+     "category": "GAI",
      "title": "AI Glow Up: Upgrade to Flux 2 Klein"
     },
     {
@@ -1065,12 +1073,22 @@
     {
      "priority": "1",
      "category": "UX",
+     "title": "Refine Prompt input dialog size and behavior"
+    },
+    {
+     "priority": "1",
+     "category": "UX",
      "title": "Save Page: Refine social media order & add a \"Photo/ Video Saved\" toast"
     },
     {
      "priority": "1",
      "category": "UX",
      "title": "Image to Video: Move generate button into model list & add a Quick-return button"
+    },
+    {
+     "priority": "2",
+     "category": "UX",
+     "title": "Portrait: Move AI Glow Up into Beautify"
     },
     {
      "priority": "2",
@@ -1191,6 +1209,11 @@
     },
     {
      "priority": "1",
+     "category": "Video",
+     "title": "【Release】Support Video Editing (add text/music/stickers) in CineStory, I2V, AI Edit Agent, Motion Swap"
+    },
+    {
+     "priority": "1",
      "category": "Photo",
      "title": "Batch Editing: AI Enhance, Crop/Rotate, Adjustments, Text, Filter, Backgound, Stickers"
     },
@@ -1218,11 +1241,6 @@
      "priority": "2",
      "category": "UX",
      "title": "GenAI dialog string refinement"
-    },
-    {
-     "priority": "2",
-     "category": "UX",
-     "title": "AI Replace: Ref. Image UX Flow Refinement"
     },
     {
      "priority": "2",

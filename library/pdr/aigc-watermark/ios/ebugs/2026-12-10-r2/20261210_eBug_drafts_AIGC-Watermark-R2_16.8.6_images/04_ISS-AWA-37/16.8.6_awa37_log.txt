@@ -1,0 +1,9 @@
+cl_myedit (tokens, keys and request parameters removed). Style_010_Police on IMG_0521, AI Cartoon, two tries:
+2026-12-10 09:48:13:119 [MyEditServerAPI] [#119] createSession, category: ani, pTokenPresent: false, param: <redacted>
+2026-12-10 09:49:15:986 [MyEditServerAPI] [#119] createSession, category: ani, pTokenPresent: false, param: <redacted>
+2026-12-10 09:50:16:993 [MyEditServerAPI] [#2112] uploadFile failed, error: Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." 
+2026-12-10 09:48:15:808 [MyEditServerAPI] [#1000] 28630889 apply, category: ani
+2026-12-10 09:48:16:622 [MyEditServerAPI] [#1105] 28630889 apply result, taskId=1, consumeTaskId=nil, estimatedTime=nil, pollingDelay=4.0, pollingFreq=1.0
+2026-12-10 09:48:21:659 [MyEditServerAPI] [#1166] 28630889 getSessionStatus, category: ani
+2026-12-10 09:48:26:662 [MyEditServerAPI] [#1172] 28630889 getSessionStatus failed, error: Error Domain=NSURLErrorDomain Code=-1001 "The request timed out." 
+(no further getSessionStatus for 28630889 and no error shown; the panel returned the photo unchanged)

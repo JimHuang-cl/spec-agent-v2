@@ -62,9 +62,9 @@ them all):
 | Drafting, reviewing, deduping or filing an eBug, and any eBug step of a run wrap-up | `preferences/ebugs.md` (15 rules) |
 | Reading a spec, writing or changing a table or its drafts, MUI rows, and taking in domain knowledge | `preferences/analysis.md` (21 rules) |
 | Any Figma read, the control and arrow inventory, and the design check | `preferences/figma.md` (19 rules) |
-| Planning or running any segment on a phone, a recheck, or a phase wrap-up | `preferences/runs.md` (14 rules) |
+| Planning or running any segment on a phone, a recheck, or a phase wrap-up | `preferences/runs.md` (18 rules) |
 | Verifying bugs on a TR or writing a QA Report | `preferences/qa-reports.md` (8 rules) |
-| Making or changing any HTML page, the Dashboard, the To do summaries or the roadmap | `preferences/pages.md` (13 rules) |
+| Making or changing any HTML page, the Dashboard, the To do summaries or the roadmap | `preferences/pages.md` (18 rules) |
 | Converting a table to AT or reading an AT repo | `preferences/at.md` (4 rules) |
 
 Add a new standing preference dated, in one line, and put the full rule in the skill or reference file that applies it:
@@ -96,6 +96,10 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
 - **Pages shown to the user (2026-11-12).** Opened from the local pages server (`node scripts/pages.ts`) in the
   browser pane, never as a `file://` copy; the agent's own look uses `get_page_text` / `read_page`, or a tab it
   closes before the turn ends.
+- **A server the user started is theirs to restart (2026-12-11).** A pages or review server the user opened
+  themselves in a terminal is never restarted or stopped by the agent, and the agent does not offer to: when a
+  change needs a restart to take effect (server code or a library it holds in memory), say so in one line, with
+  what will not show until then. Servers the agent started for its own check are its own to stop.
 - **One-off HTML pages (2026-11-05).** A local file, not an artifact, never on the Desktop:
   `library/<product>/<feature>/comparisons/<date>_<topic>.html` (git-ignored).
 - **What the repo can do (2026-12-02).** `/capabilities` lists every capability, what it needs and this computer's

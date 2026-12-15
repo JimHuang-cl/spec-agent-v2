@@ -1,0 +1,25 @@
+12-09 17:33:24.848 28203 28203 E CreditSystemManager: [updateAfterLogin] bindMember failed.
+12-09 17:33:38.301 28203 28203 D CreditSystemManager: bindMember, bindMemberSuccess: 1
+12-09 17:33:44.337 28203 28235 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:33:52.404 28203 28328 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:34:41.001 28203 29146 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:34:41.242 28203 28234 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:34:59.404 28203 28203 W Project2Activity: Not login cseMobile yet!
+12-09 17:35:02.895 28203 29141 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:36:40.247 28203 28203 W Project2Activity: Not login cseMobile yet!
+12-09 17:36:41.008 28203 29141 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:36:41.327 28203 31996 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:36:42.076 28203 31996 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:37:06.480 28203 28203 W Project2Activity: Not login cseMobile yet!
+12-09 17:37:06.911 28203 29145 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:37:11.479 28203 29145 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:38:01.459 28203 31996 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:40:18.039 28203 29145 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:40:20.914 28203 29145 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:40:39.099 28203 29146 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:41:48.537 28203 31996 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:42:03.625 28203 31996 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:42:35.617 28203 28203 W Project2Activity: Not login cseMobile yet!
+12-09 17:42:35.910 28203 29145 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)
+12-09 17:44:39.034 28203 28203 W Project2Activity: Not login cseMobile yet!
+12-09 17:44:48.610 28203   596 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=0, data=null, timestamp=null, result=1)

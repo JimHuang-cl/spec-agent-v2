@@ -1,0 +1,10 @@
+# Open Reel Creator's Recent Task from the Launcher through AI Magic › My Artwork › 「Reel Creator」 (the first tile).
+# Starts: Launcher (any tab, bottom bar visible). Ends: Recent Task (「Tasks are stored on the cloud …」).
+# Note: Recent Task opened this way has NO home icon (btnHome); open it from the Reel Creator Home's iv_history for that.
+# Written 2026-12-10 (R2-d TC-068 / TC-069 / TC-075) on 17.0.0 (2612041), Samsung SM-A5560.
+lbl AI Magic
+waitfor "My Artwork" --timeout 10
+lbl My Artwork
+waitfor "Reel Creator" --timeout 10
+tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+waitfor "Tasks are stored" --timeout 10

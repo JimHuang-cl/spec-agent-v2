@@ -54,8 +54,9 @@ about driving the app (debug menus, tier and server switches, log lines, quirks)
   <run dir> per the domain-knowledge skill" (skip it when `knowledge.ts <feature> inbox` shows nothing open and no
   observation names an entry). It corrects contradicted entries, stamps `verified` on entries the run used and found
   true, files the parked items, and replies in at most 10 lines; the phase report quotes them.
-- **The Dashboard's summary.** The very last step of a phase wrap-up, and of a run that ends any other way (stopped,
-  blocked, out of usage), is one fresh subagent briefed "Refresh the To do summary of <product> <platform> per
+- **The Dashboard's summary.** The very last step of every test on a device (user, 2026-12-10: each time a new one
+  has run, whatever its kind: a full run's phase wrap-up, a recheck, an MUI run, a design run, a verify run), and of
+  a run that ends any other way (stopped, blocked, out of usage), is one fresh subagent briefed "Refresh the To do summary of <product> <platform> per
   the whats-next skill". It replies with the save line; the orchestrator passes it on and does not read the summary.
 
 ## Tap log and coverage proof
@@ -126,9 +127,15 @@ refuses them), and it runs in one folder, e.g. `runs/<date>-p23-regression-flows
   closed after its reply; wait for it to finish before the next), with the one-line brief "Resume spec agent v2 run
   <run dir> (or start phase <Pn>) per <RUN-PLAN>: read the plan, run-state.md and `run-log.ts <run dir> next`;
   follow the spec-agent-v2 skill (SKILL.md, references/run.md and run-<platform>.md), the product profile (`profile.ts <product>/<feature> spec-agent-v2 --platform <platform>`) and read `knowledge.ts <feature> <platform> --for run`; do exactly one segment, then pull and slice the logs,
-  checkpoint, update the plan's Status and Log, and reply with at most 10 lines: tally, next case, blockers." A
+  checkpoint, update the plan's Status and Log, stop every background command and Monitor you started, and reply with at most 10 lines: tally, next case, blockers." A
   phase's last segment adds the phase wrap-up (summary, `time`, tokens, eBug drafts and review page, report.md, and
-  every Open question settled: determined, filed or not reached, `ebugs.md` step 1). The
+  every Open question settled: determined, filed or not reached, `ebugs.md` step 1), and the run's last log pull
+  stops the live capture (the platform file, step 7).
+  **Nothing left running (2026-12-11).** A segment ends with no background task of its own: a wait it armed (a
+  Monitor until-loop, a background command) is stopped before it replies, since one still armed keeps the subagent
+  listed as waiting; the orchestrator TaskStops a segment subagent still listed once its reply is in, and at the end
+  of the run checks that no capture, watchdog or wait of the run is still going (two MUI walk subagents and four
+  waits stayed listed for 16 h after their replies). The
   orchestrator reads only that reply (never screenshots or logs), decides the next brief from `run-log next` and
   phases.json, and repeats until every phase in the plan is done, never asking the user between segments; after a
   compaction or restart it resumes from `run-log next`. A phase not yet released carries `hold` in phases.json
@@ -193,8 +200,8 @@ refuses them), and it runs in one folder, e.g. `runs/<date>-p23-regression-flows
   read from the result text, the wrap-up adds the case to the run folder's `blocked-reasons.json`
   (`{ "<case>": { "group": "need:<n>" | "gate:<n>" | "upstream", "label": "…", "note": "…" } }`, fields optional) so no
   case sits in "other". `--lan` binds 0.0.0.0 (no auth: only when the user asks). Usage per phase, segment and round
-  is shown as % of a 6.25× Team seat, with the same figure in % of a 1× Pro user's limits as the small text under it
-  (user, 2026-12-08; `CB_SEAT` in `scripts/page-shared.js.tpl`): the main figure is "est. from token rate", calibrated in
+  is shown as % of a 6.25× Team seat and in no other size (user, 2026-12-10; `CB_SEAT` in
+  `scripts/page-shared.js.tpl`): the main figure is "est. from token rate", calibrated in
   `library/usage-calibration.json`, one file for every feature and platform (no copies in a feature's `runs/`) (the formula and fields are in the header of `plan-page.ts`; `preferences/runs.md` *Plan usage*);
   "Account total (shared)" stays a muted upper bound, since other users of the account are invisible here.
   **Same figures on every computer (user, 2026-11-03).** Transcripts and screenshots stay on the machine that ran the
@@ -213,13 +220,11 @@ refuses them), and it runs in one folder, e.g. `runs/<date>-p23-regression-flows
   transcript the run used (`~/.claude/projects/<project>/<session>.jsonl` plus `<session>/subagents/*.jsonl`, and
   handed-off sessions). At each segment start and end the orchestrator reads the app's usage card and runs
   `node scripts/usage-log.ts <runs dir> <5-hour %> <5-hour resetsAt> <weekly %> <weekly resetsAt> [note]` (`-` for
-  unknown, `--at <ISO>` to backfill, "approximate" in the note when estimated, `--seat N` = seat size in Pro units:
-  Pro 1, Team 6.25, the 1.25× Team account from 2026-10-22; default this computer's seat, else the previous
-  snapshot's, never guess) → `runs/usage.jsonl`. In the Claude desktop app the orchestrator reads the card itself
-  (`get_usage`: the 5-hour and all-models weekly windows), never asking the user. **Seat size (user, 2026-11-17):**
-  set once per computer on the pages server's Settings page (linked from All features) or `node scripts/settings.ts
-  seat N` (`~/.spec-agent-v2/settings.json`, outside the repo); saving marks the change in every active run's usage.jsonl.
-  At a run's start, when Settings shows no seat, ask the user which account runs it before the first reading. On an account switch log a marker (all four values `-`, the new `--seat`, at the switch time);
+  unknown, `--at <ISO>` to backfill, "approximate" in the note when estimated) → `runs/usage.jsonl`. In the Claude desktop app the orchestrator reads
+  the card itself (`get_usage`: the 5-hour and all-models weekly windows), never asking the user. **Seat fixed at
+  6.25× (user, 2026-12-10):** the team works on 6.25× Team seats only, so every reading is stamped `proMultiplier`
+  6.25, there is no seat to set or ask for, and `--seat` with any other size is refused. On an account switch log a
+  marker (all four values `-`, at the switch time);
   the first reading after it is a baseline. Put time, tokens and these percentages in each phase report.
 - **Everything stays in the run folder:** `results.csv`, `run-state.md`, `observations.md`, `screenshots/`,
   `logs/<case ID>-<YYYYMMDD-HHMMSS>/` (git-ignored) and `ledger/<case ID>-<time>.json`. Nothing goes to ~/Downloads,
@@ -258,6 +263,27 @@ refuses them), and it runs in one folder, e.g. `runs/<date>-p23-regression-flows
      (one device.ts command per line, `$1`… for arguments, `?` before a line that may fail, a comment saying where
      it starts and ends). Use ids and labels in recipes, coordinates only where nothing else exists.
    - `tapif TEXT` for optional dialogs (「Allow」, intro pages).
+   - **Run format (user, 2026-12-10).** A segment drives each case one step at a time, as the case needs: a call
+     per step or a short `do` where the sequence is known, a screenshot read where the Expected Result needs it,
+     `waitfor` and recipes where they help. There is no per-case call budget, the record of a case is its own call,
+     and nothing is reworked to save calls (why: `HISTORY.md`, 2026-12-10).
+   - **Helper scripts (user, 2026-12-09).** When no `device.ts` command or recipe does the job (a loop over many
+     similar tasks, a log or memory summary, a pixel measurement on a screenshot, a timed Wi-Fi cut, a wrapper that
+     pins a segment to one phone), a short shell or Python helper may be written, under these rules:
+     - it lives in `<run dir>/tools/` and opens with a comment saying what it does, its usage and the case(s) it
+       serves;
+     - it finds its paths from its own folder (`$(dirname "$0")`, `__file__`) or the repo root, never from an
+       absolute path to this checkout, and reads the phone's serial from the run folder's `.serial` when there is
+       one, so it still runs after the checkout is moved or cloned;
+     - the result text of each case it served names it (`tools/<name>`), so the measurement can be repeated;
+     - it holds no token, password or key, and is committed with the run's other text files;
+     - it drives the phone only through `device-<platform>.ts` (its commands or `do` lists), never with its own
+       low-level phone commands or WebDriver calls, so every press is logged and named to its case (a run whose
+       helpers pressed the phone directly lost 10 tap records), and stops with a message when the screen is not
+       what it expects;
+     - when a second run needs it (or this run needs it for a second job), it is promoted: a tap sequence becomes a
+       recipe, anything else a `scripts/` tool in TypeScript or a `device.ts` command; the run folders keep their
+       copies as the record.
    When a command or recipe fails, fix the script rather than driving around it, and note the fix in the checkpoint.
    **Finding a row in a list (user, 2026-10-19):** always `scrollto`, never a hand-written drag-and-grep loop. It
    matches the exact name/label of any element type, steps half a viewport, sweeps both

@@ -1,0 +1,15 @@
+# From Reel Creator's Recent Task (opened by Generate) back out to the page Reel Creator was entered from (AI Magic tab or
+# the editor): Recent Task ‹ → preview page ‹ → Add Media ‹ → template preview ‹ → Home ‹ → caller. Each ‹ is at the
+# top left, guarded by a waitfor of the page it is on (the ids of those ‹ buttons differ per page).
+# Ends: the caller, unchecked (follow with `waitfor TimeLine_Play` or `waitfor "AI Creation"`).
+# Written 2026-12-10 (R2-e TC-088 / TC-092 / TC-095 / TC-098) on 17.0.0 (2612041), Samsung SM-A5560, photo template.
+waitfor "Tasks are stored" --timeout 10
+tap 86 195
+waitfor reelCreatorPreviewGenerateLabel --timeout 15
+tap 79 156
+waitfor "Select" --timeout 10
+tap 60 156
+waitfor tv_use --timeout 15
+tap 79 156
+waitfor image_template_card --timeout 10
+tap 79 156

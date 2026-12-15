@@ -1,0 +1,3884 @@
+2026-12-10T08:48:44.363Z run-log set TC-099 Fail
+2026-12-10T11:47:52.515Z restart 
+2026-12-10T11:47:59.263Z logcat start
+2026-12-10T11:47:59.605Z build 
+2026-12-10T11:48:01.931Z case TC-100
+2026-12-10T11:48:02.061Z launch --lang zh-Hant-TW
+2026-12-10T11:48:03.208Z locale status
+2026-12-10T11:48:03.446Z waitfor Stage_Server --timeout 25
+2026-12-10T11:48:06.937Z wait 3
+2026-12-10T11:48:10.201Z texts TC-100-launcher
+2026-12-10T11:48:11.867Z source 
+2026-12-10T11:48:18.701Z lbl AI電影感運鏡
+2026-12-10T11:48:19.408Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T11:48:20.844Z wait 2
+2026-12-10T11:48:23.102Z texts TC-100-home
+2026-12-10T11:48:24.542Z source 
+2026-12-10T11:48:34.952Z back 
+2026-12-10T11:48:35.725Z wait 2
+2026-12-10T11:48:37.945Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T11:48:37.947Z waitfor Stage_Server --timeout 25
+2026-12-10T11:48:38.546Z wait 3
+2026-12-10T11:48:41.580Z texts TC-100-launcher
+2026-12-10T11:48:43.148Z tap 325 2150
+2026-12-10T11:48:43.776Z wait 4
+2026-12-10T11:48:47.827Z texts TC-100-aimagic
+2026-12-10T11:48:49.183Z id tv_my_artwork_title
+2026-12-10T11:48:50.305Z wait 4
+2026-12-10T11:48:54.357Z texts TC-100-myartwork
+2026-12-10T11:48:55.404Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T11:48:55.912Z waitfor btnMultiselect --timeout 15
+2026-12-10T11:48:58.308Z wait 2
+2026-12-10T11:49:00.342Z texts TC-100-recenttask
+2026-12-10T11:49:07.463Z els action_pill
+2026-12-10T11:49:29.221Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T11:49:29.223Z tap 900 1797 --on action_pill
+2026-12-10T11:49:29.624Z wait 3
+2026-12-10T11:49:32.670Z texts TC-100-failed-details
+2026-12-10T11:49:33.334Z id action1Button
+2026-12-10T11:49:33.796Z wait 1
+2026-12-10T11:49:34.843Z tap 916 681 --on action_pill
+2026-12-10T11:49:35.280Z waitfor iv_feedback --timeout 15
+2026-12-10T11:49:37.603Z wait 1
+2026-12-10T11:49:38.639Z texts TC-100-result
+2026-12-10T11:49:39.379Z id iv_feedback
+2026-12-10T11:49:39.797Z wait 3
+2026-12-10T11:49:42.848Z texts TC-100-feedback
+2026-12-10T11:49:43.495Z back 
+2026-12-10T11:49:43.623Z wait 2
+2026-12-10T11:49:45.674Z texts TC-100-feedback-leave
+2026-12-10T11:49:46.195Z id action2Button
+2026-12-10T11:49:46.606Z wait 2
+2026-12-10T11:49:48.653Z id iv_back
+2026-12-10T11:49:49.092Z waitfor btnMultiselect --timeout 10
+2026-12-10T11:49:51.427Z back 
+2026-12-10T11:49:51.519Z wait 3
+2026-12-10T11:49:54.552Z tap 107 2150
+2026-12-10T11:49:54.968Z wait 3
+2026-12-10T11:49:57.996Z lbl AI電影感運鏡
+2026-12-10T11:49:58.439Z lbl AI電影感運鏡
+2026-12-10T11:49:59.726Z waitfor image_template_card --timeout 25
+2026-12-10T11:49:59.813Z wait 2
+2026-12-10T11:50:01.840Z texts TC-100-home
+2026-12-10T11:50:02.945Z id iv_tutorial
+2026-12-10T11:50:04.388Z wait 3
+2026-12-10T11:50:07.438Z texts TC-100-demo
+2026-12-10T11:50:09.041Z id iv_close
+2026-12-10T11:50:09.671Z wait 2
+2026-12-10T11:50:11.717Z tap 200 1330 --on image_template_card
+2026-12-10T11:50:11.867Z waitfor tv_use --timeout 15
+2026-12-10T11:50:22.245Z wait 1
+2026-12-10T11:50:23.268Z texts TC-100-tplpreview
+2026-12-10T11:50:35.199Z drag 540 1600 540 400 250
+2026-12-10T11:50:35.631Z wait 4
+2026-12-10T11:50:39.667Z drag 540 1600 540 400 250
+2026-12-10T11:50:40.104Z wait 4
+2026-12-10T11:50:44.153Z drag 540 1600 540 400 250
+2026-12-10T11:50:44.609Z wait 4
+2026-12-10T11:50:48.645Z drag 540 1600 540 400 250
+2026-12-10T11:50:49.114Z wait 4
+2026-12-10T11:50:53.159Z texts TC-100-tplpreview-6
+2026-12-10T11:51:05.147Z tap 916 2064 --on tv_use
+2026-12-10T11:51:15.456Z waitfor Select --timeout 15
+2026-12-10T11:51:17.305Z tap 180 800
+2026-12-10T11:51:17.765Z wait 2
+2026-12-10T11:51:19.794Z texts TC-100-addmedia-panel
+2026-12-10T11:51:20.942Z tap 934 1862
+2026-12-10T11:51:21.541Z wait 0.6
+2026-12-10T11:51:22.169Z shot TC-100-addmedia-mintoast
+2026-12-10T11:51:22.727Z tap 520 800
+2026-12-10T11:51:23.357Z tap 860 800
+2026-12-10T11:51:23.851Z tap 180 1140
+2026-12-10T11:51:25.102Z tap 520 1140
+2026-12-10T11:51:25.691Z tap 860 1140
+2026-12-10T11:51:27.216Z wait 1
+2026-12-10T11:51:28.249Z tap 180 1480
+2026-12-10T11:51:28.918Z wait 0.6
+2026-12-10T11:51:29.546Z shot TC-100-addmedia-maxtoast
+2026-12-10T11:51:30.094Z wait 2.5
+2026-12-10T11:51:32.624Z tap 934 1862
+2026-12-10T11:51:33.304Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T11:51:45.828Z texts TC-100-preview
+2026-12-10T11:51:56.768Z record start 20
+2026-12-10T11:51:57.495Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T11:52:07.869Z wait 3.5
+2026-12-10T11:52:11.391Z record stop TC-100-preview-del
+2026-12-10T11:52:17.375Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T11:52:27.732Z waitfor Select --timeout 10
+2026-12-10T11:52:29.618Z tap 180 1480
+2026-12-10T11:52:30.047Z wait 1
+2026-12-10T11:52:31.075Z tap 934 1862
+2026-12-10T11:52:31.657Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T11:52:44.059Z expect 6/6
+2026-12-10T11:53:03.132Z texts TC-100-pregen
+2026-12-10T11:53:15.801Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T11:53:15.803Z tap 540 2100
+2026-12-10T11:53:26.257Z wait 5
+2026-12-10T11:53:31.281Z texts TC-100-creditpage
+2026-12-10T11:53:42.550Z back 
+2026-12-10T11:53:52.955Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T11:54:40.972Z run-log set TC-100 Fail
+2026-12-10T11:54:44.717Z case TC-101
+2026-12-10T11:54:44.848Z launch --lang zh-Hans-CN
+2026-12-10T11:54:46.124Z locale status
+2026-12-10T11:54:46.344Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T11:54:46.346Z waitfor Stage_Server --timeout 25
+2026-12-10T11:54:49.998Z wait 3
+2026-12-10T11:54:53.021Z texts TC-101-launcher
+2026-12-10T11:54:54.376Z tap 325 2150
+2026-12-10T11:54:54.982Z wait 4
+2026-12-10T11:54:59.012Z texts TC-101-aimagic
+2026-12-10T11:55:00.355Z id tv_my_artwork_title
+2026-12-10T11:55:01.311Z wait 4
+2026-12-10T11:55:05.360Z texts TC-101-myartwork
+2026-12-10T11:55:06.395Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T11:55:06.813Z waitfor btnMultiselect --timeout 15
+2026-12-10T11:55:08.112Z wait 2
+2026-12-10T11:55:10.144Z texts TC-101-recenttask
+2026-12-10T11:55:11.104Z els action_pill
+2026-12-10T11:55:14.152Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T11:55:14.154Z tap 900 1797 --on action_pill
+2026-12-10T11:55:14.515Z wait 3
+2026-12-10T11:55:17.555Z texts TC-101-failed-details
+2026-12-10T11:55:18.184Z id action1Button
+2026-12-10T11:55:18.631Z wait 1
+2026-12-10T11:55:19.679Z tap 916 681 --on action_pill
+2026-12-10T11:55:20.090Z waitfor iv_feedback --timeout 15
+2026-12-10T11:55:22.388Z wait 1
+2026-12-10T11:55:23.417Z texts TC-101-result
+2026-12-10T11:55:24.284Z id iv_feedback
+2026-12-10T11:55:24.651Z wait 3
+2026-12-10T11:55:27.702Z texts TC-101-feedback
+2026-12-10T11:55:28.376Z back 
+2026-12-10T11:55:28.498Z wait 2
+2026-12-10T11:55:30.546Z texts TC-101-feedback-leave
+2026-12-10T11:55:31.081Z id action2Button
+2026-12-10T11:55:31.523Z wait 2
+2026-12-10T11:55:33.569Z id iv_back
+2026-12-10T11:55:33.996Z waitfor btnMultiselect --timeout 10
+2026-12-10T11:55:34.938Z back 
+2026-12-10T11:55:35.037Z wait 3
+2026-12-10T11:55:38.068Z tap 107 2150
+2026-12-10T11:55:38.524Z wait 3
+2026-12-10T11:55:41.544Z lbl AI电影感运镜
+2026-12-10T11:55:41.872Z lbl AI电影感运镜
+2026-12-10T11:55:43.130Z waitfor image_template_card --timeout 25
+2026-12-10T11:55:43.223Z wait 2
+2026-12-10T11:55:45.244Z texts TC-101-home
+2026-12-10T11:55:46.329Z id iv_tutorial
+2026-12-10T11:55:46.735Z wait 3
+2026-12-10T11:55:49.774Z texts TC-101-demo
+2026-12-10T11:55:51.320Z id iv_close
+2026-12-10T11:55:51.679Z wait 2
+2026-12-10T11:55:53.710Z tap 200 1330 --on image_template_card
+2026-12-10T11:55:53.944Z waitfor tv_use --timeout 15
+2026-12-10T11:56:04.201Z wait 1
+2026-12-10T11:56:05.222Z texts TC-101-tplpreview
+2026-12-10T11:56:17.148Z drag 540 1600 540 400 250
+2026-12-10T11:56:17.577Z wait 4
+2026-12-10T11:56:21.601Z drag 540 1600 540 400 250
+2026-12-10T11:56:22.040Z wait 4
+2026-12-10T11:56:26.092Z drag 540 1600 540 400 250
+2026-12-10T11:56:26.555Z wait 4
+2026-12-10T11:56:30.604Z drag 540 1600 540 400 250
+2026-12-10T11:56:31.058Z wait 4
+2026-12-10T11:56:35.098Z texts TC-101-tplpreview-6
+2026-12-10T11:56:47.115Z tap 916 2064 --on tv_use
+2026-12-10T11:56:57.404Z waitfor Select --timeout 15
+2026-12-10T11:56:59.312Z tap 180 800
+2026-12-10T11:56:59.572Z wait 2
+2026-12-10T11:57:01.602Z texts TC-101-addmedia-panel
+2026-12-10T11:57:02.529Z tap 934 1862
+2026-12-10T11:57:03.342Z wait 0.6
+2026-12-10T11:57:03.973Z shot TC-101-addmedia-mintoast
+2026-12-10T11:57:04.516Z tap 520 800
+2026-12-10T11:57:04.931Z tap 860 800
+2026-12-10T11:57:05.903Z tap 180 1140
+2026-12-10T11:57:06.440Z tap 520 1140
+2026-12-10T11:57:07.647Z tap 860 1140
+2026-12-10T11:57:08.251Z wait 1
+2026-12-10T11:57:09.278Z tap 180 1480
+2026-12-10T11:57:09.910Z wait 0.6
+2026-12-10T11:57:10.543Z shot TC-101-addmedia-maxtoast
+2026-12-10T11:57:11.095Z wait 2.5
+2026-12-10T11:57:13.629Z tap 934 1862
+2026-12-10T11:57:14.087Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T11:57:24.432Z texts TC-101-preview
+2026-12-10T11:57:35.400Z record start 20
+2026-12-10T11:57:36.061Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T11:57:46.450Z wait 3.5
+2026-12-10T11:57:49.975Z record stop TC-101-preview-del
+2026-12-10T11:57:55.957Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T11:58:06.334Z waitfor Select --timeout 10
+2026-12-10T11:58:08.148Z tap 180 1480
+2026-12-10T11:58:08.442Z wait 1
+2026-12-10T11:58:09.461Z tap 934 1862
+2026-12-10T11:58:10.122Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T11:58:20.485Z expect 6/6
+2026-12-10T11:58:35.978Z texts TC-101-pregen
+2026-12-10T11:58:51.367Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T11:58:51.369Z tap 540 2100
+2026-12-10T11:59:02.022Z wait 5
+2026-12-10T11:59:07.046Z texts TC-101-creditpage
+2026-12-10T11:59:18.319Z back 
+2026-12-10T11:59:28.731Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:00:11.869Z run-log set TC-101 Fail
+2026-12-10T12:00:14.273Z case TC-102
+2026-12-10T12:00:14.404Z launch --lang ja-JP
+2026-12-10T12:00:15.770Z locale status
+2026-12-10T12:00:15.989Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:00:15.991Z waitfor Stage_Server --timeout 25
+2026-12-10T12:00:19.469Z wait 3
+2026-12-10T12:00:22.490Z texts TC-102-launcher
+2026-12-10T12:00:23.724Z tap 325 2150
+2026-12-10T12:00:24.031Z wait 4
+2026-12-10T12:00:28.061Z texts TC-102-aimagic
+2026-12-10T12:00:29.405Z id tv_my_artwork_title
+2026-12-10T12:00:30.292Z wait 4
+2026-12-10T12:00:34.337Z texts TC-102-myartwork
+2026-12-10T12:00:35.399Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:00:35.724Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:00:38.161Z wait 2
+2026-12-10T12:00:40.192Z texts TC-102-recenttask
+2026-12-10T12:00:41.376Z els action_pill
+2026-12-10T12:00:44.729Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:00:44.731Z tap 900 1846 --on action_pill
+2026-12-10T12:00:45.305Z wait 3
+2026-12-10T12:00:48.337Z texts TC-102-failed-details
+2026-12-10T12:00:48.959Z id action1Button
+2026-12-10T12:00:49.390Z wait 1
+2026-12-10T12:00:50.424Z tap 916 730 --on action_pill
+2026-12-10T12:00:50.780Z waitfor iv_feedback --timeout 15
+2026-12-10T12:00:53.178Z wait 1
+2026-12-10T12:00:54.212Z texts TC-102-result
+2026-12-10T12:00:55.082Z id iv_feedback
+2026-12-10T12:00:55.483Z wait 3
+2026-12-10T12:00:58.538Z texts TC-102-feedback
+2026-12-10T12:00:59.112Z back 
+2026-12-10T12:00:59.191Z wait 2
+2026-12-10T12:01:01.238Z texts TC-102-feedback-leave
+2026-12-10T12:01:01.738Z id action2Button
+2026-12-10T12:01:02.144Z wait 2
+2026-12-10T12:01:04.189Z id iv_back
+2026-12-10T12:01:04.601Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:01:05.366Z back 
+2026-12-10T12:01:05.469Z wait 3
+2026-12-10T12:01:08.504Z tap 107 2150
+2026-12-10T12:01:08.990Z wait 3
+2026-12-10T12:01:12.008Z lbl AI シネマ動画
+2026-12-10T12:01:12.631Z lbl AI シネマ動画
+2026-12-10T12:01:13.925Z waitfor image_template_card --timeout 25
+2026-12-10T12:01:14.010Z wait 2
+2026-12-10T12:01:16.036Z texts TC-102-home
+2026-12-10T12:01:17.084Z id iv_tutorial
+2026-12-10T12:01:17.362Z wait 3
+2026-12-10T12:01:20.395Z texts TC-102-demo
+2026-12-10T12:01:21.994Z id iv_close
+2026-12-10T12:01:22.626Z wait 2
+2026-12-10T12:01:24.680Z tap 200 1330 --on image_template_card
+2026-12-10T12:01:24.943Z waitfor tv_use --timeout 15
+2026-12-10T12:01:25.084Z wait 1
+2026-12-10T12:01:26.102Z texts TC-102-tplpreview
+2026-12-10T12:01:37.618Z drag 540 1600 540 400 250
+2026-12-10T12:01:38.054Z wait 4
+2026-12-10T12:01:42.092Z drag 540 1600 540 400 250
+2026-12-10T12:01:42.537Z wait 4
+2026-12-10T12:01:46.587Z drag 540 1600 540 400 250
+2026-12-10T12:01:47.034Z wait 4
+2026-12-10T12:01:51.075Z drag 540 1600 540 400 250
+2026-12-10T12:01:51.518Z wait 4
+2026-12-10T12:01:55.558Z texts TC-102-tplpreview-6
+2026-12-10T12:02:07.502Z tap 916 2064 --on tv_use
+2026-12-10T12:02:17.844Z waitfor Select --timeout 15
+2026-12-10T12:02:19.556Z tap 180 800
+2026-12-10T12:02:19.834Z wait 2
+2026-12-10T12:02:21.850Z texts TC-102-addmedia-panel
+2026-12-10T12:02:22.615Z tap 934 1862
+2026-12-10T12:02:22.892Z wait 0.6
+2026-12-10T12:02:23.516Z shot TC-102-addmedia-mintoast
+2026-12-10T12:02:23.980Z tap 520 800
+2026-12-10T12:02:24.266Z tap 860 800
+2026-12-10T12:02:24.622Z tap 180 1140
+2026-12-10T12:02:25.522Z tap 520 1140
+2026-12-10T12:02:26.481Z tap 860 1140
+2026-12-10T12:02:26.863Z wait 1
+2026-12-10T12:02:27.888Z tap 180 1480
+2026-12-10T12:02:28.180Z wait 0.6
+2026-12-10T12:02:28.807Z shot TC-102-addmedia-maxtoast
+2026-12-10T12:02:29.351Z wait 2.5
+2026-12-10T12:02:31.884Z tap 934 1862
+2026-12-10T12:02:32.583Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:02:42.899Z texts TC-102-preview
+2026-12-10T12:02:53.699Z record start 20
+2026-12-10T12:02:54.378Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:03:04.719Z wait 3.5
+2026-12-10T12:03:08.237Z record stop TC-102-preview-del
+2026-12-10T12:03:14.241Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:03:24.684Z waitfor Select --timeout 10
+2026-12-10T12:03:26.396Z tap 180 1480
+2026-12-10T12:03:27.016Z wait 1
+2026-12-10T12:03:28.048Z tap 934 1862
+2026-12-10T12:03:28.967Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:03:39.314Z expect 6/6
+2026-12-10T12:03:53.982Z texts TC-102-pregen
+2026-12-10T12:04:10.069Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:04:10.070Z tap 540 2100
+2026-12-10T12:04:20.544Z wait 5
+2026-12-10T12:04:25.573Z texts TC-102-creditpage
+2026-12-10T12:04:36.811Z back 
+2026-12-10T12:04:47.184Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:05:26.667Z run-log set TC-102 Fail
+2026-12-10T12:05:29.438Z case TC-103
+2026-12-10T12:05:29.568Z launch --lang es-ES
+2026-12-10T12:05:30.897Z locale status
+2026-12-10T12:05:31.103Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:05:31.105Z waitfor Stage_Server --timeout 25
+2026-12-10T12:05:34.887Z wait 3
+2026-12-10T12:05:37.906Z texts TC-103-launcher
+2026-12-10T12:05:38.921Z tap 325 2150
+2026-12-10T12:05:39.395Z wait 4
+2026-12-10T12:05:43.428Z texts TC-103-aimagic
+2026-12-10T12:05:44.843Z id tv_my_artwork_title
+2026-12-10T12:05:45.841Z wait 4
+2026-12-10T12:05:49.891Z texts TC-103-myartwork
+2026-12-10T12:05:50.992Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:05:51.248Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:05:52.686Z wait 2
+2026-12-10T12:05:54.713Z texts TC-103-recenttask
+2026-12-10T12:05:55.870Z els action_pill
+2026-12-10T12:05:59.080Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:05:59.081Z tap 900 1825 --on action_pill
+2026-12-10T12:05:59.622Z wait 3
+2026-12-10T12:06:02.661Z texts TC-103-failed-details
+2026-12-10T12:06:03.264Z id action1Button
+2026-12-10T12:06:03.664Z wait 1
+2026-12-10T12:06:04.715Z tap 916 709 --on action_pill
+2026-12-10T12:06:05.233Z waitfor iv_feedback --timeout 15
+2026-12-10T12:06:07.467Z wait 1
+2026-12-10T12:06:08.504Z texts TC-103-result
+2026-12-10T12:06:09.372Z id iv_feedback
+2026-12-10T12:06:09.729Z wait 3
+2026-12-10T12:06:12.778Z texts TC-103-feedback
+2026-12-10T12:06:13.439Z back 
+2026-12-10T12:06:13.542Z wait 2
+2026-12-10T12:06:15.578Z texts TC-103-feedback-leave
+2026-12-10T12:06:16.104Z id action2Button
+2026-12-10T12:06:16.529Z wait 2
+2026-12-10T12:06:18.574Z id iv_back
+2026-12-10T12:06:18.956Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:06:19.699Z back 
+2026-12-10T12:06:20.198Z wait 3
+2026-12-10T12:06:23.230Z tap 107 2150
+2026-12-10T12:06:23.722Z wait 3
+2026-12-10T12:06:26.739Z lbl Creador de Reels
+2026-12-10T12:06:28.256Z lbl Creador de Reels
+2026-12-10T12:06:28.412Z waitfor image_template_card --timeout 25
+2026-12-10T12:06:28.510Z wait 2
+2026-12-10T12:06:30.536Z texts TC-103-home
+2026-12-10T12:06:31.707Z id iv_tutorial
+2026-12-10T12:06:32.006Z wait 3
+2026-12-10T12:06:35.045Z texts TC-103-demo
+2026-12-10T12:06:36.607Z id iv_close
+2026-12-10T12:06:37.255Z wait 2
+2026-12-10T12:06:39.304Z tap 200 1330 --on image_template_card
+2026-12-10T12:06:39.510Z waitfor tv_use --timeout 15
+2026-12-10T12:06:39.604Z wait 1
+2026-12-10T12:06:40.626Z texts TC-103-tplpreview
+2026-12-10T12:06:52.142Z drag 540 1600 540 400 250
+2026-12-10T12:06:52.569Z wait 4
+2026-12-10T12:06:56.604Z drag 540 1600 540 400 250
+2026-12-10T12:06:57.060Z wait 4
+2026-12-10T12:07:01.101Z drag 540 1600 540 400 250
+2026-12-10T12:07:01.547Z wait 4
+2026-12-10T12:07:05.588Z drag 540 1600 540 400 250
+2026-12-10T12:07:06.039Z wait 4
+2026-12-10T12:07:10.073Z texts TC-103-tplpreview-6
+2026-12-10T12:07:22.180Z tap 916 2064 --on tv_use
+2026-12-10T12:07:32.624Z waitfor Select --timeout 15
+2026-12-10T12:07:34.403Z tap 180 800
+2026-12-10T12:07:34.730Z wait 2
+2026-12-10T12:07:36.761Z texts TC-103-addmedia-panel
+2026-12-10T12:07:37.887Z tap 934 1862
+2026-12-10T12:07:38.577Z wait 0.6
+2026-12-10T12:07:39.215Z shot TC-103-addmedia-mintoast
+2026-12-10T12:07:39.749Z tap 520 800
+2026-12-10T12:07:40.255Z tap 860 800
+2026-12-10T12:07:40.776Z tap 180 1140
+2026-12-10T12:07:42.010Z tap 520 1140
+2026-12-10T12:07:42.650Z tap 860 1140
+2026-12-10T12:07:43.985Z wait 1
+2026-12-10T12:07:45.011Z tap 180 1480
+2026-12-10T12:07:45.702Z wait 0.6
+2026-12-10T12:07:46.322Z shot TC-103-addmedia-maxtoast
+2026-12-10T12:07:46.845Z wait 2.5
+2026-12-10T12:07:49.374Z tap 934 1862
+2026-12-10T12:07:50.170Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:08:00.524Z texts TC-103-preview
+2026-12-10T12:08:11.408Z record start 20
+2026-12-10T12:08:12.102Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:08:22.483Z wait 3.5
+2026-12-10T12:08:26.002Z record stop TC-103-preview-del
+2026-12-10T12:08:31.980Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:08:42.374Z waitfor Select --timeout 10
+2026-12-10T12:08:44.056Z tap 180 1480
+2026-12-10T12:08:44.546Z wait 1
+2026-12-10T12:08:45.565Z tap 934 1862
+2026-12-10T12:08:46.380Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:08:56.874Z expect 6/6
+2026-12-10T12:09:10.827Z texts TC-103-pregen
+2026-12-10T12:09:26.796Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:09:26.798Z tap 540 2100
+2026-12-10T12:09:37.334Z wait 5
+2026-12-10T12:09:42.356Z texts TC-103-creditpage
+2026-12-10T12:09:53.672Z back 
+2026-12-10T12:10:04.033Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:10:34.554Z run-log set TC-103 Fail
+2026-12-10T12:10:37.535Z case TC-104
+2026-12-10T12:10:37.668Z launch --lang ko-KR
+2026-12-10T12:10:39.004Z locale status
+2026-12-10T12:10:39.215Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:10:39.217Z waitfor Stage_Server --timeout 25
+2026-12-10T12:10:42.786Z wait 3
+2026-12-10T12:10:45.811Z texts TC-104-launcher
+2026-12-10T12:10:47.081Z tap 325 2150
+2026-12-10T12:10:47.713Z wait 4
+2026-12-10T12:10:51.742Z texts TC-104-aimagic
+2026-12-10T12:10:53.034Z id tv_my_artwork_title
+2026-12-10T12:10:54.093Z wait 4
+2026-12-10T12:10:58.138Z texts TC-104-myartwork
+2026-12-10T12:10:59.165Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:10:59.610Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:11:02.047Z wait 2
+2026-12-10T12:11:04.077Z texts TC-104-recenttask
+2026-12-10T12:11:05.256Z els action_pill
+2026-12-10T12:11:08.829Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:11:08.831Z tap 900 1792 --on action_pill
+2026-12-10T12:11:09.306Z wait 3
+2026-12-10T12:11:12.342Z texts TC-104-failed-details
+2026-12-10T12:11:12.969Z id action1Button
+2026-12-10T12:11:13.374Z wait 1
+2026-12-10T12:11:14.415Z tap 916 676 --on action_pill
+2026-12-10T12:11:14.893Z waitfor iv_feedback --timeout 15
+2026-12-10T12:11:16.167Z wait 1
+2026-12-10T12:11:17.199Z texts TC-104-result
+2026-12-10T12:11:17.952Z id iv_feedback
+2026-12-10T12:11:18.318Z wait 3
+2026-12-10T12:11:21.358Z texts TC-104-feedback
+2026-12-10T12:11:21.998Z back 
+2026-12-10T12:11:22.109Z wait 2
+2026-12-10T12:11:24.151Z texts TC-104-feedback-leave
+2026-12-10T12:11:24.919Z id action2Button
+2026-12-10T12:11:25.306Z wait 2
+2026-12-10T12:11:27.340Z id iv_back
+2026-12-10T12:11:27.742Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:11:28.497Z back 
+2026-12-10T12:11:28.572Z wait 3
+2026-12-10T12:11:31.604Z tap 107 2150
+2026-12-10T12:11:32.030Z wait 3
+2026-12-10T12:11:35.047Z lbl 시네마 릴 크리에이터
+2026-12-10T12:11:35.438Z lbl 시네마틱 릴 크리에이터
+2026-12-10T12:11:36.650Z waitfor image_template_card --timeout 25
+2026-12-10T12:11:36.750Z wait 2
+2026-12-10T12:11:38.769Z texts TC-104-home
+2026-12-10T12:11:39.841Z id iv_tutorial
+2026-12-10T12:11:40.188Z wait 3
+2026-12-10T12:11:43.226Z texts TC-104-demo
+2026-12-10T12:11:44.741Z id iv_close
+2026-12-10T12:11:45.500Z wait 2
+2026-12-10T12:11:47.541Z tap 200 1330 --on image_template_card
+2026-12-10T12:11:47.699Z waitfor tv_use --timeout 15
+2026-12-10T12:11:58.001Z wait 1
+2026-12-10T12:11:59.022Z texts TC-104-tplpreview
+2026-12-10T12:12:10.833Z drag 540 1600 540 400 250
+2026-12-10T12:12:11.258Z wait 4
+2026-12-10T12:12:15.294Z drag 540 1600 540 400 250
+2026-12-10T12:12:15.755Z wait 4
+2026-12-10T12:12:19.794Z drag 540 1600 540 400 250
+2026-12-10T12:12:20.239Z wait 4
+2026-12-10T12:12:24.277Z drag 540 1600 540 400 250
+2026-12-10T12:12:24.731Z wait 4
+2026-12-10T12:12:28.768Z texts TC-104-tplpreview-6
+2026-12-10T12:12:40.748Z tap 916 2064 --on tv_use
+2026-12-10T12:12:51.047Z waitfor Select --timeout 15
+2026-12-10T12:12:52.885Z tap 180 800
+2026-12-10T12:12:53.529Z wait 2
+2026-12-10T12:12:55.560Z texts TC-104-addmedia-panel
+2026-12-10T12:12:56.556Z tap 934 1862
+2026-12-10T12:12:56.924Z wait 0.6
+2026-12-10T12:12:57.555Z shot TC-104-addmedia-mintoast
+2026-12-10T12:12:58.102Z tap 520 800
+2026-12-10T12:12:58.601Z tap 860 800
+2026-12-10T12:12:59.305Z tap 180 1140
+2026-12-10T12:13:00.500Z tap 520 1140
+2026-12-10T12:13:01.699Z tap 860 1140
+2026-12-10T12:13:02.236Z wait 1
+2026-12-10T12:13:03.266Z tap 180 1480
+2026-12-10T12:13:03.968Z wait 0.6
+2026-12-10T12:13:04.593Z shot TC-104-addmedia-maxtoast
+2026-12-10T12:13:05.193Z wait 2.5
+2026-12-10T12:13:07.723Z tap 934 1862
+2026-12-10T12:13:08.527Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:13:21.082Z texts TC-104-preview
+2026-12-10T12:13:32.037Z record start 20
+2026-12-10T12:13:32.664Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:13:42.974Z wait 3.5
+2026-12-10T12:13:46.490Z record stop TC-104-preview-del
+2026-12-10T12:13:52.515Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:14:02.840Z waitfor Select --timeout 10
+2026-12-10T12:14:04.667Z tap 180 1480
+2026-12-10T12:14:05.183Z wait 1
+2026-12-10T12:14:06.204Z tap 934 1862
+2026-12-10T12:14:06.828Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:14:19.418Z expect 6/6
+2026-12-10T12:14:33.301Z texts TC-104-pregen
+2026-12-10T12:14:49.205Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-opus/android/
+2026-12-10T12:14:49.207Z tap 540 2100
+2026-12-10T12:14:59.748Z wait 5
+2026-12-10T12:15:04.783Z texts TC-104-creditpage
+2026-12-10T12:15:16.091Z back 
+2026-12-10T12:15:26.544Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:15:52.968Z run-log set TC-104 Fail
+2026-12-10T12:15:53.100Z locale reset
+2026-12-10T12:15:53.549Z launch 
+2026-12-10T12:15:54.904Z locale status
+2026-12-10T12:15:55.136Z pull-logs MUI-CHT-KOR
+2026-12-10T12:17:21.226Z restart 
+2026-12-10T12:17:28.796Z logcat start
+2026-12-10T12:17:28.926Z build 
+2026-12-10T12:17:34.954Z case TC-105
+2026-12-10T12:17:35.091Z launch --lang de-DE
+2026-12-10T12:17:36.401Z locale status
+2026-12-10T12:17:36.598Z waitfor Stage_Server --timeout 25
+2026-12-10T12:17:42.940Z texts TC-105-launcher
+2026-12-10T12:17:48.536Z lbl Reel-Creator
+2026-12-10T12:17:49.311Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T12:17:50.632Z wait 2
+2026-12-10T12:17:52.906Z texts TC-105-home
+2026-12-10T12:17:54.436Z source 
+2026-12-10T12:18:02.886Z back 
+2026-12-10T12:18:03.122Z wait 2
+2026-12-10T12:18:05.325Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-105
+2026-12-10T12:18:05.326Z waitfor Stage_Server --timeout 25
+2026-12-10T12:18:05.608Z wait 3
+2026-12-10T12:18:08.633Z texts TC-105-launcher
+2026-12-10T12:18:10.169Z tap 325 2150
+2026-12-10T12:18:10.776Z wait 4
+2026-12-10T12:18:14.800Z texts TC-105-aimagic
+2026-12-10T12:18:16.209Z id tv_my_artwork_title
+2026-12-10T12:18:17.108Z wait 4
+2026-12-10T12:18:21.160Z texts TC-105-myartwork
+2026-12-10T12:18:22.199Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:18:22.621Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:18:24.974Z wait 2
+2026-12-10T12:18:27.007Z texts TC-105-recenttask
+2026-12-10T12:18:33.042Z els action_pill
+2026-12-10T12:18:41.392Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-105 1825 709 R
+2026-12-10T12:18:41.394Z tap 900 1825 --on action_pill
+2026-12-10T12:18:41.794Z wait 3
+2026-12-10T12:18:44.835Z texts TC-105-failed-details
+2026-12-10T12:18:45.466Z id action1Button
+2026-12-10T12:18:45.921Z wait 1
+2026-12-10T12:18:46.977Z tap 916 709 --on action_pill
+2026-12-10T12:18:47.372Z waitfor iv_feedback --timeout 15
+2026-12-10T12:18:49.676Z wait 1
+2026-12-10T12:18:50.709Z texts TC-105-result
+2026-12-10T12:18:51.520Z id iv_feedback
+2026-12-10T12:18:51.883Z wait 3
+2026-12-10T12:18:54.933Z texts TC-105-feedback
+2026-12-10T12:18:55.589Z back 
+2026-12-10T12:18:55.719Z wait 2
+2026-12-10T12:18:57.771Z texts TC-105-feedback-leave
+2026-12-10T12:18:58.302Z id action2Button
+2026-12-10T12:18:58.705Z wait 2
+2026-12-10T12:19:00.754Z id iv_back
+2026-12-10T12:19:01.140Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:19:01.904Z back 
+2026-12-10T12:19:01.999Z wait 3
+2026-12-10T12:19:05.035Z tap 107 2150
+2026-12-10T12:19:05.414Z wait 3
+2026-12-10T12:19:08.434Z lbl Reel-Creator
+2026-12-10T12:19:08.980Z lbl Reel Creator
+2026-12-10T12:19:10.215Z waitfor image_template_card --timeout 25
+2026-12-10T12:19:10.292Z wait 2
+2026-12-10T12:19:12.310Z texts TC-105-home
+2026-12-10T12:19:13.328Z id iv_tutorial
+2026-12-10T12:19:14.736Z wait 3
+2026-12-10T12:19:17.786Z texts TC-105-demo
+2026-12-10T12:19:19.369Z id iv_close
+2026-12-10T12:19:20.126Z wait 2
+2026-12-10T12:19:22.177Z tap 200 1330 --on image_template_card
+2026-12-10T12:19:22.402Z waitfor tv_use --timeout 15
+2026-12-10T12:19:32.691Z wait 1
+2026-12-10T12:19:33.708Z texts TC-105-tplpreview
+2026-12-10T12:19:45.685Z drag 540 1600 540 400 250
+2026-12-10T12:19:46.123Z wait 4
+2026-12-10T12:19:50.163Z drag 540 1600 540 400 250
+2026-12-10T12:19:50.609Z wait 4
+2026-12-10T12:19:54.656Z drag 540 1600 540 400 250
+2026-12-10T12:19:55.112Z wait 4
+2026-12-10T12:19:59.152Z drag 540 1600 540 400 250
+2026-12-10T12:19:59.611Z wait 4
+2026-12-10T12:20:03.655Z texts TC-105-tplpreview-6
+2026-12-10T12:20:15.758Z tap 916 2064 --on tv_use
+2026-12-10T12:20:26.118Z waitfor Select --timeout 15
+2026-12-10T12:20:27.993Z tap 180 800
+2026-12-10T12:20:28.466Z wait 2
+2026-12-10T12:20:30.503Z texts TC-105-addmedia-panel
+2026-12-10T12:20:31.661Z tap 934 1862
+2026-12-10T12:20:32.462Z wait 0.6
+2026-12-10T12:20:33.095Z shot TC-105-addmedia-mintoast
+2026-12-10T12:20:33.657Z tap 520 800
+2026-12-10T12:20:34.301Z tap 860 800
+2026-12-10T12:20:34.889Z tap 180 1140
+2026-12-10T12:20:36.180Z tap 520 1140
+2026-12-10T12:20:37.629Z tap 860 1140
+2026-12-10T12:20:38.238Z wait 1
+2026-12-10T12:20:39.268Z tap 180 1480
+2026-12-10T12:20:40.104Z wait 0.6
+2026-12-10T12:20:40.732Z shot TC-105-addmedia-maxtoast
+2026-12-10T12:20:41.317Z wait 2.5
+2026-12-10T12:20:43.845Z tap 934 1862
+2026-12-10T12:20:44.296Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:20:54.695Z texts TC-105-preview
+2026-12-10T12:21:05.645Z record start 20
+2026-12-10T12:21:06.436Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:21:16.869Z wait 3.5
+2026-12-10T12:21:20.391Z record stop TC-105-preview-del
+2026-12-10T12:21:26.302Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:21:36.753Z waitfor Select --timeout 10
+2026-12-10T12:21:38.552Z tap 180 1480
+2026-12-10T12:21:38.914Z wait 1
+2026-12-10T12:21:39.937Z tap 934 1862
+2026-12-10T12:21:40.788Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:21:51.215Z expect 6/6
+2026-12-10T12:22:08.936Z texts TC-105-pregen
+2026-12-10T12:22:20.107Z els reelCreatorPreviewCredit
+2026-12-10T12:22:33.535Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-105
+2026-12-10T12:22:33.537Z tap 540 2100
+2026-12-10T12:22:43.977Z wait 5
+2026-12-10T12:22:49.001Z texts TC-105-creditpage
+2026-12-10T12:23:00.291Z back 
+2026-12-10T12:23:10.755Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:24:07.102Z run-log set TC-105 Fail
+2026-12-10T12:24:16.857Z case TC-106
+2026-12-10T12:24:16.987Z launch --lang fr-FR
+2026-12-10T12:24:18.316Z locale status
+2026-12-10T12:24:18.532Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-106
+2026-12-10T12:24:18.534Z waitfor Stage_Server --timeout 25
+2026-12-10T12:24:22.040Z wait 3
+2026-12-10T12:24:25.062Z texts TC-106-launcher
+2026-12-10T12:24:26.341Z tap 325 2150
+2026-12-10T12:24:26.935Z wait 4
+2026-12-10T12:24:30.963Z texts TC-106-aimagic
+2026-12-10T12:24:32.206Z id tv_my_artwork_title
+2026-12-10T12:24:33.202Z wait 4
+2026-12-10T12:24:37.249Z texts TC-106-myartwork
+2026-12-10T12:24:38.317Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:24:38.770Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:24:41.150Z wait 2
+2026-12-10T12:24:43.177Z texts TC-106-recenttask
+2026-12-10T12:24:44.272Z els action_pill
+2026-12-10T12:24:48.073Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-106 1825 709 C
+2026-12-10T12:24:48.075Z tap 900 1825 --on action_pill
+2026-12-10T12:24:48.602Z wait 3
+2026-12-10T12:24:51.642Z texts TC-106-failed-details
+2026-12-10T12:24:52.278Z id action1Button
+2026-12-10T12:24:52.742Z wait 1
+2026-12-10T12:24:53.791Z tap 916 709 --on action_pill
+2026-12-10T12:24:54.284Z waitfor iv_feedback --timeout 15
+2026-12-10T12:24:56.614Z wait 1
+2026-12-10T12:24:57.649Z texts TC-106-result
+2026-12-10T12:24:58.498Z id iv_feedback
+2026-12-10T12:24:58.933Z wait 3
+2026-12-10T12:25:01.980Z texts TC-106-feedback
+2026-12-10T12:25:02.641Z back 
+2026-12-10T12:25:02.767Z wait 2
+2026-12-10T12:25:04.824Z texts TC-106-feedback-leave
+2026-12-10T12:25:05.387Z id action2Button
+2026-12-10T12:25:05.781Z wait 2
+2026-12-10T12:25:07.834Z id iv_back
+2026-12-10T12:25:08.256Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:25:08.996Z back 
+2026-12-10T12:25:09.514Z wait 3
+2026-12-10T12:25:12.553Z tap 107 2150
+2026-12-10T12:25:13.062Z wait 3
+2026-12-10T12:25:16.082Z lbl Créateur de Reels
+2026-12-10T12:25:16.485Z lbl Créateur de Reels
+2026-12-10T12:25:17.790Z waitfor image_template_card --timeout 25
+2026-12-10T12:25:17.893Z wait 2
+2026-12-10T12:25:19.922Z texts TC-106-home
+2026-12-10T12:25:20.981Z id iv_tutorial
+2026-12-10T12:25:22.405Z wait 3
+2026-12-10T12:25:25.447Z texts TC-106-demo
+2026-12-10T12:25:26.915Z id iv_close
+2026-12-10T12:25:27.696Z wait 2
+2026-12-10T12:25:29.734Z tap 200 1330 --on image_template_card
+2026-12-10T12:25:29.899Z waitfor tv_use --timeout 15
+2026-12-10T12:25:40.116Z wait 1
+2026-12-10T12:25:41.138Z texts TC-106-tplpreview
+2026-12-10T12:25:53.334Z drag 540 1600 540 400 250
+2026-12-10T12:25:53.767Z wait 4
+2026-12-10T12:25:57.789Z drag 540 1600 540 400 250
+2026-12-10T12:25:58.236Z wait 4
+2026-12-10T12:26:02.254Z drag 540 1600 540 400 250
+2026-12-10T12:26:02.712Z wait 4
+2026-12-10T12:26:06.754Z drag 540 1600 540 400 250
+2026-12-10T12:26:07.212Z wait 4
+2026-12-10T12:26:11.240Z texts TC-106-tplpreview-6
+2026-12-10T12:26:23.373Z tap 916 2064 --on tv_use
+2026-12-10T12:26:33.625Z waitfor Select --timeout 15
+2026-12-10T12:26:35.468Z tap 180 800
+2026-12-10T12:26:35.739Z wait 2
+2026-12-10T12:26:37.768Z texts TC-106-addmedia-panel
+2026-12-10T12:26:38.866Z tap 934 1862
+2026-12-10T12:26:39.629Z wait 0.6
+2026-12-10T12:26:40.266Z shot TC-106-addmedia-mintoast
+2026-12-10T12:26:40.797Z tap 520 800
+2026-12-10T12:26:41.360Z tap 860 800
+2026-12-10T12:26:42.510Z tap 180 1140
+2026-12-10T12:26:43.821Z tap 520 1140
+2026-12-10T12:26:44.430Z tap 860 1140
+2026-12-10T12:26:45.791Z wait 1
+2026-12-10T12:26:46.823Z tap 180 1480
+2026-12-10T12:26:47.478Z wait 0.6
+2026-12-10T12:26:48.105Z shot TC-106-addmedia-maxtoast
+2026-12-10T12:26:48.687Z wait 2.5
+2026-12-10T12:26:51.215Z tap 934 1862
+2026-12-10T12:26:52.460Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:27:02.843Z texts TC-106-preview
+2026-12-10T12:27:13.754Z record start 20
+2026-12-10T12:27:14.399Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:27:24.727Z wait 3.5
+2026-12-10T12:27:28.251Z record stop TC-106-preview-del
+2026-12-10T12:27:34.242Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:27:44.687Z waitfor Select --timeout 10
+2026-12-10T12:27:46.591Z tap 180 1480
+2026-12-10T12:27:47.014Z wait 1
+2026-12-10T12:27:48.038Z tap 934 1862
+2026-12-10T12:27:48.883Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:28:01.291Z expect 6/6
+2026-12-10T12:28:15.217Z texts TC-106-pregen
+2026-12-10T12:28:26.290Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-106
+2026-12-10T12:28:26.292Z tap 540 2100
+2026-12-10T12:28:36.805Z wait 5
+2026-12-10T12:28:41.834Z texts TC-106-creditpage
+2026-12-10T12:28:53.060Z back 
+2026-12-10T12:29:03.426Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:29:40.671Z run-log set TC-106 Fail
+2026-12-10T12:29:46.887Z case TC-107
+2026-12-10T12:29:47.015Z launch --lang it-IT
+2026-12-10T12:29:48.183Z locale status
+2026-12-10T12:29:48.391Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-107
+2026-12-10T12:29:48.393Z waitfor Stage_Server --timeout 25
+2026-12-10T12:29:51.088Z wait 3
+2026-12-10T12:29:54.112Z texts TC-107-launcher
+2026-12-10T12:29:55.443Z tap 325 2150
+2026-12-10T12:29:55.844Z wait 4
+2026-12-10T12:29:59.873Z texts TC-107-aimagic
+2026-12-10T12:30:01.346Z id tv_my_artwork_title
+2026-12-10T12:30:02.371Z wait 4
+2026-12-10T12:30:06.426Z texts TC-107-myartwork
+2026-12-10T12:30:07.420Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:30:07.878Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:30:10.257Z wait 2
+2026-12-10T12:30:12.287Z texts TC-107-recenttask
+2026-12-10T12:30:13.365Z els action_pill
+2026-12-10T12:30:16.934Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-107 1825 709 C
+2026-12-10T12:30:16.936Z tap 900 1825 --on action_pill
+2026-12-10T12:30:17.310Z wait 3
+2026-12-10T12:30:20.363Z texts TC-107-failed-details
+2026-12-10T12:30:20.983Z id action1Button
+2026-12-10T12:30:21.380Z wait 1
+2026-12-10T12:30:22.424Z tap 916 709 --on action_pill
+2026-12-10T12:30:22.999Z waitfor iv_feedback --timeout 15
+2026-12-10T12:30:24.170Z wait 1
+2026-12-10T12:30:25.202Z texts TC-107-result
+2026-12-10T12:30:25.933Z id iv_feedback
+2026-12-10T12:30:26.358Z wait 3
+2026-12-10T12:30:29.405Z texts TC-107-feedback
+2026-12-10T12:30:30.004Z back 
+2026-12-10T12:30:30.121Z wait 2
+2026-12-10T12:30:32.171Z texts TC-107-feedback-leave
+2026-12-10T12:30:32.726Z id action2Button
+2026-12-10T12:30:33.125Z wait 2
+2026-12-10T12:30:35.177Z id iv_back
+2026-12-10T12:30:35.577Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:30:36.315Z back 
+2026-12-10T12:30:36.389Z wait 3
+2026-12-10T12:30:39.423Z tap 107 2150
+2026-12-10T12:30:39.884Z wait 3
+2026-12-10T12:30:42.905Z lbl Creatore di Reels
+2026-12-10T12:30:43.318Z lbl Creatore di Reels
+2026-12-10T12:30:44.599Z waitfor image_template_card --timeout 25
+2026-12-10T12:30:44.705Z wait 2
+2026-12-10T12:30:46.727Z texts TC-107-home
+2026-12-10T12:30:47.910Z id iv_tutorial
+2026-12-10T12:30:48.196Z wait 3
+2026-12-10T12:30:51.219Z texts TC-107-demo
+2026-12-10T12:30:52.785Z id iv_close
+2026-12-10T12:30:53.567Z wait 2
+2026-12-10T12:30:55.601Z tap 200 1330 --on image_template_card
+2026-12-10T12:30:55.761Z waitfor tv_use --timeout 15
+2026-12-10T12:31:05.987Z wait 1
+2026-12-10T12:31:07.007Z texts TC-107-tplpreview
+2026-12-10T12:31:18.969Z drag 540 1600 540 400 250
+2026-12-10T12:31:19.396Z wait 4
+2026-12-10T12:31:23.440Z drag 540 1600 540 400 250
+2026-12-10T12:31:23.870Z wait 4
+2026-12-10T12:31:27.919Z drag 540 1600 540 400 250
+2026-12-10T12:31:28.370Z wait 4
+2026-12-10T12:31:32.405Z drag 540 1600 540 400 250
+2026-12-10T12:31:32.840Z wait 4
+2026-12-10T12:31:36.886Z texts TC-107-tplpreview-6
+2026-12-10T12:31:48.968Z tap 916 2064 --on tv_use
+2026-12-10T12:31:59.249Z waitfor Select --timeout 15
+2026-12-10T12:32:00.903Z tap 180 800
+2026-12-10T12:32:01.166Z wait 2
+2026-12-10T12:32:03.194Z texts TC-107-addmedia-panel
+2026-12-10T12:32:04.373Z tap 934 1862
+2026-12-10T12:32:04.987Z wait 0.6
+2026-12-10T12:32:05.612Z shot TC-107-addmedia-mintoast
+2026-12-10T12:32:06.150Z tap 520 800
+2026-12-10T12:32:06.828Z tap 860 800
+2026-12-10T12:32:07.405Z tap 180 1140
+2026-12-10T12:32:08.741Z tap 520 1140
+2026-12-10T12:32:10.042Z tap 860 1140
+2026-12-10T12:32:10.688Z wait 1
+2026-12-10T12:32:11.720Z tap 180 1480
+2026-12-10T12:32:12.526Z wait 0.6
+2026-12-10T12:32:13.155Z shot TC-107-addmedia-maxtoast
+2026-12-10T12:32:13.727Z wait 2.5
+2026-12-10T12:32:16.255Z tap 934 1862
+2026-12-10T12:32:17.065Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:32:29.651Z texts TC-107-preview
+2026-12-10T12:32:40.620Z record start 20
+2026-12-10T12:32:41.238Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:32:51.593Z wait 3.5
+2026-12-10T12:32:55.112Z record stop TC-107-preview-del
+2026-12-10T12:33:01.057Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:33:11.394Z waitfor Select --timeout 10
+2026-12-10T12:33:13.408Z tap 180 1480
+2026-12-10T12:33:13.896Z wait 1
+2026-12-10T12:33:14.924Z tap 934 1862
+2026-12-10T12:33:15.783Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:33:28.213Z expect 6/6
+2026-12-10T12:33:44.593Z texts TC-107-pregen
+2026-12-10T12:33:55.775Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-107
+2026-12-10T12:33:55.776Z tap 540 2100
+2026-12-10T12:34:06.164Z wait 5
+2026-12-10T12:34:11.197Z texts TC-107-creditpage
+2026-12-10T12:34:22.618Z back 
+2026-12-10T12:34:32.967Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:35:09.876Z run-log set TC-107 Fail
+2026-12-10T12:35:15.485Z case TC-108
+2026-12-10T12:35:15.611Z launch --lang ru-RU
+2026-12-10T12:35:16.826Z locale status
+2026-12-10T12:35:17.088Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-108
+2026-12-10T12:35:17.090Z waitfor Stage_Server --timeout 25
+2026-12-10T12:35:20.193Z wait 3
+2026-12-10T12:35:23.215Z texts TC-108-launcher
+2026-12-10T12:35:24.179Z tap 325 2150
+2026-12-10T12:35:24.609Z wait 4
+2026-12-10T12:35:28.639Z texts TC-108-aimagic
+2026-12-10T12:35:30.016Z id tv_my_artwork_title
+2026-12-10T12:35:30.912Z wait 4
+2026-12-10T12:35:34.954Z texts TC-108-myartwork
+2026-12-10T12:35:35.982Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:35:36.486Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:35:38.832Z wait 2
+2026-12-10T12:35:40.863Z texts TC-108-recenttask
+2026-12-10T12:35:42.034Z els action_pill
+2026-12-10T12:35:45.560Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-108 1825 709 С
+2026-12-10T12:35:45.562Z tap 900 1825 --on action_pill
+2026-12-10T12:35:46.081Z wait 3
+2026-12-10T12:35:49.124Z texts TC-108-failed-details
+2026-12-10T12:35:49.734Z id action1Button
+2026-12-10T12:35:50.154Z wait 1
+2026-12-10T12:35:51.194Z tap 916 709 --on action_pill
+2026-12-10T12:35:51.532Z waitfor iv_feedback --timeout 15
+2026-12-10T12:35:52.802Z wait 1
+2026-12-10T12:35:53.832Z texts TC-108-result
+2026-12-10T12:35:54.563Z id iv_feedback
+2026-12-10T12:35:54.963Z wait 3
+2026-12-10T12:35:58.010Z texts TC-108-feedback
+2026-12-10T12:35:58.718Z back 
+2026-12-10T12:35:58.840Z wait 2
+2026-12-10T12:36:00.885Z texts TC-108-feedback-leave
+2026-12-10T12:36:01.423Z id action2Button
+2026-12-10T12:36:01.813Z wait 2
+2026-12-10T12:36:03.864Z id iv_back
+2026-12-10T12:36:04.284Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:36:05.030Z back 
+2026-12-10T12:36:05.543Z wait 3
+2026-12-10T12:36:08.584Z tap 107 2150
+2026-12-10T12:36:08.984Z wait 3
+2026-12-10T12:36:12.001Z lbl Создатель рилсов
+2026-12-10T12:36:12.455Z lbl Создатель рилсов
+2026-12-10T12:36:13.766Z waitfor image_template_card --timeout 25
+2026-12-10T12:36:13.887Z wait 2
+2026-12-10T12:36:15.909Z texts TC-108-home
+2026-12-10T12:36:17.136Z id iv_tutorial
+2026-12-10T12:36:17.569Z wait 3
+2026-12-10T12:36:20.609Z texts TC-108-demo
+2026-12-10T12:36:22.384Z id iv_close
+2026-12-10T12:36:23.175Z wait 2
+2026-12-10T12:36:25.216Z tap 200 1330 --on image_template_card
+2026-12-10T12:36:25.386Z waitfor tv_use --timeout 15
+2026-12-10T12:36:35.809Z wait 1
+2026-12-10T12:36:36.836Z texts TC-108-tplpreview
+2026-12-10T12:36:48.837Z drag 540 1600 540 400 250
+2026-12-10T12:36:49.258Z wait 4
+2026-12-10T12:36:53.292Z drag 540 1600 540 400 250
+2026-12-10T12:36:53.751Z wait 4
+2026-12-10T12:36:57.800Z drag 540 1600 540 400 250
+2026-12-10T12:36:58.244Z wait 4
+2026-12-10T12:37:02.280Z drag 540 1600 540 400 250
+2026-12-10T12:37:02.726Z wait 4
+2026-12-10T12:37:06.761Z texts TC-108-tplpreview-6
+2026-12-10T12:37:18.821Z tap 916 2064 --on tv_use
+2026-12-10T12:37:29.131Z waitfor Select --timeout 15
+2026-12-10T12:37:30.882Z tap 180 800
+2026-12-10T12:37:31.551Z wait 2
+2026-12-10T12:37:33.582Z texts TC-108-addmedia-panel
+2026-12-10T12:37:34.824Z tap 934 1862
+2026-12-10T12:37:35.545Z wait 0.6
+2026-12-10T12:37:36.168Z shot TC-108-addmedia-mintoast
+2026-12-10T12:37:36.760Z tap 520 800
+2026-12-10T12:37:37.515Z tap 860 800
+2026-12-10T12:37:38.092Z tap 180 1140
+2026-12-10T12:37:39.410Z tap 520 1140
+2026-12-10T12:37:40.009Z tap 860 1140
+2026-12-10T12:37:41.211Z wait 1
+2026-12-10T12:37:42.237Z tap 180 1480
+2026-12-10T12:37:43.068Z wait 0.6
+2026-12-10T12:37:43.690Z shot TC-108-addmedia-maxtoast
+2026-12-10T12:37:44.281Z wait 2.5
+2026-12-10T12:37:46.805Z tap 934 1862
+2026-12-10T12:37:47.533Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:38:00.247Z texts TC-108-preview
+2026-12-10T12:38:11.218Z record start 20
+2026-12-10T12:38:11.829Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:38:22.171Z wait 3.5
+2026-12-10T12:38:25.689Z record stop TC-108-preview-del
+2026-12-10T12:38:31.694Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:38:42.057Z waitfor Select --timeout 10
+2026-12-10T12:38:43.795Z tap 180 1480
+2026-12-10T12:38:44.245Z wait 1
+2026-12-10T12:38:45.272Z tap 934 1862
+2026-12-10T12:38:46.068Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:38:58.739Z expect 6/6
+2026-12-10T12:39:14.182Z texts TC-108-pregen
+2026-12-10T12:39:25.523Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-108
+2026-12-10T12:39:25.525Z tap 540 2100
+2026-12-10T12:39:35.912Z wait 5
+2026-12-10T12:39:40.939Z texts TC-108-creditpage
+2026-12-10T12:39:52.111Z back 
+2026-12-10T12:40:02.515Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:40:38.074Z run-log set TC-108 Fail
+2026-12-10T12:40:45.137Z case TC-109
+2026-12-10T12:40:45.264Z launch --lang pt-BR
+2026-12-10T12:40:46.779Z locale status
+2026-12-10T12:40:46.979Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-109
+2026-12-10T12:40:46.981Z waitfor Stage_Server --timeout 25
+2026-12-10T12:40:50.685Z wait 3
+2026-12-10T12:40:53.709Z texts TC-109-launcher
+2026-12-10T12:40:55.413Z tap 325 2150
+2026-12-10T12:40:55.922Z wait 4
+2026-12-10T12:40:59.955Z texts TC-109-aimagic
+2026-12-10T12:41:01.194Z id tv_my_artwork_title
+2026-12-10T12:41:02.268Z wait 4
+2026-12-10T12:41:06.311Z texts TC-109-myartwork
+2026-12-10T12:41:07.366Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:41:07.845Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:41:10.210Z wait 2
+2026-12-10T12:41:12.237Z texts TC-109-recenttask
+2026-12-10T12:41:13.300Z els action_pill
+2026-12-10T12:41:17.165Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-109 1825 709 C
+2026-12-10T12:41:17.167Z tap 900 1825 --on action_pill
+2026-12-10T12:41:17.604Z wait 3
+2026-12-10T12:41:20.646Z texts TC-109-failed-details
+2026-12-10T12:41:21.236Z id action1Button
+2026-12-10T12:41:21.633Z wait 1
+2026-12-10T12:41:22.672Z tap 916 709 --on action_pill
+2026-12-10T12:41:23.039Z waitfor iv_feedback --timeout 15
+2026-12-10T12:41:25.308Z wait 1
+2026-12-10T12:41:26.341Z texts TC-109-result
+2026-12-10T12:41:27.210Z id iv_feedback
+2026-12-10T12:41:27.579Z wait 3
+2026-12-10T12:41:30.626Z texts TC-109-feedback
+2026-12-10T12:41:31.239Z back 
+2026-12-10T12:41:31.359Z wait 2
+2026-12-10T12:41:33.403Z texts TC-109-feedback-leave
+2026-12-10T12:41:33.936Z id action2Button
+2026-12-10T12:41:34.357Z wait 2
+2026-12-10T12:41:36.403Z id iv_back
+2026-12-10T12:41:37.424Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:41:37.665Z back 
+2026-12-10T12:41:37.767Z wait 3
+2026-12-10T12:41:40.799Z tap 107 2150
+2026-12-10T12:41:41.243Z wait 3
+2026-12-10T12:41:44.263Z lbl Criador de Reels
+2026-12-10T12:41:44.634Z lbl Criador de Reels
+2026-12-10T12:41:45.910Z waitfor image_template_card --timeout 25
+2026-12-10T12:41:45.991Z wait 2
+2026-12-10T12:41:48.014Z texts TC-109-home
+2026-12-10T12:41:49.083Z id iv_tutorial
+2026-12-10T12:41:49.311Z wait 3
+2026-12-10T12:41:52.330Z texts TC-109-demo
+2026-12-10T12:41:53.886Z id iv_close
+2026-12-10T12:41:54.647Z wait 2
+2026-12-10T12:41:56.684Z tap 200 1330 --on image_template_card
+2026-12-10T12:41:56.875Z waitfor tv_use --timeout 15
+2026-12-10T12:42:07.150Z wait 1
+2026-12-10T12:42:08.172Z texts TC-109-tplpreview
+2026-12-10T12:42:20.170Z drag 540 1600 540 400 250
+2026-12-10T12:42:20.597Z wait 4
+2026-12-10T12:42:24.633Z drag 540 1600 540 400 250
+2026-12-10T12:42:25.074Z wait 4
+2026-12-10T12:42:29.120Z drag 540 1600 540 400 250
+2026-12-10T12:42:29.565Z wait 4
+2026-12-10T12:42:33.604Z drag 540 1600 540 400 250
+2026-12-10T12:42:34.043Z wait 4
+2026-12-10T12:42:38.080Z texts TC-109-tplpreview-6
+2026-12-10T12:42:50.177Z tap 916 2064 --on tv_use
+2026-12-10T12:43:00.491Z waitfor Select --timeout 15
+2026-12-10T12:43:02.174Z tap 180 800
+2026-12-10T12:43:02.659Z wait 2
+2026-12-10T12:43:04.690Z texts TC-109-addmedia-panel
+2026-12-10T12:43:05.810Z tap 934 1862
+2026-12-10T12:43:06.447Z wait 0.6
+2026-12-10T12:43:07.072Z shot TC-109-addmedia-mintoast
+2026-12-10T12:43:07.584Z tap 520 800
+2026-12-10T12:43:08.356Z tap 860 800
+2026-12-10T12:43:08.908Z tap 180 1140
+2026-12-10T12:43:10.279Z tap 520 1140
+2026-12-10T12:43:10.893Z tap 860 1140
+2026-12-10T12:43:12.228Z wait 1
+2026-12-10T12:43:13.254Z tap 180 1480
+2026-12-10T12:43:14.037Z wait 0.6
+2026-12-10T12:43:14.664Z shot TC-109-addmedia-maxtoast
+2026-12-10T12:43:15.230Z wait 2.5
+2026-12-10T12:43:17.762Z tap 934 1862
+2026-12-10T12:43:18.540Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:43:28.867Z texts TC-109-preview
+2026-12-10T12:43:39.710Z record start 20
+2026-12-10T12:43:40.410Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:43:50.806Z wait 3.5
+2026-12-10T12:43:54.326Z record stop TC-109-preview-del
+2026-12-10T12:44:00.290Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:44:10.714Z waitfor Select --timeout 10
+2026-12-10T12:44:12.739Z tap 180 1480
+2026-12-10T12:44:13.285Z wait 1
+2026-12-10T12:44:14.307Z tap 934 1862
+2026-12-10T12:44:14.878Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:44:27.408Z expect 6/6
+2026-12-10T12:44:44.371Z texts TC-109-pregen
+2026-12-10T12:44:55.499Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-109
+2026-12-10T12:44:55.501Z tap 540 2100
+2026-12-10T12:45:06.111Z wait 5
+2026-12-10T12:45:11.128Z texts TC-109-creditpage
+2026-12-10T12:45:22.443Z back 
+2026-12-10T12:45:32.878Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:46:05.168Z run-log set TC-109 Fail
+2026-12-10T12:46:08.430Z locale reset
+2026-12-10T12:46:08.831Z launch 
+2026-12-10T12:46:10.059Z locale status
+2026-12-10T12:46:10.266Z pull-logs MUI-DEU-PTB
+2026-12-10T12:47:35.935Z restart 
+2026-12-10T12:47:43.197Z logcat start
+2026-12-10T12:47:43.327Z build 
+2026-12-10T12:47:43.628Z case TC-110
+2026-12-10T12:47:43.760Z launch --lang nl-NL
+2026-12-10T12:47:44.911Z locale status
+2026-12-10T12:47:45.143Z waitfor Stage_Server --timeout 25
+2026-12-10T12:47:51.797Z texts TC-110-launcher
+2026-12-10T12:47:56.219Z lbl Cinematische reelmaker
+2026-12-10T12:47:57.028Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T12:47:58.374Z wait 2
+2026-12-10T12:48:00.637Z texts TC-110-home
+2026-12-10T12:48:02.145Z source 
+2026-12-10T12:48:09.055Z back 
+2026-12-10T12:48:09.305Z wait 2
+2026-12-10T12:48:13.889Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-110
+2026-12-10T12:48:13.891Z waitfor Stage_Server --timeout 25
+2026-12-10T12:48:14.511Z wait 3
+2026-12-10T12:48:17.528Z texts TC-110-launcher
+2026-12-10T12:48:19.081Z tap 325 2150
+2026-12-10T12:48:19.701Z wait 4
+2026-12-10T12:48:23.721Z texts TC-110-aimagic
+2026-12-10T12:48:25.003Z id tv_my_artwork_title
+2026-12-10T12:48:25.839Z wait 4
+2026-12-10T12:48:29.890Z texts TC-110-myartwork
+2026-12-10T12:48:30.913Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:48:31.396Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:48:32.781Z wait 2
+2026-12-10T12:48:34.811Z texts TC-110-recenttask
+2026-12-10T12:48:35.953Z els action_pill
+2026-12-10T12:48:38.956Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-110 1825 709 C
+2026-12-10T12:48:38.958Z tap 900 1825 --on action_pill
+2026-12-10T12:48:39.541Z wait 3
+2026-12-10T12:48:42.591Z texts TC-110-failed-details
+2026-12-10T12:48:43.211Z id action1Button
+2026-12-10T12:48:43.653Z wait 1
+2026-12-10T12:48:44.706Z tap 916 709 --on action_pill
+2026-12-10T12:48:45.019Z waitfor iv_feedback --timeout 15
+2026-12-10T12:48:47.385Z wait 1
+2026-12-10T12:48:48.419Z texts TC-110-result
+2026-12-10T12:48:49.275Z id iv_feedback
+2026-12-10T12:48:49.663Z wait 3
+2026-12-10T12:48:52.716Z texts TC-110-feedback
+2026-12-10T12:48:53.384Z back 
+2026-12-10T12:48:53.485Z wait 2
+2026-12-10T12:48:55.537Z texts TC-110-feedback-leave
+2026-12-10T12:48:56.075Z id action2Button
+2026-12-10T12:48:56.495Z wait 2
+2026-12-10T12:48:58.554Z id iv_back
+2026-12-10T12:48:59.022Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:48:59.737Z back 
+2026-12-10T12:48:59.837Z wait 3
+2026-12-10T12:49:02.872Z tap 107 2150
+2026-12-10T12:49:03.296Z wait 3
+2026-12-10T12:49:06.321Z lbl Cinematische reelmaker
+2026-12-10T12:49:06.998Z lbl Cinematische reelmaker
+2026-12-10T12:49:08.283Z waitfor image_template_card --timeout 25
+2026-12-10T12:49:08.373Z wait 2
+2026-12-10T12:49:10.395Z texts TC-110-home
+2026-12-10T12:49:11.476Z id iv_tutorial
+2026-12-10T12:49:11.703Z wait 3
+2026-12-10T12:49:14.724Z texts TC-110-demo
+2026-12-10T12:49:16.295Z id iv_close
+2026-12-10T12:49:16.989Z wait 2
+2026-12-10T12:49:19.032Z tap 200 1330 --on image_template_card
+2026-12-10T12:49:19.229Z waitfor tv_use --timeout 15
+2026-12-10T12:49:29.443Z wait 1
+2026-12-10T12:49:30.467Z texts TC-110-tplpreview
+2026-12-10T12:49:42.508Z drag 540 1600 540 400 250
+2026-12-10T12:49:42.943Z wait 4
+2026-12-10T12:49:46.990Z drag 540 1600 540 400 250
+2026-12-10T12:49:47.437Z wait 4
+2026-12-10T12:49:51.510Z drag 540 1600 540 400 250
+2026-12-10T12:49:51.977Z wait 4
+2026-12-10T12:49:56.035Z drag 540 1600 540 400 250
+2026-12-10T12:49:56.487Z wait 4
+2026-12-10T12:50:00.531Z texts TC-110-tplpreview-6
+2026-12-10T12:50:12.543Z tap 916 2064 --on tv_use
+2026-12-10T12:50:22.924Z waitfor Select --timeout 15
+2026-12-10T12:50:24.728Z tap 180 800
+2026-12-10T12:50:25.127Z wait 2
+2026-12-10T12:50:27.160Z texts TC-110-addmedia-panel
+2026-12-10T12:50:28.216Z tap 934 1862
+2026-12-10T12:50:28.897Z wait 0.6
+2026-12-10T12:50:29.524Z shot TC-110-addmedia-mintoast
+2026-12-10T12:50:30.076Z tap 520 800
+2026-12-10T12:50:30.575Z tap 860 800
+2026-12-10T12:50:31.306Z tap 180 1140
+2026-12-10T12:50:32.493Z tap 520 1140
+2026-12-10T12:50:33.216Z tap 860 1140
+2026-12-10T12:50:34.554Z wait 1
+2026-12-10T12:50:35.590Z tap 180 1480
+2026-12-10T12:50:36.260Z wait 0.6
+2026-12-10T12:50:37.028Z shot TC-110-addmedia-maxtoast
+2026-12-10T12:50:37.619Z wait 2.5
+2026-12-10T12:50:40.155Z tap 934 1862
+2026-12-10T12:50:40.782Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:50:53.310Z texts TC-110-preview
+2026-12-10T12:51:04.293Z record start 20
+2026-12-10T12:51:05.194Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:51:15.727Z wait 3.5
+2026-12-10T12:51:19.249Z record stop TC-110-preview-del
+2026-12-10T12:51:25.332Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:51:35.752Z waitfor Select --timeout 10
+2026-12-10T12:51:37.550Z tap 180 1480
+2026-12-10T12:51:38.163Z wait 1
+2026-12-10T12:51:39.193Z tap 934 1862
+2026-12-10T12:51:39.990Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:51:52.617Z expect 6/6
+2026-12-10T12:52:00.149Z texts TC-110-pregen
+2026-12-10T12:52:17.940Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-110
+2026-12-10T12:52:17.942Z tap 540 2100
+2026-12-10T12:52:28.440Z wait 5
+2026-12-10T12:52:33.469Z texts TC-110-creditpage
+2026-12-10T12:52:45.746Z back 
+2026-12-10T12:52:56.162Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:53:54.434Z run-log set TC-110 Fail
+2026-12-10T12:54:03.588Z case TC-111
+2026-12-10T12:54:03.719Z launch --lang in-ID
+2026-12-10T12:54:05.046Z locale status
+2026-12-10T12:54:05.257Z waitfor Stage_Server --timeout 25
+2026-12-10T12:54:09.976Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-111
+2026-12-10T12:54:09.978Z waitfor Stage_Server --timeout 25
+2026-12-10T12:54:10.408Z wait 3
+2026-12-10T12:54:13.433Z texts TC-111-launcher
+2026-12-10T12:54:14.937Z tap 325 2150
+2026-12-10T12:54:15.530Z wait 4
+2026-12-10T12:54:19.555Z texts TC-111-aimagic
+2026-12-10T12:54:20.941Z id tv_my_artwork_title
+2026-12-10T12:54:22.024Z wait 4
+2026-12-10T12:54:26.078Z texts TC-111-myartwork
+2026-12-10T12:54:27.082Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T12:54:27.551Z waitfor btnMultiselect --timeout 15
+2026-12-10T12:54:28.897Z wait 2
+2026-12-10T12:54:30.923Z texts TC-111-recenttask
+2026-12-10T12:54:32.051Z els action_pill
+2026-12-10T12:54:36.021Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-111 1825 709 P
+2026-12-10T12:54:36.023Z tap 900 1825 --on action_pill
+2026-12-10T12:54:36.445Z wait 3
+2026-12-10T12:54:39.484Z texts TC-111-failed-details
+2026-12-10T12:54:40.112Z id action1Button
+2026-12-10T12:54:40.543Z wait 1
+2026-12-10T12:54:41.593Z tap 916 709 --on action_pill
+2026-12-10T12:54:41.998Z waitfor iv_feedback --timeout 15
+2026-12-10T12:54:44.326Z wait 1
+2026-12-10T12:54:45.356Z texts TC-111-result
+2026-12-10T12:54:46.252Z id iv_feedback
+2026-12-10T12:54:46.600Z wait 3
+2026-12-10T12:54:49.650Z texts TC-111-feedback
+2026-12-10T12:54:50.282Z back 
+2026-12-10T12:54:50.388Z wait 2
+2026-12-10T12:54:52.440Z texts TC-111-feedback-leave
+2026-12-10T12:54:52.974Z id action2Button
+2026-12-10T12:54:53.369Z wait 2
+2026-12-10T12:54:55.412Z id iv_back
+2026-12-10T12:54:55.782Z waitfor btnMultiselect --timeout 10
+2026-12-10T12:54:56.524Z back 
+2026-12-10T12:54:56.616Z wait 3
+2026-12-10T12:54:59.649Z tap 107 2150
+2026-12-10T12:55:00.033Z wait 3
+2026-12-10T12:55:03.051Z lbl Pembuat Reel Sinematik
+2026-12-10T12:55:03.505Z lbl Pembuat Reel Sinematik
+2026-12-10T12:55:04.878Z waitfor image_template_card --timeout 25
+2026-12-10T12:55:04.984Z wait 2
+2026-12-10T12:55:07.004Z texts TC-111-home
+2026-12-10T12:55:08.075Z id iv_tutorial
+2026-12-10T12:55:08.524Z wait 3
+2026-12-10T12:55:11.566Z texts TC-111-demo
+2026-12-10T12:55:13.161Z id iv_close
+2026-12-10T12:55:14.029Z wait 2
+2026-12-10T12:55:16.075Z tap 200 1330 --on image_template_card
+2026-12-10T12:55:16.256Z waitfor tv_use --timeout 15
+2026-12-10T12:55:26.659Z wait 1
+2026-12-10T12:55:27.684Z texts TC-111-tplpreview
+2026-12-10T12:55:39.724Z drag 540 1600 540 400 250
+2026-12-10T12:55:40.164Z wait 4
+2026-12-10T12:55:44.203Z drag 540 1600 540 400 250
+2026-12-10T12:55:44.667Z wait 4
+2026-12-10T12:55:48.711Z drag 540 1600 540 400 250
+2026-12-10T12:55:49.168Z wait 4
+2026-12-10T12:55:53.213Z drag 540 1600 540 400 250
+2026-12-10T12:55:53.667Z wait 4
+2026-12-10T12:55:57.701Z texts TC-111-tplpreview-6
+2026-12-10T12:56:09.827Z tap 916 2064 --on tv_use
+2026-12-10T12:56:20.267Z waitfor Select --timeout 15
+2026-12-10T12:56:22.008Z tap 180 800
+2026-12-10T12:56:22.451Z wait 2
+2026-12-10T12:56:24.490Z texts TC-111-addmedia-panel
+2026-12-10T12:56:25.426Z tap 934 1862
+2026-12-10T12:56:26.053Z wait 0.6
+2026-12-10T12:56:26.680Z shot TC-111-addmedia-mintoast
+2026-12-10T12:56:27.234Z tap 520 800
+2026-12-10T12:56:27.803Z tap 860 800
+2026-12-10T12:56:28.392Z tap 180 1140
+2026-12-10T12:56:29.628Z tap 520 1140
+2026-12-10T12:56:30.257Z tap 860 1140
+2026-12-10T12:56:31.622Z wait 1
+2026-12-10T12:56:32.653Z tap 180 1480
+2026-12-10T12:56:33.286Z wait 0.6
+2026-12-10T12:56:33.911Z shot TC-111-addmedia-maxtoast
+2026-12-10T12:56:34.468Z wait 2.5
+2026-12-10T12:56:37.004Z tap 934 1862
+2026-12-10T12:56:37.708Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:56:48.180Z texts TC-111-preview
+2026-12-10T12:56:59.044Z record start 20
+2026-12-10T12:56:59.699Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T12:57:09.946Z wait 3.5
+2026-12-10T12:57:13.467Z record stop TC-111-preview-del
+2026-12-10T12:57:19.513Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T12:57:29.869Z waitfor Select --timeout 10
+2026-12-10T12:57:32.018Z tap 180 1480
+2026-12-10T12:57:32.347Z wait 1
+2026-12-10T12:57:33.371Z tap 934 1862
+2026-12-10T12:57:34.018Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:57:46.451Z expect 6/6
+2026-12-10T12:57:58.495Z texts TC-111-pregen
+2026-12-10T12:58:12.911Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-111
+2026-12-10T12:58:12.912Z tap 540 2100
+2026-12-10T12:58:23.398Z wait 5
+2026-12-10T12:58:28.434Z texts TC-111-creditpage
+2026-12-10T12:58:39.745Z back 
+2026-12-10T12:58:50.179Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T12:59:48.277Z run-log set TC-111 Fail
+2026-12-10T12:59:48.425Z case TC-112
+2026-12-10T12:59:48.556Z launch --lang th-TH
+2026-12-10T12:59:49.773Z locale status
+2026-12-10T12:59:50.044Z waitfor Stage_Server --timeout 25
+2026-12-10T12:59:54.521Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-112
+2026-12-10T12:59:54.522Z waitfor Stage_Server --timeout 25
+2026-12-10T12:59:54.894Z wait 3
+2026-12-10T12:59:57.918Z texts TC-112-launcher
+2026-12-10T12:59:59.311Z tap 325 2150
+2026-12-10T12:59:59.770Z wait 4
+2026-12-10T13:00:03.797Z texts TC-112-aimagic
+2026-12-10T13:00:05.243Z id tv_my_artwork_title
+2026-12-10T13:00:06.275Z wait 4
+2026-12-10T13:00:10.324Z texts TC-112-myartwork
+2026-12-10T13:00:11.374Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:00:11.835Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:00:14.219Z wait 2
+2026-12-10T13:00:16.248Z texts TC-112-recenttask
+2026-12-10T13:00:17.392Z els action_pill
+2026-12-10T13:00:20.914Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-112 1794 678 เ
+2026-12-10T13:00:20.916Z tap 900 1794 --on action_pill
+2026-12-10T13:00:21.494Z wait 3
+2026-12-10T13:00:24.532Z texts TC-112-failed-details
+2026-12-10T13:00:25.142Z id action1Button
+2026-12-10T13:00:25.516Z wait 1
+2026-12-10T13:00:26.557Z tap 916 678 --on action_pill
+2026-12-10T13:00:27.013Z waitfor iv_feedback --timeout 15
+2026-12-10T13:00:29.292Z wait 1
+2026-12-10T13:00:30.327Z texts TC-112-result
+2026-12-10T13:00:31.150Z id iv_feedback
+2026-12-10T13:00:31.548Z wait 3
+2026-12-10T13:00:34.598Z texts TC-112-feedback
+2026-12-10T13:00:35.252Z back 
+2026-12-10T13:00:35.363Z wait 2
+2026-12-10T13:00:37.402Z texts TC-112-feedback-leave
+2026-12-10T13:00:37.954Z id action2Button
+2026-12-10T13:00:38.412Z wait 2
+2026-12-10T13:00:40.460Z id iv_back
+2026-12-10T13:00:40.927Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:00:41.644Z back 
+2026-12-10T13:00:42.153Z wait 3
+2026-12-10T13:00:45.187Z tap 107 2150
+2026-12-10T13:00:45.689Z wait 3
+2026-12-10T13:00:48.710Z lbl เครื่องสร้างรีลสไตล์ภาพยนตร์
+2026-12-10T13:00:49.226Z lbl เครื่องสร้างรีลสไตล์ภาพยนตร์
+2026-12-10T13:00:50.503Z waitfor image_template_card --timeout 25
+2026-12-10T13:00:50.578Z wait 2
+2026-12-10T13:00:52.605Z texts TC-112-home
+2026-12-10T13:00:53.758Z id iv_tutorial
+2026-12-10T13:00:54.038Z wait 3
+2026-12-10T13:00:57.062Z texts TC-112-demo
+2026-12-10T13:00:58.698Z id iv_close
+2026-12-10T13:00:59.477Z wait 2
+2026-12-10T13:01:01.518Z tap 200 1330 --on image_template_card
+2026-12-10T13:01:01.694Z waitfor tv_use --timeout 15
+2026-12-10T13:01:01.826Z wait 1
+2026-12-10T13:01:02.844Z texts TC-112-tplpreview
+2026-12-10T13:01:14.509Z drag 540 1600 540 400 250
+2026-12-10T13:01:14.937Z wait 4
+2026-12-10T13:01:18.988Z drag 540 1600 540 400 250
+2026-12-10T13:01:19.428Z wait 4
+2026-12-10T13:01:23.468Z drag 540 1600 540 400 250
+2026-12-10T13:01:23.913Z wait 4
+2026-12-10T13:01:27.967Z drag 540 1600 540 400 250
+2026-12-10T13:01:28.417Z wait 4
+2026-12-10T13:01:32.448Z texts TC-112-tplpreview-6
+2026-12-10T13:01:44.574Z tap 916 2064 --on tv_use
+2026-12-10T13:01:54.953Z waitfor Select --timeout 15
+2026-12-10T13:01:56.720Z tap 180 800
+2026-12-10T13:01:57.211Z wait 2
+2026-12-10T13:01:59.242Z texts TC-112-addmedia-panel
+2026-12-10T13:02:00.437Z tap 934 1862
+2026-12-10T13:02:00.854Z wait 0.6
+2026-12-10T13:02:01.480Z shot TC-112-addmedia-mintoast
+2026-12-10T13:02:02.076Z tap 520 800
+2026-12-10T13:02:02.549Z tap 860 800
+2026-12-10T13:02:03.162Z tap 180 1140
+2026-12-10T13:02:04.526Z tap 520 1140
+2026-12-10T13:02:05.024Z tap 860 1140
+2026-12-10T13:02:06.380Z wait 1
+2026-12-10T13:02:07.408Z tap 180 1480
+2026-12-10T13:02:08.040Z wait 0.6
+2026-12-10T13:02:08.657Z shot TC-112-addmedia-maxtoast
+2026-12-10T13:02:09.208Z wait 2.5
+2026-12-10T13:02:11.737Z tap 934 1862
+2026-12-10T13:02:12.260Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:02:22.670Z texts TC-112-preview
+2026-12-10T13:02:33.549Z record start 20
+2026-12-10T13:02:34.210Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:02:44.520Z wait 3.5
+2026-12-10T13:02:48.038Z record stop TC-112-preview-del
+2026-12-10T13:02:54.091Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:03:04.645Z waitfor Select --timeout 10
+2026-12-10T13:03:06.653Z tap 180 1480
+2026-12-10T13:03:07.248Z wait 1
+2026-12-10T13:03:08.271Z tap 934 1862
+2026-12-10T13:03:08.932Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:03:19.316Z expect 6/6
+2026-12-10T13:03:29.858Z texts TC-112-pregen
+2026-12-10T13:03:44.115Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-112
+2026-12-10T13:03:44.117Z tap 540 2100
+2026-12-10T13:03:54.662Z wait 5
+2026-12-10T13:03:59.687Z texts TC-112-creditpage
+2026-12-10T13:04:11.023Z back 
+2026-12-10T13:04:21.442Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:05:12.719Z run-log set TC-112 Fail
+2026-12-10T13:05:12.854Z case TC-113
+2026-12-10T13:05:12.984Z launch --lang ms-MY
+2026-12-10T13:05:14.229Z locale status
+2026-12-10T13:05:14.447Z waitfor Stage_Server --timeout 25
+2026-12-10T13:05:18.886Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-113
+2026-12-10T13:05:18.887Z waitfor Stage_Server --timeout 25
+2026-12-10T13:05:19.318Z wait 3
+2026-12-10T13:05:22.338Z texts TC-113-launcher
+2026-12-10T13:05:23.442Z tap 325 2150
+2026-12-10T13:05:23.968Z wait 4
+2026-12-10T13:05:27.989Z texts TC-113-aimagic
+2026-12-10T13:05:29.463Z id tv_my_artwork_title
+2026-12-10T13:05:30.369Z wait 4
+2026-12-10T13:05:34.417Z texts TC-113-myartwork
+2026-12-10T13:05:35.459Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:05:35.911Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:05:38.293Z wait 2
+2026-12-10T13:05:40.323Z texts TC-113-recenttask
+2026-12-10T13:05:41.448Z els action_pill
+2026-12-10T13:05:44.634Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-113 1825 709 P
+2026-12-10T13:05:44.636Z tap 900 1825 --on action_pill
+2026-12-10T13:05:45.235Z wait 3
+2026-12-10T13:05:48.273Z texts TC-113-failed-details
+2026-12-10T13:05:48.899Z id action1Button
+2026-12-10T13:05:49.296Z wait 1
+2026-12-10T13:05:50.343Z tap 916 709 --on action_pill
+2026-12-10T13:05:50.722Z waitfor iv_feedback --timeout 15
+2026-12-10T13:05:51.928Z wait 1
+2026-12-10T13:05:52.959Z texts TC-113-result
+2026-12-10T13:05:53.686Z id iv_feedback
+2026-12-10T13:05:54.022Z wait 3
+2026-12-10T13:05:57.069Z texts TC-113-feedback
+2026-12-10T13:05:57.724Z back 
+2026-12-10T13:05:57.841Z wait 2
+2026-12-10T13:05:59.886Z texts TC-113-feedback-leave
+2026-12-10T13:06:00.428Z id action2Button
+2026-12-10T13:06:00.718Z wait 2
+2026-12-10T13:06:02.763Z id iv_back
+2026-12-10T13:06:03.183Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:06:03.966Z back 
+2026-12-10T13:06:04.046Z wait 3
+2026-12-10T13:06:07.080Z tap 107 2150
+2026-12-10T13:06:07.471Z wait 3
+2026-12-10T13:06:10.488Z lbl Pencipta Reel Sinematik
+2026-12-10T13:06:11.299Z lbl Pencipta Reel Sinematik
+2026-12-10T13:06:12.738Z waitfor image_template_card --timeout 25
+2026-12-10T13:06:12.815Z wait 2
+2026-12-10T13:06:14.834Z texts TC-113-home
+2026-12-10T13:06:15.907Z id iv_tutorial
+2026-12-10T13:06:16.119Z wait 3
+2026-12-10T13:06:19.141Z texts TC-113-demo
+2026-12-10T13:06:20.677Z id iv_close
+2026-12-10T13:06:21.464Z wait 2
+2026-12-10T13:06:23.512Z tap 200 1330 --on image_template_card
+2026-12-10T13:06:23.662Z waitfor tv_use --timeout 15
+2026-12-10T13:06:33.815Z wait 1
+2026-12-10T13:06:34.837Z texts TC-113-tplpreview
+2026-12-10T13:06:46.958Z drag 540 1600 540 400 250
+2026-12-10T13:06:47.391Z wait 4
+2026-12-10T13:06:51.420Z drag 540 1600 540 400 250
+2026-12-10T13:06:51.868Z wait 4
+2026-12-10T13:06:55.913Z drag 540 1600 540 400 250
+2026-12-10T13:06:56.359Z wait 4
+2026-12-10T13:07:00.399Z drag 540 1600 540 400 250
+2026-12-10T13:07:00.858Z wait 4
+2026-12-10T13:07:04.890Z texts TC-113-tplpreview-6
+2026-12-10T13:07:17.015Z tap 916 2064 --on tv_use
+2026-12-10T13:07:27.320Z waitfor Select --timeout 15
+2026-12-10T13:07:29.227Z tap 180 800
+2026-12-10T13:07:29.729Z wait 2
+2026-12-10T13:07:31.748Z texts TC-113-addmedia-panel
+2026-12-10T13:07:32.869Z tap 934 1862
+2026-12-10T13:07:33.507Z wait 0.6
+2026-12-10T13:07:34.135Z shot TC-113-addmedia-mintoast
+2026-12-10T13:07:34.663Z tap 520 800
+2026-12-10T13:07:35.334Z tap 860 800
+2026-12-10T13:07:35.892Z tap 180 1140
+2026-12-10T13:07:37.234Z tap 520 1140
+2026-12-10T13:07:37.829Z tap 860 1140
+2026-12-10T13:07:39.112Z wait 1
+2026-12-10T13:07:40.138Z tap 180 1480
+2026-12-10T13:07:40.824Z wait 0.6
+2026-12-10T13:07:41.450Z shot TC-113-addmedia-maxtoast
+2026-12-10T13:07:42.013Z wait 2.5
+2026-12-10T13:07:44.538Z tap 934 1862
+2026-12-10T13:07:45.217Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:07:55.616Z texts TC-113-preview
+2026-12-10T13:08:06.588Z record start 20
+2026-12-10T13:08:07.244Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:08:17.553Z wait 3.5
+2026-12-10T13:08:21.078Z record stop TC-113-preview-del
+2026-12-10T13:08:27.082Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:08:37.417Z waitfor Select --timeout 10
+2026-12-10T13:08:39.143Z tap 180 1480
+2026-12-10T13:08:39.566Z wait 1
+2026-12-10T13:08:40.586Z tap 934 1862
+2026-12-10T13:08:41.310Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:08:51.653Z expect 6/6
+2026-12-10T13:09:03.448Z texts TC-113-pregen
+2026-12-10T13:09:18.032Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-113
+2026-12-10T13:09:18.033Z tap 540 2100
+2026-12-10T13:09:28.485Z wait 5
+2026-12-10T13:09:33.518Z texts TC-113-creditpage
+2026-12-10T13:09:44.820Z back 
+2026-12-10T13:09:55.190Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:10:33.916Z run-log set TC-113 Fail
+2026-12-10T13:10:34.053Z case TC-114
+2026-12-10T13:10:34.183Z launch --lang hi-IN
+2026-12-10T13:10:35.477Z locale status
+2026-12-10T13:10:35.681Z waitfor Stage_Server --timeout 25
+2026-12-10T13:10:39.704Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-114
+2026-12-10T13:10:39.705Z waitfor Stage_Server --timeout 25
+2026-12-10T13:10:40.161Z wait 3
+2026-12-10T13:10:43.186Z texts TC-114-launcher
+2026-12-10T13:10:44.735Z tap 325 2150
+2026-12-10T13:10:45.079Z wait 4
+2026-12-10T13:10:49.111Z texts TC-114-aimagic
+2026-12-10T13:10:50.453Z id tv_my_artwork_title
+2026-12-10T13:10:51.486Z wait 4
+2026-12-10T13:10:55.529Z texts TC-114-myartwork
+2026-12-10T13:10:56.533Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:10:56.979Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:10:58.275Z wait 2
+2026-12-10T13:11:00.309Z texts TC-114-recenttask
+2026-12-10T13:11:01.342Z els action_pill
+2026-12-10T13:11:05.074Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-114 1795 679 स
+2026-12-10T13:11:05.076Z tap 900 1795 --on action_pill
+2026-12-10T13:11:05.497Z wait 3
+2026-12-10T13:11:08.551Z texts TC-114-failed-details
+2026-12-10T13:11:09.186Z id action1Button
+2026-12-10T13:11:09.533Z wait 1
+2026-12-10T13:11:10.583Z tap 916 679 --on action_pill
+2026-12-10T13:11:11.091Z waitfor iv_feedback --timeout 15
+2026-12-10T13:11:13.548Z wait 1
+2026-12-10T13:11:14.580Z texts TC-114-result
+2026-12-10T13:11:15.425Z id iv_feedback
+2026-12-10T13:11:15.817Z wait 3
+2026-12-10T13:11:18.857Z texts TC-114-feedback
+2026-12-10T13:11:19.509Z back 
+2026-12-10T13:11:19.638Z wait 2
+2026-12-10T13:11:21.682Z texts TC-114-feedback-leave
+2026-12-10T13:11:22.217Z id action2Button
+2026-12-10T13:11:22.627Z wait 2
+2026-12-10T13:11:24.668Z id iv_back
+2026-12-10T13:11:25.048Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:11:25.834Z back 
+2026-12-10T13:11:26.355Z wait 3
+2026-12-10T13:11:29.389Z tap 107 2150
+2026-12-10T13:11:29.819Z wait 3
+2026-12-10T13:11:32.840Z lbl सिनेमैटिक रील क्रिएटर
+2026-12-10T13:11:33.407Z lbl सिनेमैटिक रील क्रिएटर
+2026-12-10T13:11:35.213Z waitfor image_template_card --timeout 25
+2026-12-10T13:11:35.297Z wait 2
+2026-12-10T13:11:37.315Z texts TC-114-home
+2026-12-10T13:11:38.378Z id iv_tutorial
+2026-12-10T13:11:38.775Z wait 3
+2026-12-10T13:11:41.795Z texts TC-114-demo
+2026-12-10T13:11:43.363Z id iv_close
+2026-12-10T13:11:44.042Z wait 2
+2026-12-10T13:11:46.086Z tap 200 1330 --on image_template_card
+2026-12-10T13:11:46.244Z waitfor tv_use --timeout 15
+2026-12-10T13:11:56.546Z wait 1
+2026-12-10T13:11:57.563Z texts TC-114-tplpreview
+2026-12-10T13:12:09.679Z drag 540 1600 540 400 250
+2026-12-10T13:12:10.115Z wait 4
+2026-12-10T13:12:14.144Z drag 540 1600 540 400 250
+2026-12-10T13:12:14.593Z wait 4
+2026-12-10T13:12:18.645Z drag 540 1600 540 400 250
+2026-12-10T13:12:19.093Z wait 4
+2026-12-10T13:12:23.132Z drag 540 1600 540 400 250
+2026-12-10T13:12:23.578Z wait 4
+2026-12-10T13:12:27.623Z texts TC-114-tplpreview-6
+2026-12-10T13:12:39.722Z tap 916 2064 --on tv_use
+2026-12-10T13:12:50.089Z waitfor Select --timeout 15
+2026-12-10T13:12:51.454Z tap 180 800
+2026-12-10T13:12:51.730Z wait 2
+2026-12-10T13:12:53.765Z texts TC-114-addmedia-panel
+2026-12-10T13:12:54.840Z tap 934 1862
+2026-12-10T13:12:55.618Z wait 0.6
+2026-12-10T13:12:56.242Z shot TC-114-addmedia-mintoast
+2026-12-10T13:12:56.825Z tap 520 800
+2026-12-10T13:12:57.406Z tap 860 800
+2026-12-10T13:12:57.962Z tap 180 1140
+2026-12-10T13:12:59.288Z tap 520 1140
+2026-12-10T13:13:00.034Z tap 860 1140
+2026-12-10T13:13:01.158Z wait 1
+2026-12-10T13:13:02.186Z tap 180 1480
+2026-12-10T13:13:03.095Z wait 0.6
+2026-12-10T13:13:03.717Z shot TC-114-addmedia-maxtoast
+2026-12-10T13:13:04.269Z wait 2.5
+2026-12-10T13:13:06.802Z tap 934 1862
+2026-12-10T13:13:07.547Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:13:17.860Z texts TC-114-preview
+2026-12-10T13:13:28.777Z record start 20
+2026-12-10T13:13:29.489Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:13:39.980Z wait 3.5
+2026-12-10T13:13:43.502Z record stop TC-114-preview-del
+2026-12-10T13:13:49.458Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:13:59.895Z waitfor Select --timeout 10
+2026-12-10T13:14:01.674Z tap 180 1480
+2026-12-10T13:14:02.146Z wait 1
+2026-12-10T13:14:03.172Z tap 934 1862
+2026-12-10T13:14:03.799Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:14:16.282Z expect 6/6
+2026-12-10T13:14:27.636Z texts TC-114-pregen
+2026-12-10T13:14:42.977Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-114
+2026-12-10T13:14:42.978Z tap 540 2100
+2026-12-10T13:14:53.385Z wait 5
+2026-12-10T13:14:58.414Z texts TC-114-creditpage
+2026-12-10T13:15:09.716Z back 
+2026-12-10T13:15:20.137Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:15:56.039Z run-log set TC-114 Fail
+2026-12-10T13:15:56.174Z case TC-115
+2026-12-10T13:15:56.303Z launch --lang es-MX
+2026-12-10T13:15:57.639Z locale status
+2026-12-10T13:15:57.860Z waitfor Stage_Server --timeout 25
+2026-12-10T13:16:01.782Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-115
+2026-12-10T13:16:01.784Z waitfor Stage_Server --timeout 25
+2026-12-10T13:16:02.188Z wait 3
+2026-12-10T13:16:05.219Z texts TC-115-launcher
+2026-12-10T13:16:06.711Z tap 325 2150
+2026-12-10T13:16:07.296Z wait 4
+2026-12-10T13:16:11.318Z texts TC-115-aimagic
+2026-12-10T13:16:12.606Z id tv_my_artwork_title
+2026-12-10T13:16:13.642Z wait 4
+2026-12-10T13:16:17.680Z texts TC-115-myartwork
+2026-12-10T13:16:18.787Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:16:19.288Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:16:20.635Z wait 2
+2026-12-10T13:16:22.666Z texts TC-115-recenttask
+2026-12-10T13:16:23.689Z els action_pill
+2026-12-10T13:16:26.682Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-115 1825 709 C
+2026-12-10T13:16:26.684Z tap 900 1825 --on action_pill
+2026-12-10T13:16:27.272Z wait 3
+2026-12-10T13:16:30.317Z texts TC-115-failed-details
+2026-12-10T13:16:30.953Z id action1Button
+2026-12-10T13:16:31.389Z wait 1
+2026-12-10T13:16:32.427Z tap 916 709 --on action_pill
+2026-12-10T13:16:32.862Z waitfor iv_feedback --timeout 15
+2026-12-10T13:16:35.091Z wait 1
+2026-12-10T13:16:36.125Z texts TC-115-result
+2026-12-10T13:16:36.999Z id iv_feedback
+2026-12-10T13:16:37.385Z wait 3
+2026-12-10T13:16:40.435Z texts TC-115-feedback
+2026-12-10T13:16:41.111Z back 
+2026-12-10T13:16:41.223Z wait 2
+2026-12-10T13:16:43.251Z texts TC-115-feedback-leave
+2026-12-10T13:16:43.780Z id action2Button
+2026-12-10T13:16:44.189Z wait 2
+2026-12-10T13:16:46.231Z id iv_back
+2026-12-10T13:16:46.635Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:16:48.922Z back 
+2026-12-10T13:16:49.033Z wait 3
+2026-12-10T13:16:52.074Z tap 107 2150
+2026-12-10T13:16:52.477Z wait 3
+2026-12-10T13:16:55.495Z lbl Creador de reels
+2026-12-10T13:16:55.802Z lbl Creador de Reels
+2026-12-10T13:16:57.086Z waitfor image_template_card --timeout 25
+2026-12-10T13:16:57.183Z wait 2
+2026-12-10T13:16:59.208Z texts TC-115-home
+2026-12-10T13:17:00.270Z id iv_tutorial
+2026-12-10T13:17:00.530Z wait 3
+2026-12-10T13:17:03.563Z texts TC-115-demo
+2026-12-10T13:17:05.281Z id iv_close
+2026-12-10T13:17:06.054Z wait 2
+2026-12-10T13:17:08.087Z tap 200 1330 --on image_template_card
+2026-12-10T13:17:08.242Z waitfor tv_use --timeout 15
+2026-12-10T13:17:08.344Z wait 1
+2026-12-10T13:17:09.361Z texts TC-115-tplpreview
+2026-12-10T13:17:20.991Z drag 540 1600 540 400 250
+2026-12-10T13:17:21.421Z wait 4
+2026-12-10T13:17:25.451Z drag 540 1600 540 400 250
+2026-12-10T13:17:25.890Z wait 4
+2026-12-10T13:17:29.921Z drag 540 1600 540 400 250
+2026-12-10T13:17:30.375Z wait 4
+2026-12-10T13:17:34.406Z drag 540 1600 540 400 250
+2026-12-10T13:17:34.860Z wait 4
+2026-12-10T13:17:38.892Z texts TC-115-tplpreview-6
+2026-12-10T13:17:50.847Z tap 916 2064 --on tv_use
+2026-12-10T13:18:01.263Z waitfor Select --timeout 15
+2026-12-10T13:18:03.099Z tap 180 800
+2026-12-10T13:18:03.580Z wait 2
+2026-12-10T13:18:05.609Z texts TC-115-addmedia-panel
+2026-12-10T13:18:06.771Z tap 934 1862
+2026-12-10T13:18:07.500Z wait 0.6
+2026-12-10T13:18:08.124Z shot TC-115-addmedia-mintoast
+2026-12-10T13:18:08.679Z tap 520 800
+2026-12-10T13:18:09.358Z tap 860 800
+2026-12-10T13:18:09.941Z tap 180 1140
+2026-12-10T13:18:11.228Z tap 520 1140
+2026-12-10T13:18:11.899Z tap 860 1140
+2026-12-10T13:18:13.206Z wait 1
+2026-12-10T13:18:14.235Z tap 180 1480
+2026-12-10T13:18:15.019Z wait 0.6
+2026-12-10T13:18:15.651Z shot TC-115-addmedia-maxtoast
+2026-12-10T13:18:16.217Z wait 2.5
+2026-12-10T13:18:18.751Z tap 934 1862
+2026-12-10T13:18:19.298Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:18:29.751Z texts TC-115-preview
+2026-12-10T13:18:40.662Z record start 20
+2026-12-10T13:18:41.373Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:18:51.732Z wait 3.5
+2026-12-10T13:18:55.247Z record stop TC-115-preview-del
+2026-12-10T13:19:01.323Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:19:11.768Z waitfor Select --timeout 10
+2026-12-10T13:19:13.675Z tap 180 1480
+2026-12-10T13:19:14.204Z wait 1
+2026-12-10T13:19:15.230Z tap 934 1862
+2026-12-10T13:19:15.944Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:19:28.535Z expect 6/6
+2026-12-10T13:19:39.604Z texts TC-115-pregen
+2026-12-10T13:19:55.527Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-115
+2026-12-10T13:19:55.528Z tap 540 2100
+2026-12-10T13:20:05.967Z wait 5
+2026-12-10T13:20:10.991Z texts TC-115-creditpage
+2026-12-10T13:20:22.265Z back 
+2026-12-10T13:20:32.709Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:21:10.454Z run-log set TC-115 Fail
+2026-12-10T13:21:10.589Z locale reset
+2026-12-10T13:21:11.026Z launch 
+2026-12-10T13:21:12.361Z locale status
+2026-12-10T13:21:12.542Z pull-logs MUI-NLD-ESM
+2026-12-10T13:22:42.371Z restart 
+2026-12-10T13:22:49.766Z logcat start
+2026-12-10T13:22:49.897Z build 
+2026-12-10T13:22:50.246Z case TC-116
+2026-12-10T13:22:50.377Z launch --lang ar-SA
+2026-12-10T13:22:51.529Z locale status
+2026-12-10T13:22:53.657Z waitfor Stage_Server --timeout 25
+2026-12-10T13:22:57.651Z texts TC-116-launcher
+2026-12-10T13:23:03.355Z lbl منشئ الريلز
+2026-12-10T13:23:04.013Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T13:23:05.395Z wait 2
+2026-12-10T13:23:07.612Z texts TC-116-home
+2026-12-10T13:23:09.132Z source 
+2026-12-10T13:23:13.625Z back 
+2026-12-10T13:23:13.908Z wait 2
+2026-12-10T13:23:16.128Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-116
+2026-12-10T13:23:16.130Z waitfor Stage_Server --timeout 25
+2026-12-10T13:23:16.574Z wait 3
+2026-12-10T13:23:19.596Z texts TC-116-launcher
+2026-12-10T13:23:20.969Z tap 325 2150
+2026-12-10T13:23:21.493Z wait 4
+2026-12-10T13:23:25.521Z texts TC-116-aimagic
+2026-12-10T13:23:26.861Z id tv_my_artwork_title
+2026-12-10T13:23:27.983Z wait 4
+2026-12-10T13:23:32.045Z texts TC-116-myartwork
+2026-12-10T13:23:33.092Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:23:33.569Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:23:34.838Z wait 2
+2026-12-10T13:23:36.865Z texts TC-116-recenttask
+2026-12-10T13:23:37.862Z els action_pill
+2026-12-10T13:23:45.899Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-116 1815 699 م
+2026-12-10T13:23:45.901Z tap 900 1815 --on action_pill
+2026-12-10T13:23:46.371Z wait 3
+2026-12-10T13:23:49.408Z texts TC-116-failed-details
+2026-12-10T13:23:50.008Z id action1Button
+2026-12-10T13:23:50.425Z wait 1
+2026-12-10T13:23:51.475Z tap 916 699 --on action_pill
+2026-12-10T13:23:51.828Z waitfor iv_feedback --timeout 15
+2026-12-10T13:23:53.127Z wait 1
+2026-12-10T13:23:54.165Z texts TC-116-result
+2026-12-10T13:23:55.068Z id iv_feedback
+2026-12-10T13:23:55.488Z wait 3
+2026-12-10T13:23:58.536Z texts TC-116-feedback
+2026-12-10T13:23:59.202Z back 
+2026-12-10T13:23:59.313Z wait 2
+2026-12-10T13:24:01.365Z texts TC-116-feedback-leave
+2026-12-10T13:24:01.874Z id action2Button
+2026-12-10T13:24:02.307Z wait 2
+2026-12-10T13:24:04.348Z id iv_back
+2026-12-10T13:24:04.745Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:24:05.517Z back 
+2026-12-10T13:24:05.632Z wait 3
+2026-12-10T13:24:08.668Z tap 107 2150
+2026-12-10T13:24:09.134Z wait 3
+2026-12-10T13:24:12.152Z lbl منشئ الريلز
+2026-12-10T13:24:12.542Z lbl منشئ الريلز
+2026-12-10T13:24:13.775Z waitfor image_template_card --timeout 25
+2026-12-10T13:24:13.897Z wait 2
+2026-12-10T13:24:15.919Z texts TC-116-home
+2026-12-10T13:24:16.990Z id iv_tutorial
+2026-12-10T13:24:17.508Z wait 3
+2026-12-10T13:24:20.570Z texts TC-116-demo
+2026-12-10T13:24:22.285Z id iv_close
+2026-12-10T13:24:22.985Z wait 2
+2026-12-10T13:24:25.035Z tap 200 1330 --on image_template_card
+2026-12-10T13:24:25.212Z waitfor tv_use --timeout 15
+2026-12-10T13:24:35.478Z wait 1
+2026-12-10T13:24:36.500Z texts TC-116-tplpreview
+2026-12-10T13:24:48.577Z drag 540 1600 540 400 250
+2026-12-10T13:24:49.011Z wait 4
+2026-12-10T13:24:53.065Z drag 540 1600 540 400 250
+2026-12-10T13:24:53.501Z wait 4
+2026-12-10T13:24:57.555Z drag 540 1600 540 400 250
+2026-12-10T13:24:58.004Z wait 4
+2026-12-10T13:25:02.044Z drag 540 1600 540 400 250
+2026-12-10T13:25:02.500Z wait 4
+2026-12-10T13:25:06.550Z texts TC-116-tplpreview-6
+2026-12-10T13:25:18.611Z tap 916 2064 --on tv_use
+2026-12-10T13:25:28.965Z waitfor Select --timeout 15
+2026-12-10T13:25:30.658Z tap 180 800
+2026-12-10T13:25:31.060Z wait 2
+2026-12-10T13:25:33.092Z texts TC-116-addmedia-panel
+2026-12-10T13:25:34.210Z tap 934 1862
+2026-12-10T13:25:35.059Z wait 0.6
+2026-12-10T13:25:35.705Z shot TC-116-addmedia-mintoast
+2026-12-10T13:25:36.228Z tap 520 800
+2026-12-10T13:25:36.843Z tap 860 800
+2026-12-10T13:25:37.477Z tap 180 1140
+2026-12-10T13:25:38.836Z tap 520 1140
+2026-12-10T13:25:40.073Z tap 860 1140
+2026-12-10T13:25:41.316Z wait 1
+2026-12-10T13:25:42.349Z tap 180 1480
+2026-12-10T13:25:42.893Z wait 0.6
+2026-12-10T13:25:43.518Z shot TC-116-addmedia-maxtoast
+2026-12-10T13:25:44.090Z wait 2.5
+2026-12-10T13:25:46.621Z tap 934 1862
+2026-12-10T13:25:47.170Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:25:57.466Z texts TC-116-preview
+2026-12-10T13:26:08.337Z record start 20
+2026-12-10T13:26:09.149Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:26:19.600Z wait 3.5
+2026-12-10T13:26:23.122Z record stop TC-116-preview-del
+2026-12-10T13:26:29.134Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:26:39.633Z waitfor Select --timeout 10
+2026-12-10T13:26:41.621Z tap 180 1480
+2026-12-10T13:26:42.159Z wait 1
+2026-12-10T13:26:43.189Z tap 934 1862
+2026-12-10T13:26:43.928Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:26:56.367Z expect 6/6
+2026-12-10T13:27:10.212Z texts TC-116-pregen
+2026-12-10T13:27:21.272Z els reelCreatorPreviewCredit
+2026-12-10T13:27:34.212Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-116
+2026-12-10T13:27:34.214Z tap 540 2100
+2026-12-10T13:27:44.705Z wait 5
+2026-12-10T13:27:49.735Z texts TC-116-creditpage
+2026-12-10T13:28:00.981Z back 
+2026-12-10T13:28:11.440Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:29:19.235Z run-log set TC-116 Fail
+2026-12-10T13:29:22.777Z case TC-117
+2026-12-10T13:29:22.907Z launch --lang vi-VN
+2026-12-10T13:29:24.220Z locale status
+2026-12-10T13:29:24.429Z waitfor Stage_Server --timeout 25
+2026-12-10T13:29:29.998Z texts TC-117-launcher
+2026-12-10T13:29:34.118Z lbl Trình tạo reel điện ảnh
+2026-12-10T13:29:34.886Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T13:29:36.243Z wait 2
+2026-12-10T13:29:38.460Z texts TC-117-home
+2026-12-10T13:29:39.965Z back 
+2026-12-10T13:29:40.198Z wait 2
+2026-12-10T13:29:42.424Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-117
+2026-12-10T13:29:42.426Z waitfor Stage_Server --timeout 25
+2026-12-10T13:29:42.741Z wait 3
+2026-12-10T13:29:45.766Z texts TC-117-launcher
+2026-12-10T13:29:47.168Z tap 325 2150
+2026-12-10T13:29:47.805Z wait 4
+2026-12-10T13:29:51.833Z texts TC-117-aimagic
+2026-12-10T13:29:53.231Z id tv_my_artwork_title
+2026-12-10T13:29:54.230Z wait 4
+2026-12-10T13:29:58.277Z texts TC-117-myartwork
+2026-12-10T13:29:59.274Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:29:59.761Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:30:02.145Z wait 2
+2026-12-10T13:30:04.164Z texts TC-117-recenttask
+2026-12-10T13:30:05.321Z els action_pill
+2026-12-10T13:30:09.117Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-117 1825 709 T
+2026-12-10T13:30:09.119Z tap 900 1825 --on action_pill
+2026-12-10T13:30:09.610Z wait 3
+2026-12-10T13:30:12.650Z texts TC-117-failed-details
+2026-12-10T13:30:13.257Z id action1Button
+2026-12-10T13:30:13.680Z wait 1
+2026-12-10T13:30:14.725Z tap 916 709 --on action_pill
+2026-12-10T13:30:15.061Z waitfor iv_feedback --timeout 15
+2026-12-10T13:30:16.372Z wait 1
+2026-12-10T13:30:17.407Z texts TC-117-result
+2026-12-10T13:30:18.221Z id iv_feedback
+2026-12-10T13:30:18.645Z wait 3
+2026-12-10T13:30:21.699Z texts TC-117-feedback
+2026-12-10T13:30:22.322Z back 
+2026-12-10T13:30:22.413Z wait 2
+2026-12-10T13:30:24.460Z texts TC-117-feedback-leave
+2026-12-10T13:30:24.974Z id action2Button
+2026-12-10T13:30:25.339Z wait 2
+2026-12-10T13:30:27.388Z id iv_back
+2026-12-10T13:30:28.403Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:30:28.588Z back 
+2026-12-10T13:30:29.111Z wait 3
+2026-12-10T13:30:32.147Z tap 107 2150
+2026-12-10T13:30:32.604Z wait 3
+2026-12-10T13:30:35.625Z lbl Trình tạo reel điện ảnh
+2026-12-10T13:30:36.021Z lbl Trình tạo reel điện ảnh
+2026-12-10T13:30:37.314Z waitfor image_template_card --timeout 25
+2026-12-10T13:30:37.427Z wait 2
+2026-12-10T13:30:39.448Z texts TC-117-home
+2026-12-10T13:30:40.503Z id iv_tutorial
+2026-12-10T13:30:40.754Z wait 3
+2026-12-10T13:30:43.778Z texts TC-117-demo
+2026-12-10T13:30:45.337Z id iv_close
+2026-12-10T13:30:45.956Z wait 2
+2026-12-10T13:30:48.006Z tap 200 1330 --on image_template_card
+2026-12-10T13:30:48.222Z waitfor tv_use --timeout 15
+2026-12-10T13:30:48.310Z wait 1
+2026-12-10T13:30:49.327Z texts TC-117-tplpreview
+2026-12-10T13:31:00.982Z drag 540 1600 540 400 250
+2026-12-10T13:31:01.412Z wait 4
+2026-12-10T13:31:05.449Z drag 540 1600 540 400 250
+2026-12-10T13:31:05.907Z wait 4
+2026-12-10T13:31:09.948Z drag 540 1600 540 400 250
+2026-12-10T13:31:10.406Z wait 4
+2026-12-10T13:31:14.446Z drag 540 1600 540 400 250
+2026-12-10T13:31:14.913Z wait 4
+2026-12-10T13:31:18.954Z texts TC-117-tplpreview-6
+2026-12-10T13:31:30.957Z tap 916 2064 --on tv_use
+2026-12-10T13:31:41.236Z waitfor Select --timeout 15
+2026-12-10T13:31:43.150Z tap 180 800
+2026-12-10T13:31:43.595Z wait 2
+2026-12-10T13:31:45.626Z texts TC-117-addmedia-panel
+2026-12-10T13:31:46.795Z tap 934 1862
+2026-12-10T13:31:47.365Z wait 0.6
+2026-12-10T13:31:47.986Z shot TC-117-addmedia-mintoast
+2026-12-10T13:31:48.530Z tap 520 800
+2026-12-10T13:31:49.106Z tap 860 800
+2026-12-10T13:31:49.780Z tap 180 1140
+2026-12-10T13:31:50.916Z tap 520 1140
+2026-12-10T13:31:51.400Z tap 860 1140
+2026-12-10T13:31:52.752Z wait 1
+2026-12-10T13:31:53.785Z tap 180 1480
+2026-12-10T13:31:54.508Z wait 0.6
+2026-12-10T13:31:55.136Z shot TC-117-addmedia-maxtoast
+2026-12-10T13:31:55.698Z wait 2.5
+2026-12-10T13:31:58.230Z tap 934 1862
+2026-12-10T13:31:59.035Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:32:11.559Z texts TC-117-preview
+2026-12-10T13:32:22.405Z record start 20
+2026-12-10T13:32:23.075Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:32:33.521Z wait 3.5
+2026-12-10T13:32:37.050Z record stop TC-117-preview-del
+2026-12-10T13:32:43.093Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:32:53.465Z waitfor Select --timeout 10
+2026-12-10T13:32:55.378Z tap 180 1480
+2026-12-10T13:32:55.977Z wait 1
+2026-12-10T13:32:56.999Z tap 934 1862
+2026-12-10T13:32:57.814Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:33:08.161Z expect 6/6
+2026-12-10T13:33:18.899Z texts TC-117-pregen
+2026-12-10T13:33:35.573Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-117
+2026-12-10T13:33:35.575Z tap 540 2100
+2026-12-10T13:33:46.008Z wait 5
+2026-12-10T13:33:51.035Z texts TC-117-creditpage
+2026-12-10T13:34:02.348Z back 
+2026-12-10T13:34:12.713Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:34:51.688Z run-log set TC-117 Fail
+2026-12-10T13:34:55.055Z case TC-118
+2026-12-10T13:34:55.183Z launch --lang pl-PL
+2026-12-10T13:34:56.545Z locale status
+2026-12-10T13:34:56.770Z waitfor Stage_Server --timeout 25
+2026-12-10T13:35:02.636Z texts TC-118-launcher
+2026-12-10T13:35:06.663Z lbl Filmowe rolki
+2026-12-10T13:35:07.137Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T13:35:08.611Z wait 2
+2026-12-10T13:35:10.833Z texts TC-118-home
+2026-12-10T13:35:12.342Z back 
+2026-12-10T13:35:12.601Z wait 2
+2026-12-10T13:35:14.819Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-118
+2026-12-10T13:35:14.821Z waitfor Stage_Server --timeout 25
+2026-12-10T13:35:15.245Z wait 3
+2026-12-10T13:35:18.269Z texts TC-118-launcher
+2026-12-10T13:35:19.427Z tap 325 2150
+2026-12-10T13:35:19.859Z wait 4
+2026-12-10T13:35:23.874Z texts TC-118-aimagic
+2026-12-10T13:35:25.238Z id tv_my_artwork_title
+2026-12-10T13:35:26.141Z wait 4
+2026-12-10T13:35:30.193Z texts TC-118-myartwork
+2026-12-10T13:35:31.281Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:35:31.699Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:35:33.076Z wait 2
+2026-12-10T13:35:35.105Z texts TC-118-recenttask
+2026-12-10T13:35:36.257Z els action_pill
+2026-12-10T13:35:39.072Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-118 1825 709 F
+2026-12-10T13:35:39.074Z tap 900 1825 --on action_pill
+2026-12-10T13:35:39.583Z wait 3
+2026-12-10T13:35:42.621Z texts TC-118-failed-details
+2026-12-10T13:35:43.246Z id action1Button
+2026-12-10T13:35:43.662Z wait 1
+2026-12-10T13:35:44.720Z tap 916 709 --on action_pill
+2026-12-10T13:35:45.144Z waitfor iv_feedback --timeout 15
+2026-12-10T13:35:47.380Z wait 1
+2026-12-10T13:35:48.409Z texts TC-118-result
+2026-12-10T13:35:49.263Z id iv_feedback
+2026-12-10T13:35:49.627Z wait 3
+2026-12-10T13:35:52.670Z texts TC-118-feedback
+2026-12-10T13:35:53.304Z back 
+2026-12-10T13:35:53.401Z wait 2
+2026-12-10T13:35:55.445Z texts TC-118-feedback-leave
+2026-12-10T13:35:55.994Z id action2Button
+2026-12-10T13:35:56.428Z wait 2
+2026-12-10T13:35:58.465Z id iv_back
+2026-12-10T13:35:58.789Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:35:59.539Z back 
+2026-12-10T13:35:59.606Z wait 3
+2026-12-10T13:36:02.634Z tap 107 2150
+2026-12-10T13:36:03.041Z wait 3
+2026-12-10T13:36:06.065Z lbl Filmowe rolki
+2026-12-10T13:36:06.676Z lbl Filmowe rolki
+2026-12-10T13:36:07.903Z waitfor image_template_card --timeout 25
+2026-12-10T13:36:07.997Z wait 2
+2026-12-10T13:36:10.021Z texts TC-118-home
+2026-12-10T13:36:11.203Z id iv_tutorial
+2026-12-10T13:36:12.436Z wait 3
+2026-12-10T13:36:15.479Z texts TC-118-demo
+2026-12-10T13:36:17.026Z id iv_close
+2026-12-10T13:36:17.746Z wait 2
+2026-12-10T13:36:19.782Z tap 200 1330 --on image_template_card
+2026-12-10T13:36:19.947Z waitfor tv_use --timeout 15
+2026-12-10T13:36:20.050Z wait 1
+2026-12-10T13:36:21.067Z texts TC-118-tplpreview
+2026-12-10T13:36:32.528Z drag 540 1600 540 400 250
+2026-12-10T13:36:32.950Z wait 4
+2026-12-10T13:36:36.975Z drag 540 1600 540 400 250
+2026-12-10T13:36:37.431Z wait 4
+2026-12-10T13:36:41.463Z drag 540 1600 540 400 250
+2026-12-10T13:36:41.915Z wait 4
+2026-12-10T13:36:45.960Z drag 540 1600 540 400 250
+2026-12-10T13:36:46.412Z wait 4
+2026-12-10T13:36:50.448Z texts TC-118-tplpreview-6
+2026-12-10T13:37:02.543Z tap 916 2064 --on tv_use
+2026-12-10T13:37:12.890Z waitfor Select --timeout 15
+2026-12-10T13:37:14.543Z tap 180 800
+2026-12-10T13:37:15.037Z wait 2
+2026-12-10T13:37:17.067Z texts TC-118-addmedia-panel
+2026-12-10T13:37:18.044Z tap 934 1862
+2026-12-10T13:37:18.827Z wait 0.6
+2026-12-10T13:37:19.465Z shot TC-118-addmedia-mintoast
+2026-12-10T13:37:20.023Z tap 520 800
+2026-12-10T13:37:20.527Z tap 860 800
+2026-12-10T13:37:21.057Z tap 180 1140
+2026-12-10T13:37:22.392Z tap 520 1140
+2026-12-10T13:37:22.923Z tap 860 1140
+2026-12-10T13:37:24.278Z wait 1
+2026-12-10T13:37:25.310Z tap 180 1480
+2026-12-10T13:37:26.122Z wait 0.6
+2026-12-10T13:37:26.747Z shot TC-118-addmedia-maxtoast
+2026-12-10T13:37:27.290Z wait 2.5
+2026-12-10T13:37:29.822Z tap 934 1862
+2026-12-10T13:37:30.502Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:37:40.829Z texts TC-118-preview
+2026-12-10T13:37:51.627Z record start 20
+2026-12-10T13:37:52.279Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:38:02.747Z wait 3.5
+2026-12-10T13:38:06.268Z record stop TC-118-preview-del
+2026-12-10T13:38:12.246Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:38:12.965Z texts TC-118-pregen
+2026-12-10T13:38:13.218Z restart (auto, after: HTTP 500: unknown error 'GET /session/7a5f3cdf-a07e-4bc3-934)
+2026-12-10T13:38:35.090Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:38:45.805Z waitfor Select --timeout 10
+2026-12-10T13:38:47.542Z tap 180 1480
+2026-12-10T13:38:48.360Z wait 1
+2026-12-10T13:38:49.599Z tap 934 1862
+2026-12-10T13:38:50.648Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:39:01.224Z texts TC-118-pregen
+2026-12-10T13:39:17.206Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-118
+2026-12-10T13:39:17.208Z tap 540 2100
+2026-12-10T13:39:27.686Z wait 5
+2026-12-10T13:39:32.713Z texts TC-118-creditpage
+2026-12-10T13:39:43.984Z back 
+2026-12-10T13:39:54.361Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:40:36.998Z run-log set TC-118 Fail
+2026-12-10T13:40:40.151Z case TC-119
+2026-12-10T13:40:40.282Z launch --lang tr-TR
+2026-12-10T13:40:41.713Z locale status
+2026-12-10T13:40:41.947Z waitfor Stage_Server --timeout 25
+2026-12-10T13:40:48.093Z texts TC-119-launcher
+2026-12-10T13:40:52.218Z lbl Sinematik Reel Oluşturucu
+2026-12-10T13:40:52.898Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T13:40:54.258Z wait 2
+2026-12-10T13:40:56.482Z texts TC-119-home
+2026-12-10T13:40:57.978Z back 
+2026-12-10T13:40:58.254Z wait 2
+2026-12-10T13:41:00.480Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-119
+2026-12-10T13:41:00.482Z waitfor Stage_Server --timeout 25
+2026-12-10T13:41:00.876Z wait 3
+2026-12-10T13:41:03.907Z texts TC-119-launcher
+2026-12-10T13:41:05.408Z tap 325 2150
+2026-12-10T13:41:05.884Z wait 4
+2026-12-10T13:41:09.906Z texts TC-119-aimagic
+2026-12-10T13:41:11.275Z id tv_my_artwork_title
+2026-12-10T13:41:11.553Z wait 4
+2026-12-10T13:41:15.590Z texts TC-119-myartwork
+2026-12-10T13:41:16.640Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:41:17.134Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:41:19.498Z wait 2
+2026-12-10T13:41:21.529Z texts TC-119-recenttask
+2026-12-10T13:41:22.718Z els action_pill
+2026-12-10T13:41:26.050Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-119 1785 669 S
+2026-12-10T13:41:26.052Z tap 900 1785 --on action_pill
+2026-12-10T13:41:26.638Z wait 3
+2026-12-10T13:41:29.672Z texts TC-119-failed-details
+2026-12-10T13:41:30.275Z id action1Button
+2026-12-10T13:41:30.733Z wait 1
+2026-12-10T13:41:31.791Z tap 916 669 --on action_pill
+2026-12-10T13:41:32.140Z waitfor iv_feedback --timeout 15
+2026-12-10T13:41:34.421Z wait 1
+2026-12-10T13:41:35.456Z texts TC-119-result
+2026-12-10T13:41:36.357Z id iv_feedback
+2026-12-10T13:41:36.781Z wait 3
+2026-12-10T13:41:39.830Z texts TC-119-feedback
+2026-12-10T13:41:40.472Z back 
+2026-12-10T13:41:40.592Z wait 2
+2026-12-10T13:41:42.653Z texts TC-119-feedback-leave
+2026-12-10T13:41:43.191Z id action2Button
+2026-12-10T13:41:43.573Z wait 2
+2026-12-10T13:41:45.619Z id iv_back
+2026-12-10T13:41:46.639Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:41:46.879Z back 
+2026-12-10T13:41:46.977Z wait 3
+2026-12-10T13:41:50.014Z tap 107 2150
+2026-12-10T13:41:50.440Z wait 3
+2026-12-10T13:41:53.463Z lbl Sinematik Reel Oluşturucu
+2026-12-10T13:41:55.013Z lbl Sinematik Reel Oluşturucu
+2026-12-10T13:41:55.172Z waitfor image_template_card --timeout 25
+2026-12-10T13:41:55.235Z wait 2
+2026-12-10T13:41:57.256Z texts TC-119-home
+2026-12-10T13:41:58.424Z id iv_tutorial
+2026-12-10T13:41:58.669Z wait 3
+2026-12-10T13:42:01.690Z texts TC-119-demo
+2026-12-10T13:42:03.255Z id iv_close
+2026-12-10T13:42:04.066Z wait 2
+2026-12-10T13:42:06.115Z tap 200 1330 --on image_template_card
+2026-12-10T13:42:06.278Z waitfor tv_use --timeout 15
+2026-12-10T13:42:16.489Z wait 1
+2026-12-10T13:42:17.512Z texts TC-119-tplpreview
+2026-12-10T13:42:29.465Z drag 540 1600 540 400 250
+2026-12-10T13:42:29.904Z wait 4
+2026-12-10T13:42:33.962Z drag 540 1600 540 400 250
+2026-12-10T13:42:34.420Z wait 4
+2026-12-10T13:42:38.459Z drag 540 1600 540 400 250
+2026-12-10T13:42:38.895Z wait 4
+2026-12-10T13:42:42.947Z drag 540 1600 540 400 250
+2026-12-10T13:42:43.401Z wait 4
+2026-12-10T13:42:47.435Z texts TC-119-tplpreview-6
+2026-12-10T13:42:59.423Z tap 916 2064 --on tv_use
+2026-12-10T13:43:09.827Z waitfor Select --timeout 15
+2026-12-10T13:43:11.526Z tap 180 800
+2026-12-10T13:43:12.112Z wait 2
+2026-12-10T13:43:14.148Z texts TC-119-addmedia-panel
+2026-12-10T13:43:15.235Z tap 934 1862
+2026-12-10T13:43:15.601Z wait 0.6
+2026-12-10T13:43:16.232Z shot TC-119-addmedia-mintoast
+2026-12-10T13:43:16.783Z tap 520 800
+2026-12-10T13:43:17.419Z tap 860 800
+2026-12-10T13:43:18.048Z tap 180 1140
+2026-12-10T13:43:19.358Z tap 520 1140
+2026-12-10T13:43:20.028Z tap 860 1140
+2026-12-10T13:43:20.594Z wait 1
+2026-12-10T13:43:21.629Z tap 180 1480
+2026-12-10T13:43:22.494Z wait 0.6
+2026-12-10T13:43:23.119Z shot TC-119-addmedia-maxtoast
+2026-12-10T13:43:23.708Z wait 2.5
+2026-12-10T13:43:26.241Z tap 934 1862
+2026-12-10T13:43:26.606Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:43:36.921Z texts TC-119-preview
+2026-12-10T13:43:47.967Z record start 20
+2026-12-10T13:43:48.743Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:43:59.127Z wait 3.5
+2026-12-10T13:44:02.650Z record stop TC-119-preview-del
+2026-12-10T13:44:08.610Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:44:19.054Z waitfor Select --timeout 10
+2026-12-10T13:44:20.833Z tap 180 1480
+2026-12-10T13:44:21.370Z wait 1
+2026-12-10T13:44:22.401Z tap 934 1862
+2026-12-10T13:44:23.282Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:44:35.759Z expect 6/6
+2026-12-10T13:44:46.221Z texts TC-119-pregen
+2026-12-10T13:45:04.467Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-119
+2026-12-10T13:45:04.469Z tap 540 2100
+2026-12-10T13:45:14.879Z wait 5
+2026-12-10T13:45:19.900Z texts TC-119-creditpage
+2026-12-10T13:45:31.245Z back 
+2026-12-10T13:45:41.589Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:46:15.674Z run-log set TC-119 Fail
+2026-12-10T13:46:19.017Z case TC-120
+2026-12-10T13:46:19.145Z launch --lang fa-IR
+2026-12-10T13:46:20.528Z locale status
+2026-12-10T13:46:20.769Z waitfor Stage_Server --timeout 25
+2026-12-10T13:46:26.471Z texts TC-120-launcher
+2026-12-10T13:46:30.777Z lbl کلیپ‌ساز سینمایی
+2026-12-10T13:46:31.634Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T13:46:33.083Z wait 2
+2026-12-10T13:46:35.313Z texts TC-120-home
+2026-12-10T13:46:36.835Z back 
+2026-12-10T13:46:37.054Z wait 2
+2026-12-10T13:46:39.273Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-120
+2026-12-10T13:46:39.275Z waitfor Stage_Server --timeout 25
+2026-12-10T13:46:39.746Z wait 3
+2026-12-10T13:46:42.767Z texts TC-120-launcher
+2026-12-10T13:46:44.418Z tap 325 2150
+2026-12-10T13:46:45.130Z wait 4
+2026-12-10T13:46:49.151Z texts TC-120-aimagic
+2026-12-10T13:46:50.520Z id tv_my_artwork_title
+2026-12-10T13:46:51.479Z wait 4
+2026-12-10T13:46:55.526Z texts TC-120-myartwork
+2026-12-10T13:46:56.522Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:46:56.944Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:46:59.315Z wait 2
+2026-12-10T13:47:01.345Z texts TC-120-recenttask
+2026-12-10T13:47:02.307Z els action_pill
+2026-12-10T13:47:05.518Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-120 1873 757 ک
+2026-12-10T13:47:05.519Z tap 900 1873 --on action_pill
+2026-12-10T13:47:05.890Z wait 3
+2026-12-10T13:47:08.932Z texts TC-120-failed-details
+2026-12-10T13:47:09.533Z id action1Button
+2026-12-10T13:47:09.950Z wait 1
+2026-12-10T13:47:11.007Z tap 916 757 --on action_pill
+2026-12-10T13:47:11.522Z waitfor iv_feedback --timeout 15
+2026-12-10T13:47:13.747Z wait 1
+2026-12-10T13:47:14.782Z texts TC-120-result
+2026-12-10T13:47:15.661Z id iv_feedback
+2026-12-10T13:47:16.031Z wait 3
+2026-12-10T13:47:19.078Z texts TC-120-feedback
+2026-12-10T13:47:19.743Z back 
+2026-12-10T13:47:19.829Z wait 2
+2026-12-10T13:47:21.877Z texts TC-120-feedback-leave
+2026-12-10T13:47:22.397Z id action2Button
+2026-12-10T13:47:22.778Z wait 2
+2026-12-10T13:47:24.823Z id iv_back
+2026-12-10T13:47:25.226Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:47:26.085Z back 
+2026-12-10T13:47:26.632Z wait 3
+2026-12-10T13:47:29.666Z tap 107 2150
+2026-12-10T13:47:30.123Z wait 3
+2026-12-10T13:47:33.142Z lbl کلیپ‌ساز سینمایی
+2026-12-10T13:47:33.537Z lbl کلیپ‌ساز سینمایی
+2026-12-10T13:47:34.789Z waitfor image_template_card --timeout 25
+2026-12-10T13:47:34.867Z wait 2
+2026-12-10T13:47:36.891Z texts TC-120-home
+2026-12-10T13:47:37.996Z id iv_tutorial
+2026-12-10T13:47:38.290Z wait 3
+2026-12-10T13:47:41.312Z texts TC-120-demo
+2026-12-10T13:47:42.916Z id iv_close
+2026-12-10T13:47:43.597Z wait 2
+2026-12-10T13:47:45.638Z tap 200 1330 --on image_template_card
+2026-12-10T13:47:45.811Z waitfor tv_use --timeout 15
+2026-12-10T13:47:45.955Z wait 1
+2026-12-10T13:47:46.972Z texts TC-120-tplpreview
+2026-12-10T13:47:58.551Z drag 540 1600 540 400 250
+2026-12-10T13:47:58.987Z wait 4
+2026-12-10T13:48:03.024Z drag 540 1600 540 400 250
+2026-12-10T13:48:03.480Z wait 4
+2026-12-10T13:48:07.535Z drag 540 1600 540 400 250
+2026-12-10T13:48:07.968Z wait 4
+2026-12-10T13:48:12.006Z drag 540 1600 540 400 250
+2026-12-10T13:48:12.458Z wait 4
+2026-12-10T13:48:16.506Z texts TC-120-tplpreview-6
+2026-12-10T13:48:28.578Z tap 916 2064 --on tv_use
+2026-12-10T13:48:38.940Z waitfor Select --timeout 15
+2026-12-10T13:48:40.711Z tap 180 800
+2026-12-10T13:48:41.081Z wait 2
+2026-12-10T13:48:43.118Z texts TC-120-addmedia-panel
+2026-12-10T13:48:44.201Z tap 934 1862
+2026-12-10T13:48:45.007Z wait 0.6
+2026-12-10T13:48:45.632Z shot TC-120-addmedia-mintoast
+2026-12-10T13:48:46.197Z tap 520 800
+2026-12-10T13:48:46.712Z tap 860 800
+2026-12-10T13:48:47.325Z tap 180 1140
+2026-12-10T13:48:48.732Z tap 520 1140
+2026-12-10T13:48:49.365Z tap 860 1140
+2026-12-10T13:48:50.696Z wait 1
+2026-12-10T13:48:51.717Z tap 180 1480
+2026-12-10T13:48:52.293Z wait 0.6
+2026-12-10T13:48:52.920Z shot TC-120-addmedia-maxtoast
+2026-12-10T13:48:53.482Z wait 2.5
+2026-12-10T13:48:56.007Z tap 934 1862
+2026-12-10T13:48:56.657Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:49:09.379Z texts TC-120-preview
+2026-12-10T13:49:20.285Z record start 20
+2026-12-10T13:49:20.960Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:49:31.393Z wait 3.5
+2026-12-10T13:49:34.918Z record stop TC-120-preview-del
+2026-12-10T13:49:40.958Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:49:51.318Z waitfor Select --timeout 10
+2026-12-10T13:49:53.303Z tap 180 1480
+2026-12-10T13:49:53.827Z wait 1
+2026-12-10T13:49:54.858Z tap 934 1862
+2026-12-10T13:49:55.706Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:50:06.041Z expect 6/6
+2026-12-10T13:50:16.692Z texts TC-120-pregen
+2026-12-10T13:50:36.998Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-120
+2026-12-10T13:50:37.000Z tap 540 2100
+2026-12-10T13:50:47.542Z wait 5
+2026-12-10T13:50:52.568Z texts TC-120-creditpage
+2026-12-10T13:51:04.721Z back 
+2026-12-10T13:51:15.121Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:51:43.899Z run-log set TC-120 Fail
+2026-12-10T13:51:47.804Z locale reset
+2026-12-10T13:51:48.237Z launch 
+2026-12-10T13:51:49.520Z locale status
+2026-12-10T13:51:49.751Z pull-logs MUI-ARA-FAR
+2026-12-10T13:53:19.398Z texts TC-121-launcher
+2026-12-10T13:53:21.227Z source 
+2026-12-10T13:53:24.718Z logcat start
+2026-12-10T13:53:24.848Z build 
+2026-12-10T13:53:25.320Z case TC-121
+2026-12-10T13:53:25.448Z launch --lang he-IL
+2026-12-10T13:53:26.741Z locale status
+2026-12-10T13:53:26.920Z waitfor Stage_Server --timeout 25
+2026-12-10T13:53:33.799Z texts TC-121-launcher
+2026-12-10T13:53:35.418Z source 
+2026-12-10T13:53:41.698Z lbl יוצר רילסים קולנועיים
+2026-12-10T13:53:42.387Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T13:53:45.908Z texts TC-121-home
+2026-12-10T13:53:47.391Z source 
+2026-12-10T13:53:57.650Z back 
+2026-12-10T13:53:59.959Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-121
+2026-12-10T13:53:59.961Z waitfor Stage_Server --timeout 25
+2026-12-10T13:54:00.406Z wait 3
+2026-12-10T13:54:03.433Z texts TC-121-launcher
+2026-12-10T13:54:04.816Z tap 325 2150
+2026-12-10T13:54:05.428Z wait 4
+2026-12-10T13:54:09.446Z texts TC-121-aimagic
+2026-12-10T13:54:10.788Z id tv_my_artwork_title
+2026-12-10T13:54:11.831Z wait 4
+2026-12-10T13:54:15.880Z texts TC-121-myartwork
+2026-12-10T13:54:16.922Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T13:54:17.352Z waitfor btnMultiselect --timeout 15
+2026-12-10T13:54:19.756Z wait 2
+2026-12-10T13:54:21.785Z texts TC-121-recenttask
+2026-12-10T13:54:22.770Z els action_pill
+2026-12-10T13:54:29.942Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-121 1791 675 י
+2026-12-10T13:54:29.943Z tap 900 1791 --on action_pill
+2026-12-10T13:54:30.529Z wait 3
+2026-12-10T13:54:33.567Z texts TC-121-failed-details
+2026-12-10T13:54:34.226Z id action1Button
+2026-12-10T13:54:35.170Z wait 1
+2026-12-10T13:54:36.218Z tap 916 675 --on action_pill
+2026-12-10T13:54:36.704Z waitfor iv_feedback --timeout 15
+2026-12-10T13:54:38.974Z wait 1
+2026-12-10T13:54:40.006Z texts TC-121-result
+2026-12-10T13:54:40.860Z id iv_feedback
+2026-12-10T13:54:41.289Z wait 3
+2026-12-10T13:54:44.337Z texts TC-121-feedback
+2026-12-10T13:54:44.983Z back 
+2026-12-10T13:54:45.103Z wait 2
+2026-12-10T13:54:47.145Z texts TC-121-feedback-leave
+2026-12-10T13:54:47.668Z id action2Button
+2026-12-10T13:54:48.066Z wait 2
+2026-12-10T13:54:50.118Z id iv_back
+2026-12-10T13:54:51.113Z waitfor btnMultiselect --timeout 10
+2026-12-10T13:54:51.255Z back 
+2026-12-10T13:54:51.324Z wait 3
+2026-12-10T13:54:54.356Z tap 107 2150
+2026-12-10T13:54:54.762Z wait 3
+2026-12-10T13:54:57.784Z lbl יוצר רילסים קולנועיים
+2026-12-10T13:54:58.109Z lbl יוצר רילסים קולנועיים
+2026-12-10T13:54:59.364Z waitfor image_template_card --timeout 25
+2026-12-10T13:54:59.473Z wait 2
+2026-12-10T13:55:01.490Z texts TC-121-home
+2026-12-10T13:55:02.577Z id iv_tutorial
+2026-12-10T13:55:03.877Z wait 3
+2026-12-10T13:55:06.918Z texts TC-121-demo
+2026-12-10T13:55:08.503Z id iv_close
+2026-12-10T13:55:09.280Z wait 2
+2026-12-10T13:55:11.321Z tap 200 1330 --on image_template_card
+2026-12-10T13:55:11.481Z waitfor tv_use --timeout 15
+2026-12-10T13:55:11.598Z wait 1
+2026-12-10T13:55:12.615Z texts TC-121-tplpreview
+2026-12-10T13:55:24.065Z drag 540 1600 540 400 250
+2026-12-10T13:55:24.492Z wait 4
+2026-12-10T13:55:28.527Z drag 540 1600 540 400 250
+2026-12-10T13:55:28.989Z wait 4
+2026-12-10T13:55:33.025Z drag 540 1600 540 400 250
+2026-12-10T13:55:33.501Z wait 4
+2026-12-10T13:55:37.548Z drag 540 1600 540 400 250
+2026-12-10T13:55:38.037Z wait 4
+2026-12-10T13:55:42.074Z texts TC-121-tplpreview-6
+2026-12-10T13:55:54.200Z tap 916 2064 --on tv_use
+2026-12-10T13:56:04.506Z waitfor Select --timeout 15
+2026-12-10T13:56:06.251Z tap 180 800
+2026-12-10T13:56:06.756Z wait 2
+2026-12-10T13:56:08.780Z texts TC-121-addmedia-panel
+2026-12-10T13:56:09.896Z tap 934 1862
+2026-12-10T13:56:10.599Z wait 0.6
+2026-12-10T13:56:11.228Z shot TC-121-addmedia-mintoast
+2026-12-10T13:56:11.803Z tap 520 800
+2026-12-10T13:56:12.281Z tap 860 800
+2026-12-10T13:56:13.336Z tap 180 1140
+2026-12-10T13:56:13.883Z tap 520 1140
+2026-12-10T13:56:15.279Z tap 860 1140
+2026-12-10T13:56:15.926Z wait 1
+2026-12-10T13:56:16.959Z tap 180 1480
+2026-12-10T13:56:17.704Z wait 0.6
+2026-12-10T13:56:18.327Z shot TC-121-addmedia-maxtoast
+2026-12-10T13:56:18.878Z wait 2.5
+2026-12-10T13:56:21.410Z tap 934 1862
+2026-12-10T13:56:22.201Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:56:32.597Z texts TC-121-preview
+2026-12-10T13:56:43.569Z record start 20
+2026-12-10T13:56:44.289Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T13:56:54.656Z wait 3.5
+2026-12-10T13:56:58.174Z record stop TC-121-preview-del
+2026-12-10T13:57:04.147Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T13:57:14.567Z waitfor Select --timeout 10
+2026-12-10T13:57:16.383Z tap 180 1480
+2026-12-10T13:57:17.001Z wait 1
+2026-12-10T13:57:18.032Z tap 934 1862
+2026-12-10T13:57:18.697Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:57:29.288Z expect 6/6
+2026-12-10T13:57:45.867Z texts TC-121-pregen
+2026-12-10T13:57:57.095Z source 
+2026-12-10T13:58:12.525Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-121
+2026-12-10T13:58:12.527Z tap 540 2100
+2026-12-10T13:58:22.994Z wait 5
+2026-12-10T13:58:28.024Z texts TC-121-creditpage
+2026-12-10T13:58:40.065Z back 
+2026-12-10T13:58:50.489Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T13:59:44.716Z run-log set TC-121 Fail
+2026-12-10T13:59:49.122Z case TC-122
+2026-12-10T13:59:49.253Z launch --lang sv-SE
+2026-12-10T13:59:50.502Z locale status
+2026-12-10T13:59:50.726Z waitfor Stage_Server --timeout 25
+2026-12-10T13:59:57.470Z texts TC-122-launcher
+2026-12-10T13:59:59.275Z source 
+2026-12-10T14:00:03.318Z lbl Filmiska reels
+2026-12-10T14:00:04.065Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T14:00:07.449Z texts TC-122-home
+2026-12-10T14:00:08.858Z source 
+2026-12-10T14:00:13.199Z back 
+2026-12-10T14:00:15.489Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-122
+2026-12-10T14:00:15.491Z waitfor Stage_Server --timeout 25
+2026-12-10T14:00:15.871Z wait 3
+2026-12-10T14:00:18.894Z texts TC-122-launcher
+2026-12-10T14:00:20.354Z tap 325 2150
+2026-12-10T14:00:20.873Z wait 4
+2026-12-10T14:00:24.893Z texts TC-122-aimagic
+2026-12-10T14:00:26.285Z id tv_my_artwork_title
+2026-12-10T14:00:27.306Z wait 4
+2026-12-10T14:00:31.356Z texts TC-122-myartwork
+2026-12-10T14:00:32.384Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T14:00:32.909Z waitfor btnMultiselect --timeout 15
+2026-12-10T14:00:34.271Z wait 2
+2026-12-10T14:00:36.300Z texts TC-122-recenttask
+2026-12-10T14:00:37.346Z els action_pill
+2026-12-10T14:00:40.744Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-122 1785 669 F
+2026-12-10T14:00:40.746Z tap 900 1785 --on action_pill
+2026-12-10T14:00:41.054Z wait 3
+2026-12-10T14:00:44.100Z texts TC-122-failed-details
+2026-12-10T14:00:44.707Z id action1Button
+2026-12-10T14:00:45.144Z wait 1
+2026-12-10T14:00:46.196Z tap 916 669 --on action_pill
+2026-12-10T14:00:46.669Z waitfor iv_feedback --timeout 15
+2026-12-10T14:00:48.977Z wait 1
+2026-12-10T14:00:50.010Z texts TC-122-result
+2026-12-10T14:00:50.806Z id iv_feedback
+2026-12-10T14:00:51.022Z wait 3
+2026-12-10T14:00:54.069Z texts TC-122-feedback
+2026-12-10T14:00:54.711Z back 
+2026-12-10T14:00:54.803Z wait 2
+2026-12-10T14:00:56.848Z texts TC-122-feedback-leave
+2026-12-10T14:00:57.372Z id action2Button
+2026-12-10T14:00:57.760Z wait 2
+2026-12-10T14:00:59.808Z id iv_back
+2026-12-10T14:01:00.162Z waitfor btnMultiselect --timeout 10
+2026-12-10T14:01:00.914Z back 
+2026-12-10T14:01:01.413Z wait 3
+2026-12-10T14:01:04.447Z tap 107 2150
+2026-12-10T14:01:04.841Z wait 3
+2026-12-10T14:01:07.864Z lbl Filmiska reels
+2026-12-10T14:01:09.607Z lbl Filmiska reels
+2026-12-10T14:01:09.750Z waitfor image_template_card --timeout 25
+2026-12-10T14:01:09.859Z wait 2
+2026-12-10T14:01:11.886Z texts TC-122-home
+2026-12-10T14:01:12.927Z id iv_tutorial
+2026-12-10T14:01:14.110Z wait 3
+2026-12-10T14:01:17.153Z texts TC-122-demo
+2026-12-10T14:01:18.744Z id iv_close
+2026-12-10T14:01:19.556Z wait 2
+2026-12-10T14:01:21.596Z tap 200 1330 --on image_template_card
+2026-12-10T14:01:21.750Z waitfor tv_use --timeout 15
+2026-12-10T14:01:21.839Z wait 1
+2026-12-10T14:01:22.857Z texts TC-122-tplpreview
+2026-12-10T14:01:34.485Z drag 540 1600 540 400 250
+2026-12-10T14:01:34.912Z wait 4
+2026-12-10T14:01:38.952Z drag 540 1600 540 400 250
+2026-12-10T14:01:39.403Z wait 4
+2026-12-10T14:01:43.448Z drag 540 1600 540 400 250
+2026-12-10T14:01:43.903Z wait 4
+2026-12-10T14:01:47.938Z drag 540 1600 540 400 250
+2026-12-10T14:01:48.389Z wait 4
+2026-12-10T14:01:52.423Z texts TC-122-tplpreview-6
+2026-12-10T14:02:04.481Z tap 916 2064 --on tv_use
+2026-12-10T14:02:14.714Z waitfor Select --timeout 15
+2026-12-10T14:02:16.390Z tap 180 800
+2026-12-10T14:02:16.661Z wait 2
+2026-12-10T14:02:18.690Z texts TC-122-addmedia-panel
+2026-12-10T14:02:19.824Z tap 934 1862
+2026-12-10T14:02:20.436Z wait 0.6
+2026-12-10T14:02:21.064Z shot TC-122-addmedia-mintoast
+2026-12-10T14:02:21.617Z tap 520 800
+2026-12-10T14:02:22.284Z tap 860 800
+2026-12-10T14:02:22.882Z tap 180 1140
+2026-12-10T14:02:24.082Z tap 520 1140
+2026-12-10T14:02:24.734Z tap 860 1140
+2026-12-10T14:02:26.099Z wait 1
+2026-12-10T14:02:27.129Z tap 180 1480
+2026-12-10T14:02:27.935Z wait 0.6
+2026-12-10T14:02:28.562Z shot TC-122-addmedia-maxtoast
+2026-12-10T14:02:29.155Z wait 2.5
+2026-12-10T14:02:31.683Z tap 934 1862
+2026-12-10T14:02:32.250Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:02:42.609Z texts TC-122-preview
+2026-12-10T14:02:53.593Z record start 20
+2026-12-10T14:02:54.255Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T14:03:04.646Z wait 3.5
+2026-12-10T14:03:08.169Z record stop TC-122-preview-del
+2026-12-10T14:03:14.165Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T14:03:24.427Z waitfor Select --timeout 10
+2026-12-10T11:48:12.419Z file screenshots/TC-100-launcher.xml
+2026-12-10T11:48:24.660Z file screenshots/TC-100-home.xml
+2026-12-10T11:48:29.733Z file screenshots/TC-100-home-header-crop.png
+2026-12-10T11:48:42.097Z file screenshots/TC-100-launcher.txt
+2026-12-10T11:48:43.147Z file screenshots/TC-100-launcher.png
+2026-12-10T11:48:48.215Z file screenshots/TC-100-aimagic.txt
+2026-12-10T11:48:49.182Z file screenshots/TC-100-aimagic.png
+2026-12-10T11:48:54.708Z file screenshots/TC-100-myartwork.txt
+2026-12-10T11:48:55.403Z file screenshots/TC-100-myartwork.png
+2026-12-10T11:49:00.767Z file screenshots/TC-100-recenttask.txt
+2026-12-10T11:49:01.348Z file screenshots/TC-100-recenttask.png
+2026-12-10T11:49:32.755Z file screenshots/TC-100-failed-details.txt
+2026-12-10T11:49:33.329Z file screenshots/TC-100-failed-details.png
+2026-12-10T11:49:38.727Z file screenshots/TC-100-result.txt
+2026-12-10T11:49:39.377Z file screenshots/TC-100-result.png
+2026-12-10T11:49:43.041Z file screenshots/TC-100-feedback.txt
+2026-12-10T11:49:43.493Z file screenshots/TC-100-feedback.png
+2026-12-10T11:49:45.754Z file screenshots/TC-100-feedback-leave.txt
+2026-12-10T11:49:46.193Z file screenshots/TC-100-feedback-leave.png
+2026-12-10T11:50:01.925Z file screenshots/TC-100-home.txt
+2026-12-10T11:50:02.944Z file screenshots/TC-100-home.png
+2026-12-10T11:50:07.601Z file screenshots/TC-100-demo.txt
+2026-12-10T11:50:09.039Z file screenshots/TC-100-demo.png
+2026-12-10T11:50:33.562Z file screenshots/TC-100-tplpreview.txt
+2026-12-10T11:50:35.197Z file screenshots/TC-100-tplpreview.png
+2026-12-10T11:51:03.494Z file screenshots/TC-100-tplpreview-6.txt
+2026-12-10T11:51:05.145Z file screenshots/TC-100-tplpreview-6.png
+2026-12-10T11:51:20.414Z file screenshots/TC-100-addmedia-panel.txt
+2026-12-10T11:51:20.940Z file screenshots/TC-100-addmedia-panel.png
+2026-12-10T11:51:22.725Z file screenshots/TC-100-addmedia-mintoast.png
+2026-12-10T11:51:30.092Z file screenshots/TC-100-addmedia-maxtoast.png
+2026-12-10T11:51:56.175Z file screenshots/TC-100-preview.txt
+2026-12-10T11:51:56.767Z file screenshots/TC-100-preview.png
+2026-12-10T11:53:13.468Z file screenshots/TC-100-pregen.txt
+2026-12-10T11:53:14.047Z file screenshots/TC-100-pregen.png
+2026-12-10T11:53:41.513Z file screenshots/TC-100-creditpage.txt
+2026-12-10T11:53:42.548Z file screenshots/TC-100-creditpage.png
+2026-12-10T11:54:22.888Z file screenshots/TC-100-preview-mintoast.png
+2026-12-10T11:54:53.459Z file screenshots/TC-101-launcher.txt
+2026-12-10T11:54:54.374Z file screenshots/TC-101-launcher.png
+2026-12-10T11:54:59.393Z file screenshots/TC-101-aimagic.txt
+2026-12-10T11:55:00.353Z file screenshots/TC-101-aimagic.png
+2026-12-10T11:55:05.730Z file screenshots/TC-101-myartwork.txt
+2026-12-10T11:55:06.393Z file screenshots/TC-101-myartwork.png
+2026-12-10T11:55:10.367Z file screenshots/TC-101-recenttask.txt
+2026-12-10T11:55:10.931Z file screenshots/TC-101-recenttask.png
+2026-12-10T11:55:17.628Z file screenshots/TC-101-failed-details.txt
+2026-12-10T11:55:18.183Z file screenshots/TC-101-failed-details.png
+2026-12-10T11:55:23.596Z file screenshots/TC-101-result.txt
+2026-12-10T11:55:24.282Z file screenshots/TC-101-result.png
+2026-12-10T11:55:27.913Z file screenshots/TC-101-feedback.txt
+2026-12-10T11:55:28.375Z file screenshots/TC-101-feedback.png
+2026-12-10T11:55:30.644Z file screenshots/TC-101-feedback-leave.txt
+2026-12-10T11:55:31.080Z file screenshots/TC-101-feedback-leave.png
+2026-12-10T11:55:45.331Z file screenshots/TC-101-home.txt
+2026-12-10T11:55:46.327Z file screenshots/TC-101-home.png
+2026-12-10T11:55:49.878Z file screenshots/TC-101-demo.txt
+2026-12-10T11:55:51.318Z file screenshots/TC-101-demo.png
+2026-12-10T11:56:15.532Z file screenshots/TC-101-tplpreview.txt
+2026-12-10T11:56:17.145Z file screenshots/TC-101-tplpreview.png
+2026-12-10T11:56:45.445Z file screenshots/TC-101-tplpreview-6.txt
+2026-12-10T11:56:47.113Z file screenshots/TC-101-tplpreview-6.png
+2026-12-10T11:57:02.041Z file screenshots/TC-101-addmedia-panel.txt
+2026-12-10T11:57:02.527Z file screenshots/TC-101-addmedia-panel.png
+2026-12-10T11:57:04.514Z file screenshots/TC-101-addmedia-mintoast.png
+2026-12-10T11:57:11.093Z file screenshots/TC-101-addmedia-maxtoast.png
+2026-12-10T11:57:34.830Z file screenshots/TC-101-preview.txt
+2026-12-10T11:57:35.398Z file screenshots/TC-101-preview.png
+2026-12-10T11:58:46.350Z file screenshots/TC-101-pregen.txt
+2026-12-10T11:58:46.928Z file screenshots/TC-101-pregen.png
+2026-12-10T11:59:17.231Z file screenshots/TC-101-creditpage.txt
+2026-12-10T11:59:18.317Z file screenshots/TC-101-creditpage.png
+2026-12-10T11:59:39.458Z file screenshots/TC-101-preview-mintoast.png
+2026-12-10T11:59:50.362Z file screenshots/TC-101-home-header-crop.png
+2026-12-10T11:59:50.449Z file screenshots/TC-101-paywall-badge-crop.png
+2026-12-10T12:00:22.798Z file screenshots/TC-102-launcher.txt
+2026-12-10T12:00:23.723Z file screenshots/TC-102-launcher.png
+2026-12-10T12:00:28.381Z file screenshots/TC-102-aimagic.txt
+2026-12-10T12:00:29.403Z file screenshots/TC-102-aimagic.png
+2026-12-10T12:00:34.696Z file screenshots/TC-102-myartwork.txt
+2026-12-10T12:00:35.396Z file screenshots/TC-102-myartwork.png
+2026-12-10T12:00:40.644Z file screenshots/TC-102-recenttask.txt
+2026-12-10T12:00:41.204Z file screenshots/TC-102-recenttask.png
+2026-12-10T12:00:48.429Z file screenshots/TC-102-failed-details.txt
+2026-12-10T12:00:48.957Z file screenshots/TC-102-failed-details.png
+2026-12-10T12:00:54.431Z file screenshots/TC-102-result.txt
+2026-12-10T12:00:55.081Z file screenshots/TC-102-result.png
+2026-12-10T12:00:58.654Z file screenshots/TC-102-feedback.txt
+2026-12-10T12:00:59.110Z file screenshots/TC-102-feedback.png
+2026-12-10T12:01:01.331Z file screenshots/TC-102-feedback-leave.txt
+2026-12-10T12:01:01.737Z file screenshots/TC-102-feedback-leave.png
+2026-12-10T12:01:16.114Z file screenshots/TC-102-home.txt
+2026-12-10T12:01:17.082Z file screenshots/TC-102-home.png
+2026-12-10T12:01:20.654Z file screenshots/TC-102-demo.txt
+2026-12-10T12:01:21.993Z file screenshots/TC-102-demo.png
+2026-12-10T12:01:36.344Z file screenshots/TC-102-tplpreview.txt
+2026-12-10T12:01:37.616Z file screenshots/TC-102-tplpreview.png
+2026-12-10T12:02:05.846Z file screenshots/TC-102-tplpreview-6.txt
+2026-12-10T12:02:07.497Z file screenshots/TC-102-tplpreview-6.png
+2026-12-10T12:02:22.116Z file screenshots/TC-102-addmedia-panel.txt
+2026-12-10T12:02:22.613Z file screenshots/TC-102-addmedia-panel.png
+2026-12-10T12:02:23.979Z file screenshots/TC-102-addmedia-mintoast.png
+2026-12-10T12:02:29.350Z file screenshots/TC-102-addmedia-maxtoast.png
+2026-12-10T12:02:53.177Z file screenshots/TC-102-preview.txt
+2026-12-10T12:02:53.698Z file screenshots/TC-102-preview.png
+2026-12-10T12:04:04.372Z file screenshots/TC-102-pregen.txt
+2026-12-10T12:04:04.948Z file screenshots/TC-102-pregen.png
+2026-12-10T12:04:35.752Z file screenshots/TC-102-creditpage.txt
+2026-12-10T12:04:36.809Z file screenshots/TC-102-creditpage.png
+2026-12-10T12:04:57.806Z file screenshots/TC-102-preview-mintoast.png
+2026-12-10T12:04:57.923Z file screenshots/TC-102-home-header-crop.png
+2026-12-10T12:05:10.177Z file screenshots/TC-102-paywall-footer-crop.png
+2026-12-10T12:05:38.131Z file screenshots/TC-103-launcher.txt
+2026-12-10T12:05:38.919Z file screenshots/TC-103-launcher.png
+2026-12-10T12:05:43.808Z file screenshots/TC-103-aimagic.txt
+2026-12-10T12:05:44.840Z file screenshots/TC-103-aimagic.png
+2026-12-10T12:05:50.298Z file screenshots/TC-103-myartwork.txt
+2026-12-10T12:05:50.991Z file screenshots/TC-103-myartwork.png
+2026-12-10T12:05:55.131Z file screenshots/TC-103-recenttask.txt
+2026-12-10T12:05:55.694Z file screenshots/TC-103-recenttask.png
+2026-12-10T12:06:02.740Z file screenshots/TC-103-failed-details.txt
+2026-12-10T12:06:03.263Z file screenshots/TC-103-failed-details.png
+2026-12-10T12:06:08.713Z file screenshots/TC-103-result.txt
+2026-12-10T12:06:09.371Z file screenshots/TC-103-result.png
+2026-12-10T12:06:12.991Z file screenshots/TC-103-feedback.txt
+2026-12-10T12:06:13.438Z file screenshots/TC-103-feedback.png
+2026-12-10T12:06:15.662Z file screenshots/TC-103-feedback-leave.txt
+2026-12-10T12:06:16.102Z file screenshots/TC-103-feedback-leave.png
+2026-12-10T12:06:30.622Z file screenshots/TC-103-home.txt
+2026-12-10T12:06:31.705Z file screenshots/TC-103-home.png
+2026-12-10T12:06:35.144Z file screenshots/TC-103-demo.txt
+2026-12-10T12:06:36.606Z file screenshots/TC-103-demo.png
+2026-12-10T12:06:50.873Z file screenshots/TC-103-tplpreview.txt
+2026-12-10T12:06:52.141Z file screenshots/TC-103-tplpreview.png
+2026-12-10T12:07:20.428Z file screenshots/TC-103-tplpreview-6.txt
+2026-12-10T12:07:22.179Z file screenshots/TC-103-tplpreview-6.png
+2026-12-10T12:07:37.375Z file screenshots/TC-103-addmedia-panel.txt
+2026-12-10T12:07:37.886Z file screenshots/TC-103-addmedia-panel.png
+2026-12-10T12:07:39.747Z file screenshots/TC-103-addmedia-mintoast.png
+2026-12-10T12:07:46.844Z file screenshots/TC-103-addmedia-maxtoast.png
+2026-12-10T12:08:10.852Z file screenshots/TC-103-preview.txt
+2026-12-10T12:08:11.406Z file screenshots/TC-103-preview.png
+2026-12-10T12:09:21.239Z file screenshots/TC-103-pregen.txt
+2026-12-10T12:09:21.810Z file screenshots/TC-103-pregen.png
+2026-12-10T12:09:52.633Z file screenshots/TC-103-creditpage.txt
+2026-12-10T12:09:53.670Z file screenshots/TC-103-creditpage.png
+2026-12-10T12:10:14.795Z file screenshots/TC-103-preview-mintoast.png
+2026-12-10T12:10:14.914Z file screenshots/TC-103-home-header-crop.png
+2026-12-10T12:10:46.166Z file screenshots/TC-104-launcher.txt
+2026-12-10T12:10:47.080Z file screenshots/TC-104-launcher.png
+2026-12-10T12:10:52.010Z file screenshots/TC-104-aimagic.txt
+2026-12-10T12:10:53.032Z file screenshots/TC-104-aimagic.png
+2026-12-10T12:10:58.504Z file screenshots/TC-104-myartwork.txt
+2026-12-10T12:10:59.164Z file screenshots/TC-104-myartwork.png
+2026-12-10T12:11:04.488Z file screenshots/TC-104-recenttask.txt
+2026-12-10T12:11:05.083Z file screenshots/TC-104-recenttask.png
+2026-12-10T12:11:12.414Z file screenshots/TC-104-failed-details.txt
+2026-12-10T12:11:12.969Z file screenshots/TC-104-failed-details.png
+2026-12-10T12:11:17.307Z file screenshots/TC-104-result.txt
+2026-12-10T12:11:17.950Z file screenshots/TC-104-result.png
+2026-12-10T12:11:21.560Z file screenshots/TC-104-feedback.txt
+2026-12-10T12:11:21.998Z file screenshots/TC-104-feedback.png
+2026-12-10T12:11:24.227Z file screenshots/TC-104-feedback-leave.txt
+2026-12-10T12:11:24.918Z file screenshots/TC-104-feedback-leave.png
+2026-12-10T12:11:38.864Z file screenshots/TC-104-home.txt
+2026-12-10T12:11:39.839Z file screenshots/TC-104-home.png
+2026-12-10T12:11:43.336Z file screenshots/TC-104-demo.txt
+2026-12-10T12:11:44.738Z file screenshots/TC-104-demo.png
+2026-12-10T12:12:09.203Z file screenshots/TC-104-tplpreview.txt
+2026-12-10T12:12:10.831Z file screenshots/TC-104-tplpreview.png
+2026-12-10T12:12:39.052Z file screenshots/TC-104-tplpreview-6.txt
+2026-12-10T12:12:40.745Z file screenshots/TC-104-tplpreview-6.png
+2026-12-10T12:12:56.030Z file screenshots/TC-104-addmedia-panel.txt
+2026-12-10T12:12:56.554Z file screenshots/TC-104-addmedia-panel.png
+2026-12-10T12:12:58.101Z file screenshots/TC-104-addmedia-mintoast.png
+2026-12-10T12:13:05.192Z file screenshots/TC-104-addmedia-maxtoast.png
+2026-12-10T12:13:31.477Z file screenshots/TC-104-preview.txt
+2026-12-10T12:13:32.037Z file screenshots/TC-104-preview.png
+2026-12-10T12:14:43.682Z file screenshots/TC-104-pregen.txt
+2026-12-10T12:14:44.255Z file screenshots/TC-104-pregen.png
+2026-12-10T12:15:15.050Z file screenshots/TC-104-creditpage.txt
+2026-12-10T12:15:16.089Z file screenshots/TC-104-creditpage.png
+2026-12-10T12:15:37.103Z file screenshots/TC-104-preview-mintoast.png
+2026-12-10T12:15:37.229Z file screenshots/TC-104-home-header-crop.png
+2026-12-10T12:16:03.621Z file logs/MUI-CHT-KOR-20261210-201555
+2026-12-10T12:17:54.568Z file screenshots/TC-105-home.xml
+2026-12-10T12:18:09.164Z file screenshots/TC-105-launcher.txt
+2026-12-10T12:18:10.166Z file screenshots/TC-105-launcher.png
+2026-12-10T12:18:15.212Z file screenshots/TC-105-aimagic.txt
+2026-12-10T12:18:16.208Z file screenshots/TC-105-aimagic.png
+2026-12-10T12:18:21.523Z file screenshots/TC-105-myartwork.txt
+2026-12-10T12:18:22.197Z file screenshots/TC-105-myartwork.png
+2026-12-10T12:18:27.462Z file screenshots/TC-105-recenttask.txt
+2026-12-10T12:18:28.034Z file screenshots/TC-105-recenttask.png
+2026-12-10T12:18:44.897Z file screenshots/TC-105-failed-details.txt
+2026-12-10T12:18:45.464Z file screenshots/TC-105-failed-details.png
+2026-12-10T12:18:50.816Z file screenshots/TC-105-result.txt
+2026-12-10T12:18:51.518Z file screenshots/TC-105-result.png
+2026-12-10T12:18:55.131Z file screenshots/TC-105-feedback.txt
+2026-12-10T12:18:55.588Z file screenshots/TC-105-feedback.png
+2026-12-10T12:18:57.857Z file screenshots/TC-105-feedback-leave.txt
+2026-12-10T12:18:58.301Z file screenshots/TC-105-feedback-leave.png
+2026-12-10T12:19:12.370Z file screenshots/TC-105-home.txt
+2026-12-10T12:19:13.327Z file screenshots/TC-105-home.png
+2026-12-10T12:19:17.918Z file screenshots/TC-105-demo.txt
+2026-12-10T12:19:19.363Z file screenshots/TC-105-demo.png
+2026-12-10T12:19:43.976Z file screenshots/TC-105-tplpreview.txt
+2026-12-10T12:19:45.682Z file screenshots/TC-105-tplpreview.png
+2026-12-10T12:20:14.033Z file screenshots/TC-105-tplpreview-6.txt
+2026-12-10T12:20:15.756Z file screenshots/TC-105-tplpreview-6.png
+2026-12-10T12:20:31.158Z file screenshots/TC-105-addmedia-panel.txt
+2026-12-10T12:20:31.659Z file screenshots/TC-105-addmedia-panel.png
+2026-12-10T12:20:33.655Z file screenshots/TC-105-addmedia-mintoast.png
+2026-12-10T12:20:41.316Z file screenshots/TC-105-addmedia-maxtoast.png
+2026-12-10T12:21:05.075Z file screenshots/TC-105-preview.txt
+2026-12-10T12:21:05.644Z file screenshots/TC-105-preview.png
+2026-12-10T12:22:19.336Z file screenshots/TC-105-pregen.txt
+2026-12-10T12:22:19.913Z file screenshots/TC-105-pregen.png
+2026-12-10T12:22:59.288Z file screenshots/TC-105-creditpage.txt
+2026-12-10T12:23:00.289Z file screenshots/TC-105-creditpage.png
+2026-12-10T12:23:39.058Z file screenshots/TC-105-preview-mintoast.png
+2026-12-10T12:23:39.150Z file screenshots/TC-105-home-header-crop.png
+2026-12-10T12:23:39.178Z file screenshots/TC-105-paywall-desc-crop.png
+2026-12-10T12:23:46.879Z file screenshots/TC-105-paywall-footer-crop.png
+2026-12-10T12:24:25.389Z file screenshots/TC-106-launcher.txt
+2026-12-10T12:24:26.338Z file screenshots/TC-106-launcher.png
+2026-12-10T12:24:31.183Z file screenshots/TC-106-aimagic.txt
+2026-12-10T12:24:32.203Z file screenshots/TC-106-aimagic.png
+2026-12-10T12:24:37.610Z file screenshots/TC-106-myartwork.txt
+2026-12-10T12:24:38.316Z file screenshots/TC-106-myartwork.png
+2026-12-10T12:24:43.501Z file screenshots/TC-106-recenttask.txt
+2026-12-10T12:24:44.099Z file screenshots/TC-106-recenttask.png
+2026-12-10T12:24:51.723Z file screenshots/TC-106-failed-details.txt
+2026-12-10T12:24:52.276Z file screenshots/TC-106-failed-details.png
+2026-12-10T12:24:57.847Z file screenshots/TC-106-result.txt
+2026-12-10T12:24:58.497Z file screenshots/TC-106-result.png
+2026-12-10T12:25:02.187Z file screenshots/TC-106-feedback.txt
+2026-12-10T12:25:02.639Z file screenshots/TC-106-feedback.png
+2026-12-10T12:25:04.905Z file screenshots/TC-106-feedback-leave.txt
+2026-12-10T12:25:05.385Z file screenshots/TC-106-feedback-leave.png
+2026-12-10T12:25:20.003Z file screenshots/TC-106-home.txt
+2026-12-10T12:25:20.980Z file screenshots/TC-106-home.png
+2026-12-10T12:25:25.635Z file screenshots/TC-106-demo.txt
+2026-12-10T12:25:26.912Z file screenshots/TC-106-demo.png
+2026-12-10T12:25:51.541Z file screenshots/TC-106-tplpreview.txt
+2026-12-10T12:25:53.332Z file screenshots/TC-106-tplpreview.png
+2026-12-10T12:26:21.628Z file screenshots/TC-106-tplpreview-6.txt
+2026-12-10T12:26:23.372Z file screenshots/TC-106-tplpreview-6.png
+2026-12-10T12:26:38.369Z file screenshots/TC-106-addmedia-panel.txt
+2026-12-10T12:26:38.865Z file screenshots/TC-106-addmedia-panel.png
+2026-12-10T12:26:40.795Z file screenshots/TC-106-addmedia-mintoast.png
+2026-12-10T12:26:48.685Z file screenshots/TC-106-addmedia-maxtoast.png
+2026-12-10T12:27:13.199Z file screenshots/TC-106-preview.txt
+2026-12-10T12:27:13.752Z file screenshots/TC-106-preview.png
+2026-12-10T12:28:25.544Z file screenshots/TC-106-pregen.txt
+2026-12-10T12:28:26.084Z file screenshots/TC-106-pregen.png
+2026-12-10T12:28:52.000Z file screenshots/TC-106-creditpage.txt
+2026-12-10T12:28:53.057Z file screenshots/TC-106-creditpage.png
+2026-12-10T12:29:17.952Z file screenshots/TC-106-preview-mintoast.png
+2026-12-10T12:29:26.242Z file screenshots/TC-106-home-header-crop.png
+2026-12-10T12:29:54.471Z file screenshots/TC-107-launcher.txt
+2026-12-10T12:29:55.442Z file screenshots/TC-107-launcher.png
+2026-12-10T12:30:00.349Z file screenshots/TC-107-aimagic.txt
+2026-12-10T12:30:01.343Z file screenshots/TC-107-aimagic.png
+2026-12-10T12:30:06.753Z file screenshots/TC-107-myartwork.txt
+2026-12-10T12:30:07.418Z file screenshots/TC-107-myartwork.png
+2026-12-10T12:30:12.591Z file screenshots/TC-107-recenttask.txt
+2026-12-10T12:30:13.188Z file screenshots/TC-107-recenttask.png
+2026-12-10T12:30:20.449Z file screenshots/TC-107-failed-details.txt
+2026-12-10T12:30:20.982Z file screenshots/TC-107-failed-details.png
+2026-12-10T12:30:25.287Z file screenshots/TC-107-result.txt
+2026-12-10T12:30:25.933Z file screenshots/TC-107-result.png
+2026-12-10T12:30:29.555Z file screenshots/TC-107-feedback.txt
+2026-12-10T12:30:30.003Z file screenshots/TC-107-feedback.png
+2026-12-10T12:30:32.266Z file screenshots/TC-107-feedback-leave.txt
+2026-12-10T12:30:32.725Z file screenshots/TC-107-feedback-leave.png
+2026-12-10T12:30:46.823Z file screenshots/TC-107-home.txt
+2026-12-10T12:30:47.908Z file screenshots/TC-107-home.png
+2026-12-10T12:30:51.325Z file screenshots/TC-107-demo.txt
+2026-12-10T12:30:52.782Z file screenshots/TC-107-demo.png
+2026-12-10T12:31:17.233Z file screenshots/TC-107-tplpreview.txt
+2026-12-10T12:31:18.967Z file screenshots/TC-107-tplpreview.png
+2026-12-10T12:31:47.196Z file screenshots/TC-107-tplpreview-6.txt
+2026-12-10T12:31:48.967Z file screenshots/TC-107-tplpreview-6.png
+2026-12-10T12:32:03.867Z file screenshots/TC-107-addmedia-panel.txt
+2026-12-10T12:32:04.372Z file screenshots/TC-107-addmedia-panel.png
+2026-12-10T12:32:06.149Z file screenshots/TC-107-addmedia-mintoast.png
+2026-12-10T12:32:13.725Z file screenshots/TC-107-addmedia-maxtoast.png
+2026-12-10T12:32:40.058Z file screenshots/TC-107-preview.txt
+2026-12-10T12:32:40.619Z file screenshots/TC-107-preview.png
+2026-12-10T12:33:54.989Z file screenshots/TC-107-pregen.txt
+2026-12-10T12:33:55.568Z file screenshots/TC-107-pregen.png
+2026-12-10T12:34:21.569Z file screenshots/TC-107-creditpage.txt
+2026-12-10T12:34:22.616Z file screenshots/TC-107-creditpage.png
+2026-12-10T12:34:43.554Z file screenshots/TC-107-preview-mintoast.png
+2026-12-10T12:34:53.000Z file screenshots/TC-107-home-header-crop.png
+2026-12-10T12:34:53.053Z file screenshots/TC-107-tplpreview-desc-crop.png
+2026-12-10T12:34:53.082Z file screenshots/TC-107-paywall-desc-crop.png
+2026-12-10T12:35:23.588Z file screenshots/TC-108-launcher.txt
+2026-12-10T12:35:24.178Z file screenshots/TC-108-launcher.png
+2026-12-10T12:35:29.012Z file screenshots/TC-108-aimagic.txt
+2026-12-10T12:35:30.013Z file screenshots/TC-108-aimagic.png
+2026-12-10T12:35:35.283Z file screenshots/TC-108-myartwork.txt
+2026-12-10T12:35:35.980Z file screenshots/TC-108-myartwork.png
+2026-12-10T12:35:41.256Z file screenshots/TC-108-recenttask.txt
+2026-12-10T12:35:41.865Z file screenshots/TC-108-recenttask.png
+2026-12-10T12:35:49.197Z file screenshots/TC-108-failed-details.txt
+2026-12-10T12:35:49.733Z file screenshots/TC-108-failed-details.png
+2026-12-10T12:35:53.913Z file screenshots/TC-108-result.txt
+2026-12-10T12:35:54.561Z file screenshots/TC-108-result.png
+2026-12-10T12:35:58.273Z file screenshots/TC-108-feedback.txt
+2026-12-10T12:35:58.717Z file screenshots/TC-108-feedback.png
+2026-12-10T12:36:00.975Z file screenshots/TC-108-feedback-leave.txt
+2026-12-10T12:36:01.420Z file screenshots/TC-108-feedback-leave.png
+2026-12-10T12:36:16.022Z file screenshots/TC-108-home.txt
+2026-12-10T12:36:17.134Z file screenshots/TC-108-home.png
+2026-12-10T12:36:20.875Z file screenshots/TC-108-demo.txt
+2026-12-10T12:36:22.382Z file screenshots/TC-108-demo.png
+2026-12-10T12:36:47.048Z file screenshots/TC-108-tplpreview.txt
+2026-12-10T12:36:48.835Z file screenshots/TC-108-tplpreview.png
+2026-12-10T12:37:17.083Z file screenshots/TC-108-tplpreview-6.txt
+2026-12-10T12:37:18.819Z file screenshots/TC-108-tplpreview-6.png
+2026-12-10T12:37:34.287Z file screenshots/TC-108-addmedia-panel.txt
+2026-12-10T12:37:34.823Z file screenshots/TC-108-addmedia-panel.png
+2026-12-10T12:37:36.760Z file screenshots/TC-108-addmedia-mintoast.png
+2026-12-10T12:37:44.279Z file screenshots/TC-108-addmedia-maxtoast.png
+2026-12-10T12:38:10.668Z file screenshots/TC-108-preview.txt
+2026-12-10T12:38:11.217Z file screenshots/TC-108-preview.png
+2026-12-10T12:39:24.747Z file screenshots/TC-108-pregen.txt
+2026-12-10T12:39:25.327Z file screenshots/TC-108-pregen.png
+2026-12-10T12:39:51.102Z file screenshots/TC-108-creditpage.txt
+2026-12-10T12:39:52.108Z file screenshots/TC-108-creditpage.png
+2026-12-10T12:40:13.102Z file screenshots/TC-108-preview-mintoast.png
+2026-12-10T12:40:22.780Z file screenshots/TC-108-home-header-crop.png
+2026-12-10T12:40:22.834Z file screenshots/TC-108-tplpreview-desc-crop.png
+2026-12-10T12:40:22.893Z file screenshots/TC-108-tplpreview-6-desc-crop.png
+2026-12-10T12:40:22.919Z file screenshots/TC-108-paywall-footer-crop.png
+2026-12-10T12:40:54.478Z file screenshots/TC-109-launcher.txt
+2026-12-10T12:40:55.411Z file screenshots/TC-109-launcher.png
+2026-12-10T12:41:00.240Z file screenshots/TC-109-aimagic.txt
+2026-12-10T12:41:01.191Z file screenshots/TC-109-aimagic.png
+2026-12-10T12:41:06.673Z file screenshots/TC-109-myartwork.txt
+2026-12-10T12:41:07.364Z file screenshots/TC-109-myartwork.png
+2026-12-10T12:41:12.583Z file screenshots/TC-109-recenttask.txt
+2026-12-10T12:41:13.145Z file screenshots/TC-109-recenttask.png
+2026-12-10T12:41:20.711Z file screenshots/TC-109-failed-details.txt
+2026-12-10T12:41:21.234Z file screenshots/TC-109-failed-details.png
+2026-12-10T12:41:26.514Z file screenshots/TC-109-result.txt
+2026-12-10T12:41:27.209Z file screenshots/TC-109-result.png
+2026-12-10T12:41:30.781Z file screenshots/TC-109-feedback.txt
+2026-12-10T12:41:31.237Z file screenshots/TC-109-feedback.png
+2026-12-10T12:41:33.481Z file screenshots/TC-109-feedback-leave.txt
+2026-12-10T12:41:33.935Z file screenshots/TC-109-feedback-leave.png
+2026-12-10T12:41:48.114Z file screenshots/TC-109-home.txt
+2026-12-10T12:41:49.081Z file screenshots/TC-109-home.png
+2026-12-10T12:41:52.435Z file screenshots/TC-109-demo.txt
+2026-12-10T12:41:53.884Z file screenshots/TC-109-demo.png
+2026-12-10T12:42:18.417Z file screenshots/TC-109-tplpreview.txt
+2026-12-10T12:42:20.167Z file screenshots/TC-109-tplpreview.png
+2026-12-10T12:42:48.394Z file screenshots/TC-109-tplpreview-6.txt
+2026-12-10T12:42:50.175Z file screenshots/TC-109-tplpreview-6.png
+2026-12-10T12:43:05.300Z file screenshots/TC-109-addmedia-panel.txt
+2026-12-10T12:43:05.808Z file screenshots/TC-109-addmedia-panel.png
+2026-12-10T12:43:07.583Z file screenshots/TC-109-addmedia-mintoast.png
+2026-12-10T12:43:15.229Z file screenshots/TC-109-addmedia-maxtoast.png
+2026-12-10T12:43:39.196Z file screenshots/TC-109-preview.txt
+2026-12-10T12:43:39.708Z file screenshots/TC-109-preview.png
+2026-12-10T12:44:54.757Z file screenshots/TC-109-pregen.txt
+2026-12-10T12:44:55.302Z file screenshots/TC-109-pregen.png
+2026-12-10T12:45:21.402Z file screenshots/TC-109-creditpage.txt
+2026-12-10T12:45:22.441Z file screenshots/TC-109-creditpage.png
+2026-12-10T12:45:43.354Z file screenshots/TC-109-preview-mintoast.png
+2026-12-10T12:45:51.064Z file screenshots/TC-109-home-header-crop.png
+2026-12-10T12:45:51.126Z file screenshots/TC-109-tplpreview-6-desc-crop.png
+2026-12-10T12:46:21.053Z file logs/MUI-DEU-PTB-20261210-204610
+2026-12-10T12:48:02.251Z file screenshots/TC-110-home.xml
+2026-12-10T12:48:08.922Z file screenshots/TC-110-home-header-crop.png
+2026-12-10T12:48:18.036Z file screenshots/TC-110-launcher.txt
+2026-12-10T12:48:19.079Z file screenshots/TC-110-launcher.png
+2026-12-10T12:48:24.008Z file screenshots/TC-110-aimagic.txt
+2026-12-10T12:48:25.002Z file screenshots/TC-110-aimagic.png
+2026-12-10T12:48:30.225Z file screenshots/TC-110-myartwork.txt
+2026-12-10T12:48:30.913Z file screenshots/TC-110-myartwork.png
+2026-12-10T12:48:35.198Z file screenshots/TC-110-recenttask.txt
+2026-12-10T12:48:35.769Z file screenshots/TC-110-recenttask.png
+2026-12-10T12:48:42.680Z file screenshots/TC-110-failed-details.txt
+2026-12-10T12:48:43.210Z file screenshots/TC-110-failed-details.png
+2026-12-10T12:48:48.574Z file screenshots/TC-110-result.txt
+2026-12-10T12:48:49.274Z file screenshots/TC-110-result.png
+2026-12-10T12:48:52.926Z file screenshots/TC-110-feedback.txt
+2026-12-10T12:48:53.384Z file screenshots/TC-110-feedback.png
+2026-12-10T12:48:55.620Z file screenshots/TC-110-feedback-leave.txt
+2026-12-10T12:48:56.075Z file screenshots/TC-110-feedback-leave.png
+2026-12-10T12:49:10.479Z file screenshots/TC-110-home.txt
+2026-12-10T12:49:11.475Z file screenshots/TC-110-home.png
+2026-12-10T12:49:14.830Z file screenshots/TC-110-demo.txt
+2026-12-10T12:49:16.293Z file screenshots/TC-110-demo.png
+2026-12-10T12:49:40.772Z file screenshots/TC-110-tplpreview.txt
+2026-12-10T12:49:42.506Z file screenshots/TC-110-tplpreview.png
+2026-12-10T12:50:10.748Z file screenshots/TC-110-tplpreview-6.txt
+2026-12-10T12:50:12.542Z file screenshots/TC-110-tplpreview-6.png
+2026-12-10T12:50:27.661Z file screenshots/TC-110-addmedia-panel.txt
+2026-12-10T12:50:28.215Z file screenshots/TC-110-addmedia-panel.png
+2026-12-10T12:50:30.075Z file screenshots/TC-110-addmedia-mintoast.png
+2026-12-10T12:50:37.618Z file screenshots/TC-110-addmedia-maxtoast.png
+2026-12-10T12:51:03.728Z file screenshots/TC-110-preview.txt
+2026-12-10T12:51:04.292Z file screenshots/TC-110-preview.png
+2026-12-10T12:51:57.414Z file screenshots/TC-110-tplpreview-desc-crop.png
+2026-12-10T12:51:57.457Z file screenshots/TC-110-tplpreview-6-desc-crop.png
+2026-12-10T12:52:13.447Z file screenshots/TC-110-pregen.txt
+2026-12-10T12:52:14.043Z file screenshots/TC-110-pregen.png
+2026-12-10T12:52:44.728Z file screenshots/TC-110-creditpage.txt
+2026-12-10T12:52:45.744Z file screenshots/TC-110-creditpage.png
+2026-12-10T12:53:30.243Z file screenshots/TC-110-preview-mintoast.png
+2026-12-10T12:54:13.944Z file screenshots/TC-111-launcher.txt
+2026-12-10T12:54:14.937Z file screenshots/TC-111-launcher.png
+2026-12-10T12:54:19.906Z file screenshots/TC-111-aimagic.txt
+2026-12-10T12:54:20.940Z file screenshots/TC-111-aimagic.png
+2026-12-10T12:54:26.444Z file screenshots/TC-111-myartwork.txt
+2026-12-10T12:54:27.080Z file screenshots/TC-111-myartwork.png
+2026-12-10T12:54:31.312Z file screenshots/TC-111-recenttask.txt
+2026-12-10T12:54:31.876Z file screenshots/TC-111-recenttask.png
+2026-12-10T12:54:39.557Z file screenshots/TC-111-failed-details.txt
+2026-12-10T12:54:40.111Z file screenshots/TC-111-failed-details.png
+2026-12-10T12:54:45.530Z file screenshots/TC-111-result.txt
+2026-12-10T12:54:46.250Z file screenshots/TC-111-result.png
+2026-12-10T12:54:49.837Z file screenshots/TC-111-feedback.txt
+2026-12-10T12:54:50.281Z file screenshots/TC-111-feedback.png
+2026-12-10T12:54:52.521Z file screenshots/TC-111-feedback-leave.txt
+2026-12-10T12:54:52.972Z file screenshots/TC-111-feedback-leave.png
+2026-12-10T12:55:07.085Z file screenshots/TC-111-home.txt
+2026-12-10T12:55:08.074Z file screenshots/TC-111-home.png
+2026-12-10T12:55:11.666Z file screenshots/TC-111-demo.txt
+2026-12-10T12:55:13.157Z file screenshots/TC-111-demo.png
+2026-12-10T12:55:37.935Z file screenshots/TC-111-tplpreview.txt
+2026-12-10T12:55:39.721Z file screenshots/TC-111-tplpreview.png
+2026-12-10T12:56:08.043Z file screenshots/TC-111-tplpreview-6.txt
+2026-12-10T12:56:09.825Z file screenshots/TC-111-tplpreview-6.png
+2026-12-10T12:56:24.934Z file screenshots/TC-111-addmedia-panel.txt
+2026-12-10T12:56:25.425Z file screenshots/TC-111-addmedia-panel.png
+2026-12-10T12:56:27.233Z file screenshots/TC-111-addmedia-mintoast.png
+2026-12-10T12:56:34.467Z file screenshots/TC-111-addmedia-maxtoast.png
+2026-12-10T12:56:58.469Z file screenshots/TC-111-preview.txt
+2026-12-10T12:56:59.042Z file screenshots/TC-111-preview.png
+2026-12-10T12:58:09.098Z file screenshots/TC-111-pregen.txt
+2026-12-10T12:58:09.675Z file screenshots/TC-111-pregen.png
+2026-12-10T12:58:38.705Z file screenshots/TC-111-creditpage.txt
+2026-12-10T12:58:39.744Z file screenshots/TC-111-creditpage.png
+2026-12-10T12:59:11.613Z file screenshots/TC-111-preview-mintoast.png
+2026-12-10T12:59:23.279Z file screenshots/TC-111-home-header-crop.png
+2026-12-10T12:59:29.586Z file screenshots/TC-111-tplpreview-desc-crop.png
+2026-12-10T12:59:29.590Z file screenshots/TC-111-tplpreview-6-desc-crop.png
+2026-12-10T12:59:58.313Z file screenshots/TC-112-launcher.txt
+2026-12-10T12:59:59.310Z file screenshots/TC-112-launcher.png
+2026-12-10T13:00:04.200Z file screenshots/TC-112-aimagic.txt
+2026-12-10T13:00:05.241Z file screenshots/TC-112-aimagic.png
+2026-12-10T13:00:10.681Z file screenshots/TC-112-myartwork.txt
+2026-12-10T13:00:11.372Z file screenshots/TC-112-myartwork.png
+2026-12-10T13:00:16.654Z file screenshots/TC-112-recenttask.txt
+2026-12-10T13:00:17.217Z file screenshots/TC-112-recenttask.png
+2026-12-10T13:00:24.598Z file screenshots/TC-112-failed-details.txt
+2026-12-10T13:00:25.140Z file screenshots/TC-112-failed-details.png
+2026-12-10T13:00:30.485Z file screenshots/TC-112-result.txt
+2026-12-10T13:00:31.148Z file screenshots/TC-112-result.png
+2026-12-10T13:00:34.799Z file screenshots/TC-112-feedback.txt
+2026-12-10T13:00:35.251Z file screenshots/TC-112-feedback.png
+2026-12-10T13:00:37.478Z file screenshots/TC-112-feedback-leave.txt
+2026-12-10T13:00:37.952Z file screenshots/TC-112-feedback-leave.png
+2026-12-10T13:00:52.771Z file screenshots/TC-112-home.txt
+2026-12-10T13:00:53.756Z file screenshots/TC-112-home.png
+2026-12-10T13:00:57.219Z file screenshots/TC-112-demo.txt
+2026-12-10T13:00:58.696Z file screenshots/TC-112-demo.png
+2026-12-10T13:01:13.031Z file screenshots/TC-112-tplpreview.txt
+2026-12-10T13:01:14.508Z file screenshots/TC-112-tplpreview.png
+2026-12-10T13:01:42.815Z file screenshots/TC-112-tplpreview-6.txt
+2026-12-10T13:01:44.571Z file screenshots/TC-112-tplpreview-6.png
+2026-12-10T13:01:59.863Z file screenshots/TC-112-addmedia-panel.txt
+2026-12-10T13:02:00.436Z file screenshots/TC-112-addmedia-panel.png
+2026-12-10T13:02:02.075Z file screenshots/TC-112-addmedia-mintoast.png
+2026-12-10T13:02:09.207Z file screenshots/TC-112-addmedia-maxtoast.png
+2026-12-10T13:02:32.997Z file screenshots/TC-112-preview.txt
+2026-12-10T13:02:33.548Z file screenshots/TC-112-preview.png
+2026-12-10T13:03:40.237Z file screenshots/TC-112-pregen.txt
+2026-12-10T13:03:40.750Z file screenshots/TC-112-pregen.png
+2026-12-10T13:04:09.964Z file screenshots/TC-112-creditpage.txt
+2026-12-10T13:04:11.022Z file screenshots/TC-112-creditpage.png
+2026-12-10T13:04:33.043Z file screenshots/TC-112-preview-mintoast.png
+2026-12-10T13:04:38.034Z file screenshots/TC-112-home-header-crop.png
+2026-12-10T13:04:52.326Z file screenshots/TC-112-paywall-footer-crop.png
+2026-12-10T13:05:22.719Z file screenshots/TC-113-launcher.txt
+2026-12-10T13:05:23.441Z file screenshots/TC-113-launcher.png
+2026-12-10T13:05:28.414Z file screenshots/TC-113-aimagic.txt
+2026-12-10T13:05:29.462Z file screenshots/TC-113-aimagic.png
+2026-12-10T13:05:34.793Z file screenshots/TC-113-myartwork.txt
+2026-12-10T13:05:35.458Z file screenshots/TC-113-myartwork.png
+2026-12-10T13:05:40.677Z file screenshots/TC-113-recenttask.txt
+2026-12-10T13:05:41.270Z file screenshots/TC-113-recenttask.png
+2026-12-10T13:05:48.347Z file screenshots/TC-113-failed-details.txt
+2026-12-10T13:05:48.898Z file screenshots/TC-113-failed-details.png
+2026-12-10T13:05:53.039Z file screenshots/TC-113-result.txt
+2026-12-10T13:05:53.685Z file screenshots/TC-113-result.png
+2026-12-10T13:05:57.257Z file screenshots/TC-113-feedback.txt
+2026-12-10T13:05:57.722Z file screenshots/TC-113-feedback.png
+2026-12-10T13:05:59.968Z file screenshots/TC-113-feedback-leave.txt
+2026-12-10T13:06:00.428Z file screenshots/TC-113-feedback-leave.png
+2026-12-10T13:06:14.935Z file screenshots/TC-113-home.txt
+2026-12-10T13:06:15.904Z file screenshots/TC-113-home.png
+2026-12-10T13:06:19.236Z file screenshots/TC-113-demo.txt
+2026-12-10T13:06:20.675Z file screenshots/TC-113-demo.png
+2026-12-10T13:06:45.184Z file screenshots/TC-113-tplpreview.txt
+2026-12-10T13:06:46.957Z file screenshots/TC-113-tplpreview.png
+2026-12-10T13:07:15.220Z file screenshots/TC-113-tplpreview-6.txt
+2026-12-10T13:07:17.013Z file screenshots/TC-113-tplpreview-6.png
+2026-12-10T13:07:32.356Z file screenshots/TC-113-addmedia-panel.txt
+2026-12-10T13:07:32.869Z file screenshots/TC-113-addmedia-panel.png
+2026-12-10T13:07:34.661Z file screenshots/TC-113-addmedia-mintoast.png
+2026-12-10T13:07:42.011Z file screenshots/TC-113-addmedia-maxtoast.png
+2026-12-10T13:08:06.006Z file screenshots/TC-113-preview.txt
+2026-12-10T13:08:06.587Z file screenshots/TC-113-preview.png
+2026-12-10T13:09:13.996Z file screenshots/TC-113-pregen.txt
+2026-12-10T13:09:14.543Z file screenshots/TC-113-pregen.png
+2026-12-10T13:09:43.778Z file screenshots/TC-113-creditpage.txt
+2026-12-10T13:09:44.819Z file screenshots/TC-113-creditpage.png
+2026-12-10T13:10:07.082Z file screenshots/TC-113-preview-mintoast.png
+2026-12-10T13:10:12.081Z file screenshots/TC-113-home-header-crop.png
+2026-12-10T13:10:12.091Z file screenshots/TC-113-tplpreview-desc-crop.png
+2026-12-10T13:10:12.094Z file screenshots/TC-113-tplpreview-6-desc-crop.png
+2026-12-10T13:10:43.664Z file screenshots/TC-114-launcher.txt
+2026-12-10T13:10:44.733Z file screenshots/TC-114-launcher.png
+2026-12-10T13:10:49.446Z file screenshots/TC-114-aimagic.txt
+2026-12-10T13:10:50.452Z file screenshots/TC-114-aimagic.png
+2026-12-10T13:10:55.889Z file screenshots/TC-114-myartwork.txt
+2026-12-10T13:10:56.533Z file screenshots/TC-114-myartwork.png
+2026-12-10T13:11:00.571Z file screenshots/TC-114-recenttask.txt
+2026-12-10T13:11:01.158Z file screenshots/TC-114-recenttask.png
+2026-12-10T13:11:08.633Z file screenshots/TC-114-failed-details.txt
+2026-12-10T13:11:09.185Z file screenshots/TC-114-failed-details.png
+2026-12-10T13:11:14.778Z file screenshots/TC-114-result.txt
+2026-12-10T13:11:15.423Z file screenshots/TC-114-result.png
+2026-12-10T13:11:19.069Z file screenshots/TC-114-feedback.txt
+2026-12-10T13:11:19.508Z file screenshots/TC-114-feedback.png
+2026-12-10T13:11:21.763Z file screenshots/TC-114-feedback-leave.txt
+2026-12-10T13:11:22.215Z file screenshots/TC-114-feedback-leave.png
+2026-12-10T13:11:37.401Z file screenshots/TC-114-home.txt
+2026-12-10T13:11:38.378Z file screenshots/TC-114-home.png
+2026-12-10T13:11:41.892Z file screenshots/TC-114-demo.txt
+2026-12-10T13:11:43.361Z file screenshots/TC-114-demo.png
+2026-12-10T13:12:07.915Z file screenshots/TC-114-tplpreview.txt
+2026-12-10T13:12:09.677Z file screenshots/TC-114-tplpreview.png
+2026-12-10T13:12:37.978Z file screenshots/TC-114-tplpreview-6.txt
+2026-12-10T13:12:39.720Z file screenshots/TC-114-tplpreview-6.png
+2026-12-10T13:12:54.302Z file screenshots/TC-114-addmedia-panel.txt
+2026-12-10T13:12:54.840Z file screenshots/TC-114-addmedia-panel.png
+2026-12-10T13:12:56.824Z file screenshots/TC-114-addmedia-mintoast.png
+2026-12-10T13:13:04.269Z file screenshots/TC-114-addmedia-maxtoast.png
+2026-12-10T13:13:28.220Z file screenshots/TC-114-preview.txt
+2026-12-10T13:13:28.776Z file screenshots/TC-114-preview.png
+2026-12-10T13:14:37.986Z file screenshots/TC-114-pregen.txt
+2026-12-10T13:14:38.554Z file screenshots/TC-114-pregen.png
+2026-12-10T13:15:08.662Z file screenshots/TC-114-creditpage.txt
+2026-12-10T13:15:09.716Z file screenshots/TC-114-creditpage.png
+2026-12-10T13:15:31.860Z file screenshots/TC-114-preview-mintoast.png
+2026-12-10T13:15:33.057Z file screenshots/TC-114-home-header-crop.png
+2026-12-10T13:16:05.749Z file screenshots/TC-115-launcher.txt
+2026-12-10T13:16:06.711Z file screenshots/TC-115-launcher.png
+2026-12-10T13:16:11.554Z file screenshots/TC-115-aimagic.txt
+2026-12-10T13:16:12.606Z file screenshots/TC-115-aimagic.png
+2026-12-10T13:16:18.086Z file screenshots/TC-115-myartwork.txt
+2026-12-10T13:16:18.785Z file screenshots/TC-115-myartwork.png
+2026-12-10T13:16:22.912Z file screenshots/TC-115-recenttask.txt
+2026-12-10T13:16:23.521Z file screenshots/TC-115-recenttask.png
+2026-12-10T13:16:30.389Z file screenshots/TC-115-failed-details.txt
+2026-12-10T13:16:30.953Z file screenshots/TC-115-failed-details.png
+2026-12-10T13:16:36.292Z file screenshots/TC-115-result.txt
+2026-12-10T13:16:36.996Z file screenshots/TC-115-result.png
+2026-12-10T13:16:40.652Z file screenshots/TC-115-feedback.txt
+2026-12-10T13:16:41.109Z file screenshots/TC-115-feedback.png
+2026-12-10T13:16:43.309Z file screenshots/TC-115-feedback-leave.txt
+2026-12-10T13:16:43.779Z file screenshots/TC-115-feedback-leave.png
+2026-12-10T13:16:59.283Z file screenshots/TC-115-home.txt
+2026-12-10T13:17:00.269Z file screenshots/TC-115-home.png
+2026-12-10T13:17:03.800Z file screenshots/TC-115-demo.txt
+2026-12-10T13:17:05.279Z file screenshots/TC-115-demo.png
+2026-12-10T13:17:19.688Z file screenshots/TC-115-tplpreview.txt
+2026-12-10T13:17:20.988Z file screenshots/TC-115-tplpreview.png
+2026-12-10T13:17:49.115Z file screenshots/TC-115-tplpreview-6.txt
+2026-12-10T13:17:50.845Z file screenshots/TC-115-tplpreview-6.png
+2026-12-10T13:18:06.228Z file screenshots/TC-115-addmedia-panel.txt
+2026-12-10T13:18:06.770Z file screenshots/TC-115-addmedia-panel.png
+2026-12-10T13:18:08.678Z file screenshots/TC-115-addmedia-mintoast.png
+2026-12-10T13:18:16.216Z file screenshots/TC-115-addmedia-maxtoast.png
+2026-12-10T13:18:40.089Z file screenshots/TC-115-preview.txt
+2026-12-10T13:18:40.661Z file screenshots/TC-115-preview.png
+2026-12-10T13:19:50.025Z file screenshots/TC-115-pregen.txt
+2026-12-10T13:19:50.621Z file screenshots/TC-115-pregen.png
+2026-12-10T13:20:21.233Z file screenshots/TC-115-creditpage.txt
+2026-12-10T13:20:22.264Z file screenshots/TC-115-creditpage.png
+2026-12-10T13:20:44.429Z file screenshots/TC-115-preview-mintoast.png
+2026-12-10T13:20:45.606Z file screenshots/TC-115-home-header-crop.png
+2026-12-10T13:20:45.615Z file screenshots/TC-115-tplpreview-desc-crop.png
+2026-12-10T13:20:45.617Z file screenshots/TC-115-tplpreview-6-desc-crop.png
+2026-12-10T13:21:23.138Z file logs/MUI-NLD-ESM-20261210-212112
+2026-12-10T13:23:20.199Z file screenshots/TC-116-launcher.txt
+2026-12-10T13:23:20.968Z file screenshots/TC-116-launcher.png
+2026-12-10T13:23:25.891Z file screenshots/TC-116-aimagic.txt
+2026-12-10T13:23:26.859Z file screenshots/TC-116-aimagic.png
+2026-12-10T13:23:32.416Z file screenshots/TC-116-myartwork.txt
+2026-12-10T13:23:33.090Z file screenshots/TC-116-myartwork.png
+2026-12-10T13:23:37.126Z file screenshots/TC-116-recenttask.txt
+2026-12-10T13:23:37.688Z file screenshots/TC-116-recenttask.png
+2026-12-10T13:23:49.462Z file screenshots/TC-116-failed-details.txt
+2026-12-10T13:23:50.007Z file screenshots/TC-116-failed-details.png
+2026-12-10T13:23:54.413Z file screenshots/TC-116-result.txt
+2026-12-10T13:23:55.065Z file screenshots/TC-116-result.png
+2026-12-10T13:23:58.758Z file screenshots/TC-116-feedback.txt
+2026-12-10T13:23:59.202Z file screenshots/TC-116-feedback.png
+2026-12-10T13:24:01.421Z file screenshots/TC-116-feedback-leave.txt
+2026-12-10T13:24:01.873Z file screenshots/TC-116-feedback-leave.png
+2026-12-10T13:24:16.003Z file screenshots/TC-116-home.txt
+2026-12-10T13:24:16.989Z file screenshots/TC-116-home.png
+2026-12-10T13:24:20.744Z file screenshots/TC-116-demo.txt
+2026-12-10T13:24:22.284Z file screenshots/TC-116-demo.png
+2026-12-10T13:24:46.835Z file screenshots/TC-116-tplpreview.txt
+2026-12-10T13:24:48.575Z file screenshots/TC-116-tplpreview.png
+2026-12-10T13:25:16.860Z file screenshots/TC-116-tplpreview-6.txt
+2026-12-10T13:25:18.610Z file screenshots/TC-116-tplpreview-6.png
+2026-12-10T13:25:33.672Z file screenshots/TC-116-addmedia-panel.txt
+2026-12-10T13:25:34.209Z file screenshots/TC-116-addmedia-panel.png
+2026-12-10T13:25:36.226Z file screenshots/TC-116-addmedia-mintoast.png
+2026-12-10T13:25:44.088Z file screenshots/TC-116-addmedia-maxtoast.png
+2026-12-10T13:26:07.776Z file screenshots/TC-116-preview.txt
+2026-12-10T13:26:08.336Z file screenshots/TC-116-preview.png
+2026-12-10T13:26:58.424Z file screenshots/TC-116-home-header-crop.png
+2026-12-10T13:27:20.563Z file screenshots/TC-116-pregen.txt
+2026-12-10T13:27:21.077Z file screenshots/TC-116-pregen.png
+2026-12-10T13:27:59.977Z file screenshots/TC-116-creditpage.txt
+2026-12-10T13:28:00.980Z file screenshots/TC-116-creditpage.png
+2026-12-10T13:28:50.563Z file screenshots/TC-116-preview-mintoast.png
+2026-12-10T13:29:46.173Z file screenshots/TC-117-launcher.txt
+2026-12-10T13:29:47.166Z file screenshots/TC-117-launcher.png
+2026-12-10T13:29:52.212Z file screenshots/TC-117-aimagic.txt
+2026-12-10T13:29:53.230Z file screenshots/TC-117-aimagic.png
+2026-12-10T13:29:58.603Z file screenshots/TC-117-myartwork.txt
+2026-12-10T13:29:59.273Z file screenshots/TC-117-myartwork.png
+2026-12-10T13:30:04.538Z file screenshots/TC-117-recenttask.txt
+2026-12-10T13:30:05.144Z file screenshots/TC-117-recenttask.png
+2026-12-10T13:30:12.717Z file screenshots/TC-117-failed-details.txt
+2026-12-10T13:30:13.256Z file screenshots/TC-117-failed-details.png
+2026-12-10T13:30:16.089Z file screenshots/TC-117-home-header-crop.png
+2026-12-10T13:30:17.570Z file screenshots/TC-117-result.txt
+2026-12-10T13:30:18.220Z file screenshots/TC-117-result.png
+2026-12-10T13:30:21.883Z file screenshots/TC-117-feedback.txt
+2026-12-10T13:30:22.322Z file screenshots/TC-117-feedback.png
+2026-12-10T13:30:24.542Z file screenshots/TC-117-feedback-leave.txt
+2026-12-10T13:30:24.972Z file screenshots/TC-117-feedback-leave.png
+2026-12-10T13:30:29.586Z file screenshots/TC-117-launcher-shortcut-crop.png
+2026-12-10T13:30:39.529Z file screenshots/TC-117-home.txt
+2026-12-10T13:30:40.501Z file screenshots/TC-117-home.png
+2026-12-10T13:30:43.863Z file screenshots/TC-117-demo.txt
+2026-12-10T13:30:45.334Z file screenshots/TC-117-demo.png
+2026-12-10T13:30:59.672Z file screenshots/TC-117-tplpreview.txt
+2026-12-10T13:31:00.982Z file screenshots/TC-117-tplpreview.png
+2026-12-10T13:31:29.171Z file screenshots/TC-117-tplpreview-6.txt
+2026-12-10T13:31:30.955Z file screenshots/TC-117-tplpreview-6.png
+2026-12-10T13:31:46.295Z file screenshots/TC-117-addmedia-panel.txt
+2026-12-10T13:31:46.794Z file screenshots/TC-117-addmedia-panel.png
+2026-12-10T13:31:48.529Z file screenshots/TC-117-addmedia-mintoast.png
+2026-12-10T13:31:55.698Z file screenshots/TC-117-addmedia-maxtoast.png
+2026-12-10T13:32:21.816Z file screenshots/TC-117-preview.txt
+2026-12-10T13:32:22.404Z file screenshots/TC-117-preview.png
+2026-12-10T13:33:29.309Z file screenshots/TC-117-pregen.txt
+2026-12-10T13:33:29.881Z file screenshots/TC-117-pregen.png
+2026-12-10T13:34:01.315Z file screenshots/TC-117-creditpage.txt
+2026-12-10T13:34:02.347Z file screenshots/TC-117-creditpage.png
+2026-12-10T13:34:23.380Z file screenshots/TC-117-preview-mintoast.png
+2026-12-10T13:35:18.688Z file screenshots/TC-118-launcher.txt
+2026-12-10T13:35:19.425Z file screenshots/TC-118-launcher.png
+2026-12-10T13:35:24.203Z file screenshots/TC-118-aimagic.txt
+2026-12-10T13:35:25.237Z file screenshots/TC-118-aimagic.png
+2026-12-10T13:35:30.614Z file screenshots/TC-118-myartwork.txt
+2026-12-10T13:35:31.280Z file screenshots/TC-118-myartwork.png
+2026-12-10T13:35:35.517Z file screenshots/TC-118-recenttask.txt
+2026-12-10T13:35:36.091Z file screenshots/TC-118-recenttask.png
+2026-12-10T13:35:40.972Z file screenshots/TC-118-home-header-crop.png
+2026-12-10T13:35:42.695Z file screenshots/TC-118-failed-details.txt
+2026-12-10T13:35:43.245Z file screenshots/TC-118-failed-details.png
+2026-12-10T13:35:48.600Z file screenshots/TC-118-result.txt
+2026-12-10T13:35:49.261Z file screenshots/TC-118-result.png
+2026-12-10T13:35:52.858Z file screenshots/TC-118-feedback.txt
+2026-12-10T13:35:53.304Z file screenshots/TC-118-feedback.png
+2026-12-10T13:35:55.524Z file screenshots/TC-118-feedback-leave.txt
+2026-12-10T13:35:55.992Z file screenshots/TC-118-feedback-leave.png
+2026-12-10T13:36:10.125Z file screenshots/TC-118-home.txt
+2026-12-10T13:36:11.201Z file screenshots/TC-118-home.png
+2026-12-10T13:36:15.618Z file screenshots/TC-118-demo.txt
+2026-12-10T13:36:17.023Z file screenshots/TC-118-demo.png
+2026-12-10T13:36:31.264Z file screenshots/TC-118-tplpreview.txt
+2026-12-10T13:36:32.527Z file screenshots/TC-118-tplpreview.png
+2026-12-10T13:37:00.804Z file screenshots/TC-118-tplpreview-6.txt
+2026-12-10T13:37:02.542Z file screenshots/TC-118-tplpreview-6.png
+2026-12-10T13:37:17.570Z file screenshots/TC-118-addmedia-panel.txt
+2026-12-10T13:37:18.043Z file screenshots/TC-118-addmedia-panel.png
+2026-12-10T13:37:20.023Z file screenshots/TC-118-addmedia-mintoast.png
+2026-12-10T13:37:27.290Z file screenshots/TC-118-addmedia-maxtoast.png
+2026-12-10T13:37:51.090Z file screenshots/TC-118-preview.txt
+2026-12-10T13:37:51.626Z file screenshots/TC-118-preview.png
+2026-12-10T13:38:12.785Z file screenshots/do-fail-20261210-213812.png
+2026-12-10T13:39:11.809Z file screenshots/TC-118-pregen.txt
+2026-12-10T13:39:12.394Z file screenshots/TC-118-pregen.png
+2026-12-10T13:39:42.962Z file screenshots/TC-118-creditpage.txt
+2026-12-10T13:39:43.982Z file screenshots/TC-118-creditpage.png
+2026-12-10T13:40:05.076Z file screenshots/TC-118-preview-mintoast.png
+2026-12-10T13:40:16.135Z file screenshots/TC-118-tplpreview-6-desc-crop.png
+2026-12-10T13:40:16.232Z file screenshots/TC-118-tplpreview-desc-crop.png
+2026-12-10T13:41:04.388Z file screenshots/TC-119-launcher.txt
+2026-12-10T13:41:05.408Z file screenshots/TC-119-launcher.png
+2026-12-10T13:41:10.282Z file screenshots/TC-119-aimagic.txt
+2026-12-10T13:41:11.275Z file screenshots/TC-119-aimagic.png
+2026-12-10T13:41:15.955Z file screenshots/TC-119-myartwork.txt
+2026-12-10T13:41:16.638Z file screenshots/TC-119-myartwork.png
+2026-12-10T13:41:21.959Z file screenshots/TC-119-recenttask.txt
+2026-12-10T13:41:22.546Z file screenshots/TC-119-recenttask.png
+2026-12-10T13:41:27.933Z file screenshots/TC-119-home-header-crop.png
+2026-12-10T13:41:29.739Z file screenshots/TC-119-failed-details.txt
+2026-12-10T13:41:30.274Z file screenshots/TC-119-failed-details.png
+2026-12-10T13:41:35.647Z file screenshots/TC-119-result.txt
+2026-12-10T13:41:36.355Z file screenshots/TC-119-result.png
+2026-12-10T13:41:40.004Z file screenshots/TC-119-feedback.txt
+2026-12-10T13:41:40.472Z file screenshots/TC-119-feedback.png
+2026-12-10T13:41:42.717Z file screenshots/TC-119-feedback-leave.txt
+2026-12-10T13:41:43.191Z file screenshots/TC-119-feedback-leave.png
+2026-12-10T13:41:57.337Z file screenshots/TC-119-home.txt
+2026-12-10T13:41:58.423Z file screenshots/TC-119-home.png
+2026-12-10T13:42:01.783Z file screenshots/TC-119-demo.txt
+2026-12-10T13:42:03.251Z file screenshots/TC-119-demo.png
+2026-12-10T13:42:27.731Z file screenshots/TC-119-tplpreview.txt
+2026-12-10T13:42:29.463Z file screenshots/TC-119-tplpreview.png
+2026-12-10T13:42:57.652Z file screenshots/TC-119-tplpreview-6.txt
+2026-12-10T13:42:59.421Z file screenshots/TC-119-tplpreview-6.png
+2026-12-10T13:43:14.704Z file screenshots/TC-119-addmedia-panel.txt
+2026-12-10T13:43:15.234Z file screenshots/TC-119-addmedia-panel.png
+2026-12-10T13:43:16.782Z file screenshots/TC-119-addmedia-mintoast.png
+2026-12-10T13:43:23.707Z file screenshots/TC-119-addmedia-maxtoast.png
+2026-12-10T13:43:47.379Z file screenshots/TC-119-preview.txt
+2026-12-10T13:43:47.965Z file screenshots/TC-119-preview.png
+2026-12-10T13:44:56.742Z file screenshots/TC-119-pregen.txt
+2026-12-10T13:44:57.310Z file screenshots/TC-119-pregen.png
+2026-12-10T13:45:30.149Z file screenshots/TC-119-creditpage.txt
+2026-12-10T13:45:31.243Z file screenshots/TC-119-creditpage.png
+2026-12-10T13:45:52.200Z file screenshots/TC-119-preview-mintoast.png
+2026-12-10T13:46:15.539Z file screenshots/TC-119-tplpreview-6-desc-crop.png
+2026-12-10T13:46:43.536Z file screenshots/TC-120-launcher.txt
+2026-12-10T13:46:44.415Z file screenshots/TC-120-launcher.png
+2026-12-10T13:46:49.511Z file screenshots/TC-120-aimagic.txt
+2026-12-10T13:46:50.519Z file screenshots/TC-120-aimagic.png
+2026-12-10T13:46:55.852Z file screenshots/TC-120-myartwork.txt
+2026-12-10T13:46:56.521Z file screenshots/TC-120-myartwork.png
+2026-12-10T13:47:01.571Z file screenshots/TC-120-recenttask.txt
+2026-12-10T13:47:02.130Z file screenshots/TC-120-recenttask.png
+2026-12-10T13:47:07.427Z file screenshots/TC-120-home-header-crop.png
+2026-12-10T13:47:09.018Z file screenshots/TC-120-failed-details.txt
+2026-12-10T13:47:09.532Z file screenshots/TC-120-failed-details.png
+2026-12-10T13:47:14.983Z file screenshots/TC-120-result.txt
+2026-12-10T13:47:15.659Z file screenshots/TC-120-result.png
+2026-12-10T13:47:19.279Z file screenshots/TC-120-feedback.txt
+2026-12-10T13:47:19.743Z file screenshots/TC-120-feedback.png
+2026-12-10T13:47:21.966Z file screenshots/TC-120-feedback-leave.txt
+2026-12-10T13:47:22.396Z file screenshots/TC-120-feedback-leave.png
+2026-12-10T13:47:36.978Z file screenshots/TC-120-home.txt
+2026-12-10T13:47:37.995Z file screenshots/TC-120-home.png
+2026-12-10T13:47:41.415Z file screenshots/TC-120-demo.txt
+2026-12-10T13:47:42.912Z file screenshots/TC-120-demo.png
+2026-12-10T13:47:57.221Z file screenshots/TC-120-tplpreview.txt
+2026-12-10T13:47:58.550Z file screenshots/TC-120-tplpreview.png
+2026-12-10T13:48:26.751Z file screenshots/TC-120-tplpreview-6.txt
+2026-12-10T13:48:28.576Z file screenshots/TC-120-tplpreview-6.png
+2026-12-10T13:48:43.666Z file screenshots/TC-120-addmedia-panel.txt
+2026-12-10T13:48:44.200Z file screenshots/TC-120-addmedia-panel.png
+2026-12-10T13:48:46.195Z file screenshots/TC-120-addmedia-mintoast.png
+2026-12-10T13:48:53.481Z file screenshots/TC-120-addmedia-maxtoast.png
+2026-12-10T13:49:19.720Z file screenshots/TC-120-preview.txt
+2026-12-10T13:49:20.284Z file screenshots/TC-120-preview.png
+2026-12-10T13:50:27.152Z file screenshots/TC-120-pregen.txt
+2026-12-10T13:50:27.662Z file screenshots/TC-120-pregen.png
+2026-12-10T13:51:03.702Z file screenshots/TC-120-creditpage.txt
+2026-12-10T13:51:04.719Z file screenshots/TC-120-creditpage.png
+2026-12-10T13:51:25.955Z file screenshots/TC-120-preview-mintoast.png
+2026-12-10T13:51:50.515Z file logs/.live
+2026-12-10T13:51:58.544Z file logs/MUI-ARA-FAR-20261210-215149
+2026-12-10T13:53:35.801Z file screenshots/TC-121-launcher.xml
+2026-12-10T13:53:47.483Z file screenshots/TC-121-home.xml
+2026-12-10T13:53:53.197Z file screenshots/TC-121-home-header-crop.png
+2026-12-10T13:54:04.026Z file screenshots/TC-121-launcher.txt
+2026-12-10T13:54:04.814Z file screenshots/TC-121-launcher.png
+2026-12-10T13:54:09.766Z file screenshots/TC-121-aimagic.txt
+2026-12-10T13:54:10.785Z file screenshots/TC-121-aimagic.png
+2026-12-10T13:54:16.250Z file screenshots/TC-121-myartwork.txt
+2026-12-10T13:54:16.921Z file screenshots/TC-121-myartwork.png
+2026-12-10T13:54:22.007Z file screenshots/TC-121-recenttask.txt
+2026-12-10T13:54:22.601Z file screenshots/TC-121-recenttask.png
+2026-12-10T13:54:33.655Z file screenshots/TC-121-failed-details.txt
+2026-12-10T13:54:34.225Z file screenshots/TC-121-failed-details.png
+2026-12-10T13:54:40.201Z file screenshots/TC-121-result.txt
+2026-12-10T13:54:40.859Z file screenshots/TC-121-result.png
+2026-12-10T13:54:44.532Z file screenshots/TC-121-feedback.txt
+2026-12-10T13:54:44.982Z file screenshots/TC-121-feedback.png
+2026-12-10T13:54:47.230Z file screenshots/TC-121-feedback-leave.txt
+2026-12-10T13:54:47.667Z file screenshots/TC-121-feedback-leave.png
+2026-12-10T13:55:01.585Z file screenshots/TC-121-home.txt
+2026-12-10T13:55:02.576Z file screenshots/TC-121-home.png
+2026-12-10T13:55:07.098Z file screenshots/TC-121-demo.txt
+2026-12-10T13:55:08.503Z file screenshots/TC-121-demo.png
+2026-12-10T13:55:22.798Z file screenshots/TC-121-tplpreview.txt
+2026-12-10T13:55:24.064Z file screenshots/TC-121-tplpreview.png
+2026-12-10T13:55:52.375Z file screenshots/TC-121-tplpreview-6.txt
+2026-12-10T13:55:54.198Z file screenshots/TC-121-tplpreview-6.png
+2026-12-10T13:56:09.403Z file screenshots/TC-121-addmedia-panel.txt
+2026-12-10T13:56:09.895Z file screenshots/TC-121-addmedia-panel.png
+2026-12-10T13:56:11.802Z file screenshots/TC-121-addmedia-mintoast.png
+2026-12-10T13:56:18.877Z file screenshots/TC-121-addmedia-maxtoast.png
+2026-12-10T13:56:42.985Z file screenshots/TC-121-preview.txt
+2026-12-10T13:56:43.568Z file screenshots/TC-121-preview.png
+2026-12-10T13:57:56.335Z file screenshots/TC-121-pregen.txt
+2026-12-10T13:57:56.898Z file screenshots/TC-121-pregen.png
+2026-12-10T13:58:07.485Z file screenshots/TC-121-pregen.xml
+2026-12-10T13:58:39.031Z file screenshots/TC-121-creditpage.txt
+2026-12-10T13:58:40.065Z file screenshots/TC-121-creditpage.png
+2026-12-10T13:59:26.582Z file screenshots/TC-121-preview-mintoast.png
+2026-12-10T13:59:59.950Z file screenshots/TC-122-launcher.xml
+2026-12-10T14:00:08.981Z file screenshots/TC-122-home.xml
+2026-12-10T14:00:09.101Z file screenshots/TC-122-home-header-crop.png
+2026-12-10T14:00:19.355Z file screenshots/TC-122-launcher.txt
+2026-12-10T14:00:20.352Z file screenshots/TC-122-launcher.png
+2026-12-10T14:00:25.294Z file screenshots/TC-122-aimagic.txt
+2026-12-10T14:00:26.283Z file screenshots/TC-122-aimagic.png
+2026-12-10T14:00:31.697Z file screenshots/TC-122-myartwork.txt
+2026-12-10T14:00:32.383Z file screenshots/TC-122-myartwork.png
+2026-12-10T14:00:36.560Z file screenshots/TC-122-recenttask.txt
+2026-12-10T14:00:37.174Z file screenshots/TC-122-recenttask.png
+2026-12-10T14:00:44.161Z file screenshots/TC-122-failed-details.txt
+2026-12-10T14:00:44.706Z file screenshots/TC-122-failed-details.png
+2026-12-10T14:00:50.161Z file screenshots/TC-122-result.txt
+2026-12-10T14:00:50.805Z file screenshots/TC-122-result.png
+2026-12-10T14:00:54.259Z file screenshots/TC-122-feedback.txt
+2026-12-10T14:00:54.710Z file screenshots/TC-122-feedback.png
+2026-12-10T14:00:56.935Z file screenshots/TC-122-feedback-leave.txt
+2026-12-10T14:00:57.372Z file screenshots/TC-122-feedback-leave.png
+2026-12-10T14:01:11.955Z file screenshots/TC-122-home.txt
+2026-12-10T14:01:12.926Z file screenshots/TC-122-home.png
+2026-12-10T14:01:17.289Z file screenshots/TC-122-demo.txt
+2026-12-10T14:01:18.740Z file screenshots/TC-122-demo.png
+2026-12-10T14:01:33.128Z file screenshots/TC-122-tplpreview.txt
+2026-12-10T14:01:34.484Z file screenshots/TC-122-tplpreview.png
+2026-12-10T14:02:02.733Z file screenshots/TC-122-tplpreview-6.txt
+2026-12-10T14:02:04.479Z file screenshots/TC-122-tplpreview-6.png
+2026-12-10T14:02:19.357Z file screenshots/TC-122-addmedia-panel.txt
+2026-12-10T14:02:19.822Z file screenshots/TC-122-addmedia-panel.png
+2026-12-10T14:02:21.615Z file screenshots/TC-122-addmedia-mintoast.png
+2026-12-10T14:02:29.154Z file screenshots/TC-122-addmedia-maxtoast.png
+2026-12-10T14:02:53.019Z file screenshots/TC-122-preview.txt
+2026-12-10T14:02:53.591Z file screenshots/TC-122-preview.png
+2026-12-10T14:03:26.283Z tap 180 1480
+2026-12-10T14:03:27.017Z wait 1
+2026-12-10T14:03:28.041Z tap 934 1862
+2026-12-10T14:03:28.706Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:03:41.317Z expect 6/6
+2026-12-10T14:03:56.265Z texts TC-122-pregen
+2026-12-10T14:04:07.383Z source 
+2026-12-10T14:04:18.031Z els reelCreatorPreviewCredit
+2026-12-10T14:04:32.223Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-122
+2026-12-10T14:04:32.225Z tap 540 2100
+2026-12-10T14:04:42.589Z wait 5
+2026-12-10T14:04:47.620Z texts TC-122-creditpage
+2026-12-10T14:04:58.909Z back 
+2026-12-10T14:05:09.263Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:05:45.721Z run-log set TC-122 Fail
+2026-12-10T14:05:51.462Z case TC-123
+2026-12-10T14:05:51.591Z launch --lang da-DK
+2026-12-10T14:05:52.904Z locale status
+2026-12-10T14:05:53.131Z waitfor Stage_Server --timeout 25
+2026-12-10T14:05:59.581Z texts TC-123-launcher
+2026-12-10T14:06:01.225Z source 
+2026-12-10T14:06:01.820Z lbl Filmiske reels
+2026-12-10T14:06:02.626Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T14:06:06.095Z texts TC-123-home
+2026-12-10T14:06:07.585Z source 
+2026-12-10T14:06:11.928Z back 
+2026-12-10T14:06:14.225Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-123
+2026-12-10T14:06:14.227Z waitfor Stage_Server --timeout 25
+2026-12-10T14:06:14.930Z wait 3
+2026-12-10T14:06:17.955Z texts TC-123-launcher
+2026-12-10T14:06:19.031Z tap 325 2150
+2026-12-10T14:06:19.671Z wait 4
+2026-12-10T14:06:23.696Z texts TC-123-aimagic
+2026-12-10T14:06:25.067Z id tv_my_artwork_title
+2026-12-10T14:06:25.983Z wait 4
+2026-12-10T14:06:30.017Z texts TC-123-myartwork
+2026-12-10T14:06:31.011Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T14:06:31.479Z waitfor btnMultiselect --timeout 15
+2026-12-10T14:06:32.763Z wait 2
+2026-12-10T14:06:34.796Z texts TC-123-recenttask
+2026-12-10T14:06:35.717Z els action_pill
+2026-12-10T14:06:38.719Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-123 1785 669 F
+2026-12-10T14:06:38.720Z tap 900 1785 --on action_pill
+2026-12-10T14:06:39.083Z wait 3
+2026-12-10T14:06:42.122Z texts TC-123-failed-details
+2026-12-10T14:06:42.735Z id action1Button
+2026-12-10T14:06:43.153Z wait 1
+2026-12-10T14:06:44.197Z tap 916 669 --on action_pill
+2026-12-10T14:06:44.637Z waitfor iv_feedback --timeout 15
+2026-12-10T14:06:46.867Z wait 1
+2026-12-10T14:06:47.898Z texts TC-123-result
+2026-12-10T14:06:48.740Z id iv_feedback
+2026-12-10T14:06:50.232Z wait 3
+2026-12-10T14:06:53.275Z texts TC-123-feedback
+2026-12-10T14:06:53.866Z back 
+2026-12-10T14:06:53.955Z wait 2
+2026-12-10T14:06:55.998Z texts TC-123-feedback-leave
+2026-12-10T14:06:56.504Z id action2Button
+2026-12-10T14:06:56.928Z wait 2
+2026-12-10T14:06:58.973Z id iv_back
+2026-12-10T14:06:59.946Z waitfor btnMultiselect --timeout 10
+2026-12-10T14:07:00.138Z back 
+2026-12-10T14:07:00.643Z wait 3
+2026-12-10T14:07:03.673Z tap 107 2150
+2026-12-10T14:07:04.088Z wait 3
+2026-12-10T14:07:07.108Z lbl Filmiske reels
+2026-12-10T14:07:07.513Z lbl Filmiske reels
+2026-12-10T14:07:08.728Z waitfor image_template_card --timeout 25
+2026-12-10T14:07:08.844Z wait 2
+2026-12-10T14:07:10.868Z texts TC-123-home
+2026-12-10T14:07:11.936Z id iv_tutorial
+2026-12-10T14:07:13.163Z wait 3
+2026-12-10T14:07:16.201Z texts TC-123-demo
+2026-12-10T14:07:17.884Z id iv_close
+2026-12-10T14:07:18.570Z wait 2
+2026-12-10T14:07:20.616Z tap 200 1330 --on image_template_card
+2026-12-10T14:07:20.811Z waitfor tv_use --timeout 15
+2026-12-10T14:07:31.151Z wait 1
+2026-12-10T14:07:32.173Z texts TC-123-tplpreview
+2026-12-10T14:07:44.241Z drag 540 1600 540 400 250
+2026-12-10T14:07:44.669Z wait 4
+2026-12-10T14:07:48.702Z drag 540 1600 540 400 250
+2026-12-10T14:07:49.157Z wait 4
+2026-12-10T14:07:53.191Z drag 540 1600 540 400 250
+2026-12-10T14:07:53.649Z wait 4
+2026-12-10T14:07:57.690Z drag 540 1600 540 400 250
+2026-12-10T14:07:58.133Z wait 4
+2026-12-10T14:08:02.168Z texts TC-123-tplpreview-6
+2026-12-10T14:08:14.149Z tap 916 2064 --on tv_use
+2026-12-10T14:08:24.650Z waitfor Select --timeout 15
+2026-12-10T14:08:26.450Z tap 180 800
+2026-12-10T14:08:26.837Z wait 2
+2026-12-10T14:08:28.862Z texts TC-123-addmedia-panel
+2026-12-10T14:08:29.895Z tap 934 1862
+2026-12-10T14:08:30.545Z wait 0.6
+2026-12-10T14:08:31.173Z shot TC-123-addmedia-mintoast
+2026-12-10T14:08:31.738Z tap 520 800
+2026-12-10T14:08:32.489Z tap 860 800
+2026-12-10T14:08:33.074Z tap 180 1140
+2026-12-10T14:08:34.194Z tap 520 1140
+2026-12-10T14:08:34.639Z tap 860 1140
+2026-12-10T14:08:35.926Z wait 1
+2026-12-10T14:08:36.955Z tap 180 1480
+2026-12-10T14:08:37.709Z wait 0.6
+2026-12-10T14:08:38.333Z shot TC-123-addmedia-maxtoast
+2026-12-10T14:08:38.898Z wait 2.5
+2026-12-10T14:08:41.426Z tap 934 1862
+2026-12-10T14:08:41.950Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:08:52.363Z texts TC-123-preview
+2026-12-10T14:09:03.426Z record start 20
+2026-12-10T14:09:04.075Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T14:09:14.565Z wait 3.5
+2026-12-10T14:09:18.086Z record stop TC-123-preview-del
+2026-12-10T14:09:24.111Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T14:09:34.517Z waitfor Select --timeout 10
+2026-12-10T14:09:36.322Z tap 180 1480
+2026-12-10T14:09:36.841Z wait 1
+2026-12-10T14:09:37.870Z tap 934 1862
+2026-12-10T14:09:38.694Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:09:51.179Z expect 6/6
+2026-12-10T14:10:34.954Z texts TC-123-pregen
+2026-12-10T14:10:46.136Z source 
+2026-12-10T14:11:00.947Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-123
+2026-12-10T14:11:00.949Z tap 540 2100
+2026-12-10T14:11:11.425Z wait 5
+2026-12-10T14:11:16.451Z texts TC-123-creditpage
+2026-12-10T14:11:27.754Z back 
+2026-12-10T14:11:38.212Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:12:12.528Z run-log set TC-123 Fail
+2026-12-10T14:12:16.818Z case TC-124
+2026-12-10T14:12:16.948Z launch --lang nb-NO
+2026-12-10T14:12:18.240Z locale status
+2026-12-10T14:12:18.494Z waitfor Stage_Server --timeout 25
+2026-12-10T14:12:24.833Z texts TC-124-launcher
+2026-12-10T14:12:26.508Z source 
+2026-12-10T14:12:27.258Z lbl Filmatiske reels
+2026-12-10T14:12:27.927Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T14:12:31.337Z texts TC-124-home
+2026-12-10T14:12:32.774Z source 
+2026-12-10T14:12:35.522Z back 
+2026-12-10T14:12:37.821Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-124
+2026-12-10T14:12:37.823Z waitfor Stage_Server --timeout 25
+2026-12-10T14:12:38.260Z wait 3
+2026-12-10T14:12:41.290Z texts TC-124-launcher
+2026-12-10T14:12:42.977Z tap 325 2150
+2026-12-10T14:12:43.383Z wait 4
+2026-12-10T14:12:47.417Z texts TC-124-aimagic
+2026-12-10T14:12:48.747Z id tv_my_artwork_title
+2026-12-10T14:12:49.713Z wait 4
+2026-12-10T14:12:53.757Z texts TC-124-myartwork
+2026-12-10T14:12:54.807Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T14:12:55.226Z waitfor btnMultiselect --timeout 15
+2026-12-10T14:12:57.578Z wait 2
+2026-12-10T14:12:59.608Z texts TC-124-recenttask
+2026-12-10T14:13:00.691Z els action_pill
+2026-12-10T14:13:04.312Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-124 1785 669 F
+2026-12-10T14:13:04.313Z tap 900 1785 --on action_pill
+2026-12-10T14:13:04.807Z wait 3
+2026-12-10T14:13:07.839Z texts TC-124-failed-details
+2026-12-10T14:13:08.494Z id action1Button
+2026-12-10T14:13:08.875Z wait 1
+2026-12-10T14:13:09.917Z tap 916 669 --on action_pill
+2026-12-10T14:13:10.422Z waitfor iv_feedback --timeout 15
+2026-12-10T14:13:12.779Z wait 1
+2026-12-10T14:13:13.813Z texts TC-124-result
+2026-12-10T14:13:14.692Z id iv_feedback
+2026-12-10T14:13:15.035Z wait 3
+2026-12-10T14:13:18.082Z texts TC-124-feedback
+2026-12-10T14:13:18.703Z back 
+2026-12-10T14:13:18.807Z wait 2
+2026-12-10T14:13:20.851Z texts TC-124-feedback-leave
+2026-12-10T14:13:21.405Z id action2Button
+2026-12-10T14:13:21.765Z wait 2
+2026-12-10T14:13:23.801Z id iv_back
+2026-12-10T14:13:24.110Z waitfor btnMultiselect --timeout 10
+2026-12-10T14:13:24.866Z back 
+2026-12-10T14:13:24.981Z wait 3
+2026-12-10T14:13:28.025Z tap 107 2150
+2026-12-10T14:13:28.429Z wait 3
+2026-12-10T14:13:31.444Z lbl Filmatiske reels
+2026-12-10T14:13:31.707Z lbl Filmatiske reels
+2026-12-10T14:13:32.970Z waitfor image_template_card --timeout 25
+2026-12-10T14:13:33.076Z wait 2
+2026-12-10T14:13:35.105Z texts TC-124-home
+2026-12-10T14:13:36.138Z id iv_tutorial
+2026-12-10T14:13:37.485Z wait 3
+2026-12-10T14:13:40.526Z texts TC-124-demo
+2026-12-10T14:13:42.098Z id iv_close
+2026-12-10T14:13:42.828Z wait 2
+2026-12-10T14:13:44.859Z tap 200 1330 --on image_template_card
+2026-12-10T14:13:45.021Z waitfor tv_use --timeout 15
+2026-12-10T14:13:55.333Z wait 1
+2026-12-10T14:13:56.354Z texts TC-124-tplpreview
+2026-12-10T14:14:08.340Z drag 540 1600 540 400 250
+2026-12-10T14:14:08.769Z wait 4
+2026-12-10T14:14:12.789Z drag 540 1600 540 400 250
+2026-12-10T14:14:13.213Z wait 4
+2026-12-10T14:14:17.276Z drag 540 1600 540 400 250
+2026-12-10T14:14:17.722Z wait 4
+2026-12-10T14:14:21.760Z drag 540 1600 540 400 250
+2026-12-10T14:14:22.208Z wait 4
+2026-12-10T14:14:26.243Z texts TC-124-tplpreview-6
+2026-12-10T14:14:38.178Z tap 916 2064 --on tv_use
+2026-12-10T14:14:48.641Z waitfor Select --timeout 15
+2026-12-10T14:14:50.378Z tap 180 800
+2026-12-10T14:14:50.896Z wait 2
+2026-12-10T14:14:52.926Z texts TC-124-addmedia-panel
+2026-12-10T14:14:54.014Z tap 934 1862
+2026-12-10T14:14:54.723Z wait 0.6
+2026-12-10T14:14:55.364Z shot TC-124-addmedia-mintoast
+2026-12-10T14:14:55.899Z tap 520 800
+2026-12-10T14:14:56.524Z tap 860 800
+2026-12-10T14:14:57.075Z tap 180 1140
+2026-12-10T14:14:58.366Z tap 520 1140
+2026-12-10T14:14:59.092Z tap 860 1140
+2026-12-10T14:15:00.271Z wait 1
+2026-12-10T14:15:01.297Z tap 180 1480
+2026-12-10T14:15:02.155Z wait 0.6
+2026-12-10T14:15:02.776Z shot TC-124-addmedia-maxtoast
+2026-12-10T14:15:03.354Z wait 2.5
+2026-12-10T14:15:05.886Z tap 934 1862
+2026-12-10T14:15:06.545Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:15:19.127Z texts TC-124-preview
+2026-12-10T14:15:29.975Z record start 20
+2026-12-10T14:15:30.680Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T14:15:41.048Z wait 3.5
+2026-12-10T14:15:44.572Z record stop TC-124-preview-del
+2026-12-10T14:15:50.663Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T14:16:01.110Z waitfor Select --timeout 10
+2026-12-10T14:16:02.799Z tap 180 1480
+2026-12-10T14:16:03.134Z wait 1
+2026-12-10T14:16:04.152Z tap 934 1862
+2026-12-10T14:16:04.906Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:16:17.437Z expect 6/6
+2026-12-10T14:16:33.678Z texts TC-124-pregen
+2026-12-10T14:16:44.759Z source 
+2026-12-10T14:16:55.246Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-124
+2026-12-10T14:16:55.248Z tap 540 2100
+2026-12-10T14:17:05.774Z wait 5
+2026-12-10T14:17:10.795Z texts TC-124-creditpage
+2026-12-10T14:17:22.060Z back 
+2026-12-10T14:17:32.437Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:18:07.896Z run-log set TC-124 Fail
+2026-12-10T14:18:12.098Z case TC-125
+2026-12-10T14:18:12.229Z launch --lang uk-UA
+2026-12-10T14:18:13.595Z locale status
+2026-12-10T14:18:13.809Z waitfor Stage_Server --timeout 25
+2026-12-10T14:18:20.530Z texts TC-125-launcher
+2026-12-10T14:18:22.154Z source 
+2026-12-10T14:18:23.063Z lbl Кінематичні рилси
+2026-12-10T14:18:23.810Z waitfor image_template_card|iv_close --timeout 25
+2026-12-10T14:18:27.181Z texts TC-125-home
+2026-12-10T14:18:28.580Z source 
+2026-12-10T14:18:31.943Z back 
+2026-12-10T14:18:34.267Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-1.steps TC-125
+2026-12-10T14:18:34.269Z waitfor Stage_Server --timeout 25
+2026-12-10T14:18:34.632Z wait 3
+2026-12-10T14:18:37.656Z texts TC-125-launcher
+2026-12-10T14:18:38.994Z tap 325 2150
+2026-12-10T14:18:39.422Z wait 4
+2026-12-10T14:18:43.449Z texts TC-125-aimagic
+2026-12-10T14:18:44.842Z id tv_my_artwork_title
+2026-12-10T14:18:45.940Z wait 4
+2026-12-10T14:18:49.996Z texts TC-125-myartwork
+2026-12-10T14:18:51.021Z tap 168 1040 --on layout_normal|iv_sticker|tv_processing_text|card_view
+2026-12-10T14:18:51.323Z waitfor btnMultiselect --timeout 15
+2026-12-10T14:18:52.607Z wait 2
+2026-12-10T14:18:54.634Z texts TC-125-recenttask
+2026-12-10T14:18:55.708Z els action_pill
+2026-12-10T14:18:59.602Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-2.steps TC-125 1825 709 К
+2026-12-10T14:18:59.603Z tap 900 1825 --on action_pill
+2026-12-10T14:19:00.098Z wait 3
+2026-12-10T14:19:03.138Z texts TC-125-failed-details
+2026-12-10T14:19:03.797Z id action1Button
+2026-12-10T14:19:04.224Z wait 1
+2026-12-10T14:19:05.271Z tap 916 709 --on action_pill
+2026-12-10T14:19:05.695Z waitfor iv_feedback --timeout 15
+2026-12-10T14:19:07.962Z wait 1
+2026-12-10T14:19:08.996Z texts TC-125-result
+2026-12-10T14:19:09.846Z id iv_feedback
+2026-12-10T14:19:10.225Z wait 3
+2026-12-10T14:19:13.272Z texts TC-125-feedback
+2026-12-10T14:19:13.873Z back 
+2026-12-10T14:19:13.971Z wait 2
+2026-12-10T14:19:16.007Z texts TC-125-feedback-leave
+2026-12-10T14:19:16.557Z id action2Button
+2026-12-10T14:19:16.961Z wait 2
+2026-12-10T14:19:19.004Z id iv_back
+2026-12-10T14:19:19.397Z waitfor btnMultiselect --timeout 10
+2026-12-10T14:19:20.343Z back 
+2026-12-10T14:19:20.445Z wait 3
+2026-12-10T14:19:23.478Z tap 107 2150
+2026-12-10T14:19:23.889Z wait 3
+2026-12-10T14:19:26.906Z lbl Кінематичні рилси
+2026-12-10T14:19:27.272Z lbl Кінематичні рилси
+2026-12-10T14:19:28.472Z waitfor image_template_card --timeout 25
+2026-12-10T14:19:28.577Z wait 2
+2026-12-10T14:19:30.601Z texts TC-125-home
+2026-12-10T14:19:31.675Z id iv_tutorial
+2026-12-10T14:19:32.902Z wait 3
+2026-12-10T14:19:35.936Z texts TC-125-demo
+2026-12-10T14:19:37.611Z id iv_close
+2026-12-10T14:19:38.387Z wait 2
+2026-12-10T14:19:40.421Z tap 200 1330 --on image_template_card
+2026-12-10T14:19:40.616Z waitfor tv_use --timeout 15
+2026-12-10T14:19:50.853Z wait 1
+2026-12-10T14:19:51.875Z texts TC-125-tplpreview
+2026-12-10T14:20:04.014Z drag 540 1600 540 400 250
+2026-12-10T14:20:04.443Z wait 4
+2026-12-10T14:20:08.463Z drag 540 1600 540 400 250
+2026-12-10T14:20:08.910Z wait 4
+2026-12-10T14:20:12.953Z drag 540 1600 540 400 250
+2026-12-10T14:20:13.401Z wait 4
+2026-12-10T14:20:17.436Z drag 540 1600 540 400 250
+2026-12-10T14:20:17.879Z wait 4
+2026-12-10T14:20:21.906Z texts TC-125-tplpreview-6
+2026-12-10T14:20:34.085Z tap 916 2064 --on tv_use
+2026-12-10T14:20:44.437Z waitfor Select --timeout 15
+2026-12-10T14:20:46.275Z tap 180 800
+2026-12-10T14:20:46.770Z wait 2
+2026-12-10T14:20:48.796Z texts TC-125-addmedia-panel
+2026-12-10T14:20:49.918Z tap 934 1862
+2026-12-10T14:20:50.636Z wait 0.6
+2026-12-10T14:20:51.255Z shot TC-125-addmedia-mintoast
+2026-12-10T14:20:51.773Z tap 520 800
+2026-12-10T14:20:52.058Z tap 860 800
+2026-12-10T14:20:52.627Z tap 180 1140
+2026-12-10T14:20:53.936Z tap 520 1140
+2026-12-10T14:20:55.274Z tap 860 1140
+2026-12-10T14:20:55.891Z wait 1
+2026-12-10T14:20:56.924Z tap 180 1480
+2026-12-10T14:20:57.727Z wait 0.6
+2026-12-10T14:20:58.352Z shot TC-125-addmedia-maxtoast
+2026-12-10T14:20:58.944Z wait 2.5
+2026-12-10T14:21:01.467Z tap 934 1862
+2026-12-10T14:21:02.139Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:21:14.578Z texts TC-125-preview
+2026-12-10T14:21:25.591Z record start 20
+2026-12-10T14:21:26.267Z tap 198 842 --on reelCreatorPreviewMediaDelete
+2026-12-10T14:21:36.574Z wait 3.5
+2026-12-10T14:21:40.091Z record stop TC-125-preview-del
+2026-12-10T14:21:46.113Z tap 129 913 --on reelCreatorPreviewAddCell
+2026-12-10T14:21:56.435Z waitfor Select --timeout 10
+2026-12-10T14:21:58.417Z tap 180 1480
+2026-12-10T14:21:58.969Z wait 1
+2026-12-10T14:21:59.997Z tap 934 1862
+2026-12-10T14:22:01.036Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:22:11.468Z expect 6/6
+2026-12-10T14:22:33.664Z texts TC-125-pregen
+2026-12-10T14:22:44.848Z source 
+2026-12-10T14:22:55.429Z do library/pdr/reel-creator-opus/android/recipes/mui-walk-3.steps TC-125
+2026-12-10T14:22:55.431Z tap 540 2100
+2026-12-10T14:23:05.993Z wait 5
+2026-12-10T14:23:11.011Z texts TC-125-creditpage
+2026-12-10T14:23:22.269Z back 
+2026-12-10T14:23:32.631Z waitfor reelCreatorPreviewGenerateLabel --timeout 15
+2026-12-10T14:24:06.920Z run-log set TC-125 Fail
+2026-12-10T14:24:07.055Z locale reset
+2026-12-10T14:24:07.487Z launch 
+2026-12-10T14:24:08.828Z locale status
+2026-12-10T14:24:09.060Z pull-logs MUI-HEB-UKR
+2026-12-10T14:04:06.629Z file screenshots/TC-122-pregen.txt
+2026-12-10T14:04:07.179Z file screenshots/TC-122-pregen.png
+2026-12-10T14:04:17.867Z file screenshots/TC-122-pregen.xml
+2026-12-10T14:04:57.919Z file screenshots/TC-122-creditpage.txt
+2026-12-10T14:04:58.907Z file screenshots/TC-122-creditpage.png
+2026-12-10T14:05:29.735Z file screenshots/TC-122-preview-mintoast.png
+2026-12-10T14:06:01.671Z file screenshots/TC-123-launcher.xml
+2026-12-10T14:06:07.752Z file screenshots/TC-123-home.xml
+2026-12-10T14:06:07.880Z file screenshots/TC-123-home-header-crop.png
+2026-12-10T14:06:18.313Z file screenshots/TC-123-launcher.txt
+2026-12-10T14:06:19.030Z file screenshots/TC-123-launcher.png
+2026-12-10T14:06:24.094Z file screenshots/TC-123-aimagic.txt
+2026-12-10T14:06:25.065Z file screenshots/TC-123-aimagic.png
+2026-12-10T14:06:30.344Z file screenshots/TC-123-myartwork.txt
+2026-12-10T14:06:31.008Z file screenshots/TC-123-myartwork.png
+2026-12-10T14:06:35.006Z file screenshots/TC-123-recenttask.txt
+2026-12-10T14:06:35.562Z file screenshots/TC-123-recenttask.png
+2026-12-10T14:06:42.182Z file screenshots/TC-123-failed-details.txt
+2026-12-10T14:06:42.734Z file screenshots/TC-123-failed-details.png
+2026-12-10T14:06:48.087Z file screenshots/TC-123-result.txt
+2026-12-10T14:06:48.738Z file screenshots/TC-123-result.png
+2026-12-10T14:06:53.393Z file screenshots/TC-123-feedback.txt
+2026-12-10T14:06:53.866Z file screenshots/TC-123-feedback.png
+2026-12-10T14:06:56.075Z file screenshots/TC-123-feedback-leave.txt
+2026-12-10T14:06:56.502Z file screenshots/TC-123-feedback-leave.png
+2026-12-10T14:07:10.982Z file screenshots/TC-123-home.txt
+2026-12-10T14:07:11.935Z file screenshots/TC-123-home.png
+2026-12-10T14:07:16.351Z file screenshots/TC-123-demo.txt
+2026-12-10T14:07:17.882Z file screenshots/TC-123-demo.png
+2026-12-10T14:07:42.445Z file screenshots/TC-123-tplpreview.txt
+2026-12-10T14:07:44.241Z file screenshots/TC-123-tplpreview.png
+2026-12-10T14:08:12.390Z file screenshots/TC-123-tplpreview-6.txt
+2026-12-10T14:08:14.148Z file screenshots/TC-123-tplpreview-6.png
+2026-12-10T14:08:29.392Z file screenshots/TC-123-addmedia-panel.txt
+2026-12-10T14:08:29.894Z file screenshots/TC-123-addmedia-panel.png
+2026-12-10T14:08:31.737Z file screenshots/TC-123-addmedia-mintoast.png
+2026-12-10T14:08:38.897Z file screenshots/TC-123-addmedia-maxtoast.png
+2026-12-10T14:09:02.868Z file screenshots/TC-123-preview.txt
+2026-12-10T14:09:03.425Z file screenshots/TC-123-preview.png
+2026-12-10T14:10:45.389Z file screenshots/TC-123-pregen.txt
+2026-12-10T14:10:45.942Z file screenshots/TC-123-pregen.png
+2026-12-10T14:10:56.524Z file screenshots/TC-123-pregen.xml
+2026-12-10T14:11:26.719Z file screenshots/TC-123-creditpage.txt
+2026-12-10T14:11:27.753Z file screenshots/TC-123-creditpage.png
+2026-12-10T14:11:48.843Z file screenshots/TC-123-preview-mintoast.png
+2026-12-10T14:12:27.104Z file screenshots/TC-124-launcher.xml
+2026-12-10T14:12:32.894Z file screenshots/TC-124-home.xml
+2026-12-10T14:12:33.015Z file screenshots/TC-124-home-header-crop.png
+2026-12-10T14:12:41.923Z file screenshots/TC-124-launcher.txt
+2026-12-10T14:12:42.975Z file screenshots/TC-124-launcher.png
+2026-12-10T14:12:47.712Z file screenshots/TC-124-aimagic.txt
+2026-12-10T14:12:48.745Z file screenshots/TC-124-aimagic.png
+2026-12-10T14:12:54.118Z file screenshots/TC-124-myartwork.txt
+2026-12-10T14:12:54.804Z file screenshots/TC-124-myartwork.png
+2026-12-10T14:12:59.935Z file screenshots/TC-124-recenttask.txt
+2026-12-10T14:13:00.518Z file screenshots/TC-124-recenttask.png
+2026-12-10T14:13:07.919Z file screenshots/TC-124-failed-details.txt
+2026-12-10T14:13:08.493Z file screenshots/TC-124-failed-details.png
+2026-12-10T14:13:14.013Z file screenshots/TC-124-result.txt
+2026-12-10T14:13:14.691Z file screenshots/TC-124-result.png
+2026-12-10T14:13:18.241Z file screenshots/TC-124-feedback.txt
+2026-12-10T14:13:18.702Z file screenshots/TC-124-feedback.png
+2026-12-10T14:13:20.942Z file screenshots/TC-124-feedback-leave.txt
+2026-12-10T14:13:21.404Z file screenshots/TC-124-feedback-leave.png
+2026-12-10T14:13:35.180Z file screenshots/TC-124-home.txt
+2026-12-10T14:13:36.136Z file screenshots/TC-124-home.png
+2026-12-10T14:13:40.664Z file screenshots/TC-124-demo.txt
+2026-12-10T14:13:42.096Z file screenshots/TC-124-demo.png
+2026-12-10T14:14:06.572Z file screenshots/TC-124-tplpreview.txt
+2026-12-10T14:14:08.337Z file screenshots/TC-124-tplpreview.png
+2026-12-10T14:14:36.441Z file screenshots/TC-124-tplpreview-6.txt
+2026-12-10T14:14:38.176Z file screenshots/TC-124-tplpreview-6.png
+2026-12-10T14:14:53.495Z file screenshots/TC-124-addmedia-panel.txt
+2026-12-10T14:14:54.013Z file screenshots/TC-124-addmedia-panel.png
+2026-12-10T14:14:55.898Z file screenshots/TC-124-addmedia-mintoast.png
+2026-12-10T14:15:03.354Z file screenshots/TC-124-addmedia-maxtoast.png
+2026-12-10T14:15:29.433Z file screenshots/TC-124-preview.txt
+2026-12-10T14:15:29.973Z file screenshots/TC-124-preview.png
+2026-12-10T14:16:44.036Z file screenshots/TC-124-pregen.txt
+2026-12-10T14:16:44.563Z file screenshots/TC-124-pregen.png
+2026-12-10T14:16:55.091Z file screenshots/TC-124-pregen.xml
+2026-12-10T14:17:21.017Z file screenshots/TC-124-creditpage.txt
+2026-12-10T14:17:22.058Z file screenshots/TC-124-creditpage.png
+2026-12-10T14:17:42.991Z file screenshots/TC-124-preview-mintoast.png
+2026-12-10T14:18:07.766Z file screenshots/TC-124-paywall-footer-crop.png
+2026-12-10T14:18:22.913Z file screenshots/TC-125-launcher.xml
+2026-12-10T14:18:28.728Z file screenshots/TC-125-home.xml
+2026-12-10T14:18:28.851Z file screenshots/TC-125-home-header-crop.png
+2026-12-10T14:18:37.993Z file screenshots/TC-125-launcher.txt
+2026-12-10T14:18:38.991Z file screenshots/TC-125-launcher.png
+2026-12-10T14:18:43.865Z file screenshots/TC-125-aimagic.txt
+2026-12-10T14:18:44.841Z file screenshots/TC-125-aimagic.png
+2026-12-10T14:18:50.343Z file screenshots/TC-125-myartwork.txt
+2026-12-10T14:18:51.019Z file screenshots/TC-125-myartwork.png
+2026-12-10T14:18:54.966Z file screenshots/TC-125-recenttask.txt
+2026-12-10T14:18:55.529Z file screenshots/TC-125-recenttask.png
+2026-12-10T14:19:03.226Z file screenshots/TC-125-failed-details.txt
+2026-12-10T14:19:03.796Z file screenshots/TC-125-failed-details.png
+2026-12-10T14:19:09.154Z file screenshots/TC-125-result.txt
+2026-12-10T14:19:09.843Z file screenshots/TC-125-result.png
+2026-12-10T14:19:13.390Z file screenshots/TC-125-feedback.txt
+2026-12-10T14:19:13.872Z file screenshots/TC-125-feedback.png
+2026-12-10T14:19:16.094Z file screenshots/TC-125-feedback-leave.txt
+2026-12-10T14:19:16.556Z file screenshots/TC-125-feedback-leave.png
+2026-12-10T14:19:30.695Z file screenshots/TC-125-home.txt
+2026-12-10T14:19:31.674Z file screenshots/TC-125-home.png
+2026-12-10T14:19:36.114Z file screenshots/TC-125-demo.txt
+2026-12-10T14:19:37.609Z file screenshots/TC-125-demo.png
+2026-12-10T14:20:02.232Z file screenshots/TC-125-tplpreview.txt
+2026-12-10T14:20:04.012Z file screenshots/TC-125-tplpreview.png
+2026-12-10T14:20:32.360Z file screenshots/TC-125-tplpreview-6.txt
+2026-12-10T14:20:34.083Z file screenshots/TC-125-tplpreview-6.png
+2026-12-10T14:20:49.419Z file screenshots/TC-125-addmedia-panel.txt
+2026-12-10T14:20:49.917Z file screenshots/TC-125-addmedia-panel.png
+2026-12-10T14:20:51.772Z file screenshots/TC-125-addmedia-mintoast.png
+2026-12-10T14:20:58.943Z file screenshots/TC-125-addmedia-maxtoast.png
+2026-12-10T14:21:25.031Z file screenshots/TC-125-preview.txt
+2026-12-10T14:21:25.591Z file screenshots/TC-125-preview.png
+2026-12-10T14:22:44.026Z file screenshots/TC-125-pregen.txt
+2026-12-10T14:22:44.647Z file screenshots/TC-125-pregen.png
+2026-12-10T14:22:55.274Z file screenshots/TC-125-pregen.xml
+2026-12-10T14:23:21.225Z file screenshots/TC-125-creditpage.txt
+2026-12-10T14:23:22.266Z file screenshots/TC-125-creditpage.png
+2026-12-10T14:23:43.257Z file screenshots/TC-125-preview-mintoast.png
+2026-12-10T14:24:06.775Z file screenshots/TC-125-tplpreview-6-desc-crop.png
+2026-12-10T14:24:19.238Z file logs/MUI-HEB-UKR-20261210-222409
+2026-12-11T01:38:46.968Z logcat status
+2026-12-11T01:38:47.108Z logcat status
+2026-12-11T01:38:52.605Z logcat status
+2026-12-11T01:39:02.606Z logcat stop --all
+2026-12-11T01:39:15.032Z logcat status

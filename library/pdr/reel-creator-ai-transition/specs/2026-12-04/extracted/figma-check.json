@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T08:37:58.758Z",
+  "checked_at": "2026-12-11T03:21:48.844Z",
   "set": "2026-12-04",
   "unchanged": [
     {
@@ -218,5 +218,17 @@
   "new_boards": [],
   "missed_arrows": [],
   "reread": [],
-  "shots": []
+  "shots": [
+    {
+      "png": "pm-add-media.png",
+      "board": "899:2/pm-add-media",
+      "box": [
+        1485,
+        -200,
+        965,
+        4200
+      ],
+      "holder": ""
+    }
+  ]
 }

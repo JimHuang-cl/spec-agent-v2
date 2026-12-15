@@ -1,0 +1,39 @@
+Filing as Creator: ETHAN_HSU
+  Creator verified — last filed DRI261900P0006 on 2026-12-10
+  Template 「PowerDirector iOS 16.8」 (23156) = the TR's template
+Format check: PDR-I 16.8.6
+⚠ WARN  AIGC-Watermark-R2-05  Short Description is 122 chars (budget 120)
+
+1 bug(s) checked — 0 error(s), 1 warning(s)
+Format OK — clear to file.
+
+
+--- [AIGC-Watermark-R2-05] would POST /api/TSR/Ebug/Create ---
+{
+  "Creator": "ETHAN_HSU",
+  "ProductID": 261,
+  "ProductName": "PowerDirector Mobile for iOS",
+  "ProductCode": "DRI",
+  "TemplateID": 23156,
+  "TemplateName": "PowerDirector iOS 16.8",
+  "Version": "16.8.6",
+  "BuildNo": "190051",
+  "IsOEM": false,
+  "BugSource": "QA",
+  "ParentTRCode": "TR261208-0048",
+  "ParentSRCode": "",
+  "BugBelong": "RD",
+  "ReproduceOut": 1,
+  "ReproduceTimes": 1,
+  "IsHappened": "Unknown",
+  "IssueType": "",
+  "CustomerIssueID": "",
+  "DueDate": "2026-12-17",
+  "ShortDescription": "PDR-I 16.8.6 - [AIAgent] AI Anime Video: Leaving trim after Generate takes 40 credits with no warning; Retry charges again",
+  "IssueReproducer": "QA",
+  "Priority": 5,
+  "Severity": 3,
+  "DescribeIssue": "Repro Steps:\n1. Launch the APP\n2. Open a project with a video clip on the main track\n3. Tap the video clip\n4. Tap 「Effects」\n5. Tap 「AI Anime Video」\n6. Tap a style\n7. Tap 「Generate for 40」\n8. Tap the back button on the trim page\n9. Tap the history icon\n10. Tap 「Retry」 on the Error task\n11. Check the page that opens and the credit details\n\nResult:\n40 credits are taken at Generate; leaving trim shows no warning and leaves an Error task whose Retry asks for 40 again.\n摘要：按 Generate 即扣 40 點；離開裁切頁無任何提示，留下錯誤任務，其重試又要求再付 40 點。\n{16.8.6_awa38_recheck_generate_for.jpg} {16.8.6_awa38_recheck_back_no_dialog.jpg} {16.8.6_awa38_recheck_error_task.jpg} {16.8.6_awa38_recheck_retry_opens_generate.jpg} {16.8.6_awa38_recheck_ledger_minus40.jpg} {16.8.6_awa38_log.txt}\n\nExpect Result:\nNo charge (or an immediate refund) for a task that never started, and Retry resumes it without a new charge.\n摘要：任務未開始不應扣點（或立即退回），重試應繼續原任務且不重複扣點。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nBasis: In-product — a failed task's credits come back (「Generation failed, credits returned」) and the Retry button's own label.\nRelated: DRI261882-0009 (Retry on a timed-out unfinished AI Anime task; different trigger, not a duplicate).\nSpec Link: Remove AIGC Watermark PM spec, scope board (AI Anime Video is one of the feature's tools) -\nhttps://www.figma.com/design/IgV9rMxI8bmutyVmQX1kUm/Remove-AIGC-Watermark?node-id=0-1\n<Claude Reviewed>"
+}
+
+Dry run — 1 bug(s) would be created. Nothing was sent.

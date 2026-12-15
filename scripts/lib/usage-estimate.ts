@@ -1,7 +1,9 @@
 // Plan-usage figures shared by the Progress page (plan-page.ts) and the Design tab (design-page.ts), so both show the
 // same numbers for the same messages: the price-ratio weight of a message, a run folder's active spans, the account
 // snapshots of runs/usage.jsonl and their increments, and the token-rate estimate calibrated in
-// library/usage-calibration.json, shared by every feature (plan-page.ts header has the method).
+// library/usage-calibration.json, shared by every feature (plan-page.ts header has the method). Every figure here is in
+// the stored unit, plan-% × the reading's proMultiplier; the pages show each one only as a share of a 6.25× seat
+// (÷ CB_SEAT, user 2026-12-10), so rows read on another account size before that date still convert correctly.
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { activityPoints } from './run-ledger.ts';
@@ -52,7 +54,7 @@ export function activity(dir: string, rows: Record<string, string>[], phase: str
 // A seat change between snapshots is an account switch: no window spans it, and an increment never reaches back past it.
 // The first reading of the file, and the first after an account switch, is a baseline only: its value holds use from
 // before the run (other work on a shared account), so it adds nothing (2026-10-27: the Android run's first reading,
-// 14 % of a 6.25× seat, showed as 100 % of a Pro window).
+// 14 % of a 6.25× seat, showed as a whole window of a smaller account).
 export type Snap = { at: string; fiveHourPct: number | null; fiveHourResetsAt: string | null; weeklyPct: number | null; weeklyResetsAt: string | null; proMultiplier: number; note?: string };
 export function increments(snaps: Snap[], key: 'fiveHour' | 'weekly', dur: number) {
   const out: { from: number; to: number; pct: number; mult: number; approx: boolean }[] = [];
@@ -121,7 +123,7 @@ export function weeklyRatio(cal: Calibration | null, readings: Snap[]) {
   return { weekRatio, weekBasis };
 }
 
-/** Pro-% of a 5-hour window and of a week for a weighted token count (rate = calibrated 5-hour Pro-% per weighted token). */
+/** The 5-hour and weekly estimate for a weighted token count, in the stored unit (rate = the calibrated 5-hour figure per weighted token). */
 export const estimator = (rate: number | null, weekRatio: number | null) => (wt: number) =>
   ({ est5: rate != null ? wt * rate : null, estW: rate != null && weekRatio != null ? wt * rate * weekRatio : null });
 

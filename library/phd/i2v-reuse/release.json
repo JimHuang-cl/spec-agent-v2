@@ -2,8 +2,14 @@
   "_note": "Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.",
   "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
   "tab": "PhDM Roadmap",
-  "read": "2026-11-26",
+  "read": "2026-12-09",
   "android": {
+    "version": "20.19.0",
+    "items": [
+      "Image to video: support to reuse model settings in My artwork"
+    ]
+  },
+  "ios": {
     "version": "20.19.0",
     "items": [
       "Image to video: support to reuse model settings in My artwork"

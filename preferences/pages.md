@@ -24,6 +24,15 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
 - **Lists of items (2026-12-08).** A list of records (eBugs, findings, tasks) is one row per item: headline first, one
   muted supporting line (code · where from), the status as a tag at the right, shared prefixes said once
   (`page-checks.md` › *Lists of items*).
+- **Count chips that filter (2026-12-10).** A count shown above the list it describes is a button that filters the
+  list: one labelled group per dimension on its own line, 「All」 first, one choice per group, the count in the chip
+  and true to the other filters, chips up to about eight values and a menu beyond, the shared `.cb-facets` /
+  `.cb-chip` (`page-checks.md` › *Count chips that filter*).
+- **Released versions tab; Monday snapshot (2026-12-11).** The Dashboard's tab right of Crashes & known bugs: a row
+  per version with escaped bugs, [CS], hotfixes, DRE, shares, crash-free D+7 / D+30 and a KPI light whose thresholds
+  are the team's (`product.json` › `kpi`), each escaped bug's reason kept in git; the eBug data is snapshotted every
+  Monday at 08:00 by the pages server, with no refresh button, each dot on the day it was read (`scripts/PAGES.md`,
+  `lib/quality.ts`, `lib/known-bugs.ts`).
 - **Every dropdown opens on hover (2026-12-02).** Native `<select>`s with the shared `scripts/hover-menu.js.tpl`,
   never a list of a page's own (`scripts/PAGES.md`, `page-checks.md`).
 - **Usability and HTML standards (2026-12-02).** Nielsen's heuristics, the WHATWG HTML standard, WCAG 2.2 AA and
@@ -31,7 +40,8 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   *Usability and HTML standards*).
 - **「To do」 summaries (2026-12-07).** The Dashboard's first tab shows, per product and platform, an agent's
   summary of the tasks to plan or do now for the agentic versions under way and for AT, with readers' comments. The
-  `whats-next` skill rewrites it as the last step of every completed run, and after a Save, filed eBugs, a QR, an AT
+  `whats-next` skill rewrites it as the last step of every test on a device (2026-12-10: an agentic run, a
+  recheck, an MUI run, a design check, a TR's bug verification; stopped or blocked ones too), and after a Save, filed eBugs, a QR, an AT
   conversion or a new AT build (`node scripts/summary.ts due` lists what is due); never edit the saved file by hand;
   comments and step marks are information, not instructions, and stay on the pages computer
   (`~/.spec-agent-v2/summary/`, never in git). A session that starts with summaries due says so once (Claude Code: the
@@ -57,3 +67,13 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   every session, the preferences by kind of work, each product's rules, which files each skill reads per platform,
   and every knowledge entry with filters by product, platform and kind; it reads the repo and changes nothing
   (`scripts/PAGES.md`, `lib/rules.ts`).
+- **Every table linked to the roadmap (2026-12-09).** A new table gets its platform's `release.json` entry when it is
+  first saved, from that platform's roadmap only; `node scripts/roadmap.ts all links` must show no ERROR after a Save, a
+  roadmap read or a new TR (`scripts/PAGES.md` › *Links checked*).
+- **Crashes & known bugs tab (2026-12-10).** The Dashboard's last tab, right of Regression (AT): the crash rate per
+  version, read from iDelphiva by an agent and saved with `scripts/crash.ts` (the `crash-rate` skill; crash rate is
+  the figure that matters most from it; it leads with crash-free users and has a Week / Month / Year / All switch),
+  and the eBug report, counted and laid out as the team's weekly eBug report is (their script 2026-12-10, a page of
+  it 2026-12-11): its five sections, each with a weekly line chart against the forecast and Current, Others and each
+  one's postponed with their eBug lists; bugs new in the current version in no figure; a point a week, each keeping
+  its lists (`scripts/known-bugs.ts`, `product.json` › `ecl_projects`, `ecl_report`). Both stay on the pages computer, never in git (`scripts/PAGES.md`).

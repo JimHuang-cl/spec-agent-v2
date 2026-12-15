@@ -1,0 +1,16 @@
+{
+ "tr": "TR261210-0057",
+ "build": "2612101",
+ "trNote": "TR of the run's build (17.0.0 build 2612101, CL_Deluxe.17.0.0.2612101_DRA261203-01_R3.zip); confirm its header before filing.",
+ "lede": "Second full run of Reel Creator AI Transition templates on 17.0.0.2612101, Samsung SM-A5560, Stage: 108 rows, 78 Pass, 24 Fail, 6 Blocked. Seven R1 tickets look fixed on this build (P0080, P0082, P0086, P0091, P0095, P0096, DRA262611P0422); P0083 is marked fixed in 2612101 but still seen. Sixteen failed rows match open same-OS tickets and stay off these cards (dedupe.txt). Four new defects for RD.",
+ "why": {
+  "ISS-RCAT2-01": "RD, S3: after a swipe the volume icon and the sound disagree; first tap after a swipe does nothing (new on 2612101).",
+  "ISS-RCAT2-02": "RD, S3: 「Photos & Videos」 cards never show 「N minutes left」 or a moving bar for 12 min (Transitions cards do). Related P0094.",
+  "ISS-RCAT2-03": "RD, S3: five Memory Quest reels average 12:51 against the team's 5-minute GAI rule (KP-140); reviewer may add [Performance].",
+  "ISS-RCAT2-04": "RD, UI S3: after a reel from an editor entry the editor reads 00:07/00:05; project itself unchanged (off-row observation O-6, may be held)."
+ },
+ "related": {
+  "ISS-RCAT2-02": "DRA262612P0094 (Micro Cinema countdown stood still on 2612041).",
+  "ISS-RCAT2-03": "R1 averaged 4:07 on Snap & Sway (Transitions); this is the first 「Photos & Videos」 timing."
+ }
+}

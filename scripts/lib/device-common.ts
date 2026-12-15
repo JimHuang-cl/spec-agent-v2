@@ -52,6 +52,17 @@ export function webdriver(base: string, sidFile: string) {
   return { call, sid, s, mobile, pointer };
 }
 
+// `--on A|B` on a coordinate press: the element under the spot (its id, text, content-desc / label, class, or the
+// clickable element around it) must contain one of them, case ignored.
+export function onMatches(want: string, fields: (string | undefined)[]) {
+  const hay = fields.filter(Boolean).map(f => f!.toLowerCase());
+  return want.split('|').map(w => w.trim().toLowerCase()).filter(Boolean).some(w => hay.some(h => h.includes(w)));
+}
+// Splits `--on VALUE` off a command's arguments.
+export function takeOn(rest: string[]): { args: string[]; on?: string } {
+  const i = rest.indexOf('--on'); if (i < 0) return { args: rest };
+  return { args: [...rest.slice(0, i), ...rest.slice(i + 2)], on: rest[i + 1] };
+}
 // `do <file.steps> [args…]` or `do "cmd ;; cmd ;; …"`: runs each line through `step`, "$1".."$9" from args, "?" before
 // a line = may fail. On the first failure it prints the step and what `onFail` returns (screenshot, visible elements)
 // and exits 1.

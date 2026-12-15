@@ -1,0 +1,59 @@
+{
+ "17.0.0_r2_01_walking_shift_muted_icon_with_sound.jpg": [
+  [
+   0.85,
+   0.76,
+   0.95,
+   0.82
+  ]
+ ],
+ "17.0.0_r2_01_one_shot_flow_unmuted_icon.jpg": [
+  [
+   0.85,
+   0.76,
+   0.95,
+   0.82
+  ]
+ ],
+ "17.0.0_r2_02_card_1227_no_time_left.jpg": [
+  [
+   0.02,
+   0.17,
+   0.98,
+   0.32
+  ]
+ ],
+ "17.0.0_r2_02_card_1237_still_empty.jpg": [
+  [
+   0.02,
+   0.17,
+   0.98,
+   0.32
+  ]
+ ],
+ "17.0.0_r2_03_memory_quest_processing.jpg": [
+  [
+   0.02,
+   0.17,
+   0.98,
+   0.32
+  ]
+ ],
+ "17.0.0_r2_04_editor_before_0000.jpg": [],
+ "17.0.0_r2_04_editor_after_0007_of_0005.jpg": [
+  [
+   0.13,
+   0.585,
+   0.4,
+   0.625
+  ],
+  [
+   0.47,
+   0.64,
+   0.53,
+   0.91
+  ]
+ ],
+ "17.0.0_r2_02_generate_to_push_log.txt": [],
+ "17.0.0_r2_03_five_runs_log.txt": []
+}

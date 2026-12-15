@@ -14,8 +14,8 @@ build, the route (row, or Design path and any gap), an arrival warning, the rech
 both sides with its verdict and decision buttons. Info items stay folded. Every computer that pulled the repo sees
 both images: the shared board images and the shared capture copies.
 
-**Time and plan usage** (user, 2026-11-04): above both views, the Progress page's table (account seat, wall, test,
-idle gaps, Claude tokens, the token-rate estimate with seat equivalents, the shared account total, and what fell
+**Time and plan usage** (user, 2026-11-04): above both views, the Progress page's table (wall, test,
+idle gaps, Claude tokens, the token-rate estimate and the shared account total as shares of a 6.25× seat, and what fell
 outside), one row per run folder with design work, figured by the same code (`scripts/lib/usage-estimate.ts`
 `spanStats`: the same price weights, `usage-calibration.json` estimate and the run folder's `tokens.jsonl` ledger). Design work is the messages of sessions naming the run folder
 inside the design check's active spans: `design/activity.log` (every `design.ts` command on the run writes a line) and

@@ -1,0 +1,3421 @@
+{
+ "feature": "pdr/reel-creator-ai-transition",
+ "apk": "/Users/ethanhsu/.spec-agent-v2/android/apks/com.cyberlink.powerdirector.DRA140225_01-2612041-original.apk",
+ "build": "",
+ "read_at": "2026-12-10T08:46:32.502Z",
+ "prefixes": [
+  "reel_creator_"
+ ],
+ "languages": [
+  {
+   "tag": "CHT",
+   "name": "Traditional Chinese",
+   "code": "zh-Hant-TW",
+   "android": "zh-rTW"
+  },
+  {
+   "tag": "CHS",
+   "name": "Simplified Chinese",
+   "code": "zh-Hans-CN",
+   "android": "zh-rCN"
+  },
+  {
+   "tag": "JPN",
+   "name": "Japanese",
+   "code": "ja-JP",
+   "android": "ja"
+  },
+  {
+   "tag": "ESP",
+   "name": "Spanish",
+   "code": "es-ES",
+   "android": "es"
+  },
+  {
+   "tag": "KOR",
+   "name": "Korean",
+   "code": "ko-KR",
+   "android": "ko"
+  },
+  {
+   "tag": "DEU",
+   "name": "German",
+   "code": "de-DE",
+   "android": "de"
+  },
+  {
+   "tag": "FRA",
+   "name": "French",
+   "code": "fr-FR",
+   "android": "fr"
+  },
+  {
+   "tag": "ITA",
+   "name": "Italian",
+   "code": "it-IT",
+   "android": "it"
+  },
+  {
+   "tag": "RUS",
+   "name": "Russian",
+   "code": "ru-RU",
+   "android": "ru"
+  },
+  {
+   "tag": "PTB",
+   "name": "Portuguese (Brazil)",
+   "code": "pt-BR",
+   "android": "pt-rBR"
+  },
+  {
+   "tag": "NLD",
+   "name": "Dutch",
+   "code": "nl-NL",
+   "android": "nl"
+  },
+  {
+   "tag": "IND",
+   "name": "Indonesian",
+   "code": "id-ID",
+   "android": "in"
+  },
+  {
+   "tag": "THA",
+   "name": "Thai",
+   "code": "th-TH",
+   "android": "th"
+  },
+  {
+   "tag": "MAY",
+   "name": "Malay",
+   "code": "ms-MY",
+   "android": "ms"
+  },
+  {
+   "tag": "HIN",
+   "name": "Hindi",
+   "code": "hi-IN",
+   "android": "hi"
+  },
+  {
+   "tag": "ESM",
+   "name": "Spanish (Mexico)",
+   "code": "es-MX",
+   "android": "es-rMX"
+  },
+  {
+   "tag": "ARA",
+   "name": "Arabic",
+   "code": "ar-SA",
+   "android": "ar"
+  },
+  {
+   "tag": "VIT",
+   "name": "Vietnamese",
+   "code": "vi-VN",
+   "android": "vi"
+  },
+  {
+   "tag": "PLK",
+   "name": "Polish",
+   "code": "pl-PL",
+   "android": "pl"
+  },
+  {
+   "tag": "TRK",
+   "name": "Turkish",
+   "code": "tr-TR",
+   "android": "tr"
+  },
+  {
+   "tag": "FAR",
+   "name": "Persian",
+   "code": "fa-IR",
+   "android": "fa"
+  },
+  {
+   "tag": "HEB",
+   "name": "Hebrew",
+   "code": "he-IL",
+   "android": "iw"
+  },
+  {
+   "tag": "SVE",
+   "name": "Swedish",
+   "code": "sv-SE",
+   "android": "sv"
+  },
+  {
+   "tag": "DAN",
+   "name": "Danish",
+   "code": "da-DK",
+   "android": "da"
+  },
+  {
+   "tag": "NOR",
+   "name": "Norwegian Bokmål",
+   "code": "nb-NO",
+   "android": "nb"
+  },
+  {
+   "tag": "UKR",
+   "name": "Ukrainian",
+   "code": "uk-UA",
+   "android": "uk"
+  }
+ ],
+ "strings": [
+  {
+   "key": "ai_storytelling_processing_notify_hint",
+   "en": "We'll let you know when it's ready!",
+   "text": {
+    "CHT": "準備好時，我們會通知您！",
+    "CHS": "准备就绪后，我们会通知你！",
+    "JPN": "準備ができたらお知らせします!",
+    "ESP": "¡Te avisaremos cuando esté listo!",
+    "KOR": "준비되면 알려드릴게요!",
+    "DEU": "Wir benachrichtigen Sie, sobald es fertig ist!",
+    "FRA": "Nous vous préviendrons lorsque ce sera prêt !",
+    "ITA": "Ti faremo sapere quando sarà pronto!",
+    "RUS": "Мы сообщим вам, когда всё будет готово!",
+    "PTB": "Avisaremos você quando estiver pronto!",
+    "NLD": "We' laten je weten wanneer het' klaar is!",
+    "IND": "Kami akan beri tahu saat sudah siap!",
+    "THA": "เราจะแจ้งให้คุณทราบเมื่อพร้อมแล้ว!",
+    "MAY": "Anda akan diberitahu apabila ia siap!",
+    "HIN": "जैसे ही यह तैयार होगा, हम आपको बता देंगे!",
+    "ESM": "¡Te avisaremos cuando esté listo!",
+    "ARA": "سنعلمك عندما يصبح جاهزًا!",
+    "VIT": "Chúng tôi sẽ thông báo cho bạn khi nó sẵn sàng!",
+    "PLK": "Poinformujemy Cię, gdy będzie gotowe!",
+    "TRK": "Hazır olduğunda size haber vereceğiz!",
+    "FAR": "وقتی آماده شد، به شما اطلاع می‌دهیم!",
+    "HEB": "נודיע לך כשזה יהיה מוכן!",
+    "SVE": "Vi hör av oss när det är klart!",
+    "DAN": "Vi giver dig besked, når det er klart!",
+    "NOR": "Vi gir beskjed når det er klart!",
+    "UKR": "Ми повідомимо вас, коли це буде готово!"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "ai_video_anime_checkbox",
+   "en": "Don't show again",
+   "text": {
+    "CHT": "不要再顯示此訊息",
+    "CHS": "不再显示此信息",
+    "JPN": "今後は表示しません",
+    "ESP": "No mostrar de nuevo",
+    "KOR": "이 메시지를 다시 표시하지 않습니다",
+    "DEU": "Nicht mehr anzeigen",
+    "FRA": "Ne plus afficher ce message",
+    "ITA": "Non mostrare più il messaggio",
+    "RUS": "Больше не показывать",
+    "PTB": "Não exibir mensagem de novo",
+    "NLD": "Niet meer tonen",
+    "IND": "Jangan perlihatkan ini lagi",
+    "THA": "ไม่ต้องแสดงข้อความนี้อีก",
+    "MAY": "Jangan tunjukkan ini lagi",
+    "HIN": "यह संदेश मुझे फिर न दिखाएं",
+    "ESM": "No volver a mostrar",
+    "ARA": "لا تظهر مرة أخرى",
+    "VIT": "Không hiển thị lại",
+    "PLK": "Nie pokazuj ponownie",
+    "TRK": "Bir daha gösterme",
+    "FAR": "دیگر نمایش ندهید",
+    "HEB": "אל להציג שוב",
+    "SVE": "Visa inte igen",
+    "DAN": "Vis ikke igen",
+    "NOR": "Ikke vis igjen",
+    "UKR": "Не показувати знову"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "cine_story_notify_description",
+   "en": "Good news! Your Reel Creator task has been completed. Tap here to view your results.",
+   "text": {
+    "CHT": "好消息！您的「AI 電影感運鏡」任務已完成。點選此處檢視您的成果。",
+    "CHS": "好消息！你的“AI 电影感运镜”任务已完成。点击此处查看你的结果。",
+    "JPN": "AI シネマ動画の作成が完了しました。ここをタップすると結果を確認できます。",
+    "ESP": "¡Buenas noticias! Tu tarea de Creador de Reels se ha completado. Pulsa aquí para ver tus resultados.",
+    "KOR": "좋은 소식! 시네마 릴 크리에이터 작업이 완료되었습니다. 여기를 눌러 결과를 확인하세요.",
+    "DEU": "Gute Neuigkeiten! Ihr Reel-Creator-Projekt ist fertig. Hier tippen, um das Ergebnis anzuzeigen.",
+    "FRA": "Bonne nouvelle ! Votre tâche Créateur de Reels est terminée. Appuyez ici pour afficher vos résultats.",
+    "ITA": "Ottime notizie! Il contenuto Creatore di Reels è pronto. Tocca qui per visualizzare il risultato.",
+    "RUS": "Хорошая новость! Ваша задача Создатель рилсов выполнена. Нажмите здесь, чтобы просмотреть результаты.",
+    "PTB": "Boas notícias! Sua tarefa de Criador de Reels foi concluída. Toque aqui para ver seus resultados.",
+    "NLD": "Goed nieuws! Je Cinematische reelmaker-taak is voltooid. Tik hier om je resultaten te bekijken.",
+    "IND": "Kabar gembira! Tugas Pembuat Reel Sinematik Anda telah selesai. Ketuk di sini untuk melihat hasil Anda.",
+    "THA": "ข่าวดี! งาน เครื่องสร้างรีลสไตล์ภาพยนตร์ ของคุณเสร็จสมบูรณ์แล้ว แตะที่นี่เพื่อดูผลลัพธ์ของคุณ",
+    "MAY": "Berita baik! Tugasan Pencipta Reel Sinematik anda sudah siap. Ketik di sini untuk melihat hasil anda.",
+    "HIN": "अच्छी ख़बर! आपका सिनेमैटिक रील क्रिएटर कार्य पूरा हो गया है। अपने परिणाम देखने के लिए यहाँ टैप करें।",
+    "ESM": "¡Buenas noticias! Tu tarea de Creador de reels se completó. Toca aquí para ver tus resultados.",
+    "ARA": "خبر سار! اكتملت مهمة منشئ الريلز الخاصة بك. اضغط هنا لعرض النتائج.",
+    "VIT": "Tin vui! Tác vụ Trình tạo reel điện ảnh của bạn đã hoàn tất. Chạm vào đây để xem kết quả.",
+    "PLK": "Dobre wieści! Twoje zadanie Kreator filmowych rolek zostało ukończone. Stuknij, aby zobaczyć swoje wyniki.",
+    "TRK": "İyi haber! Sinematik Reel Oluşturucu göreviniz tamamlandı. Sonuçları görüntülemek için buraya dokunun.",
+    "FAR": "خبر خوب! کار کلیپ‌ساز سینمایی شما تکمیل شد. برای مشاهدهٔ نتایج ضربه بزنید.",
+    "HEB": "חדשות טובות! המשימה יוצר רילסים קולנועיים שלך הושלמה. הקש כאן לצפייה בתוצאות.",
+    "SVE": "Bra nyheter! Din uppgift i Filmisk reel-skapare är slutförd. Tryck här för att visa dina resultat.",
+    "DAN": "Gode nyheder! Din Filmiske reels-opgave er fuldført. Tryk her for at se dine resultater.",
+    "NOR": "Gode nyheter! Din Filmatiske reels-oppgave er fullført. Trykk her for å se resultatene.",
+    "UKR": "Чудова новина! Завдання Cinematic Reel Creator завершено. Торкніться тут, щоб переглянути ваші результати."
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "cine_story_tutorial_content",
+   "en": "Pick a template, add your media, and AI turns it into a reel.",
+   "text": {
+    "CHT": "一張圖片，打造電影質感影片。",
+    "CHS": "一张图片，打造电影质感视频。",
+    "JPN": "写真１枚から情緒あふれる動画を作成。",
+    "ESP": "Transforma cualquier video en una producción cinematográfica.",
+    "KOR": "사진 한 장을 시네마틱 영상으로 만들어 보세요.",
+    "DEU": "Fotos in szenisches Video verwandeln.",
+    "FRA": "Transformez votre photo en une vidéo cinématique.",
+    "ITA": "Trasforma le foto in video cinematografici.",
+    "RUS": "Превратите своё фото в кинематографическое видео.",
+    "PTB": "Transforme sua foto em um vídeo cinematográfico.",
+    "NLD": "Maak van je foto een filmische video.",
+    "IND": "Ubah foto Anda menjadi video sinematik.",
+    "THA": "เปลี่ยนภาพถ่ายของคุณให้เป็นวิดีโอระดับภาพยนตร์.",
+    "MAY": "Tukar foto anda kepada video sinematik.",
+    "HIN": "अपनी फ़ोटो को सिनेमाई वीडियो में बदलें.",
+    "ESM": "Convierte tu foto en un video cinematográfico.",
+    "ARA": "حوّل صورتك إلى فيديو سينمائي",
+    "VIT": "Biến ảnh của bạn thành video điện ảnh.",
+    "PLK": "Zamień zdjęcie w filmowe wideo.",
+    "TRK": "Fotoğrafınızı sinematik bir videoya dönüştürün.",
+    "FAR": "عکس خود را به یک ویدیوی سینمایی تبدیل کنید",
+    "HEB": "הפוך את התמונה שלך לסרטון קולנועי",
+    "SVE": "Förvandla ett foto till en filmisk reel.",
+    "DAN": "Forvandl ét foto til en filmisk reel.",
+    "NOR": "Forvandle ett bilde til en filmatisk reel.",
+    "UKR": "Перетворіть одне фото на кінематографічний рилс."
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "cine_story_tutorial_title",
+   "en": "What is Reel Creator?",
+   "text": {
+    "CHT": "什麼是「AI 電影感運鏡」？",
+    "CHS": "什么是“AI 电影感运镜”？",
+    "JPN": "AI シネマ動画とは?",
+    "ESP": "¿Qué es Creador de Reels?",
+    "KOR": "시네마 릴 크리에이터란 무엇인가요?",
+    "DEU": "Was ist Reel-Creator?",
+    "FRA": "Qu'est-ce que Créateur de Reels ?",
+    "ITA": "Cos'è il Creatore di Reels?",
+    "RUS": "Что такое Создатель рилсов?",
+    "PTB": "O que é Criador de Reels?",
+    "NLD": "Wat is Cinematische reelmaker?",
+    "IND": "Apa itu Pembuat Reel Sinematik?",
+    "THA": "เครื่องสร้างรีลสไตล์ภาพยนตร์ คืออะไร?",
+    "MAY": "Apa itu Pencipta Reel Sinematik?",
+    "HIN": "सिनेमैटिक रील क्रिएटर क्या है?",
+    "ESM": "¿Qué es Creador de reels?",
+    "ARA": "ما هو منشئ الريلز؟",
+    "VIT": "Trình tạo reel điện ảnh là gì?",
+    "PLK": "Czym jest Kreator filmowych rolek?",
+    "TRK": "Sinematik Reel Oluşturucu nedir?",
+    "FAR": "کلیپ‌ساز سینمایی چیست؟",
+    "HEB": "מה זה יוצר רילסים קולנועיים?",
+    "SVE": "Vad är Filmisk reel-skapare?",
+    "DAN": "Hvad er Filmiske reels?",
+    "NOR": "Hva er Filmatiske reels?",
+    "UKR": "Що таке створювач кінематографічних роликів?"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "dont_show_message_again",
+   "en": "Don't show again",
+   "text": {
+    "CHT": "不要再顯示此訊息",
+    "CHS": "不再显示此信息",
+    "JPN": "今後は表示しません",
+    "ESP": "No mostrar de nuevo",
+    "KOR": "이 메시지를 다시 표시하지 않습니다",
+    "DEU": "Nicht mehr anzeigen",
+    "FRA": "Ne plus afficher ce message",
+    "ITA": "Non mostrare più il messaggio",
+    "RUS": "Больше не показывать",
+    "PTB": "Não exibir mensagem de novo",
+    "NLD": "Niet' meer weergeven",
+    "IND": "Jangan perlihatkan ini lagi",
+    "THA": "ไม่ต้องแสดงข้อความนี้อีก",
+    "MAY": "Jangan tunjukkan ini lagi",
+    "HIN": "यह संदेश मुझे फिर न दिखाएं",
+    "ESM": "No volver a mostrar",
+    "ARA": "لا' تظهر مرة أخرى",
+    "VIT": "Không hiển thị lại",
+    "PLK": "Nie pokazuj ponownie",
+    "TRK": "Bir daha gösterme",
+    "FAR": "دیگر نمایش ندهید",
+    "HEB": "אל להציג שוב",
+    "SVE": "Visa inte igen",
+    "DAN": "Vis ikke igen",
+    "NOR": "Ikke vis igjen",
+    "UKR": "Не показувати знову"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "feedback_attach_screenshots",
+   "en": "Attach Screenshots (Images)",
+   "text": {
+    "CHT": "附上截圖 (圖片)",
+    "CHS": "添加截图（图像）",
+    "JPN": "スクリーンショット (画像) を添付",
+    "ESP": "Adjuntar capturas (imágenes)",
+    "KOR": "스크린샷(이미지) 첨부",
+    "DEU": "Screenshots anhängen (Bilder)",
+    "FRA": "Joindre des captures d'écran (images)",
+    "ITA": "Allega Screenshot (Immagini)",
+    "RUS": "Прикрепить снимки экрана (изображения)",
+    "PTB": "Anexar Capturas de Tela (Imagens)",
+    "NLD": "Schermafbeeldingen Toevoegen (Afbeeldingen)",
+    "IND": "Lampirkan Tangkapan Layar (Gambar)",
+    "THA": "แนบแคปหน้าจอ (ภาพ)",
+    "MAY": "Lampirkan Tangkapan Skrin (Imej)",
+    "HIN": "स्क्रीनशॉट संलग्न करें (छवियाँ)",
+    "ESM": "Adjuntar Capturas de Pantalla (Imágenes)",
+    "ARA": "أرفق لقطات شاشة (صور)",
+    "VIT": "Đính Kèm Ảnh Chụp Màn Hình (Hình Ảnh)",
+    "PLK": "Załącz Zrzuty Ekranu (Obrazy)",
+    "TRK": "Ekran görüntüleri ekle (Resimler)",
+    "FAR": "پیوست اسکرین‌شات‌ها (تصاویر)",
+    "HEB": "צרף צילומי מסך (תמונות)",
+    "SVE": "Bifoga skärmdumpar (bilder)",
+    "DAN": "Vedhæft skærmbilleder (billeder)",
+    "NOR": "Legg ved skjermbilder (bilder)",
+    "UKR": "Прикріпити скріншоти (зображення)"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "image_to_video_create_another_one",
+   "en": "Create another one",
+   "text": {
+    "CHT": "創作另一個作品",
+    "CHS": "创建另一个作品",
+    "JPN": "新しく作成",
+    "ESP": "Crear otro",
+    "KOR": "다른 항목 생성",
+    "DEU": "Weitere erstellen",
+    "FRA": "Créer un autre",
+    "ITA": "Crea un'altra",
+    "RUS": "Создать ещё один",
+    "PTB": "Crie outro",
+    "NLD": "Maak nog een",
+    "IND": "Buat lagi",
+    "THA": "สร้างอีก",
+    "MAY": "Cipta satu lagi",
+    "HIN": "एक और बनाएँ",
+    "ESM": "Crea otro",
+    "ARA": "إنشاء آخر",
+    "VIT": "Tạo thêm",
+    "PLK": "Utwórz kolejny",
+    "TRK": "Tekrar oluştur",
+    "FAR": "یکی دیگر بسازید",
+    "HEB": "צור עוד אחד",
+    "SVE": "Skapa en till",
+    "DAN": "Opret en til",
+    "NOR": "Opprett en til",
+    "UKR": "Створити ще одну"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "image_to_video_recent_cloud_notice",
+   "en": "Tasks are stored on the cloud for 1 Year. Please download any you want to keep in local storage.",
+   "text": {
+    "CHT": "任務將在雲端儲存 1 年。請下載您想保留在本機儲存裝置的任務。",
+    "CHS": "任务将在云端保存 1 年。请下载任何想要保留在本地存储的任务。",
+    "JPN": "タスクはクラウド上に 1 年間保存されます。保存しておきたいものは、ローカル ストレージにダウンロードしてください。",
+    "ESP": "Las tareas se almacenan en la nube durante un año. Descargue aquellas que desee guardar en el almacenamiento local.",
+    "KOR": "작업은 클라우드에 1년 동안 저장됩니다. 로컬 저장소에 보관하고 싶은 항목을 다운로드하십시오.",
+    "DEU": "Vorgänge werden ein Jahr lang in der Cloud gespeichert. Laden Sie alle Ergebnisse herunter, die Sie lokal behalten möchten.",
+    "FRA": "Les tâches sont stockées sur le cloud pendant 1 an. Veuillez télécharger celles que vous voulez conserver dans votre stockage local.",
+    "ITA": "Le attività sono archiviate sul cloud per 1 anno. Scaricare quelle da conservare nella memoria locale.",
+    "RUS": "Задачи хранятся в облаке в течение 1 года. Загрузите в локальное хранилище все, которые хотите сохранить.",
+    "PTB": "As tarefas são armazenadas na nuvem por 1 ano. Faça download para manter as que quiser no armazenamento local.",
+    "NLD": "Taken worden 1 jaar in de cloud opgeslagen. Download de taken die je wilt bewaren naar je lokale opslag.",
+    "IND": "Tugas disimpan di cloud selama 1 tahun. Silakan unduh yang ingin Anda simpan di penyimpanan lokal.",
+    "THA": "งานถูกเก็บบนคลาวด์เป็นเวลา 1 ปี โปรดดาวน์โหลดงานใดๆ ที่คุณต้องการเก็บในพื้นที่เก็บข้อมูลในเครื่อง",
+    "MAY": "Tugasan disimpan dalam awan selama 1 tahun. Sila muat turun mana-mana tugasan yang ingin anda simpan dalam storan setempat.",
+    "HIN": "कार्य 1 वर्ष के लिए क्लाउड पर संग्रहीत किए जाते हैं। जो भी आप स्थानीय स्टोरेज में रखना चाहते हैं, उन्हें डाउनलोड करें।",
+    "ESM": "Las tareas se almacenan en la nube durante un año. Descargue aquellas que desee guardar en el almacenamiento local.",
+    "ARA": "يتم تخزين المهام على السحابة لمدة سنة واحدة. يرجى تنزيل أيٍّ منها تريد الاحتفاظ به في التخزين المحلي.",
+    "VIT": "Tác vụ được lưu trên đám mây trong 1 năm. Vui lòng tải xuống các tác vụ bạn muốn giữ vào bộ nhớ cục bộ.",
+    "PLK": "Zadania są przechowywane w chmurze przez 1 rok. Pobierz te, które chcesz zachować, do pamięci lokalnej.",
+    "TRK": "Görevler bulutta 1 yıl süreyle saklanır. Saklamak istediğiniz görevleri lütfen yerel depolamaya indirin.",
+    "FAR": "وظایف به مدت یک سال در فضای ابری ذخیره می‌شوند. لطفاً هر موردی را که می‌خواهید نگه دارید، دانلود کرده و در حافظهٔ محلی ذخیره کنید.",
+    "HEB": "המשימות נשמרות בענן למשך שנה. אנא הורד כל משימה שברצונך לשמור באחסון מקומי.",
+    "SVE": "Uppgifter lagras i molnet i 1 år. Ladda ner de uppgifter du vill behålla till lokal lagring.",
+    "DAN": "Opgaver gemmes i skyen i 1 år. Hent venligst de opgaver, du vil beholde i lokal lagring.",
+    "NOR": "Oppgaver lagres i skyen i 1 år. Last ned de du vil beholde til lokal lagring.",
+    "UKR": "Завдання зберігаються в хмарі протягом 1 року. Будь ласка, завантажте ті, які хочете зберегти в локальне сховище."
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "recent_task_edit_another_one",
+   "en": "Create another one",
+   "text": {
+    "CHT": "創作另一個作品",
+    "CHS": "创建另一个作品",
+    "JPN": "新しく作成",
+    "ESP": "Crear otro",
+    "KOR": "다른 항목 생성",
+    "DEU": "Weitere erstellen",
+    "FRA": "Créer un autre",
+    "ITA": "Crea un'altra",
+    "RUS": "Создать ещё один",
+    "PTB": "Crie outro",
+    "NLD": "Maak nog een",
+    "IND": "Buat lagi",
+    "THA": "สร้างอีก",
+    "MAY": "Cipta satu lagi",
+    "HIN": "एक और बनाएँ",
+    "ESM": "Crear otro",
+    "ARA": "إنشاء آخر",
+    "VIT": "Tạo thêm",
+    "PLK": "Utwórz kolejny",
+    "TRK": "Tekrar oluştur",
+    "FAR": "ایجاد مورد دیگر",
+    "HEB": "צור עוד אחד",
+    "SVE": "Skapa en till",
+    "DAN": "Opret en til",
+    "NOR": "Opprett en til",
+    "UKR": "Створіть ще один"
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "reel_creator_file_and_video_counter",
+   "en": "%1$d/%2$d files · Video %3$s / %4$s",
+   "text": {
+    "CHT": "%1$d/%2$d files · Video %3$s / %4$s",
+    "CHS": "%1$d/%2$d files · Video %3$s / %4$s",
+    "JPN": "%1$d/%2$d files · Video %3$s / %4$s",
+    "ESP": "%1$d/%2$d files · Video %3$s / %4$s",
+    "KOR": "%1$d/%2$d files · Video %3$s / %4$s",
+    "DEU": "%1$d/%2$d files · Video %3$s / %4$s",
+    "FRA": "%1$d/%2$d files · Video %3$s / %4$s",
+    "ITA": "%1$d/%2$d files · Video %3$s / %4$s",
+    "RUS": "%1$d/%2$d files · Video %3$s / %4$s",
+    "PTB": "%1$d/%2$d files · Video %3$s / %4$s",
+    "NLD": "%1$d/%2$d files · Video %3$s / %4$s",
+    "IND": "%1$d/%2$d files · Video %3$s / %4$s",
+    "THA": "%1$d/%2$d files · Video %3$s / %4$s",
+    "MAY": "%1$d/%2$d files · Video %3$s / %4$s",
+    "HIN": "%1$d/%2$d files · Video %3$s / %4$s",
+    "ESM": "%1$d/%2$d files · Video %3$s / %4$s",
+    "ARA": "%1$d/%2$d files · Video %3$s / %4$s",
+    "VIT": "%1$d/%2$d files · Video %3$s / %4$s",
+    "PLK": "%1$d/%2$d files · Video %3$s / %4$s",
+    "TRK": "%1$d/%2$d files · Video %3$s / %4$s",
+    "FAR": "%1$d/%2$d files · Video %3$s / %4$s",
+    "HEB": "%1$d/%2$d files · Video %3$s / %4$s",
+    "SVE": "%1$d/%2$d files · Video %3$s / %4$s",
+    "DAN": "%1$d/%2$d files · Video %3$s / %4$s",
+    "NOR": "%1$d/%2$d files · Video %3$s / %4$s",
+    "UKR": "%1$d/%2$d files · Video %3$s / %4$s"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_input_type_fixed_photos",
+   "en": "%1$d Photos",
+   "text": {
+    "CHT": "%1$d Photos",
+    "CHS": "%1$d Photos",
+    "JPN": "%1$d Photos",
+    "ESP": "%1$d Photos",
+    "KOR": "%1$d Photos",
+    "DEU": "%1$d Photos",
+    "FRA": "%1$d Photos",
+    "ITA": "%1$d Photos",
+    "RUS": "%1$d Photos",
+    "PTB": "%1$d Photos",
+    "NLD": "%1$d Photos",
+    "IND": "%1$d Photos",
+    "THA": "%1$d Photos",
+    "MAY": "%1$d Photos",
+    "HIN": "%1$d Photos",
+    "ESM": "%1$d Photos",
+    "ARA": "%1$d Photos",
+    "VIT": "%1$d Photos",
+    "PLK": "%1$d Photos",
+    "TRK": "%1$d Photos",
+    "FAR": "%1$d Photos",
+    "HEB": "%1$d Photos",
+    "SVE": "%1$d Photos",
+    "DAN": "%1$d Photos",
+    "NOR": "%1$d Photos",
+    "UKR": "%1$d Photos"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_input_type_one_photo",
+   "en": "1 Photo",
+   "text": {
+    "CHT": "1 Photo",
+    "CHS": "1 Photo",
+    "JPN": "1 Photo",
+    "ESP": "1 Photo",
+    "KOR": "1 Photo",
+    "DEU": "1 Photo",
+    "FRA": "1 Photo",
+    "ITA": "1 Photo",
+    "RUS": "1 Photo",
+    "PTB": "1 Photo",
+    "NLD": "1 Photo",
+    "IND": "1 Photo",
+    "THA": "1 Photo",
+    "MAY": "1 Photo",
+    "HIN": "1 Photo",
+    "ESM": "1 Photo",
+    "ARA": "1 Photo",
+    "VIT": "1 Photo",
+    "PLK": "1 Photo",
+    "TRK": "1 Photo",
+    "FAR": "1 Photo",
+    "HEB": "1 Photo",
+    "SVE": "1 Photo",
+    "DAN": "1 Photo",
+    "NOR": "1 Photo",
+    "UKR": "1 Photo"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_input_type_photos_and_videos",
+   "en": "Photos & Videos",
+   "text": {
+    "CHT": "Photos & Videos",
+    "CHS": "Photos & Videos",
+    "JPN": "Photos & Videos",
+    "ESP": "Photos & Videos",
+    "KOR": "Photos & Videos",
+    "DEU": "Photos & Videos",
+    "FRA": "Photos & Videos",
+    "ITA": "Photos & Videos",
+    "RUS": "Photos & Videos",
+    "PTB": "Photos & Videos",
+    "NLD": "Photos & Videos",
+    "IND": "Photos & Videos",
+    "THA": "Photos & Videos",
+    "MAY": "Photos & Videos",
+    "HIN": "Photos & Videos",
+    "ESM": "Photos & Videos",
+    "ARA": "Photos & Videos",
+    "VIT": "Photos & Videos",
+    "PLK": "Photos & Videos",
+    "TRK": "Photos & Videos",
+    "FAR": "Photos & Videos",
+    "HEB": "Photos & Videos",
+    "SVE": "Photos & Videos",
+    "DAN": "Photos & Videos",
+    "NOR": "Photos & Videos",
+    "UKR": "Photos & Videos"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_input_type_range_photos",
+   "en": "%1$d–%2$d Photos",
+   "text": {
+    "CHT": "%1$d–%2$d Photos",
+    "CHS": "%1$d–%2$d Photos",
+    "JPN": "%1$d–%2$d Photos",
+    "ESP": "%1$d–%2$d Photos",
+    "KOR": "%1$d–%2$d Photos",
+    "DEU": "%1$d–%2$d Photos",
+    "FRA": "%1$d–%2$d Photos",
+    "ITA": "%1$d–%2$d Photos",
+    "RUS": "%1$d–%2$d Photos",
+    "PTB": "%1$d–%2$d Photos",
+    "NLD": "%1$d–%2$d Photos",
+    "IND": "%1$d–%2$d Photos",
+    "THA": "%1$d–%2$d Photos",
+    "MAY": "%1$d–%2$d Photos",
+    "HIN": "%1$d–%2$d Photos",
+    "ESM": "%1$d–%2$d Photos",
+    "ARA": "%1$d–%2$d Photos",
+    "VIT": "%1$d–%2$d Photos",
+    "PLK": "%1$d–%2$d Photos",
+    "TRK": "%1$d–%2$d Photos",
+    "FAR": "%1$d–%2$d Photos",
+    "HEB": "%1$d–%2$d Photos",
+    "SVE": "%1$d–%2$d Photos",
+    "DAN": "%1$d–%2$d Photos",
+    "NOR": "%1$d–%2$d Photos",
+    "UKR": "%1$d–%2$d Photos"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_language",
+   "en": "Language",
+   "text": {
+    "CHT": "Language",
+    "CHS": "Language",
+    "JPN": "Language",
+    "ESP": "Language",
+    "KOR": "Language",
+    "DEU": "Language",
+    "FRA": "Language",
+    "ITA": "Language",
+    "RUS": "Language",
+    "PTB": "Language",
+    "NLD": "Language",
+    "IND": "Language",
+    "THA": "Language",
+    "MAY": "Language",
+    "HIN": "Language",
+    "ESM": "Language",
+    "ARA": "Language",
+    "VIT": "Language",
+    "PLK": "Language",
+    "TRK": "Language",
+    "FAR": "Language",
+    "HEB": "Language",
+    "SVE": "Language",
+    "DAN": "Language",
+    "NOR": "Language",
+    "UKR": "Language"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_preview_counter",
+   "en": "%1$d/%2$d",
+   "text": {
+    "CHT": "%1$d/%2$d",
+    "CHS": "%1$d/%2$d",
+    "JPN": "%1$d/%2$d",
+    "ESP": "%1$d/%2$d",
+    "KOR": "%1$d/%2$d",
+    "DEU": "%1$d/%2$d",
+    "FRA": "%1$d/%2$d",
+    "ITA": "%1$d/%2$d",
+    "RUS": "%1$d/%2$d",
+    "PTB": "%1$d/%2$d",
+    "NLD": "%1$d/%2$d",
+    "IND": "%1$d/%2$d",
+    "THA": "%1$d/%2$d",
+    "MAY": "%1$d/%2$d",
+    "HIN": "%1$d/%2$d",
+    "ESM": "%1$d/%2$d",
+    "ARA": "%1$d/%2$d",
+    "VIT": "%1$d/%2$d",
+    "PLK": "%1$d/%2$d",
+    "TRK": "%1$d/%2$d",
+    "FAR": "%1$d/%2$d",
+    "HEB": "%1$d/%2$d",
+    "SVE": "%1$d/%2$d",
+    "DAN": "%1$d/%2$d",
+    "NOR": "%1$d/%2$d",
+    "UKR": "%1$d/%2$d"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_select_fixed_photos",
+   "en": "Select %1$d photos",
+   "text": {
+    "CHT": "Select %1$d photos",
+    "CHS": "Select %1$d photos",
+    "JPN": "Select %1$d photos",
+    "ESP": "Select %1$d photos",
+    "KOR": "Select %1$d photos",
+    "DEU": "Select %1$d photos",
+    "FRA": "Select %1$d photos",
+    "ITA": "Select %1$d photos",
+    "RUS": "Select %1$d photos",
+    "PTB": "Select %1$d photos",
+    "NLD": "Select %1$d photos",
+    "IND": "Select %1$d photos",
+    "THA": "Select %1$d photos",
+    "MAY": "Select %1$d photos",
+    "HIN": "Select %1$d photos",
+    "ESM": "Select %1$d photos",
+    "ARA": "Select %1$d photos",
+    "VIT": "Select %1$d photos",
+    "PLK": "Select %1$d photos",
+    "TRK": "Select %1$d photos",
+    "FAR": "Select %1$d photos",
+    "HEB": "Select %1$d photos",
+    "SVE": "Select %1$d photos",
+    "DAN": "Select %1$d photos",
+    "NOR": "Select %1$d photos",
+    "UKR": "Select %1$d photos"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_select_photos_and_videos",
+   "en": "Select photos & videos",
+   "text": {
+    "CHT": "Select photos & videos",
+    "CHS": "Select photos & videos",
+    "JPN": "Select photos & videos",
+    "ESP": "Select photos & videos",
+    "KOR": "Select photos & videos",
+    "DEU": "Select photos & videos",
+    "FRA": "Select photos & videos",
+    "ITA": "Select photos & videos",
+    "RUS": "Select photos & videos",
+    "PTB": "Select photos & videos",
+    "NLD": "Select photos & videos",
+    "IND": "Select photos & videos",
+    "THA": "Select photos & videos",
+    "MAY": "Select photos & videos",
+    "HIN": "Select photos & videos",
+    "ESM": "Select photos & videos",
+    "ARA": "Select photos & videos",
+    "VIT": "Select photos & videos",
+    "PLK": "Select photos & videos",
+    "TRK": "Select photos & videos",
+    "FAR": "Select photos & videos",
+    "HEB": "Select photos & videos",
+    "SVE": "Select photos & videos",
+    "DAN": "Select photos & videos",
+    "NOR": "Select photos & videos",
+    "UKR": "Select photos & videos"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_select_range_photos",
+   "en": "Select %1$d–%2$d photos (%3$d/%2$d)",
+   "text": {
+    "CHT": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "CHS": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "JPN": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "ESP": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "KOR": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "DEU": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "FRA": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "ITA": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "RUS": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "PTB": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "NLD": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "IND": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "THA": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "MAY": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "HIN": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "ESM": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "ARA": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "VIT": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "PLK": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "TRK": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "FAR": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "HEB": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "SVE": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "DAN": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "NOR": "Select %1$d–%2$d photos (%3$d/%2$d)",
+    "UKR": "Select %1$d–%2$d photos (%3$d/%2$d)"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_toast_file_and_video_limit",
+   "en": "You've reached the limit of %1$d files and %2$s of video.",
+   "text": {
+    "CHT": "You've reached the limit of %1$d files and %2$s of video.",
+    "CHS": "You've reached the limit of %1$d files and %2$s of video.",
+    "JPN": "You've reached the limit of %1$d files and %2$s of video.",
+    "ESP": "You've reached the limit of %1$d files and %2$s of video.",
+    "KOR": "You've reached the limit of %1$d files and %2$s of video.",
+    "DEU": "You've reached the limit of %1$d files and %2$s of video.",
+    "FRA": "You've reached the limit of %1$d files and %2$s of video.",
+    "ITA": "You've reached the limit of %1$d files and %2$s of video.",
+    "RUS": "You've reached the limit of %1$d files and %2$s of video.",
+    "PTB": "You've reached the limit of %1$d files and %2$s of video.",
+    "NLD": "You've reached the limit of %1$d files and %2$s of video.",
+    "IND": "You've reached the limit of %1$d files and %2$s of video.",
+    "THA": "You've reached the limit of %1$d files and %2$s of video.",
+    "MAY": "You've reached the limit of %1$d files and %2$s of video.",
+    "HIN": "You've reached the limit of %1$d files and %2$s of video.",
+    "ESM": "You've reached the limit of %1$d files and %2$s of video.",
+    "ARA": "You've reached the limit of %1$d files and %2$s of video.",
+    "VIT": "You've reached the limit of %1$d files and %2$s of video.",
+    "PLK": "You've reached the limit of %1$d files and %2$s of video.",
+    "TRK": "You've reached the limit of %1$d files and %2$s of video.",
+    "FAR": "You've reached the limit of %1$d files and %2$s of video.",
+    "HEB": "You've reached the limit of %1$d files and %2$s of video.",
+    "SVE": "You've reached the limit of %1$d files and %2$s of video.",
+    "DAN": "You've reached the limit of %1$d files and %2$s of video.",
+    "NOR": "You've reached the limit of %1$d files and %2$s of video.",
+    "UKR": "You've reached the limit of %1$d files and %2$s of video."
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_toast_file_limit",
+   "en": "You can add up to %1$d files for this template.",
+   "text": {
+    "CHT": "You can add up to %1$d files for this template.",
+    "CHS": "You can add up to %1$d files for this template.",
+    "JPN": "You can add up to %1$d files for this template.",
+    "ESP": "You can add up to %1$d files for this template.",
+    "KOR": "You can add up to %1$d files for this template.",
+    "DEU": "You can add up to %1$d files for this template.",
+    "FRA": "You can add up to %1$d files for this template.",
+    "ITA": "You can add up to %1$d files for this template.",
+    "RUS": "You can add up to %1$d files for this template.",
+    "PTB": "You can add up to %1$d files for this template.",
+    "NLD": "You can add up to %1$d files for this template.",
+    "IND": "You can add up to %1$d files for this template.",
+    "THA": "You can add up to %1$d files for this template.",
+    "MAY": "You can add up to %1$d files for this template.",
+    "HIN": "You can add up to %1$d files for this template.",
+    "ESM": "You can add up to %1$d files for this template.",
+    "ARA": "You can add up to %1$d files for this template.",
+    "VIT": "You can add up to %1$d files for this template.",
+    "PLK": "You can add up to %1$d files for this template.",
+    "TRK": "You can add up to %1$d files for this template.",
+    "FAR": "You can add up to %1$d files for this template.",
+    "HEB": "You can add up to %1$d files for this template.",
+    "SVE": "You can add up to %1$d files for this template.",
+    "DAN": "You can add up to %1$d files for this template.",
+    "NOR": "You can add up to %1$d files for this template.",
+    "UKR": "You can add up to %1$d files for this template."
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_toast_minimum_files",
+   "en": "At least %1$d files are required.",
+   "text": {
+    "CHT": "At least %1$d files are required.",
+    "CHS": "At least %1$d files are required.",
+    "JPN": "At least %1$d files are required.",
+    "ESP": "At least %1$d files are required.",
+    "KOR": "At least %1$d files are required.",
+    "DEU": "At least %1$d files are required.",
+    "FRA": "At least %1$d files are required.",
+    "ITA": "At least %1$d files are required.",
+    "RUS": "At least %1$d files are required.",
+    "PTB": "At least %1$d files are required.",
+    "NLD": "At least %1$d files are required.",
+    "IND": "At least %1$d files are required.",
+    "THA": "At least %1$d files are required.",
+    "MAY": "At least %1$d files are required.",
+    "HIN": "At least %1$d files are required.",
+    "ESM": "At least %1$d files are required.",
+    "ARA": "At least %1$d files are required.",
+    "VIT": "At least %1$d files are required.",
+    "PLK": "At least %1$d files are required.",
+    "TRK": "At least %1$d files are required.",
+    "FAR": "At least %1$d files are required.",
+    "HEB": "At least %1$d files are required.",
+    "SVE": "At least %1$d files are required.",
+    "DAN": "At least %1$d files are required.",
+    "NOR": "At least %1$d files are required.",
+    "UKR": "At least %1$d files are required."
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_toast_minimum_photos",
+   "en": "At least %1$d photos are required.",
+   "text": {
+    "CHT": "At least %1$d photos are required.",
+    "CHS": "At least %1$d photos are required.",
+    "JPN": "At least %1$d photos are required.",
+    "ESP": "At least %1$d photos are required.",
+    "KOR": "At least %1$d photos are required.",
+    "DEU": "At least %1$d photos are required.",
+    "FRA": "At least %1$d photos are required.",
+    "ITA": "At least %1$d photos are required.",
+    "RUS": "At least %1$d photos are required.",
+    "PTB": "At least %1$d photos are required.",
+    "NLD": "At least %1$d photos are required.",
+    "IND": "At least %1$d photos are required.",
+    "THA": "At least %1$d photos are required.",
+    "MAY": "At least %1$d photos are required.",
+    "HIN": "At least %1$d photos are required.",
+    "ESM": "At least %1$d photos are required.",
+    "ARA": "At least %1$d photos are required.",
+    "VIT": "At least %1$d photos are required.",
+    "PLK": "At least %1$d photos are required.",
+    "TRK": "At least %1$d photos are required.",
+    "FAR": "At least %1$d photos are required.",
+    "HEB": "At least %1$d photos are required.",
+    "SVE": "At least %1$d photos are required.",
+    "DAN": "At least %1$d photos are required.",
+    "NOR": "At least %1$d photos are required.",
+    "UKR": "At least %1$d photos are required."
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_toast_photo_limit",
+   "en": "Up to %1$d photos for this template.",
+   "text": {
+    "CHT": "Up to %1$d photos for this template.",
+    "CHS": "Up to %1$d photos for this template.",
+    "JPN": "Up to %1$d photos for this template.",
+    "ESP": "Up to %1$d photos for this template.",
+    "KOR": "Up to %1$d photos for this template.",
+    "DEU": "Up to %1$d photos for this template.",
+    "FRA": "Up to %1$d photos for this template.",
+    "ITA": "Up to %1$d photos for this template.",
+    "RUS": "Up to %1$d photos for this template.",
+    "PTB": "Up to %1$d photos for this template.",
+    "NLD": "Up to %1$d photos for this template.",
+    "IND": "Up to %1$d photos for this template.",
+    "THA": "Up to %1$d photos for this template.",
+    "MAY": "Up to %1$d photos for this template.",
+    "HIN": "Up to %1$d photos for this template.",
+    "ESM": "Up to %1$d photos for this template.",
+    "ARA": "Up to %1$d photos for this template.",
+    "VIT": "Up to %1$d photos for this template.",
+    "PLK": "Up to %1$d photos for this template.",
+    "TRK": "Up to %1$d photos for this template.",
+    "FAR": "Up to %1$d photos for this template.",
+    "HEB": "Up to %1$d photos for this template.",
+    "SVE": "Up to %1$d photos for this template.",
+    "DAN": "Up to %1$d photos for this template.",
+    "NOR": "Up to %1$d photos for this template.",
+    "UKR": "Up to %1$d photos for this template."
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_toast_video_limit",
+   "en": "Videos can be up to %1$s in total for this template.",
+   "text": {
+    "CHT": "Videos can be up to %1$s in total for this template.",
+    "CHS": "Videos can be up to %1$s in total for this template.",
+    "JPN": "Videos can be up to %1$s in total for this template.",
+    "ESP": "Videos can be up to %1$s in total for this template.",
+    "KOR": "Videos can be up to %1$s in total for this template.",
+    "DEU": "Videos can be up to %1$s in total for this template.",
+    "FRA": "Videos can be up to %1$s in total for this template.",
+    "ITA": "Videos can be up to %1$s in total for this template.",
+    "RUS": "Videos can be up to %1$s in total for this template.",
+    "PTB": "Videos can be up to %1$s in total for this template.",
+    "NLD": "Videos can be up to %1$s in total for this template.",
+    "IND": "Videos can be up to %1$s in total for this template.",
+    "THA": "Videos can be up to %1$s in total for this template.",
+    "MAY": "Videos can be up to %1$s in total for this template.",
+    "HIN": "Videos can be up to %1$s in total for this template.",
+    "ESM": "Videos can be up to %1$s in total for this template.",
+    "ARA": "Videos can be up to %1$s in total for this template.",
+    "VIT": "Videos can be up to %1$s in total for this template.",
+    "PLK": "Videos can be up to %1$s in total for this template.",
+    "TRK": "Videos can be up to %1$s in total for this template.",
+    "FAR": "Videos can be up to %1$s in total for this template.",
+    "HEB": "Videos can be up to %1$s in total for this template.",
+    "SVE": "Videos can be up to %1$s in total for this template.",
+    "DAN": "Videos can be up to %1$s in total for this template.",
+    "NOR": "Videos can be up to %1$s in total for this template.",
+    "UKR": "Videos can be up to %1$s in total for this template."
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_use",
+   "en": "Use",
+   "text": {
+    "CHT": "Use",
+    "CHS": "Use",
+    "JPN": "Use",
+    "ESP": "Use",
+    "KOR": "Use",
+    "DEU": "Use",
+    "FRA": "Use",
+    "ITA": "Use",
+    "RUS": "Use",
+    "PTB": "Use",
+    "NLD": "Use",
+    "IND": "Use",
+    "THA": "Use",
+    "MAY": "Use",
+    "HIN": "Use",
+    "ESM": "Use",
+    "ARA": "Use",
+    "VIT": "Use",
+    "PLK": "Use",
+    "TRK": "Use",
+    "FAR": "Use",
+    "HEB": "Use",
+    "SVE": "Use",
+    "DAN": "Use",
+    "NOR": "Use",
+    "UKR": "Use"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "reel_creator_your_media",
+   "en": "Your media",
+   "text": {
+    "CHT": "Your media",
+    "CHS": "Your media",
+    "JPN": "Your media",
+    "ESP": "Your media",
+    "KOR": "Your media",
+    "DEU": "Your media",
+    "FRA": "Your media",
+    "ITA": "Your media",
+    "RUS": "Your media",
+    "PTB": "Your media",
+    "NLD": "Your media",
+    "IND": "Your media",
+    "THA": "Your media",
+    "MAY": "Your media",
+    "HIN": "Your media",
+    "ESM": "Your media",
+    "ARA": "Your media",
+    "VIT": "Your media",
+    "PLK": "Your media",
+    "TRK": "Your media",
+    "FAR": "Your media",
+    "HEB": "Your media",
+    "SVE": "Your media",
+    "DAN": "Your media",
+    "NOR": "Your media",
+    "UKR": "Your media"
+   },
+   "from": {
+    "CHT": "en",
+    "CHS": "en",
+    "JPN": "en",
+    "ESP": "en",
+    "KOR": "en",
+    "DEU": "en",
+    "FRA": "en",
+    "ITA": "en",
+    "RUS": "en",
+    "PTB": "en",
+    "NLD": "en",
+    "IND": "en",
+    "THA": "en",
+    "MAY": "en",
+    "HIN": "en",
+    "ESM": "en",
+    "ARA": "en",
+    "VIT": "en",
+    "PLK": "en",
+    "TRK": "en",
+    "FAR": "en",
+    "HEB": "en",
+    "SVE": "en",
+    "DAN": "en",
+    "NOR": "en",
+    "UKR": "en"
+   },
+   "flags": {
+    "CHT": [
+     "missing (English shown)"
+    ],
+    "CHS": [
+     "missing (English shown)"
+    ],
+    "JPN": [
+     "missing (English shown)"
+    ],
+    "ESP": [
+     "missing (English shown)"
+    ],
+    "KOR": [
+     "missing (English shown)"
+    ],
+    "DEU": [
+     "missing (English shown)"
+    ],
+    "FRA": [
+     "missing (English shown)"
+    ],
+    "ITA": [
+     "missing (English shown)"
+    ],
+    "RUS": [
+     "missing (English shown)"
+    ],
+    "PTB": [
+     "missing (English shown)"
+    ],
+    "NLD": [
+     "missing (English shown)"
+    ],
+    "IND": [
+     "missing (English shown)"
+    ],
+    "THA": [
+     "missing (English shown)"
+    ],
+    "MAY": [
+     "missing (English shown)"
+    ],
+    "HIN": [
+     "missing (English shown)"
+    ],
+    "ESM": [
+     "missing (English shown)"
+    ],
+    "ARA": [
+     "missing (English shown)"
+    ],
+    "VIT": [
+     "missing (English shown)"
+    ],
+    "PLK": [
+     "missing (English shown)"
+    ],
+    "TRK": [
+     "missing (English shown)"
+    ],
+    "FAR": [
+     "missing (English shown)"
+    ],
+    "HEB": [
+     "missing (English shown)"
+    ],
+    "SVE": [
+     "missing (English shown)"
+    ],
+    "DAN": [
+     "missing (English shown)"
+    ],
+    "NOR": [
+     "missing (English shown)"
+    ],
+    "UKR": [
+     "missing (English shown)"
+    ]
+   }
+  },
+  {
+   "key": "template_swipe_up_and_down",
+   "en": "Swipe up and down to switch templates",
+   "text": {
+    "CHT": "向上或向下滑動即可切換範本",
+    "CHS": "向上或向下滑动以切换模板",
+    "JPN": "上下にスワイプしてテンプレートを切り替えます",
+    "ESP": "Desliza hacia arriba o hacia abajo para cambiar de plantilla",
+    "KOR": "템플릿을 전환하려면 위아래로 스와이프하세요.",
+    "DEU": "Nach oben oder unten wischen, um Vorlagen zu wechseln.",
+    "FRA": "Balayez vers le haut ou vers le bas pour changer de modèles",
+    "ITA": "Scorri su e giù per cambiare template",
+    "RUS": "Смахните вверх и вниз, чтобы переключать шаблоны",
+    "PTB": "Deslize para cima e para baixo para alternar modelos",
+    "NLD": "Veeg omhoog en omlaag om tussen sjablonen te wisselen",
+    "IND": "Geser ke atas dan ke bawah untuk mengganti template",
+    "THA": "ปัดขึ้นหรือลงเพื่อเปลี่ยนเทมเพลต",
+    "MAY": "Leret ke atas dan ke bawah untuk menukar templat",
+    "HIN": "ऊपर और नीचे स्वाइप करके टेम्पलेट बदलें",
+    "ESM": "Desliza hacia arriba o hacia abajo para cambiar de plantilla",
+    "ARA": "اسحب لأعلى ولأسفل لتبديل القوالب",
+    "VIT": "Vuốt lên hoặc xuống để chuyển mẫu",
+    "PLK": "Przesuń w górę i w dół, aby przełączać szablony",
+    "TRK": "Şablonlar arasında geçiş için yukarı ve aşağı kaydırın.",
+    "FAR": "برای تغییر قالب‌ها، انگشت را به بالا یا پایین بکشید.",
+    "HEB": "החלק למעלה ולמטה כדי לעבור בין תבניות",
+    "SVE": "Svep upp och ner för att växla mellan mallar",
+    "DAN": "Stryg op og ned for at skifte mellem skabeloner",
+    "NOR": "Sveip opp og ned for å bytte maler",
+    "UKR": "Проведіть пальцем вгору та вниз, щоб перемикатися між шаблонами."
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  },
+  {
+   "key": "tti_history_cloud_notice",
+   "en": "Tasks are stored on the cloud for 1 Year. Please download any you want to keep in local storage.",
+   "text": {
+    "CHT": "任務將在雲端儲存 1 年。請下載您想保留在本機儲存裝置的任務。",
+    "CHS": "任务将在云端保存 1 年。请下载任何想要保留在本地存储的任务。",
+    "JPN": "タスクはクラウド上に 1 年間保存されます。保存しておきたいものは、ローカル ストレージにダウンロードしてください。",
+    "ESP": "Las tareas se almacenan en la nube durante un año. Descargue aquellas que desee guardar en el almacenamiento local.",
+    "KOR": "작업은 클라우드에 1년 동안 저장됩니다. 로컬 저장소에 보관하고 싶은 항목을 다운로드하십시오.",
+    "DEU": "Vorgänge werden ein Jahr lang in der Cloud gespeichert. Laden Sie alle Ergebnisse herunter, die Sie lokal behalten möchten.",
+    "FRA": "Les tâches sont stockées sur le cloud pendant 1 an. Veuillez télécharger celles que vous voulez conserver dans votre stockage local.",
+    "ITA": "Le attività sono archiviate sul cloud per 1 anno. Scaricare quelle da conservare nella memoria locale.",
+    "RUS": "Задачи хранятся в облаке в течение 1 года. Загрузите в локальное хранилище все, которые хотите сохранить.",
+    "PTB": "As tarefas são armazenadas na nuvem por 1 ano. Faça download para manter as que quiser no armazenamento local.",
+    "NLD": "Taken worden 1 jaar in de cloud opgeslagen. Download de taken die je wilt bewaren naar je lokale opslag.",
+    "IND": "Tugas disimpan di cloud selama 1 tahun. Silakan unduh yang ingin Anda simpan di penyimpanan lokal.",
+    "THA": "งานถูกเก็บบนคลาวด์เป็นเวลา 1 ปี โปรดดาวน์โหลดงานใดๆ ที่คุณต้องการเก็บในพื้นที่เก็บข้อมูลในเครื่อง",
+    "MAY": "Tugasan disimpan dalam awan selama 1 tahun. Sila muat turun mana-mana tugasan yang ingin anda simpan dalam storan setempat.",
+    "HIN": "कार्य 1 वर्ष के लिए क्लाउड पर संग्रहीत किए जाते हैं। जो भी आप स्थानीय स्टोरेज में रखना चाहते हैं, उन्हें डाउनलोड करें।",
+    "ESM": "Las tareas se almacenan en la nube durante un año. Descargue aquellas que desee guardar en el almacenamiento local.",
+    "ARA": "يتم تخزين المهام على السحابة لمدة سنة واحدة. يرجى تنزيل أيٍّ منها تريد الاحتفاظ به في التخزين المحلي.",
+    "VIT": "Tác vụ được lưu trên đám mây trong 1 năm. Vui lòng tải xuống các tác vụ bạn muốn giữ vào bộ nhớ cục bộ.",
+    "PLK": "Zadania są przechowywane w chmurze przez 1 rok. Pobierz te, które chcesz zachować, do pamięci lokalnej.",
+    "TRK": "Görevler bulutta 1 yıl süreyle saklanır. Saklamak istediğiniz görevleri lütfen yerel depolamaya indirin.",
+    "FAR": "وظایف به مدت یک سال در فضای ابری ذخیره می‌شوند. لطفاً هر موردی را که می‌خواهید نگه دارید، دانلود کرده و در حافظهٔ محلی ذخیره کنید.",
+    "HEB": "המשימות נשמרות בענן למשך שנה. אנא הורד כל משימה שברצונך לשמור באחסון מקומי.",
+    "SVE": "Uppgifter lagras i molnet i 1 år. Ladda ner de uppgifter du vill behålla till lokal lagring.",
+    "DAN": "Opgaver gemmes i skyen i 1 år. Hent venligst de opgaver, du vil beholde i lokal lagring.",
+    "NOR": "Oppgaver lagres i skyen i 1 år. Last ned de du vil beholde til lokal lagring.",
+    "UKR": "Завдання зберігаються в хмарі протягом 1 року. Будь ласка, завантажте ті, які хочете зберегти в локальне сховище."
+   },
+   "from": {
+    "CHT": "zh-rTW",
+    "CHS": "zh-rCN",
+    "JPN": "ja",
+    "ESP": "es",
+    "KOR": "ko",
+    "DEU": "de",
+    "FRA": "fr",
+    "ITA": "it",
+    "RUS": "ru",
+    "PTB": "pt-rBR",
+    "NLD": "nl",
+    "IND": "in",
+    "THA": "th",
+    "MAY": "ms",
+    "HIN": "hi",
+    "ESM": "es-rMX",
+    "ARA": "ar",
+    "VIT": "vi",
+    "PLK": "pl",
+    "TRK": "tr",
+    "FAR": "fa",
+    "HEB": "iw",
+    "SVE": "sv",
+    "DAN": "da",
+    "NOR": "nb",
+    "UKR": "uk"
+   },
+   "flags": {}
+  }
+ ]
+}

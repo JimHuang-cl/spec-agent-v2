@@ -1,0 +1,38 @@
+Filing as Creator: ETHAN_HSU
+  Creator verified — last filed DRI261900P0005 on 2026-12-10
+  Template 「PowerDirector iOS 16.8」 (23156) = the TR's template
+Format check: PDR-I 16.8.6
+
+1 bug(s) checked — 0 error(s), 0 warning(s)
+Format OK — clear to file.
+
+
+--- [AIGC-Watermark-R2-04] would POST /api/TSR/Ebug/Create ---
+{
+  "Creator": "ETHAN_HSU",
+  "ProductID": 261,
+  "ProductName": "PowerDirector Mobile for iOS",
+  "ProductCode": "DRI",
+  "TemplateID": 23156,
+  "TemplateName": "PowerDirector iOS 16.8",
+  "Version": "16.8.6",
+  "BuildNo": "190051",
+  "IsOEM": false,
+  "BugSource": "QA",
+  "ParentTRCode": "TR261208-0048",
+  "ParentSRCode": "",
+  "BugBelong": "RD",
+  "ReproduceOut": 3,
+  "ReproduceTimes": 3,
+  "IsHappened": "Unknown",
+  "IssueType": "",
+  "CustomerIssueID": "",
+  "DueDate": "2026-12-17",
+  "ShortDescription": "PDR-I 16.8.6 - [AIAgent] AI Cartoon: A style that times out leaves the photo unchanged with no error message",
+  "IssueReproducer": "QA",
+  "Priority": 5,
+  "Severity": 3,
+  "DescribeIssue": "Repro Steps:\n1. Launch the APP\n2. Tap 「AI Magic」\n3. Tap 「AI Cartoon」\n4. Tap 「Try it now」\n5. Tap a portrait photo in Add Media\n6. Tap 「Next」\n7. Tap the style 「Police」\n8. Turn off Wi-Fi about 3 s after 「Working our magic...」 appears\n9. Wait for 「Working our magic...」 to close\n10. Check the photo and the screen\n\nResult:\nThe panel closes, photo unchanged, with no error or retry when its status request fails (timeout or connection lost).\n摘要：狀態查詢失敗（逾時或斷線）時面板關閉，照片未變，也沒有錯誤訊息或重試。\n{16.8.6_awa37_recheck_working.jpg} {16.8.6_awa37_recheck_unchanged.jpg} {16.8.6_awa37_recheck_control_applied.jpg} {16.8.6_awa37_recheck_offline_dialog.jpg} {16.8.6_awa37_log.txt}\n\nExpect Result:\nWhen the style cannot be applied, the app says so (an error message with a retry) instead of ending silently.\n摘要：無法套用時應顯示錯誤訊息並可重試，而非無聲結束。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nBasis: In-product — with Wi-Fi off before the tap the same panel shows 「Server error / No connection available」 with OK.\nSpec Link: Remove AIGC Watermark PM spec, timeline AI content board (AI Cartoon is one of the timeline tools) -\nhttps://www.figma.com/design/IgV9rMxI8bmutyVmQX1kUm/Remove-AIGC-Watermark?node-id=0-1\n<Claude Reviewed>"
+}
+
+Dry run — 1 bug(s) would be created. Nothing was sent.

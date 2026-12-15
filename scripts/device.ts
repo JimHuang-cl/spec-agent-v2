@@ -1,13 +1,18 @@
 // Minimal Appium (W3C WebDriver) client for running cases on the real QA iPhone through Appium + WebDriverAgent.
 // Usage: node scripts/device.ts <run dir> <command> [args]
 //   start [udid]              create a session (noReset) and remember it in <run dir>/.session (+ .udid, .wda-started)
-//   restart [udid]            end the session, stop this phone's xcodebuild (the WDA process) and start a fresh one,
+//   restart [udid] [--force]  end the session, stop this phone's xcodebuild (the WDA process) and start a fresh one,
 //                             then bring the app back to the front; run it at every segment start so one WDA never
-//                             serves many hours. WDA stays installed: uninstalling it (useNewWDA) drops the phone's trust
-//                             in the developer certificate, which only the user can restore on the phone.
+//                             serves many hours. A live WDA younger than 3 h is kept (the app is only brought back to
+//                             the front); --force restarts it anyway. Each restart rebuilds, re-signs and reinstalls
+//                             WDA, and a launch that fails makes Appium uninstall it, which drops the phone's trust in
+//                             the developer certificate (only the user can restore it on the phone, with the passcode;
+//                             2026-12-09 18:54), so restarts are kept to what a long-lived WDA needs.
+//                             WDA stays installed: uninstalling it (useNewWDA) drops that trust too.
 //   install-wda [app path]    install the built WebDriverAgentRunner-Runner.app (newest in Xcode's DerivedData) with
 //                             devicectl and leave it installed, so the phone keeps the QA certificate it can trust
-//   status                    Appium status, whether the stored session is alive and how long WDA has been up
+//   status                    Appium status, whether the stored session is alive, how long WDA has been up and when the
+//                             newest WDA build's provisioning profile expires (a free team profile lasts 7 days)
 // WDA recovery (2026-10-27): a command that fails because WDA is gone (socket hang up, connection refused, dead
 // session) restarts WDA once, re-activates the app and retries. When the phone is locked or Xcode holds a
 // "preparation error" the restart cannot work: the script prints BLOCKER and exits 75 (unlock the phone, replug USB).
@@ -18,8 +23,12 @@
 //                             screenshots/design/<id>.png/.xml, logged in
 //                             design/captures.jsonl with the case running (`case ID`) and the window size
 //   shot NAME                 save <run dir>/screenshots/NAME.png (device pixels)
+//   look NAME [NAME…] [--crop Y1-Y2] [--h PX]
+//                             one small JPEG of those screenshots side by side (cropped to rows Y1–Y2, PX high, default
+//                             900) → screenshots/look/<names>.jpg: read it in place of the full PNGs (lib/look.ts)
 //   els [filter]              visible accessible elements: type | name | label | value | x,y,w,h (points)
-//   tap X Y | hold X Y [s]    tap / long-press at points (every press is logged to taps.jsonl, see logTap)
+//   tap X Y | hold X Y [s]    tap / long-press at points (every press is logged to taps.jsonl, see logTap); [--on A|B]
+//                             presses only when the element under the spot (type, name, label) contains A or B
 //   case ID | case -          name the case now running for the tap log (taps.jsonl), or clear it
 //                             With a design plan it also arms the automatic design captures (lib/design-watch.ts): the
 //                             page sources this script reads anyway are matched against the Design screens still to
@@ -68,7 +77,8 @@ import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statS
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { configForRunDir, productValue } from './lib/feature-config.ts';
-import { BLOCKER, env, logActivity, runRecipe, sleep, stamp, webdriver } from './lib/device-common.ts';
+import { look } from './lib/look.ts';
+import { BLOCKER, env, logActivity, onMatches, runRecipe, sleep, stamp, takeOn, webdriver } from './lib/device-common.ts';
 import { armWatch, saveCapture, settledCapture, stateMismatch, watchSource } from './lib/design-watch.ts';
 import { appiumServersLine } from './lib/appium-server.ts';
 
@@ -118,6 +128,24 @@ async function describe(id: string) {
 function blocker(why: string): never {
   console.error(`BLOCKER (device): ${why}\nUnlock the iPhone and leave it on the home screen; if that is not enough, unplug and replug the USB cable. Then: node scripts/device.ts <run dir> restart`);
   process.exit(BLOCKER);
+}
+// The provisioning profile of the newest WDA build in Xcode's DerivedData: a free (personal) team profile lasts 7 days,
+// and once it expires WDA no longer launches (run-ios.md › The WDA profile lasts 7 days).
+function wdaProfileLine(): string {
+  try {
+    const dd = join(process.env.HOME ?? '', 'Library/Developer/Xcode/DerivedData');
+    const app = readdirSync(dd).filter(d => d.startsWith('WebDriverAgent-'))
+      .map(d => join(dd, d, 'Build/Products/Debug-iphoneos/WebDriverAgentRunner-Runner.app')).filter(existsSync)
+      .sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
+    if (!app) return 'WDA profile: no WDA build in DerivedData';
+    const xml = execFileSync('security', ['cms', '-D', '-i', join(app, 'embedded.mobileprovision')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
+    const exp = /<key>ExpirationDate<\/key>\s*<date>([^<]+)<\/date>/.exec(xml)?.[1];
+    if (!exp) return 'WDA profile: expiry not readable';
+    const h = (Date.parse(exp) - Date.now()) / 3_600_000;
+    const when = new Date(exp).toLocaleString('sv-SE').slice(0, 16);
+    if (h <= 0) return `WDA profile EXPIRED ${when}: WDA will not launch; rebuild it (run-ios.md › The WDA profile lasts 7 days) before any restart`;
+    return `WDA profile expires ${when} (${h < 48 ? `${h.toFixed(1)} h` : `${(h / 24).toFixed(1)} days`})${h < 24 ? ' — WARNING: rebuild it before it runs out, between segments (run-ios.md › The WDA profile lasts 7 days)' : ''}`;
+  } catch (e) { return `WDA profile: not read (${String(e).slice(0, 80)})`; }
 }
 // The last lines of the Appium server log, when APPIUM_LOG points at it (xcodebuild's own reason for code 70).
 function appiumTail() { try { const f = process.env.APPIUM_LOG; if (!f) return ''; const b = readFileSync(f); return b.subarray(Math.max(0, b.length - 200_000)).toString('utf8'); } catch { return ''; } }
@@ -180,6 +208,16 @@ async function beforePress(x: number, y: number) {
   if (xml && watching()) await watch(xml, png);
   return { el: xml ? elsAt(xml, x, y) : undefined, png };
 }
+// `--on A|B` on a coordinate press: press only when the element under the spot (type, name, label) contains A or B;
+// the source is read before every press anyway (TAP_LOG=0 reads it here), so the check costs no time.
+async function guardedPress(x: number, y: number, on?: string) {
+  const b = await beforePress(x, y);
+  if (on === undefined) return b;
+  const el = b.el ?? elsAt(await pageSource().catch(() => ''), x, y);
+  if (!onMatches(on, [el?.type, el?.name, el?.label, el?.value]))
+    throw new Error(`not pressed: the spot ${x},${y} holds ${el ? [el.type, el.name, el.label].filter(Boolean).join(' | ') : 'nothing'}, not "${on}"`);
+  return b;
+}
 async function beforeElement(id: string) {
   if (process.env.TAP_LOG === '0') { if (watching()) await pageSource().catch(() => ''); return { el: undefined, png: undefined, at: null }; }
   const [type, name, label, r, png] = await Promise.all(['type', 'name', 'label'].map(k => s('GET', `/element/${id}/attribute/${k}`).then(v => String(v.value ?? '')).catch(() => ''))
@@ -226,6 +264,8 @@ switch (cmd) {
       'appium:xcodeOrgId': env('WDA_TEAM') ?? 'LR55RBG94F', 'appium:xcodeSigningId': 'Apple Development',
       'appium:updatedWDABundleId': env('WDA_BUNDLE') ?? 'com.cyberlinkqa1-4.WebDriverAgentRunner',
       'appium:showXcodeLog': true,
+      // lets xcodebuild renew the 7-day team profile through the account signed in to Xcode instead of failing on it
+      'appium:allowProvisioningUpdates': true,
       // SPEC_AGENT_V2_WDA_PREINSTALLED=1 launches the WDA already on the phone through devicectl (no xcodebuild, never uninstalled),
       // but on iOS 26.2 with this WDA build it never listened on 8100 (10/27), so xcodebuild stays the default. Appium
       // uninstalls WDA after a failed xcodebuild launch; then `install-wda` and the user trusts the certificate again.
@@ -234,13 +274,14 @@ switch (cmd) {
     try { r = await call('POST', '/session', { capabilities: { alwaysMatch: caps } }, 900_000); }
     catch (e: any) {
       const m = String(e?.message ?? e) + appiumTail();
-      if (/not (been explicitly )?trusted/i.test(m)) blocker('WDA cannot launch: the phone does not trust the developer certificate. On the iPhone: Settings › General › VPN & Device Management › the Developer App certificate › Trust.');
+      if (/not (been explicitly )?trusted/i.test(m)) blocker('WDA cannot launch: the phone does not trust the developer certificate (after a failed launch Appium uninstalls WDA, and removing the last app of that developer drops the trust). On the iPhone: Settings › General › VPN & Device Management › the Developer App certificate › Trust, and enter the passcode. ' + wdaProfileLine());
       if (LOCKED.test(m)) blocker('WDA cannot launch (xcodebuild code 70): the phone is locked, or Xcode still holds a "preparation error" from an earlier lock.');
       if (/xcodebuild failed with code 6\d/.test(m)) blocker('WDA cannot launch (xcodebuild code 65): usually the phone no longer trusts the developer certificate (Settings › General › VPN & Device Management › Developer App › Trust), or the phone is locked. Set APPIUM_LOG to the Appium server log to see which.');
       throw e;
     }
     writeFileSync(SID, r.value.sessionId); writeFileSync(UDID_FILE, udid); writeFileSync(WDA_FILE, new Date().toISOString());
     console.log('session', r.value.sessionId);
+    console.log(wdaProfileLine());
     break;
   }
   case 'install-wda': {
@@ -264,7 +305,17 @@ switch (cmd) {
   }
   case 'restart': {
     // A fresh WDA process: P9 lost its run when one WDA had served 18.5 h and ~22,000 searches (2026-10-23 09:57).
-    const udid = rest[0] ?? (existsSync(UDID_FILE) ? readFileSync(UDID_FILE, 'utf8').trim() : env('UDID'));
+    const force = rest.includes('--force'), pos = rest.filter(a => !a.startsWith('--'));
+    const udid = pos[0] ?? (existsSync(UDID_FILE) ? readFileSync(UDID_FILE, 'utf8').trim() : env('UDID'));
+    // Keep a live, young WDA (2026-12-10): every restart rebuilds and reinstalls WDA, and one failed launch makes
+    // Appium uninstall it, which costs the phone's trust (the user re-trusts with the passcode).
+    const ageH = existsSync(WDA_FILE) ? (Date.now() - Date.parse(readFileSync(WDA_FILE, 'utf8'))) / 3_600_000 : Infinity;
+    if (!force && !pos[0] && existsSync(SID) && ageH < 3 && await s('GET', '/window/rect').then(() => true, () => false)) {
+      await mobile('activateApp', { bundleId: BUNDLE }).catch(() => {});
+      console.log(`WDA kept: session alive, started ${ageH.toFixed(1)} h ago (restarted after 3 h, or with --force); the app brought to the front`);
+      console.log(wdaProfileLine());
+      break;
+    }
     if (existsSync(SID)) await call('DELETE', `/session/${sid()}`).catch(() => {});
     if (udid) { try { execFileSync('pkill', ['-f', `xcodebuild.*${udid}`]); } catch {} await sleep(3); }
     await run('start', udid ? [udid] : []);
@@ -277,6 +328,7 @@ switch (cmd) {
     console.log(appiumServersLine());
     if (existsSync(SID)) { try { await s('GET', '/window/rect'); console.log('session alive', sid()); } catch (e) { console.log('session not alive:', String(e).slice(0, 200)); } }
     if (existsSync(WDA_FILE)) { const h = (Date.now() - Date.parse(readFileSync(WDA_FILE, 'utf8'))) / 3_600_000; console.log(`WDA started ${h.toFixed(1)} h ago${h > 3 ? ' — run `restart` at the next segment start' : ''}`); }
+    console.log(wdaProfileLine());
     break;
   }
   case 'design': {
@@ -302,6 +354,7 @@ switch (cmd) {
     console.log(p);
     return p;
   }
+  case 'look': console.log(look(runDir, rest)); break;
   case 'els': console.log(parseEls(await pageSource(), rest[0]).join('\n')); break;
   case 'source': console.log(await pageSource()); break;
   case 'texts': {
@@ -323,15 +376,15 @@ switch (cmd) {
       console.log(`→ screenshots/${rest[0]}.png/.txt`); }
     break;
   }
-  case 'tap': { const [x, y] = [+rest[0], +rest[1]]; const b = await beforePress(x, y);
+  case 'tap': { const { args: r, on } = takeOn(rest); const [x, y] = [+r[0], +r[1]]; const b = await guardedPress(x, y, on);
     await mobile('tap', { x, y }); await logTap('tap', { x, y }, b.el, b); console.log('tapped', x, y, b.el ? `(${b.el.type} ${b.el.label || b.el.name})` : ''); break; }
   case 'burst': {
     const [x, y] = rest.map(Number); const n = +(rest[2] ?? 10); const acts: unknown[] = [{ type: 'pointerMove', duration: 0, x, y }];
     for (let i = 0; i < n; i++) acts.push({ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 40 }, { type: 'pointerUp', button: 0 }, { type: 'pause', duration: 90 });
     const b = await beforePress(x, y); await pointer(acts); await logTap('burst', { x, y }, b.el, b); console.log('burst', n, x, y); break;
   }
-  case 'hold': { const [x, y] = [+rest[0], +rest[1]]; const b = await beforePress(x, y);
-    await mobile('touchAndHold', { x, y, duration: +(rest[2] ?? 1.5) }); await logTap('hold', { x, y }, b.el, b); console.log('held'); break; }
+  case 'hold': { const { args: r, on } = takeOn(rest); const [x, y] = [+r[0], +r[1]]; const b = await guardedPress(x, y, on);
+    await mobile('touchAndHold', { x, y, duration: +(r[2] ?? 1.5) }); await logTap('hold', { x, y }, b.el, b); console.log('held'); break; }
   case 'case': {
     // case <ID>: the case now running, so the tap log names it; `case -` clears it
     if (!rest[0] || rest[0] === '-') { try { unlinkSync(join(runDir, '.case')); } catch {} console.log('case cleared'); }

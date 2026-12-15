@@ -1,0 +1,16 @@
+# Dedupe — Reel Creator Opus Android R3 (17.0.0.2612041), 2026-12-10. Read only; no ticket commented on.
+# Same-OS tickets that R3 failed again (status read 2026-12-10 with ecl_query.py dedupe / bug).
+DRA262612P0081	Launcher shortcut and AI Magic card still read 「Cinematic Reel Creator」 (NewCreated)	TC-001, TC-086
+DRA262612P0082	Long template description cut with 「…」 but no 「More」 (Assigned)	TC-018, TC-019, TC-020, TC-129
+DRA262612P0088	Q-21 Reel Creator is a first-layer toolbar button, not under Effects (NewCreated)	TC-093, TC-096
+DRA262612P0091	Q-7 Template preview frame does not follow a timeline drag (NeedCodeReview; R3 on photo template One-Take Shot: one dimmed still frame until release, recheck the dimming with the fix)	TC-016
+DRA262612P0096	Offline task card never shows 「Retry」, stays 「Processing…」 after reconnecting (Assigned)	TC-070
+DRA262612P0097	Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」 (Assigned)	TC-077, TC-081
+DRA262612P0098	Back from 「Add Text」 / 「Edit Music」 goes to Recent Task, not the result page (NewCreated)	TC-080
+DRA262612P0099	Send Feedback from the result page attaches no result screenshot (Assigned)	TC-083
+DRA262612P0100	Generation error 「Try Different Content」 for photos that generate fine (O-6, O-7) (Assigned)	TC-070, TC-092
+# Ruled (closed NAB 2026-12-08): not raised.
+# DRA262612P0084	No Recents / My Cloud: iOS-only feature (NAB); TC-042 step 7 not asserted	TC-042
+# DRA262612P0080	Photos & Videos Generate error (NeedCodeReview): not rechecked, no Photos & Videos template (R2 draft ISS-RCO-16)	TC-055
+# Not drafted twice: R2 drafts ISS-RCO-15 (TC-064, Free → Pro page) and ISS-RCO-16 (O-3, no Photos & Videos template on Stage), ebugs/2026-12-10-r2, not filed.
+# Searched 167 candidates (ecl_query.py dedupe on the dropped ISS-RCO-17 draft, full output dedupe-query.txt); 54 open on 17.0.0 read: P0091 matches TC-016; P0092 (black page before the cover) and P0137 (stays on its cover) are other preview defects. ISS-RCO-15 / ISS-RCO-16 match none (as R2).

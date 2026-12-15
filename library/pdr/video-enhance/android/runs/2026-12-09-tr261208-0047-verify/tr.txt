@@ -1,0 +1,30 @@
+TR261208-0047  —  17.0.0.2612081 (Deluxe) for CyberLink 6 Languages (R2)
+  Status   Assigned / None
+  Product  PowerDirector Mobile for Android  ·  Generic v17.0
+  Build    PowerDirector Mobile for Android: 17.0.0.2612081
+  Owner    SR_AUTO   Tester ALLENCW_CHEN,ANGOL_HUANG,SAM_CHANG,ETHAN_HSU
+  Due      2026-12-16
+
+  1 eBug(s) found on this TR:
+    DRA262612P0135   Assigned         PDR-A 17.0.0 - Sign In(Facebook): Sign-in fails when using a Facebook 
+
+  19 eBug(s) attached for verify:
+    DRA262607-0028   TRCreated        PDR-A 16.5.0 - [VVIP] Text to Image: Prompt input box is too small for  NOT verified
+    DRA262610P0238   TRCreated        PDR-A 16.8.0 - [AIFound] AI Mini Drama: Failed scene image keeps sayin  NOT verified
+    DRA262610P0385   TRCreated        PDR-A 16.8.0 - [AIAgent][UI] AI Mini Drama: Character filter with no m  NOT verified
+    DRA262611P0039   TRCreated        PDR-A 16.8.0 - [MUI] AI Mini Drama: Storyboard card's "You'll have N l  NOT verified
+    DRA262611P0062   TRCreated        PDR-A 16.8.0 - [AIFound][UX] AI Mini Drama: Retry on the error card as  NOT verified
+    DRA262611P0083   TRCreated        PDR-A 16.9.0 - [AIAgent][UI] AI Video Enhance: Cancelled task leaves a  NOT verified
+    DRA262611P0089   TRCreated        PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Videos under 1 s and MKV fi  NOT verified
+    DRA262611P0197   TRCreated        PDR-A 16.8.1 - Mixpanel(AI Mini Drama): Missing "MiniDrama_Response_Re  NOT verified
+    DRA262611P0246   TRCreated        PDR-A 16.9.0 - [AIFound] Auto Caption: The first caption wraps mid-phr  NOT verified
+    DRA262611P0248   TRCreated        PDR-A 16.9.0 - [AIFound] Auto Caption: 51 English words are grouped in  NOT verified
+    DRA262611P0251   TRCreated        PDR-A 16.9.0 - UMA(Share): Missing log "Timeline_Share_Tap"  NOT verified
+    DRA262611P0366   TRCreated        PDR-A 16.9.0 - [AIFound] Text to Image: backgrounding the app during g  NOT verified
+    DRA262611P0378   TRCreated        PDR-A 16.9.0 - [AIAgent][PLK] Image to Video: 「Wygeneruj ponownie」 but  NOT verified
+    DRA262611P0379   TRCreated        PDR-A 16.9.0 - [AIAgent][UKR] Image to Video: 「Перегенерувати」 button   NOT verified
+    DRA262611P0406   TRCreated        PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Template card but  NOT verified
+    DRA262611P0426   TRCreated        PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Music library gri  NOT verified
+    DRA262611P0427   TRCreated        PDR-A 16.9.0 - [AIFound][UI] [KOR] Photo Enhance: Korean words split a  NOT verified
+    DRA262611P0431   TRCreated        PDR-A 16.9.0 - [AIAgent] Mixpanel(AI Mini Drama): Generate_Alert on th  NOT verified
+    DRA262611P0435   TRCreated        PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Recent task opened after 「E  NOT verified

@@ -1,0 +1,14 @@
+{
+ "tr": "TR261204-0027",
+ "build": "2612041",
+ "trNote": "TR of the build this run tested (17.0.0 build 2612041, the R1 batch's TR); confirm its header before filing.",
+ "lede": "Second full run (R2) of Reel Creator (Opus5.5 templates) on 17.0.0.2612041, Samsung SM-A5560, Stage, Free account; generations ran on photo templates (REQ-017). Two cards: one PM question (a Free account with too few credits gets the Pro page, not the credit page) and the to-file observation O-3 (Stage serves no Photos & Videos template since 2026-12-09 18:48, 21 rows Blocked). Every other Fail repeats an open same-OS ticket (P0081 – P0083, P0088, P0096 – P0099) or a NAB ruling (P0084, P0085, P0087): dedupe.txt.",
+ "why": {
+  "ISS-RCO-15": "PM decision, Type UX: Free + too few credits opens the Pro subscription page; the Design says the credit page, no tier exception.",
+  "ISS-RCO-16": "RD (or the CMS owner), Functional, S2: from 2026-12-09 18:48 Stage lists only Cinematic and Transitions; user asked to file it (REQ-017)."
+ },
+ "related": {
+  "ISS-RCO-15": "Recheck 2026-12-07 I-067; TC-066 / TC-136 / TC-065 judged on the same page.",
+  "ISS-RCO-16": "Blocks the DRA262612P0080 recheck (Photos & Videos Generate error)."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "tr": "TR261204-0027",
+ "build": "2612041",
+ "trNote": "TR261204-0027 — 17.0.0.2612041, the build the MUI walks ran on (the R1 batch DRA262612P0090 – P0100 was filed there). Confirm its header before filing.",
+ "lede": "MUI phase, 27 rows, all Fail (defect). Two bugs for RD (Home section titles cut in every language, English too; the Polish template name) and 22 translation bugs for PC-Doc: the 18 untranslated Reel Creator strings ([MUI]), Send Feedback markup (ARA, TRK) and white asterisks (7 languages), then one per language for English leftovers and plainly better wordings a walk showed. TC-019's missing More in 11 languages is DRA262612P0082 (dedupe.txt). Your other call: 9 translation doubts.",
+ "why": {
+  "ISS-RCAT-12": "RD, one layout bug for every language (not per-language MUI bugs): the 62 px title box clips English too.",
+  "ISS-RCAT-13": "RD, MUI truncation PLK: the only template name cut (the description cut is DRA262612P0082).",
+  "ISS-RCAT-14": "PC-Doc, [MUI]: 18 reel_creator_* strings missing in all 26 (APK), plus TD-1 (stale body in all 26). Same strings as Reel Creator Opus: file once.",
+  "ISS-RCAT-15": "PC-Doc: ar / tr resources hold literal <font> markup (aapt2).",
+  "ISS-RCAT-16": "PC-Doc, S4: seven languages' styled strings lost the red colour on 「*」 (aapt2).",
+  "ISS-RCAT-27": "PC-Doc: the English is CMS content for Malay; grouped with TD-27 (same language set)."
+ },
+ "related": {
+  "ISS-RCAT-13": "DRA262612P0082 (description cut, no More) on the same screen.",
+  "ISS-RCAT-22": "DRA262611P0402 (NAB: shorter Launcher names kept); this card is the 「?」 sheet vs page.",
+  "ISS-RCAT-35": "DRA262611P0402 (NAB: shorter Launcher names kept); this card is the 「?」 sheet vs page."
+ }
+}

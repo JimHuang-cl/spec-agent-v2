@@ -56,7 +56,7 @@ The spec agent v1's cases as an input (REQ-008, REQ-011) and the one Design sour
   `~/Desktop/PDRA AT QE/AT_PDRi`; never run that suite itself, it can buy credits and consume generations.
   `fresh` restores Developer Server, signs in, sets the tier, turns Log stage timings and Write Log on and
   screenshots the Launcher; what it removed (local History, Pink toggles) goes in the checkpoint.
-- **Segment start.** `device.ts <run dir> restart` brings a fresh WDA and PowerDirector back in front.
+- **Segment start.** `device.ts <run dir> restart` brings PowerDirector back in front, with a fresh WDA when the live one is over 3 h old or gone.
 - **Pink debug overlay (run steps 3 and 4).** Fault injection (PDR builds): on the Launcher scrolled to the top,
   `burst 267 95 10` reveals the Pink debug overlay; tap its bubble (37, 95) › ☰ tweaks › `[z] <feature>`. Record
   every toggle you change in the result text, and set them all back to Off before the run ends. Pink's simulated

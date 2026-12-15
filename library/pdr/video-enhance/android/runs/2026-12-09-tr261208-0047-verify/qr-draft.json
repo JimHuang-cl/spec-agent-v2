@@ -1,0 +1,200 @@
+{
+  "tr": "TR261208-0047",
+  "product": "PowerDirector Mobile for Android",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/09",
+  "version": "17.0.0",
+  "build": "2612081",
+  "buildDay": "1208",
+  "os": "Android 15",
+  "env": {
+    "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+    "server": "Stage",
+    "account": "cltqauiap2@gmail.com (Pro); P0385, P0406 and the Add Music check of P0426 were done before sign-in (Not signed in, Free)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "APK from the TR's OneDrive folder (MD5 checked). P0385, P0406 and the Add Music check of P0426 ran on the same APK re-signed debuggable (manifest flag only, code unchanged); every other check on the official APK, installed fresh after an uninstall",
+    "scope": "the eBugs created by ETHAN_HSU in this TR's verify list; RD's newest resolve note on each bug was tested, root cause and impact area included"
+  },
+  "observations": [
+    "AI Video Enhance: the Leave dialog says the credits will not be restored, while View Details on the same failed task says they were refunded; the charge was not back in the balance yet when checked.",
+    "AI Video Enhance: after Leave the upload still finishes (response 200) while the card stays Error; if the upload finishes while the Leave dialog is open, Recent opens by itself and the dialog closes.",
+    "Cinematic Reel Creator: for about 5 s after Generate the new card read 「Retry」 while its photo was uploading, then switched to Processing.",
+    "Image to Video result page, Polish landscape: the prompt text is cut to 2 lines with an ellipsis; nothing overlaps."
+  ],
+  "rows": [
+    {
+      "bug": "DRA262610P0385",
+      "title": "PDR-A 16.8.0 - [AIAgent][UI] AI Mini Drama: Character filter with no match shows a blank grid and no empty-state message",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "a filter with no match shows 「No characters match this filter」 and 「Clear filters」 below the Create tile; Clear filters brings back every character; a matching filter still shows its characters",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262610P0385_01_my_characters_only_empty_state.png",
+        "screenshots/17.0.0.2612081_DRA262610P0385_02_other_arab_empty_state.png",
+        "screenshots/17.0.0.2612081_DRA262610P0385_03_clear_filters_restored.png",
+        "screenshots/17.0.0.2612081_DRA262610P0385_04_female_matches.png"
+      ],
+      "logs": [],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+    },
+    {
+      "bug": "DRA262611P0083",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] AI Video Enhance: Cancelled task leaves a card of length 「3961:06:40」 with Retry",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Leave, Home, Wi-Fi off during upload and a failed session call each leave a failed card at once (Error, date, View Details) with no Retry and no wrong length; successful tasks still show View",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0083_01_failed_card_after_leave.png",
+        "screenshots/17.0.0.2612081_DRA262611P0083_02_failed_card_after_home.png",
+        "screenshots/17.0.0.2612081_DRA262611P0083_03_failed_card_after_wifi_off_upload.png",
+        "screenshots/17.0.0.2612081_DRA262611P0083_04_recent_all_failed_cards_and_successes.jpg"
+      ],
+      "logs": [
+        "17.0.0.2612081_DRA262611P0083_log.txt"
+      ],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+    },
+    {
+      "bug": "DRA262611P0089",
+      "title": "PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Videos under 1 s and MKV files are not greyed; they open the panel",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "0.5 s and 0.9 s videos show 「This video is too short. Try to import another one.」 and Setup stays closed; a 1.0 s video and an MKV open Setup; no thumbnail is greyed",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0089_01_0.5s_too_short_toast.png",
+        "screenshots/17.0.0.2612081_DRA262611P0089_02_0.9s_too_short_toast.png",
+        "screenshots/17.0.0.2612081_DRA262611P0089_03_1.0s_opens_setup.png",
+        "screenshots/17.0.0.2612081_DRA262611P0089_04_mkv_opens_setup.png"
+      ],
+      "logs": [
+        "17.0.0.2612081_DRA262611P0089_log.txt"
+      ],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+      "note": "Per the updated spec (E1), thumbnails are not greyed and MKV stays allowed."
+    },
+    {
+      "bug": "DRA262611P0378",
+      "title": "PDR-A 16.9.0 - [AIAgent][PLK] Image to Video: 「Wygeneruj ponownie」 button label is truncated on the result page",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Polish 「Wygeneruj ponownie」 is on one line and not cut on the Image to Video result page (portrait and landscape) and the Text to Video result page; the description narrows without overlap",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0378_01_i2v_polish_portrait.png",
+        "screenshots/17.0.0.2612081_DRA262611P0378_02_i2v_polish_landscape.png",
+        "screenshots/17.0.0.2612081_DRA262611P0378_03_t2v_polish_portrait.png"
+      ],
+      "logs": [],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+      "note": "The Text to Video result page is portrait only on a phone."
+    },
+    {
+      "bug": "DRA262611P0379",
+      "title": "PDR-A 16.9.0 - [AIAgent][UKR] Image to Video: 「Перегенерувати」 button label breaks mid-word on the result page",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Ukrainian 「Перегенерувати」 is on one line with no mid-word break on the Image to Video result page (portrait and landscape) and the Text to Video result page; English keeps the 87 dp button",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0379_01_i2v_ukrainian_portrait.png",
+        "screenshots/17.0.0.2612081_DRA262611P0379_02_i2v_ukrainian_landscape.png",
+        "screenshots/17.0.0.2612081_DRA262611P0379_03_t2v_ukrainian_portrait.png"
+      ],
+      "logs": [],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+      "note": "The Text to Video result page is portrait only on a phone."
+    },
+    {
+      "bug": "DRA262611P0406",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Template card button reads 「Import a photo」, not 「Import a Photo」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the shared import button reads 「Import a Photo」 (AI Art Image to Image template) and fits; the Cinematic Reel Creator template card no longer has an Import button",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0406_01_crc_1photo_card_reads_Use.png",
+        "screenshots/17.0.0.2612081_DRA262611P0406_03_ai_art_import_a_photo.png"
+      ],
+      "logs": [],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+      "note": "Every Cinematic Reel Creator template card, 1 Photo templates included, now shows 「Use」 instead of an Import button, so the filed text can no longer appear there."
+    },
+    {
+      "bug": "DRA262611P0426",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Music library grids end 25 pt from the right, not 16 pt",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the By Theme and By Mood grids end about 17 dp from the right edge, in line with 「See All」 and the Personal Library row, on Creator Music and Meta (Cinematic Reel Creator result › Edit Music, and the editor's Add Music)",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0426_05_reel_result_edit_music_entry.png",
+        "screenshots/17.0.0.2612081_DRA262611P0426_03_reel_edit_music_creator_grid.png",
+        "screenshots/17.0.0.2612081_DRA262611P0426_04_reel_edit_music_meta_grid.png"
+      ],
+      "logs": [],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+    },
+    {
+      "bug": "DRA262611P0435",
+      "title": "PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Recent task opened after 「Enhance」 has no ‹; its ⌂ goes to the Launcher",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "after Enhance from the Launcher, and after the notification prompt, Recent opens with ‹ and ⌂; ‹ and Back return to the panel with its settings kept, ⌂ opens the Launcher",
+      "images": [
+        "screenshots/17.0.0.2612081_DRA262611P0435_01_recent_after_enhance_back_home.png",
+        "screenshots/17.0.0.2612081_DRA262611P0435_02_back_returns_to_panel.png",
+        "screenshots/17.0.0.2612081_DRA262611P0435_05_notification_prompt.png",
+        "screenshots/17.0.0.2612081_DRA262611P0435_04_recent_after_notification_prompt.png"
+      ],
+      "logs": [
+        "17.0.0.2612081_DRA262611P0435_log.txt"
+      ],
+      "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+    }
+  ],
+  "uploaded": {
+    "DRA262610P0385": [
+      "17.0.0.2612081_DRA262610P0385_01_my_characters_only_empty_state.png",
+      "17.0.0.2612081_DRA262610P0385_02_other_arab_empty_state.png",
+      "17.0.0.2612081_DRA262610P0385_03_clear_filters_restored.png",
+      "17.0.0.2612081_DRA262610P0385_04_female_matches.png"
+    ],
+    "DRA262611P0083": [
+      "17.0.0.2612081_DRA262611P0083_01_failed_card_after_leave.png",
+      "17.0.0.2612081_DRA262611P0083_02_failed_card_after_home.png",
+      "17.0.0.2612081_DRA262611P0083_03_failed_card_after_wifi_off_upload.png",
+      "17.0.0.2612081_DRA262611P0083_04_recent_all_failed_cards_and_successes.jpg",
+      "17.0.0.2612081_DRA262611P0083_log.txt"
+    ],
+    "DRA262611P0089": [
+      "17.0.0.2612081_DRA262611P0089_01_0.5s_too_short_toast.png",
+      "17.0.0.2612081_DRA262611P0089_02_0.9s_too_short_toast.png",
+      "17.0.0.2612081_DRA262611P0089_03_1.0s_opens_setup.png",
+      "17.0.0.2612081_DRA262611P0089_04_mkv_opens_setup.png",
+      "17.0.0.2612081_DRA262611P0089_log.txt"
+    ],
+    "DRA262611P0378": [
+      "17.0.0.2612081_DRA262611P0378_01_i2v_polish_portrait.png",
+      "17.0.0.2612081_DRA262611P0378_02_i2v_polish_landscape.png",
+      "17.0.0.2612081_DRA262611P0378_03_t2v_polish_portrait.png"
+    ],
+    "DRA262611P0379": [
+      "17.0.0.2612081_DRA262611P0379_01_i2v_ukrainian_portrait.png",
+      "17.0.0.2612081_DRA262611P0379_02_i2v_ukrainian_landscape.png",
+      "17.0.0.2612081_DRA262611P0379_03_t2v_ukrainian_portrait.png"
+    ],
+    "DRA262611P0406": [
+      "17.0.0.2612081_DRA262611P0406_01_crc_1photo_card_reads_Use.png",
+      "17.0.0.2612081_DRA262611P0406_03_ai_art_import_a_photo.png"
+    ],
+    "DRA262611P0426": [
+      "17.0.0.2612081_DRA262611P0426_05_reel_result_edit_music_entry.png",
+      "17.0.0.2612081_DRA262611P0426_03_reel_edit_music_creator_grid.png",
+      "17.0.0.2612081_DRA262611P0426_04_reel_edit_music_meta_grid.png"
+    ],
+    "DRA262611P0435": [
+      "17.0.0.2612081_DRA262611P0435_01_recent_after_enhance_back_home.png",
+      "17.0.0.2612081_DRA262611P0435_02_back_returns_to_panel.png",
+      "17.0.0.2612081_DRA262611P0435_05_notification_prompt.png",
+      "17.0.0.2612081_DRA262611P0435_04_recent_after_notification_prompt.png",
+      "17.0.0.2612081_DRA262611P0435_log.txt"
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+ "16.8.6_awa34_happy_horse_price.jpg": [
+  [
+   0.02,
+   0.87,
+   0.98,
+   0.965
+  ]
+ ],
+ "16.8.6_awa34_happy_horse_price_aimagic.jpg": [
+  [
+   0.02,
+   0.87,
+   0.98,
+   0.965
+  ]
+ ],
+ "16.8.6_awa35_my_ai_music.jpg": [
+  [
+   0.03,
+   0.29,
+   0.97,
+   0.43
+  ]
+ ],
+ "16.8.6_awa36_tasklist_download_hint.jpg": [
+  [
+   0.02,
+   0.12,
+   0.8,
+   0.165
+  ],
+  [
+   0.02,
+   0.168,
+   0.98,
+   0.315
+  ]
+ ],
+ "16.8.6_awa36_autosaved_file_frames.jpg": [
+  [
+   0.015,
+   0.05,
+   0.115,
+   0.35
+  ],
+  [
+   0.35,
+   0.05,
+   0.45,
+   0.35
+  ]
+ ],
+ "16.8.6_awa37_police_working.jpg": [
+  [
+   0.15,
+   0.42,
+   0.85,
+   0.56
+  ]
+ ],
+ "16.8.6_awa37_police_unchanged.jpg": [
+  [
+   0.12,
+   0.07,
+   0.88,
+   0.6
+  ]
+ ],
+ "16.8.6_awa38_generate_for.jpg": [
+  [
+   0.05,
+   0.875,
+   0.97,
+   0.94
+  ]
+ ],
+ "16.8.6_awa38_error_retry.jpg": [
+  [
+   0.02,
+   0.49,
+   0.98,
+   0.64
+  ]
+ ],
+ "16.8.6_awa37_recheck_working.jpg": [
+  [
+   0.15,
+   0.42,
+   0.85,
+   0.56
+  ]
+ ],
+ "16.8.6_awa37_recheck_unchanged.jpg": [
+  [
+   0.075,
+   0.075,
+   0.925,
+   0.594
+  ],
+  [
+   0.28,
+   0.717,
+   0.485,
+   0.827
+  ]
+ ],
+ "16.8.6_awa37_recheck_control_applied.jpg": [],
+ "16.8.6_awa37_recheck_offline_dialog.jpg": [],
+ "16.8.6_awa38_recheck_generate_for.jpg": [
+  [
+   0.065,
+   0.881,
+   0.935,
+   0.933
+  ]
+ ],
+ "16.8.6_awa38_recheck_back_no_dialog.jpg": [
+  [
+   0.2,
+   0.17,
+   0.79,
+   0.23
+  ]
+ ],
+ "16.8.6_awa38_recheck_error_task.jpg": [
+  [
+   0.04,
+   0.168,
+   0.96,
+   0.316
+  ]
+ ],
+ "16.8.6_awa38_recheck_retry_opens_generate.jpg": [
+  [
+   0.065,
+   0.881,
+   0.935,
+   0.933
+  ]
+ ],
+ "16.8.6_awa38_recheck_ledger_minus40.jpg": [
+  [
+   0.04,
+   0.48,
+   0.96,
+   0.558
+  ]
+ ]
+}

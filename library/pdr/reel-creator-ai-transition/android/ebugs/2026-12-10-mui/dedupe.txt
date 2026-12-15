@@ -1,0 +1,16 @@
+# Dedupe — Reel Creator AI Transition Android MUI (17.0.0.2612041), 2026-12-10
+# Pool: PowerDirector Mobile for Android. `ecl_query.py dedupe upload/bodies.json` (dedupe-query.txt; every entry searched the same 167 candidates) plus
+# searches for MUI, "font color", translated, "Send Feedback", "section title", clipped. No same-OS ticket on any drafted string or language.
+#
+# Same-OS matches, kept off the drafts (overlay rule 7):
+DRA262612P0082	Template description over two lines cut with 「…」, no 「More」 (TC-019), here in ESP, ITA, RUS, PTB, NLD, IND, MAY, ESM, PLK, TRK, UKR	TC-099, TC-103, TC-104, TC-105, TC-106, TC-107, TC-109, TC-111, TC-114, TC-115, TC-121
+DRA262611P0402	Ruled NAB 2026-12-01: shorter Launcher name than the feature pages is intended, to avoid truncation (PLK 「Filmowe rolki」; same pattern SVE 「Filmiska reels」), TD-6, TD-34	TC-114, TC-118
+DRA262612P0085	Stock source row gettyimages | iStock | Premium on Android, NAB (by design): its 「Premium」 badge at the right edge is not raised	TC-114, TC-115, TC-117, TC-118, TC-119, TC-120, TC-121
+DRA262612P0081	Launcher / AI Magic card name from the CMS (English 「Cinematic Reel Creator」; localised CMS forms such as SVE 「Cinematic Reel-skapare」)	TC-118, TC-119, TC-120, TC-121
+#
+# Ranked candidates read and judged not duplicates:
+# ISS-RCAT-12 — DRA262612P0037 (Foldable cover screen, other layout), DRA262608-0061 closed (16.6.0 sample image cut): not the Home title box.
+# ISS-RCAT-15 – 17, 25, 28 – 31 — DRA262612P0122 – P0126 (Send Feedback font sizes, borders, English consent 「us」): Design conformance in English, not translations.
+# ISS-RCAT-14 — DRA262612P0107 (toasts shown as system toasts): position, not language.
+# ISS-RCAT-19 / 22 / 35 — DRA262611P0402 covers only the Launcher form; these cards are the 「?」 sheet vs the page title.
+# Other OS: not searched (overlay rule 7).

@@ -1,0 +1,6 @@
+{"at":"2026-12-10T03:52:53.048Z","cmd":"launch","args":["--lang","en-US"]}
+{"at":"2026-12-10T03:52:57.142Z","cmd":"waitfor","args":["cancel_button|IAP_Back|Cinematic Reel Creator","--timeout","25"],"el":{"id":"tv_name","text":"Cinematic Reel Creator","cls":"TextView","box":[548,1265,241,102],"of":8,"index":2}}
+{"at":"2026-12-10T03:52:57.699Z","cmd":"tapif","args":["[AID]IAP_Back"],"note":"not present, nothing tapped"}
+{"at":"2026-12-10T03:52:58.161Z","cmd":"waitfor","args":["Cinematic Reel Creator","--timeout","15"],"el":{"id":"tv_name","text":"Cinematic Reel Creator","cls":"TextView","box":[548,1265,241,102],"of":8,"index":2}}
+{"at":"2026-12-10T03:52:58.658Z","cmd":"lbl","args":["Cinematic","Reel","Creator"],"el":{"id":"tv_name","text":"Cinematic Reel Creator","cls":"TextView","box":[548,1265,241,102]}}
+{"at":"2026-12-10T03:52:59.985Z","cmd":"waitfor","args":["image_template_card","--timeout","20"],"el":{"id":"image_template_card","cls":"ImageView","box":[45,354,338,599],"of":6,"index":0}}

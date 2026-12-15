@@ -30,16 +30,19 @@
     "note": "Offline the Home shows the cached shelf with card pictures and a playable preview; the credit pill reads 「--」 and only a relaunch restores it (TC-007 Pass, O-2)."
   },
   "Q-6": {
-    "state": "not-reached",
-    "by": "Recheck (2026-12-07-recheck-questions, 17.0.0.2612041)",
-    "at": "2026-12-07",
-    "note": "Narrowed by the recheck. Determined on the phone today, on Recent Task opened with the history icon (five finished AI Transition tasks; Generate still fails, DRA262612P0080): 「Select」 enters selection mode (「Select All」 | 「Cancel」, a checkbox per card, 「Delete」 enabled once one is ticked) and 「Cancel」 leaves it with every task kept; the home icon leads to the PowerDirector Launcher Home, not the Reel Creator Home that was assumed (TC-073 Pass, recorded); 「View」 opens the result page and its ‹ returns to Recent Task (TC-072, TC-082 Pass); ‹ on Recent Task opened from the Reel Creator Home returns to that Home. Earlier (R1): 「?」, history icon, credit pill, volume icon, Media Room controls, ‹ on Add Media (TC-008, TC-017, TC-041, TC-042). Still not reached on a photos & videos template: ‹ and system Back on the credit page (TC-066, TC-136 Blocked: balance 77 ≥ ◆70 and Generate fails; TC-064) and Back on Recent Task opened by 「Generate」 (TC-137 Blocked). The sibling table answered both on photo templates, same pages (reel-creator-ai-transition Q-6: ‹ on the credit page → the preview page with the media kept; ‹ after Generate → the preview page). The account is 「Free」 today: on a photo template Generate with too few credits opened the Pro subscription page, whose ‹ returned to the preview page with the photos kept (O-1)."
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 17.0.0.2612041)",
+    "at": "2026-12-10",
+    "note": "Determined on photo templates (REQ-017; no Photos & Videos template on Stage, O-3), same pages: ‹ on Add Media → template preview (R1); Back on Recent Task opened by 「Generate」 → the preview page with the picks kept (TC-137); 「Select」 → selection mode, 「Cancel」 keeps every task (TC-073); the Recent Task home icon → the PowerDirector Launcher Home, not the Reel Creator Home of the assumption (TC-073: change the row at the next draft); ‹ on the result page → Recent Task (TC-082). Credit page: on a Free account 「Generate」 with too few credits opens the 「PowerDirector Pro」 page, whose ‹ and system Back return to the preview page with the media kept (TC-066, TC-136); My Credits opened from the pill returns to the preview page with one Back (TC-065). Whether Free should get the Pro page at all is filed to PM (R2 draft ISS-RCO-15, TC-064)."
   },
   "Q-7": {
-    "state": "determined",
-    "by": "R1 (2026-12-04-r1-full, 17.0.0.2612041)",
-    "at": "2026-12-04",
-    "note": "Past either end of a theme row the preview stays on that template (TC-014); the timeline drag shows the handle's frame with no visible lag (TC-016)."
+    "state": "filed",
+    "by": "R3 (2026-12-10-r3-full, 17.0.0.2612041)",
+    "at": "2026-12-10",
+    "codes": [
+      "DRA262612P0091"
+    ],
+    "note": "R1 (Photos & Videos clip): the drag showed the handle's frame with no visible lag; R2 (20-s Photos & Videos clip): the frame changed only at keyframes (~every 4 s). R3 (photo template One-Take Shot, 0:08): one dimmed still frame for the whole drag, forward and back, until release (TC-016 Fail). Same as DRA262612P0091 (same OS, filed 2026-12-07 from Reel Creator AI Transition R1 as Q-7, NeedCodeReview: scrubbing mode while dragging, all templates). Past either end of a theme row the preview stays on that template (TC-014). Recheck TC-016, and the dimming, on the fix build."
   },
   "Q-8": {
     "state": "determined",
@@ -54,18 +57,22 @@
     "note": "Design: below the minimum 「Next」 looks dimmed but answers with the toast 「At least 10 files are required.」 and stays (TC-025, TC-029). At 0 picks there is no 「Next」 at all (ISS-RCO-04)."
   },
   "Q-10": {
-    "state": "filed",
-    "by": "R1 (2026-12-04-r1-full, 17.0.0.2612041)",
-    "at": "2026-12-04",
-    "codes": [],
-    "note": "Drafted to PM as ISS-RCO-06 (ebugs/2026-12-04-r1), not filed yet: waits for the reviewer. Stock sources 「gettyimages | iStock」 and 「Premium」 show on the Video and Photo tabs, not on 「All」 (TC-024): filed as a defect against both specs; whether stock belongs on 「All」 is for PM in the same ticket."
+    "state": "determined",
+    "by": "R3 (2026-12-10-r3-full, 17.0.0.2612041)",
+    "at": "2026-12-10",
+    "codes": [
+      "DRA262612P0085"
+    ],
+    "note": "Ruled: filed as DRA262612P0085 (ISS-RCO-06, 2026-12-07), closed NAB 2026-12-08: Android's Add Media is Local + third-party stock by design (KP-195, KP-164). Stock sources 「gettyimages | iStock」 and 「Premium」 on the Video and Photo tabs, not on 「All」 (TC-024), are expected; TC-024 changes at the next draft."
   },
   "Q-11": {
     "state": "filed",
     "by": "R1 (2026-12-04-r1-full, 17.0.0.2612041)",
     "at": "2026-12-04",
-    "codes": [],
-    "note": "Drafted to PM as ISS-RCO-10 (ebugs/2026-12-04-r1), not filed yet: waits for the reviewer. No candidate gets the 「Unsupported File Format」 mask: 4K 30/60 fps, 1-s, 0.5-s clips, a 9000 × 6000 and a HEIC photo are accepted (TC-038)."
+    "codes": [
+      "DRA262612P0089"
+    ],
+    "note": "Filed to PM as DRA262612P0089 (ISS-RCO-10, 2026-12-07, Assigned). No candidate gets the 「Unsupported File Format」 mask: 4K 30/60 fps, 1-s, 0.5-s clips, a 9000 × 6000 and a HEIC photo are accepted (TC-038, R1). Not rechecked in R2 / R3 (no Photos & Videos template on Stage, O-3)."
   },
   "Q-12": {
     "state": "determined",
@@ -105,16 +112,18 @@
   },
   "Q-18": {
     "state": "not-reached",
-    "by": "Recheck (2026-12-07-recheck-questions, 17.0.0.2612041)",
-    "at": "2026-12-07",
-    "note": "Still no charge to read: 「Generate ◆70」 on Paper Play (6 photos + 4 clips, pill 77) failed twice at 16:05 with 「An error has occurred」 (checkFeatureCredit … JsonSyntaxException; DRA262612P0080, Assigned, same build), pill and totalRemain=77 before and after, so nothing was charged and no ledger row exists for a photos & videos reel (TC-057 Fail). The price shown is unchanged: ◆70, feature list CreativeReel genvideo_60_sec_anthropic_claudeopus5.5 credit=70 (120_sec 90). Whether exactly the shown price is charged once waits for a build where Generate works."
+    "by": "R3 (2026-12-10-r3-full, 17.0.0.2612041)",
+    "at": "2026-12-10",
+    "note": "No Photos & Videos template on Stage since 2026-12-09 18:48 (O-3, R2 draft ISS-RCO-16), so no ◆70 photos & videos reel could be charged and the media-mix question stays open. On photo templates the price shown is charged once (Snap & Sway ◆54: 58 → 4, TC-057; Selfie Shake ◆36 ×9, One-Take Shot ◆48) and failed tasks are refunded (O-10, O-11). R3: still no Photos & Videos template at any segment start (11:53 – 14:25); photo templates charged the shown ◆36 once per task (12 tasks) and refunded both moderation failures (O-6, O-7). Recheck when the templates return."
   },
   "Q-19": {
-    "state": "filed",
-    "by": "R1 (2026-12-04-r1-full, 17.0.0.2612041)",
-    "at": "2026-12-04",
-    "codes": [],
-    "note": "Drafted to PM as ISS-RCO-08 (ebugs/2026-12-04-r1), not filed yet: waits for the reviewer. The minimum is 10 files on every photos & videos template, toast 「At least 10 files are required.」 (TC-025, TC-029, TC-046, TC-047); the PM board says 1."
+    "state": "determined",
+    "by": "R3 (2026-12-10-r3-full, 17.0.0.2612041)",
+    "at": "2026-12-10",
+    "codes": [
+      "DRA262612P0087"
+    ],
+    "note": "Ruled: filed as DRA262612P0087 (ISS-RCO-08, 2026-12-07), closed NAB 2026-12-08 「SPEC changed」: the minimum follows each template's own minimum (10 on every Stage photos & videos template, KF-013). TC-025 / TC-029 change at the next draft."
   },
   "Q-20": {
     "state": "determined",
@@ -126,8 +135,10 @@
     "state": "filed",
     "by": "R1 (2026-12-04-r1-full, 17.0.0.2612041)",
     "at": "2026-12-04",
-    "codes": [],
-    "note": "Drafted to PM as ISS-RCO-09 (ebugs/2026-12-04-r1), not filed yet: waits for the reviewer. Determined part: the editor entries read 「Reel Creator」, open the new Home directly, bring nothing in, ‹ returns to the editor (TC-090 – TC-097). Filed part: on the Photo and PIP Photo toolbars it is a first-layer button, not under Effects (TC-093, TC-096). Same question as Cinematic Reel Recommendation ISS-CRA-08 (not filed)."
+    "codes": [
+      "DRA262612P0088"
+    ],
+    "note": "Filed to PM as DRA262612P0088 (ISS-RCO-09, 2026-12-07, NewCreated). Determined part: the editor entries read 「Reel Creator」, open the new Home directly, bring nothing in, ‹ returns to the editor (TC-090 – TC-097). Filed part: on the Photo and PIP Photo toolbars it is a first-layer button, not under Effects (TC-093, TC-096; again in R2 and R3)."
   },
   "Q-22": {
     "state": "determined",
@@ -136,10 +147,10 @@
     "note": "The three Guideline pages were read whole through figma-design: Dropdown 15340:11, Media Room 15254:861, Card/RecentTask 14619:577 (specs/2026-12-04/extracted/guideline-pages-call-1.json, -call-2.json, guideline-pages-notes.md). Nothing contradicts R-078, R-079, R-058, R-090, R-093, R-094 or their rows (TC-051, TC-052, TC-038, TC-067, TC-070, TC-071). The pages add look rules for the design check (menu widths 160 / 200 pt, max height 264 pt, long labels wrap, blue frame while open; failed card with ⚠ 「Error」, moderation card blurred with a crossed-out eye, progress bar, no model line; a photo unsupported state, no length on photo thumbnails). Left for the next draft, not open: placing those rules, updating links.json and TC-070’s 「(not opened, Q-22)」 note. Q-11 is not answered by these pages."
   },
   "Q-23": {
-    "state": "not-reached",
-    "by": "Recheck (2026-12-07-recheck-questions, 17.0.0.2612041)",
-    "at": "2026-12-07",
-    "note": "Still no photos & videos reel can be generated (TC-057 Fail at 16:05, DRA262612P0080), so no completion notice of this table was seen (TC-074 Blocked). For reference, the same Reel Creator notice was timed on photo templates in the sibling table (reel-creator-ai-transition Q-23, TC-069): it comes when the task is done on the server, before the download; to be confirmed for a photos & videos reel once Generate works."
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 17.0.0.2612041)",
+    "at": "2026-12-10",
+    "note": "The in-app notice comes when the task is done on the server, before the download: Selfie Shake 01 notice 09:45:47, download only after 「View」 (09:45:57–59) (TC-074); the push notice likewise (TC-076, where the result page then waited ~85 s for the download, O-9). Seen on photo templates (O-3); the notice is the same Reel Creator notice."
   },
   "Q-24": {
     "state": "determined",

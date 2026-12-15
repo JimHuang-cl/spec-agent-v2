@@ -18,6 +18,7 @@ import { parseQuestions, readAnswers, readSettled } from './lib/questions.ts';
 import { linkBlocks } from './lib/links.ts';
 import { lintRegressions, skillDiffs, platformRegressions, provenanceErrors } from './lib/skills.ts';
 import { KB_ID, applicable, knowledgeHash, loadKnowledge } from './lib/knowledge.ts';
+import { linkProblems } from './lib/roadmap-links.ts';
 
 const [feature, platform] = process.argv.slice(2);
 if (!feature || !platform) { console.error('Usage: node scripts/check.ts <product>/<feature> <ios|android|pc|mac> [--draft <id>]'); process.exit(2); }
@@ -352,6 +353,14 @@ const skillSpecific = lintRegressions();
 const skillPlatform = platformRegressions();
 if (skillPlatform.length) warnings.push(`${skillPlatform.length} shared skill file(s) hold more of one platform's tooling than their baseline (e.g. ${skillPlatform[0].file}): move it to the skill's -ios.md / -android.md file (node scripts/skill-lint.ts)`);
 if (skillSpecific.length) warnings.push(`${skillSpecific.length} skill file(s) name a product, feature or ticket beyond their baseline (e.g. ${skillSpecific[0].file}): move it to library/<product>/profile/ (node scripts/skill-lint.ts)`);
+
+// The table's link to the Kanban roadmap (user, 2026-12-09): a table the Dashboard cannot place, or places under the
+// wrong version, is reported on every check (lib/roadmap-links.ts; fix in the feature's release.json, then
+// node scripts/roadmap.ts <product> links). A draft of a table not saved yet has nothing to link.
+try {
+  for (const p of linkProblems(feature.split('/')[0], { feature, platform }))
+    warnings.push(`Roadmap link (${p.kind}): ${p.text}${p.suggest ? ` → release.json "${platform}": { "version": "${p.suggest.version}", "items": ${JSON.stringify(p.suggest.items)} }` : ''}`);
+} catch (e) { warnings.push(`Roadmap link not checked: ${(e as Error).message}`); }
 
 console.log(JSON.stringify({ table: csv, rows: rows.length, errors, warnings }, null, 2));
 process.exit(errors.length ? 1 : 0);

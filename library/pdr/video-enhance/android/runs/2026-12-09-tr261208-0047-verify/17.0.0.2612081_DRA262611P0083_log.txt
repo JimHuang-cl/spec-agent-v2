@@ -1,0 +1,74 @@
+# 17.0.0.2612081 DRA262611P0083 — Samsung SM-A5360, Leave / Home / Wi-Fi off during upload (logcat excerpt)
+# 18:05:48 Leave during upload; 18:06:29 Home during upload; 18:09:43 Wi-Fi off at upload start; 18:10:11 Wi-Fi off before session
+2026-12-09 18:04:55.824  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28224
+2026-12-09 18:04:56.353  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28224
+2026-12-09 18:05:04.502  8134  8428 E Create session: start
+2026-12-09 18:05:04.883  8134  8428 D Create session: createNewSession: [B@2314c6
+2026-12-09 18:05:04.883  8134  8428 E Create session: end
+2026-12-09 18:05:05.014  8134  8172 E Upload to S3: start
+2026-12-09 18:05:05.247  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28193
+2026-12-09 18:05:13.639  8134  8170 E Upload to S3: finish
+2026-12-09 18:05:13.639  8134  8237 D AIVideoAnime:  upload response code->200
+2026-12-09 18:05:33.499  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28193
+2026-12-09 18:05:39.668  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28193
+2026-12-09 18:05:40.032  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28193
+2026-12-09 18:05:47.857  8134  8402 E Create session: start
+2026-12-09 18:05:48.220  8134  8402 D Create session: createNewSession: [B@5d93370
+2026-12-09 18:05:48.220  8134  8402 E Create session: end
+2026-12-09 18:05:48.350  8134  8172 E Upload to S3: start
+2026-12-09 18:05:48.669  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28162
+2026-12-09 18:06:04.008  8134  8237 D AIVideoAnime:  upload response code->200
+2026-12-09 18:06:04.008  8134  8248 E Upload to S3: finish
+2026-12-09 18:06:22.080  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28162
+2026-12-09 18:06:28.510  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28162
+2026-12-09 18:06:29.025  8134  8248 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28162
+2026-12-09 18:06:43.834  8134  8248 E Create session: start
+2026-12-09 18:06:44.257  8134  8248 D Create session: createNewSession: [B@e32a597
+2026-12-09 18:06:44.257  8134  8248 E Create session: end
+2026-12-09 18:06:44.552  8134  8248 E Upload to S3: start
+2026-12-09 18:06:45.070  8134  8237 W System.err: java.net.SocketException: Broken pipe
+2026-12-09 18:06:45.074  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.SocketException: Broken pipe
+2026-12-09 18:06:45.074  8134  8402 E Upload to S3: finish
+2026-12-09 18:07:01.001  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28131
+2026-12-09 18:07:03.118  8134  8428 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28131
+2026-12-09 18:07:42.853  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28131
+2026-12-09 18:07:45.437  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28131
+2026-12-09 18:07:45.985  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28131
+2026-12-09 18:07:53.982  8134  8172 E Create session: start
+2026-12-09 18:07:54.673  8134  8172 D Create session: createNewSession: [B@1c4648f
+2026-12-09 18:07:54.673  8134  8172 E Create session: end
+2026-12-09 18:07:54.817  8134  8428 E Upload to S3: start
+2026-12-09 18:07:55.453  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28100
+2026-12-09 18:08:03.210  8134  8237 D AIVideoAnime:  upload response code->200
+2026-12-09 18:08:03.210  8134  8402 E Upload to S3: finish
+2026-12-09 18:09:30.642  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28100
+2026-12-09 18:09:33.640  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28100
+2026-12-09 18:09:34.049  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28100
+2026-12-09 18:09:42.117  8134  8172 E Create session: start
+2026-12-09 18:09:42.814  8134  8172 D Create session: createNewSession: [B@b6919c9
+2026-12-09 18:09:42.814  8134  8172 E Create session: end
+2026-12-09 18:09:42.964  8134  8266 E Upload to S3: start
+2026-12-09 18:09:43.182  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069
+2026-12-09 18:09:43.621  8134  8237 W System.err: java.net.SocketException: Broken pipe
+2026-12-09 18:09:43.624  8134  8266 E Upload to S3: finish
+2026-12-09 18:09:43.633  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.SocketException: Broken pipe
+2026-12-09 18:09:43.820  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.ConnectException: Failed to connect to demo.myedit.online/54.192.248.54:443
+2026-12-09 18:09:43.867  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.ConnectException: Failed to connect to demo.myedit.online/54.192.248.54:443
+2026-12-09 18:09:44.054  8134  8237 W System.err: java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:09:44.055  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:09:44.056  8134  8237 W System.err: java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:09:44.057  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:07.123  8134  8266 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069
+2026-12-09 18:10:09.247  8134  8172 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069
+2026-12-09 18:10:09.609  8134  8172 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069
+2026-12-09 18:10:17.592  8134  8237 W System.err: java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.593  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.678  8134  8237 W System.err: java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.679  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.683  8134  8237 W System.err: java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.684  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.685  8134  8237 W System.err: java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:17.686  8134  8237 E AIVideoAnimeServerAPI:  exception->java.net.UnknownHostException: Unable to resolve host "demo.myedit.online": No address associated with hostname
+2026-12-09 18:10:39.767  8134  8170 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069
+2026-12-09 18:11:21.451  8134  8402 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069
+2026-12-09 18:11:59.028  8134  8266 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=28069

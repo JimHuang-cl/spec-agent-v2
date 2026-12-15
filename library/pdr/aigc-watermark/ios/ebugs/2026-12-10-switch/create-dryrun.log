@@ -1,0 +1,38 @@
+Filing as Creator: ETHAN_HSU
+  Creator verified — last filed DRI261900P0007 on 2026-12-10
+  Template 「PowerDirector iOS 16.8」 (23156) = the TR's template
+Format check: PDR-I 16.8.6
+
+1 bug(s) checked — 0 error(s), 0 warning(s)
+Format OK — clear to file.
+
+
+--- [AIGC-Watermark-Switch-01] would POST /api/TSR/Ebug/Create ---
+{
+  "Creator": "ETHAN_HSU",
+  "ProductID": 261,
+  "ProductName": "PowerDirector Mobile for iOS",
+  "ProductCode": "DRI",
+  "TemplateID": 23156,
+  "TemplateName": "PowerDirector iOS 16.8",
+  "Version": "16.8.6",
+  "BuildNo": "190051",
+  "IsOEM": false,
+  "BugSource": "QA",
+  "ParentTRCode": "TR261208-0048",
+  "ParentSRCode": "",
+  "BugBelong": "RD",
+  "ReproduceOut": 3,
+  "ReproduceTimes": 3,
+  "IsHappened": "Unknown",
+  "IssueType": "",
+  "CustomerIssueID": "",
+  "DueDate": "2026-12-17",
+  "ShortDescription": "PDR-I 16.8.6 - [AIAgent] Settings: \"Remove AIGC Watermark\" switch is shown in Menu though 16.8.6 adds C2PA metadata only",
+  "IssueReproducer": "QA",
+  "Priority": 5,
+  "Severity": 2,
+  "DescribeIssue": "Repro Steps:\n1. Launch the APP\n2. Tap the Menu button on Home\n3. Scroll to 「Settings」\n4. Check the rows under 「Settings」\n\nResult:\nSettings shows the row 「Remove AIGC Watermark」 with a working switch (Off adds the AI label to saved results).\n摘要：設定中出現「Remove AIGC Watermark」開關且可切換（關閉時存檔會加上 AI 標籤）。\n{16.8.6_awa39_settings_switch.jpg}\n\nExpect Result:\n16.8.6 has no UI to switch the AIGC watermark: the row 「Remove AIGC Watermark」 is not shown.\n摘要：16.8.6 不應有可切換 AIGC 浮水印的 UI，不顯示此列。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nSpec Link: Jira PDRIOS-722, AIGC watermark and C2PA scope (16.8.6 ships the C2PA metadata only; Remus, 2026-12-10: 「不應該有UI可以切換，那是bug」) -\nhttps://cyberlinkcorp.atlassian.net/browse/PDRIOS-722\n<Claude Reviewed>"
+}
+
+Dry run — 1 bug(s) would be created. Nothing was sent.

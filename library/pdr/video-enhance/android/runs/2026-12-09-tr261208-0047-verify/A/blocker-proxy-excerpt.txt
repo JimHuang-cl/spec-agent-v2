@@ -1,0 +1,8 @@
+12-09 11:53:00.731  1971  9733 D NetworkMonitor/141: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 11:53:00.752  1971  9732 D NetworkMonitor/141: PROBE_HTTPS https://www.google.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 11:53:00.757  1971  9731 D NetworkMonitor/141: PROBE_FALLBACK http://play.googleapis.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 17:11:18.696  1971 26038 D NetworkMonitor/142: PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 17:11:18.697  1971 26037 D NetworkMonitor/142: PROBE_HTTPS https://www.google.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 17:11:18.700  1971 26036 D NetworkMonitor/142: PROBE_FALLBACK http://play.googleapis.com/generate_204 Probe failed with exception java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 17:09:47.533 25163 25475 D CreditSystemManager: getCreditStagePublicKey, Exception: java.lang.IllegalStateException: getPublicKey, Exception: java.net.ConnectException: Failed to connect to /127.0.0.1:8877
+12-09 17:09:47.648 25163 25197 D CreditSystemManager: getCreditStagePublicKey, Exception: java.lang.IllegalStateException: getPublicKey, Exception: java.net.ConnectException: Failed to connect to /127.0.0.1:8877

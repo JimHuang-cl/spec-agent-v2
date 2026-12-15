@@ -3,7 +3,6 @@
  "separators": {
   "design-page.tpl": 8,
   "plan-page.tpl": 4,
-  "settings-page.tpl": 4,
   "coverage-page.tpl": 3,
   "ebug-review.ts": 1,
   "qa-report-page.tpl": 1,

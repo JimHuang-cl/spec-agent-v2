@@ -7,12 +7,15 @@ first segment; a new row that needs something new adds it here in the same draft
 - Phone: QADM_iPhone_17_Air, iOS 26.2.1 (UDID 00008150-00081D403A38401C), connected on USB on 2026-12-07 (it replaced
   the iPhone 16 Plus QADM_DST2411010 named on 2026-11-17). Auto-Lock Never. **Never uninstall PowerDirector** (AGENTS.md): the fresh-install default row
   (TC-008) is Blocked as test-data.
-- Build: PowerDirector for iOS 17.0.0 with PDRIOS-722 (TR not named yet, 2026-12-07). Name the TR before the run.
-  **17.0.0 scope (REQ-024):** metadata only, no visible watermark: no 「Remove AIGC Watermark」 switch, AI label or AIGC
-  dialog is expected, so the tier and switch fixtures below are not needed for the R1 round of 2026-12-07.
+- Build: 16.8.6 (190051), TR261208-0048, installed 2026-12-09 from TestFlight over 16.9.0 (189947) with
+  `app-setup.ts <run dir> install 16.8.6 190051` (no uninstall). It ships the AI badge, the 「Remove AIGC Watermark」
+  switch and the C2PA signing (the TR's RD note; REQ-027), so the tier and switch fixtures below are needed.
+  (The metadata-only scope of REQ-024 was written for a 17.0.0 build that has not arrived.)
+- Device commands on this computer: `export APPIUM_URL=http://127.0.0.1:4725 SPEC_AGENT_V2_WDA_BUNDLE=com.qawork200.WebDriverAgentRunner`
+  (the iOS Appium server runs on port 4725; the WDA on this phone is signed as com.qawork200, team LR55RBG94F).
 - Tier: Launcher › Pink › ☰ › [0] IAP › status (Free / Pro / Pro+, KP-004); restore it after the tier rows. Never buy,
   never type a password.
-- Credits: about 70 generations for the metadata round (one per feature and per model the C2PA rows name, plus one
+- Credits: about 150 generations for a full run (one per feature and per model the C2PA rows name, plus one
   main action per entry Section). Read the balance at each segment start.
 
 ## Media
@@ -24,6 +27,10 @@ first segment; a new row that needs something new adds it here in the same draft
 
 ## Apps on the phone
 - Instagram installed and signed in (share rows). **Never post**: stop in the composer.
+  **Missing on 2026-12-10:** Instagram is not signed in on the QA iPhone; the R2 share rows were Blocked. The user
+  signs it in before the next run (the agent never types a password).
+- Export AIGC dialog: 「Don't show again」 was ticked on 2026-12-10 (TC-127, one-way); rows needing that dialog stay
+  Blocked until the app's data is reset in an allowed way.
 
 ## Computer
 - ffmpeg / ffprobe (installed: /opt/homebrew/bin) to grab frames at 0.0 / 1.9 / 2.1 s and read resolutions.

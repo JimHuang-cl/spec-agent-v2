@@ -44,11 +44,15 @@ import { readRecords } from './lib/csv.ts';
 import { atBugFigures, atLink as atLinkOf, atReading, refreshAt, refreshSuites, setAtSource, type AtResult, type AtTests } from './lib/at-results.ts';
 import { className } from './lib/at-convert.ts';
 import { refreshBugs } from './lib/ebug-status.ts';
+import { crashView } from './lib/crash.ts';
+import { eclProduct, knownBugs, refreshKnownBugs, snapshotTargets, weekDue } from './lib/known-bugs.ts';
+import { token as eclToken } from './lib/ebug-status.ts';
+import { qualityStore, qualityView, refreshQuality, setTag } from './lib/quality.ts';
 import { markChecked, roadmapChecked, roadmapConfig, updateRoadmap } from './lib/roadmap.ts';
 import { COOKIE, attempts, hasSession, makePasscode, passcodeMatches, safeNext, sessionOf } from './lib/passcode.ts';
 import { withShared } from './lib/page-shared.ts';
 import { rulesData } from './lib/rules.ts';
-import { SEAT_PRESETS, readSettings, seatAt, setSeat, settingsFile } from './lib/settings.ts';
+import { SEAT } from './lib/settings.ts';
 
 const IDLE_MS = Number(arg('idle') ?? 10) * 60_000, MAX_LIVE = 12;
 const argv = process.argv.slice(2), lan = argv.includes('--lan');
@@ -482,6 +486,38 @@ async function refreshEbugs(req: import('node:http').IncomingMessage, res: impor
   } catch (e: any) { json(400, { error: e?.message ?? String(e) }); }
 }
 
+// The Dashboard's 「Crashes & known bugs」 tab (user, 2026-12-10), right of Regression (AT): the crash rates an agent
+// read from iDelphiva and saved (lib/crash.ts) and the product's open eBugs read from eCL (lib/known-bugs.ts), for
+// one product and platform. Fetched when the tab is opened, not with every view of the Dashboard (a product's known
+// bugs are a few hundred rows).
+const liveData = (product: string, platform: string, week = '') => ({ product, platform, crash: crashView(product, platform), ecl_product: eclProduct(product, platform), known: knownBugs(product, platform, week) });
+// The Dashboard's 「Released versions」 tab (user, 2026-12-11; lib/quality.ts): the versions' bugs before and after
+// their GM, the KPI lights and the open-bug trend, from every bug of the product read from eCL; read again with the
+// Monday snapshot, and once when the tab is first opened with nothing read. Why an escaped bug was missed is set
+// from this computer only, like the AT mark, and kept in the product's library folder.
+const qualityData = (product: string, platform: string) => qualityView(product, platform);
+async function escapeTag(req: import('node:http').IncomingMessage, res: import('node:http').ServerResponse) {
+  const json = (status: number, body: unknown) => sendText(req, res, status, { 'content-type': 'application/json', 'cache-control': 'no-store' }, JSON.stringify(body));
+  if (!isLocal(req.socket.remoteAddress)) { json(403, { error: 'Only this computer can say why a bug was missed.' }); return; }
+  let raw = ''; for await (const c of req) { raw += c; if (raw.length > 4096) break; }
+  try {
+    const b = JSON.parse(raw), product = String(b.product ?? ''), platform = String(b.platform ?? '');
+    setTag(product, platform, String(b.code ?? ''), { reason: String(b.reason ?? ''), table: String(b.table ?? ''), by: 'Dashboard' });
+    json(200, qualityData(product, platform));
+  } catch (e: any) { json(400, { error: e?.message ?? String(e) }); }
+}
+
+// The eBug report's weekly snapshot (user, 2026-12-11): every Monday from 08:00 Taipei, as the team's report runs, one
+// read of eCL per product and platform, one after the other; checked every 10 minutes, so a server started later in
+// the week takes the snapshot then. Reading only. Nothing on the page asks eCL: there is no refresh button.
+let snapshotting = false;
+async function weeklySnapshots() {
+  if (snapshotting || !eclToken()) return; snapshotting = true;
+  try { for (const { product, platform } of snapshotTargets()) if (weekDue(product, platform)) { await refreshQuality(product, platform).catch(() => {}); const r = await refreshKnownBugs(product, platform); console.log(`eBug snapshot ${product} ${platform}: ${r.error ? `not read (${r.error})` : `${r.bugs.length} bugs, ${r.week}`}`); } }
+  catch (e) { console.log(`eBug snapshot: ${(e as Error).message}`); } finally { snapshotting = false; }
+}
+setTimeout(weeklySnapshots, 20_000).unref(); setInterval(weeklySnapshots, 10 * 60_000).unref();
+
 // The AT pages of a table (user, 2026-12-01): its converted checklist, how far it covers the chosen cases, and its
 // automated results (scripts/at-page.tpl). A page set of its own at /<feature>/<platform>/at/, apart from the agentic
 // Cases / Progress / Results / Coverage / Design; read from the table's at/<platform>/<feature>/ folder on every view, no process of its own.
@@ -508,8 +544,8 @@ const atPage = (ref: Ref, local: boolean) => withShared(readFileSync(script('at-
   .replace('__NOTE__', () => shareNote()).replace('__DATA__', () => JSON.stringify(atData(ref, local)).replace(/</g, '\\u003c'));
 
 // The Settings page (user, 2026-11-17): this computer's settings (lib/settings.ts), linked only from the navigation
-// page's top bar so the table pages stay uncrowded. Other computers see it read-only; saving is local, like Save.
-const settingsData = (local: boolean) => ({ ...readSettings(), now: seatAt() ?? null, presets: SEAT_PRESETS, local, file: settingsFile() });
+// page's top bar so the table pages stay uncrowded. The seat is a fixed fact, not a setting (user, 2026-12-10: 6.25× only).
+const settingsData = (local: boolean) => ({ seat: SEAT, local });
 // Settings › Rules and knowledge (user, 2026-12-08): what the agent is told (the rules for every session, the team
 // preferences by kind of work, each product's own rules, which files each skill reads per platform) and what it knows
 // (the domain knowledge of every scope), read from the repo on every view (lib/rules.ts). It changes nothing.
@@ -517,17 +553,6 @@ const rulesPage = () => withShared(readFileSync(script('rules-page.tpl'), 'utf8'
   .replace('__NOTE__', () => shareNote()).replace('__DATA__', () => JSON.stringify(rulesData()).replace(/</g, '\\u003c'));
 const settingsPage = (local: boolean) => withShared(readFileSync(script('settings-page.tpl'), 'utf8')).replace('/*__BAR_CSS__*/', () => barCss.replace(/<\/?style>/g, ''))
   .replace('__NOTE__', () => shareNote()).replace('__DATA__', () => JSON.stringify(settingsData(local)).replace(/</g, '\\u003c'));
-async function saveSeat(req: import('node:http').IncomingMessage, res: import('node:http').ServerResponse) {
-  const json = (status: number, body: unknown) => { res.writeHead(status, { 'content-type': 'application/json', 'cache-control': 'no-store' }); res.end(JSON.stringify(body)); };
-  if (!isLocal(req.socket.remoteAddress)) { json(403, { error: 'Only this computer can change its settings.' }); return; }
-  let raw = ''; for await (const c of req) { raw += c; if (raw.length > 4096) break; }
-  let body: any; try { body = JSON.parse(raw); } catch { json(400, { error: 'Bad request.' }); return; }
-  try {
-    const { entry, marked } = setSeat(Number(body.seat), LIBRARY, String(body.note ?? '').slice(0, 200));
-    const root = join(import.meta.dirname, '..');
-    json(200, { entry, marked: marked.map(m => relative(root, m).split(sep).join('/')), data: settingsData(true) });
-  } catch (e: any) { json(400, { error: e?.message ?? String(e) }); }
-}
 
 // HTML, JSON and other text go out gzipped to a browser that takes it (a page is ~100 KB; it matters over --lan);
 // images are compressed already and the event stream must not be buffered
@@ -571,6 +596,13 @@ async function handle(req: import('node:http').IncomingMessage, res: import('nod
   if (url === '/regression' && req.method === 'POST') { await saveRegression(req, res); return; }
   if (url === '/skipped' && req.method === 'POST') { await saveSkipped(req, res); return; }
   if (url === '/ebugs/refresh' && req.method === 'POST') { await refreshEbugs(req, res); return; }
+  if (url.startsWith('/quality.json')) { const u = new URL(url, 'http://x'), pr = u.searchParams.get('prod') ?? '', pl = u.searchParams.get('plat') ?? '';
+    if (!/^[a-z0-9-]+$/.test(pr) || !(PLATFORMS as readonly string[]).includes(pl)) { sendText(req, res, 200, { 'content-type': 'application/json', 'cache-control': 'no-store' }, JSON.stringify({ error: 'No such product or platform.' })); return; }
+    if (!qualityStore(pr, pl) && eclProduct(pr, pl) && eclToken()) await refreshQuality(pr, pl).catch(() => {});   // nothing read yet: read once now
+    sendText(req, res, 200, { 'content-type': 'application/json', 'cache-control': 'no-store' }, JSON.stringify(qualityData(pr, pl))); return; }
+  if (url === '/escapes/tag' && req.method === 'POST') { await escapeTag(req, res); return; }
+  if (url.startsWith('/live.json')) { const u = new URL(url, 'http://x'), pr = u.searchParams.get('prod') ?? '', pl = u.searchParams.get('plat') ?? '';
+    sendText(req, res, 200, { 'content-type': 'application/json', 'cache-control': 'no-store' }, JSON.stringify(/^[a-z0-9-]+$/.test(pr) && (PLATFORMS as readonly string[]).includes(pl) ? (liveData(pr, pl, /^\d{4}W\d{2}$/.test(u.searchParams.get('week') ?? '') ? u.searchParams.get('week')! : '')) : { error: 'No such product or platform.' })); return; }
   if (url === '/roadmap/refresh' && req.method === 'POST') { await reloadRoadmap(req, res); return; }
   if (url === '/summary/comment' && req.method === 'POST') { await summaryPost(req, res, 'comment'); return; }
   if (url === '/summary/ask' && req.method === 'POST') { await summaryPost(req, res, 'ask'); return; }
@@ -592,7 +624,6 @@ async function handle(req: import('node:http').IncomingMessage, res: import('nod
     res.writeHead(200, { 'content-type': 'application/json' }); res.end(JSON.stringify({ spec_agent_v2: true, lan, live: live().map(c => c.key), ...(passcode && isLocal(req.socket.remoteAddress) ? { passcode } : {}) })); return;
   }
   if (url === '/settings' || url === '/settings/') { if (url === '/settings') { res.writeHead(301, { location: '/settings/' }); res.end(); return; } sendText(req, res, 200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' }, settingsPage(isLocal(req.socket.remoteAddress))); return; }
-  if (url === '/settings/seat' && req.method === 'POST') { await saveSeat(req, res); return; }
   if (url === '/settings/rules' || url === '/settings/rules/') { if (url === '/settings/rules') { res.writeHead(301, { location: '/settings/rules/' }); res.end(); return; } sendText(req, res, 200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' }, rulesPage()); return; }
   if (url === '/favicon.ico') { res.writeHead(204); res.end(); return; }
   // old addresses, from before there was a table in the path (user, 2026-11-06); /review/ and /plan/ are older names

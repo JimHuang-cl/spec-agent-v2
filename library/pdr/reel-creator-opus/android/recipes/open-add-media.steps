@@ -1,16 +1,17 @@
 # From the Launcher Home (English, Stage): open Reel Creator, the first Trending template (Paper Play, Photos &
 # Videos 1:00) and its Add Media, nothing selected. Ends on Add Media 「Select photos & videos」 with All selected and no
 # bottom panel (the panel and counter appear only with the first pick, R1-b TC-024).
-# The launch intro (AI Mini Drama looper) may cover the Launcher after `launch`: the first line closes it.
+# The launch intro (AI Mini Drama looper) may cover the Launcher after `launch`: use launch-to-launcher.steps first.
 # Written 2026-12-04 on 17.0.0 (2612041), Samsung SM-A5560. Media access must already be granted (TC-040 covers the prompt).
+# 2026-12-09 (R2-b): waitfor instead of fixed waits; 「Use」 tapped by coordinates with --on (an element click on the
+# playing preview can hang ~2 min, KF-011); the first card guarded by --on image_template_card.
+# After a pm clear the media permissions are denied and 「Use」 ends on the 「File access permission is required」 dialog
+# (the last waitfor then fails): run TC-040 or `phone-settings.ts permissions <serial> --feature pdr/reel-creator-opus grant-all` first.
 ?id cancel_button
-wait 2
 lbl Cinematic Reel Creator
-wait 5
-# first Trending card (image_template_card has no text)
-tap 214 650
-wait 4
+waitfor "image_template_card" --timeout 20
+tap 214 650 --on image_template_card
+waitfor "tv_use" --timeout 15
 expect Paper Play
-id tv_use
-wait 4
-expect Select photos & videos
+tap 916 2064 --on tv_use
+waitfor "Select photos & videos" --timeout 15

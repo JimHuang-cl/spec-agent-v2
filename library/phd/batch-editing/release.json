@@ -2,11 +2,17 @@
   "_note": "Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.",
   "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
   "tab": "PhDM Roadmap",
-  "read": "2026-12-02",
+  "read": "2026-12-09",
   "android": {
     "version": "20.19.0",
     "items": [
       "Batch Editing Phase 1: AI enhance, crop & rotate, adjustments"
+    ]
+  },
+  "ios": {
+    "version": "20.19.0",
+    "items": [
+      "Batch editing: AI enhance, crop & rotate, adjustments"
     ]
   }
 }

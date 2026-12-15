@@ -2,8 +2,14 @@
   "_note": "Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.",
   "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
   "tab": "PhDM Roadmap",
-  "read": "2026-11-26",
+  "read": "2026-12-09",
   "android": {
+    "version": "20.18.0",
+    "items": [
+      "AI Background: Upgrade model (GPT Image 2.5 Flare)"
+    ]
+  },
+  "ios": {
     "version": "20.18.0",
     "items": [
       "AI Background: Upgrade model (GPT Image 2.5 Flare)"

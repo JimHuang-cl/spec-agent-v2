@@ -1,0 +1,24 @@
+# Make the entry-point rows' editor project: New Project › Photo (first photo, main track) › Overlay › Photo (second
+# photo, overlay track), then deselect. Starts: Launcher with the bottom bar (Home or Project tab). Ends: editor, nothing
+# selected (Global toolbar with Sticker). The app names it 「Project MM-DD」 by date; editor projects do not survive a
+# pm clear (R2-e: 「Project 12-04」 was gone after R2-a's pm clears).
+# Fixed 2026-12-10 (R3-e TC-090): Overlay chooser wait, deselect guard on btn_session_back (the ‹ has no text).
+# Written 2026-12-10 (R2-e TC-090) on 17.0.0 (2612041), Samsung SM-A5560.
+lbl New Project
+waitfor "Add Media" --timeout 10
+lbl Photo
+waitfor select_view|source_image_view --timeout 10
+tap 200 790
+waitfor Next --timeout 5
+lbl Next
+waitfor TimeLine_Play --timeout 15
+lbl Overlay
+# R3-e (2026-12-10): Overlay first opens a Photo / Video chooser, then Add Media
+waitfor "Add Media|Photo" --timeout 8
+?lbl Photo
+waitfor select_view|source_image_view --timeout 10
+tap 540 790
+waitfor TimeLine_Btn_Pin --timeout 10
+# deselect: the toolbar's ‹ at the lower left
+tap 80 2223 --on btn_session_back|icon
+waitfor Sticker --timeout 5

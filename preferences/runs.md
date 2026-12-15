@@ -15,10 +15,15 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
 - **Stall watchdog, no polling (2026-11-23).** Every segment runs beside a background `scripts/run-watchdog.ts <run
   dir>` (DONE on a new checkpoint, STALL after 20 min without activity); never poll a segment; a stall is checked
   against usage before the segment is stopped and resumed fresh (`run.md`, *Stall watchdog*).
+- **Helper scripts in the run folder (2026-12-09).** A shell or Python helper a run writes goes in `<run dir>/tools/`
+  with a header comment, uses no absolute checkout path, is named in the result of each case it served, is committed
+  with the run, and becomes a recipe or a `scripts/` tool when a second run needs it (`run.md` step 3, *Helper scripts*).
+- **Run format (2026-12-10).** Segments run the cases one step at a time, as R1 and R3 did: no per-case call
+  budget, a case's record in its own call, nothing reworked to save calls (`run.md` step 3, *Run format*).
 - **One Appium server per port (2026-11-12).** Never start `appium` by hand; `device-android.ts start|restart` starts
   the shared server only when none exists (`run-android.md`).
 - **On the phone (2026-10-21/27).** Wi-Fi may be toggled for offline cases once the phone is on USB; rows are reached
-  only with `scrollto` / `pink`; Auto-Lock Never, `device.ts restart` at every segment, never uninstall WDA; exit 75
+  only with `scrollto` / `pink`; Auto-Lock Never, `device.ts restart` at every segment (keeps a live WDA under 3 h, 2026-12-10), never uninstall WDA; exit 75
   = BLOCKER, pushed to the user (`run.md` steps 1, 3, 4, with the platform's file: `run-ios.md`, `run-android.md`).
 - **Phone settings for fixtures (2026-11-18).** A phone or app setting a row's fixture needs (notifications,
   permissions, media access, gallery contents, in-app account consents) is changed by the run itself and restored
@@ -42,11 +47,19 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   needs with no separate go-ahead; a row is never Blocked only to save credits; check every path a bug names. Buying
   credits stays under the product's test-purchase rule. **Buying credits (2026-12-07):** on the QA phones' test accounts
   with a test build, buy credit packs whenever rows need them, no go-ahead, while the store sheet shows a test purchase.
-- **Seat size in Settings (2026-11-17).** The seat size (Pro 1, Team 1.25 / 6.25) is set per computer on the pages
-  server's Settings page or `scripts/settings.ts seat N`; the orchestrator reads usage itself (`get_usage`) at every
-  segment and asks for the seat only when none is set (`run.md` › Time and token summary).
+- **Seat fixed at 6.25× (2026-12-10; replaces *Seat size in Settings*, 2026-11-17).** The team works on 6.25× Team
+  seats only: every usage reading is stamped 6.25, no other size is set, asked for or shown, and the orchestrator
+  reads usage itself (`get_usage`) at every segment (`run.md` › Time and token summary).
 - **Plan usage (2026-10-21).** The account is shared, so usage-card readings overstate a run: the run plan's main
   figure is a token-rate estimate calibrated on P1 (`library/usage-calibration.json`, shared), the account total shown muted
   (`run.md`; header of `plan-page.ts`).
 - **Parallel phones: investigate only.** An open idea in `INVESTIGATE.md`; do not build multi-device support without
   asking.
+- **Nothing left running after a run (2026-12-11).** The run's last log pull stops the live capture (Android
+  `pull-logs <segment> --end`), a segment stops every wait and background command it started before replying, and
+  the orchestrator stops a finished segment subagent still listed (`run.md` › *Keep going without asking*,
+  `run-android.md` › *Logs*).
+- **To do after every test on a device (2026-12-10).** The last step of every run on a phone or computer (a full
+  run, a recheck, an MUI run, a design check's captures, a TR's bug verification), finished, stopped or blocked, is
+  the `whats-next` refresh of that product and platform's 「To do」 summary (`run.md` › *Knowledge during a run*,
+  `whats-next/SKILL.md` › *When*).

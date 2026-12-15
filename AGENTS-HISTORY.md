@@ -370,6 +370,32 @@ belongs to no skill.
 - **On the phone (2026-10-21/27).** Wi-Fi may be toggled for offline cases once the phone is on USB (other settings
   a row needs: *Phone settings for fixtures*, below); rows are reached only with `scrollto` / `pink`; Auto-Lock Never, `device.ts
   restart` at every segment, never uninstall WDA; exit 75 = BLOCKER, pushed to the user (`run.md` steps 1, 3, 4).
+- **Helper scripts in the run folder (user, 2026-12-09).** The user asked which scripts runs generate and how a run
+  decides to write them. Recipes had a rule, but the 17 shell and Python helpers found in run folders (upload loops,
+  logcat and memory summaries, pixel measurements, a timed Wi-Fi cut, wrappers that pinned a segment to one phone, a
+  C2PA reader standing in for `c2patool`) had none: they were scattered across the folder, some committed and some
+  not, and several held the absolute path of a checkout folder that no longer existed, so they could no longer run.
+  Rule: `<run dir>/tools/`, a header comment, paths from the script's own folder, the serial from `.serial`, named in
+  the results of the cases it served, committed with the run, no secrets; a second use promotes it to a recipe, a
+  `scripts/` tool or a `device.ts` command (`run.md` step 3, *Helper scripts*).
+- **A few round trips per case (user, 2026-12-09).** The user asked why the R1-b run with no repo scripts (REQ-011)
+  used about 22 % less AI than the run with them (REQ-009), and to bring that into the scripts without slowing runs.
+  In both, re-reading the context made 81–84 % of the cost, so the number of calls decides it: the scripted segment
+  made 188 calls (69 carrying one to four phone commands, 16 that only recorded a result, 33 full-size screenshot
+  reads); the other about 93, recording each result in the same call as the next case's steps and reading one
+  downscaled montage per case. It was slower for other reasons (its helpers re-read the page and took a screenshot
+  before every tap, and had to be written and fixed). Rule: record + next case in one `do`, no calls of their own for
+  checks, `look` for screens (`run.md` step 3, *A few round trips per case*).
+  Same day the user added: keep scripts and let the agent write its own, but no wasted commands, no side effect from
+  grouping steps, and no slower runs. So grouping got guards (`tap`/`hold --on`; `do` refuses an inline coordinate
+  press after a screen change with no `expect` / `waitfor`, which 30 of the scripted run's 52 lists would have hit),
+  `waitfor` replaces fixed waits (450 s of that run), helpers go through the device scripts (an adb helper had lost
+  10 tap records), and `run-calls.ts` audits every segment's round trips (`run.md` › *Safe batches*, *Round-trip audit*).
+  **Withdrawn 2026-12-10 (user):** the R2 (these rules) against R3 (the old format) comparison of segments a and d
+  (`pdr/reel-creator-opus` REQ-019) gave the same results, and the old format took 87 min and 6.8 M tokens against
+  104 min and 7.3 M. The user kept the old format: *A few round trips per case*, *Safe batches*, the segment-end
+  *Round-trip audit* and the `do` refusal are removed; runs follow `run.md` step 3 › *Run format*. Kept: `look`,
+  `--on` (optional commands), helpers only through the device scripts, `run-calls.ts` as a measurement only.
 - **Phone settings for fixtures (user, 2026-11-18).** When a row's fixture or setup needs a phone or app setting (app
   notifications off/on, app permissions, photo/media access, gallery contents such as hiding the test videos for an
   empty-album row, in-app account consents such as Google Drive for the test account), the run changes it itself, with
@@ -408,6 +434,11 @@ belongs to no skill.
   the pages server's Settings page (from All features) or `scripts/settings.ts seat N`; usage readings use it, the
   orchestrator reads the usage card itself (`get_usage`) at every segment, and asks for the seat only when none is set
   (`run.md` › Time and token summary).
+  **Replaced 2026-12-10 (user):** "Only use 6.25x and show 6.25x numbers. no more 1.25x or 1x numbers. everything
+  should be 6.25x number". The seat is fixed at 6.25× (the team's Team seats): no picker in Settings, no
+  `settings.ts seat N` or `usage-log.ts --seat` for another size, every new reading stamped 6.25, and every usage
+  figure, table and note on Progress and Design is a share of a 6.25× seat (no smaller-account figure beside it, as
+  2026-12-08 had, and no Seat column). Stored readings keep the size they were taken on and are converted.
 - **Plan usage (2026-10-21).** The account is shared, so usage-card readings overstate a run. The run plan's main
   figure is a token-rate estimate calibrated on P1 (`runs/usage-calibration.json`: P1 ≈ 3 full 5-hour windows of a 1×
   Pro account); the account total is shown muted. Seat sizes: round 1/P1 1× Pro, round 2 a Team seat = 6.25× Pro,
@@ -464,3 +495,66 @@ belongs to no skill.
   no cases is, on the Dashboard, a roadmap item with no table (agent's reading), so the mark is on roadmap items:
   `library/<product>/skipped.json` per platform, 「Skip」 on Agentic runs or `scripts/skip.ts`; the To do facts leave
   skipped items out of `uncovered_items`.
+- **Crashes & known bugs tab; To do after every test on a device (2026-12-10).** User, with the team's 「iDelphiva
+  使用指南（RD / QA）v2」: 「todo什麼時候update? 每次執行完新的on device test」; 「New tab to the right of AT: iDelphia mcp, crash
+  rate is the most important metrics from this; get known bug status (Make a version first, I'll get the script from
+  team members to use as reference)」. The To do refresh was the last step of an agentic run's phase wrap-up only; it
+  is now the last step of every test on a device (recheck, MUI, design check, verification too). The tab: iDelphiva
+  is a connector of a Claude session (not connected in the session that built this), so crash rates are read by an
+  agent and saved (`crash.ts`, the `crash-rate` skill), kept on the pages computer; known bugs are the agent's first
+  version (every open eBug of the platform's eCL product from the last 365 days, grouped by status), to be aligned
+  with the team's script when the user brings it. Agent's choices, not the user's words: the tab's name, keeping
+  both kinds of data out of git, the 365 days and the status groups.
+
+- **Known bugs by the team's rule; first crash readings (2026-12-10).** User, the same day, gave the team's weekly
+  eBug report script (`ForJim_ebug_261207.zip`: `CLeBugReporter.py`, `ebug_api.py`, a configuration for PhotoDirector
+  Android and iOS) "for the known bug page". `lib/known-bugs.ts` now follows it (project list, the report's three
+  status sets, S1 to S4, without the bugs new in the current version by its Moved-From and found-in-version checks);
+  the two PhotoDirector project lists were copied into `library/phd/product.json`. PowerDirector has no list yet, so
+  its reading leaves nothing out as new. The current version is worked out from the start dates, where the team's
+  configuration marks it by hand. The first crash readings were saved the same day from GA4 through iDelphiva
+  (crashes = `app_exception` events ÷ sessions per app version; the agent's choice of definition, to be confirmed):
+  each product's `profile/crash-rate.<platform>.md`.
+- **Count chips that filter (2026-12-10).** User, on the known-bugs counts (a screenshot of one wrapping run of
+  pills): "these should be clickable, and this formatting is bad, make sure the formatting is following the rule, if
+  there's no rule for this, search online for how this is generally handled and put them into the rule". No rule
+  covered counts above a list; the new section of `page-checks.md` is drawn from published chip and facet guidance,
+  and the shared `.cb-facets` / `.cb-chip` replaced the pills and the Severity and Status menus.
+- **Crash-free users, share of sessions and trends (2026-12-10).** User: "is there a better way to represent the
+  crash rate?", then "go ahead, build all of it" on four proposals: lead with crash-free users, headline the version
+  most users are on and the whole app, show each version's share of sessions and mute the tiny ones (12 crashes in
+  290 sessions had read as 4.14%, the worst row), and add a 28-day trend and a comparison of the current release
+  with the one before at the same days since launch. A target line was left out: the threshold is the team's.
+- **Known bugs as weekly points; crash trend periods (2026-12-10).** User: "known bug should use the attached zip
+  format, the visual representation should be similar to the crash rate line graph (per week etc.). the full list
+  should still be accessible but shouldn't be the main point. the list maybe should be a snapshot of when the new
+  point is added on the graph? crash rate should have week/month/year/all toggles". Known bugs became one point per
+  ISO week with the report's five figures and its forecast, each point keeping its list; the crash trend got the
+  four periods, with two years of weekly history read from GA4. Past known-bug weeks were not estimated: eCL has no
+  status history to rebuild them from, so the line starts on 2026-12-10.
+- **Known bugs are the current version's open bugs (2026-12-10).** User, on the weekly charts: "the bugs should be
+  open bugs for this current version"; asked which, chose every open bug in the version's eBug project (not only
+  the ones found in it, and not the report's known-issue rule) with the current version taken from the roadmap's
+  next GM (not the team's project list). The report's Moved-From and found-in-version checks and the PhotoDirector
+  project lists were removed with the rule they served; its weekly format, status sets and forecast stayed.
+- **The eBug report as the team's (2026-12-11).** User, with the team's report page for PowerDirector Android
+  (2026-12-08): "here's the ebug report that is currently implemented, dashboard's ebug report should be similar to
+  this". The page showed what the day before's choice had dropped: Current (the version's project, carried-over
+  bugs only), Others (the 16.x projects), each one's postponed, and the 17.0.0 bugs filed since the cycle began in
+  none of them. The report's rule and its Moved-From checks came back, the section took the report's five sections
+  and lists, and PowerDirector's project list, not in the repo, is inferred from that page (it reproduced the
+  page's Others 85 and Others_postpone 10 exactly). The chips and the single folded list were replaced.
+- **Monday snapshot; Released versions tab (2026-12-11).** User, on the eBug data: "since it should be the same as
+  the provided python file, make sure that the script snapshots the data every monday morning at 8am (so no need for
+  refresh button), and the data should be the same day as the dot (currently it's 12-07, but the data is from
+  12-11)". Then, on the six suggestions of a review artifact of the Dashboard (someone else's, 「PowerDirector Android
+  Dashboard 加強建議」): "all of them". Built: the Released versions tab (1), KPI thresholds and lights with the
+  review's two examples as defaults (2), the open-bug trend rebuilt from create and close times with the S1+S2 and
+  agent-found shares (3), crash-free D+7 and D+30 (4), and a reason per escaped bug (6). Not possible from what is
+  connected: fatal crashes apart from ANRs and top crashes linked to eBugs (5; GA4 has no such field, Crashlytics
+  and Play Console are not connected). FCS days and hotfix records are not in the repo either: GM days and later
+  patch versions stand in, and the page says so.
+- **A server the user started is theirs to restart (2026-12-11).** User, after several turns that each ended by
+  asking whether to restart the pages server on port 4386: "remember this in the repo, if it's a external server
+  (one that I manually opened in terminal), I'll always restart it myself, just tell me I need to do so when a
+  change requires it".

@@ -238,6 +238,10 @@ and the pass / fail / block reason, and Save works only on this computer:
 - **Save as approved table** writes `cases.csv`, archives the previous version to `history/v<N>.csv`
   (+ its requirements), updates `manifest.json`, and regenerates `cases.xlsx` / `cases.html`. Saving again from
   the same draft overwrites that same version.
+  **Roadmap link (user, 2026-12-09).** The first Save of a platform's table writes that platform's entry in the
+  feature's `release.json` (the version and the item titles as that platform's roadmap gives them, never the other
+  platform's), and every Save, and every run on a TR for a new version, ends with `node scripts/roadmap.ts <product>
+  links` showing no ERROR for it, so the Dashboard lists the table under the version its build is for.
 
 After the user says they saved, read `manifest.json` and `cases.csv` to confirm the version and case count, and
 report them. If the user pastes copied decisions instead of saving, apply them to the draft's rows, write the
@@ -298,7 +302,8 @@ CSV rather than asking the user to open the page. Never edit an approved `cases.
 | `references/ebugs.md` | Turning run failures into eBug drafts, the review page and filing |
 | `references/mui.md` | The MUI test: languages, translation sheet and tags, MUI rows, running them, MUI eBug tags |
 | `references/page-checks.md` | The formatting check every HTML page or artifact gets before hand-over |
-| the `whats-next` skill | Refreshing the Dashboard's 「To do」 summary: at the end of every completed run, and after a Save, filed eBugs, a QR or an AT conversion |
+| the `whats-next` skill | Refreshing the Dashboard's 「To do」 summary: at the end of every test on a device (a run, a recheck, an MUI run, a design check, a verification), and after a Save, filed eBugs, a QR or an AT conversion |
+| the `crash-rate` skill | The Dashboard's 「Crashes & known bugs」 tab: crash rates read from iDelphiva and saved, the product's open eBugs read from eCL |
 | `references/zh-copy.md` | The Traditional Chinese reading copy of a table and its Open questions |
 | `HISTORY.md` | Why a rule exists: the run, ticket or request that showed it. Not needed to do the work |
 

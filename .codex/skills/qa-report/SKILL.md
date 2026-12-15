@@ -19,6 +19,10 @@ one sanctioned way to report results on existing eBugs, and only when the user a
 comments, reopen tickets or edit a QR to "fix" something after saving (every save can append to every linked bug); a
 correction is a new request.
 
+**After a verification on a device (2026-12-10).** Once the TR's bugs were verified on a phone (and again once the
+QA Report is filed), the last step is the `whats-next` refresh of that product and platform's 「To do」 summary (one
+fresh subagent briefed "Refresh the To do summary of <product> <platform> per the whats-next skill"), as after every
+test on a device.
 ## Read first
 
 **The product's own rules:** `node scripts/profile.ts <product> qa-report`. A product's team may have its own QR

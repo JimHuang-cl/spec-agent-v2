@@ -20,7 +20,7 @@ None of this can be committed. Check it before the first segment; a new row that
 Made by `node library/pdr/reel-creator-opus/fixtures/make-media.ts [--m <s>] --push R5CXA1FBTFJ` into
 `~/.spec-agent-v2/reel-creator-opus/media/` (never committed), pushed 2026-12-04 to `/sdcard/Movies/rc-opus/` and
 `/sdcard/Pictures/rc-opus/`:
-- 42 photos `rc-photo-01 … 42` (1080 × 1920; 15–42 added in R1-b with `--photos 42`, since {N} = 40 needs {N} + 2),
+- 42 photos `rc-photo-01 … 42` (1080 × 1920; 15–42 added in R1-b with `--photos 42`, since {N} = 40 needs {N} + 2; remade by hand with ffmpeg on a grey base in the raw-commands test of 2026-12-09),
   `rc-photo-9000px.jpg` (9000 × 6000) and `rc-photo-heic.heic`.
 - Twelve 5-s clips `rc-vid-5s-01 … 12`, `rc-vid-3s`, `rc-vid-6s`, `rc-vid-1s`, `rc-vid-0.5s` (720 × 1280, 30 fps),
   `rc-vid-m-minus10` / `rc-vid-m` / `rc-vid-m-plus1` (made for {M} = 20 s: 10 s, 20 s, 21 s), `rc-vid-30min` (640 × 360,

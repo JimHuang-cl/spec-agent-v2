@@ -1,0 +1,47 @@
+# Dedupe — Reel Creator Opus Android MUI (17.0.0.2612041), 2026-12-10. Read only; nothing filed or commented.
+#
+# 1. Against the sister feature's unfiled MUI drafts (library/pdr/reel-creator-ai-transition/android/ebugs/2026-12-10-mui/):
+#    the same string on the same Reel Creator screens goes there, not into a second draft. The Opus walks ran on the same
+#    templates (Selfie Shake / Walking Shift) and screens, so no sister draft needed an Opus path added.
+ISS-RCAT-12	Home section titles clipped by the 62 px title box (every language)	TC-100 – TC-125
+ISS-RCAT-13	PLK template name 「Przesunięcie podczas chodze…」 truncated	TC-118
+ISS-RCAT-14	18 reel_creator_* strings untranslated in all 26 languages + TD-1 stale What is Reel Creator? body ([MUI])	TC-099, every walk
+ISS-RCAT-15	Send Feedback raw <font color> markup, ARA, TRK	TC-116, TC-119
+ISS-RCAT-16	Send Feedback asterisks white, PLK, FAR, HEB, SVE, DAN, NOR, UKR	TC-118, TC-120 – TC-125
+ISS-RCAT-17	CHS Feedback 你 / 您 (Opus TD-17)	TC-101
+ISS-RCAT-18	ESP tú / usted (Opus TD-19; TD-15)	TC-103
+ISS-RCAT-19	KOR 「?」 sheet vs page name (TD-3)	TC-104
+ISS-RCAT-20	DEU 「Reel-Creator」 vs 「Reel Creator」 (TD-7)	TC-105
+ISS-RCAT-21	FRA sheet title article, field 3 number (Opus TD-21, TD-22)	TC-106
+ISS-RCAT-22	ITA 「?」 sheet vs page name (TD-4)	TC-107
+ISS-RCAT-23	RUS title case, 「Выберите」 (Opus TD-24)	TC-108
+ISS-RCAT-24	NLD title case (Opus TD-25)	TC-110
+ISS-RCAT-25	IND 「Layanan Pelanggan」, 「Prom」 (Opus TD-27, TD-28)	TC-111
+ISS-RCAT-26	THA 「เรียงลำดับ」 (Opus TD-29)	TC-112
+ISS-RCAT-27	MAY CMS content in English, 「kami..」 (Opus TD-30)	TC-113
+ISS-RCAT-28	ESM Feedback field 1 in English, usted (TD-15)	TC-115
+ISS-RCAT-29	ARA 「لا يوجد」 (Opus TD-33); its credit-page plural is not on Opus's path (Free opens the Pro page)	TC-116
+ISS-RCAT-30	VIT consent line in English, 「Ko」, 「Mọi」 (Opus TD-35, TD-36)	TC-117
+ISS-RCAT-31	PLK 「opuścić?」 (Opus TD-38)	TC-118
+ISS-RCAT-32	TRK 「Medya yok」 (Opus TD-40)	TC-119
+ISS-RCAT-33	DAN title case (Opus TD-43)	TC-123
+ISS-RCAT-34	NOR title case (Opus TD-45)	TC-124
+ISS-RCAT-35	UKR 「?」 sheet vs page name (TD-5)	TC-125
+#
+# 2. Same-OS eCL tickets (kept off the drafts, overlay rule 7):
+DRA262612P0082	Template description over two lines cut with 「…」, no 「More」 (TC-019): ESP, ITA, RUS, PTB, NLD, IND, MAY, ESM, PLK, TRK (and UKR, see TC-125)	TC-103, TC-107 – TC-111, TC-113, TC-115, TC-118, TC-119
+DRA262611P0402	NAB 2026-12-01: shorter Launcher name than the feature pages is intended (PLK 「Filmowe rolki」, SVE 「Filmiska reels」)	TC-118, TC-122
+DRA262612P0085	Stock source row gettyimages | iStock | Premium, NAB: its 「Premium」 badge at the right edge is not raised	TC-118 – TC-125
+DRA262612P0081	Launcher / AI Magic card name from the CMS (「Cinematic Reel Creator」, SVE 「Cinematic Reel-skapare」 …)	TC-100 – TC-125
+#
+# 3. This batch's own entries (Pro page) searched with ecl_query.py bugs (59%, PowerDirector Pro, paywall, IAP, OFF,
+#    熱門, Popular, Privacy Policy, Terms of Service, watermark, Video Enhance, MUI) and `ecl_query.py dedupe upload/bodies.json`
+#    (dedupe-query.txt). Read and judged not duplicates: DRA262612P0076 (Black Friday notice opens the 59% page: flow, not
+#    text), DRA262608-0014 closed (FAR Pro badge alignment, Menu), DRA262611P0302 / P0304 / P0266 (New Year / Christmas Sale
+#    interstitial strings: another page), DRA262611P0309 NAB (sale tag 「57% OFF」 in English: the sale page's tag rule).
+#    No same-OS ticket on any drafted string or language.
+# Other OS: not searched (overlay rule 7).
+# ecl_query.py dedupe (dedupe-query.txt, 249 candidates): DRA262611P0318 closed (Cinematic Reel Danish photo-tips caption
+# breaks mid-word: another string, another screen), DRA262612P0136 (example video sound) — not duplicates. Also searched
+# "mid-word": DRA262612P0014 / P0015 (editor toolbar, foldable), DRA262611P0379 closed (UKR Image to Video button),
+# DRA262611P0002 / DRA262610P0244 (Mini Drama captions): none is the Pro page footer.

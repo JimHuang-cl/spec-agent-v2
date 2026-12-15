@@ -153,6 +153,19 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scrollbar-gutter:
 .cb-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(var(--cb-min, 240px), 100%), 1fr)); gap: var(--cb-gap, var(--sp-3)) }
 .cb-stack { display: flex; flex-direction: column; gap: var(--cb-gap, var(--sp-3)) }
 .cb-cluster > *, .cb-grid > *, .cb-stack > * { min-width: 0 }   /* a flex or grid item may shrink below its content */
+/* Count chips that filter a list (page-checks.md › Count chips that filter): .cb-facets holds one .cb-facet per
+   dimension (role="group", a .cb-facet-l label, then a .cb-cluster of .cb-chip buttons with the count in <b>). */
+.cb-facets { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--sp-2) var(--sp-4) }
+.cb-facet { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: baseline }
+.cb-facet-l { color: var(--muted); font-size: var(--fs-sm); line-height: 28px }
+.cb-chip { display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 0 12px; border: 1px solid var(--line); border-radius: var(--r-pill); background: var(--panel); color: var(--ink); font: inherit; font-size: var(--fs-sm); white-space: nowrap; cursor: pointer; transition: border-color var(--dur), background var(--dur) }
+.cb-chip b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--muted) }
+.cb-chip i { width: 8px; height: 8px; border-radius: var(--r-pill); flex: none }
+.cb-chip:hover:not(:disabled, [aria-pressed="true"]) { border-color: var(--muted) }
+.cb-chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--panel) } .cb-chip[aria-pressed="true"] b { color: inherit }
+.cb-chip:disabled { opacity: 0.5; cursor: default }
+@media (pointer: coarse) { .cb-chip { min-height: var(--tap) } .cb-facet-l { line-height: var(--tap) } }
+@media (max-width: 600px) { .cb-facets { grid-template-columns: minmax(0, 1fr) } .cb-facet { gap: 0 } .cb-facet-l { line-height: 1.5 } }
 .cb-scroll { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain }
 .cb-scroll:focus-visible { outline-offset: -2px }
 .cb-cq { container-type: inline-size }

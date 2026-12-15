@@ -33,3 +33,13 @@ switches are planned for a later build (user, 2026-10-28): recheck on each new b
 
 ⋯ › Send logs via... writes Logs.zip into the app's `tmp/`; pull it with Appium `mobile: pullFolder` on
 `@com.cyberlink.ios.powerdirector/tmp/`. The Documents path is refused on TestFlight builds.
+
+## KP-201 AI task lines in the iOS logs
+- kind: howto · platform: ios · use: run, ebug · tags: logs, credits, ai-task
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-4, O-6, O-13 (inbox I-070, I-073, I-093, I-094) · verified: 16.8.6 build 190051 (2026-12-10)
+
+Generation status and charges are in `cl_myedit*.txt` (MyEditServerAPI), not `cl_credit`: `createSession, category:
+<c> … "total_credit":N` (vgen = Image / Text to Video, vani = AI Anime Video, lts = AI Music, ttsp = Text to Speech,
+audio = Voice Changer, ani = AI Style Transfer), the apply line's `consumeTaskId` (`nil` for free tools and for vgen),
+`<task> downloadFile` when a result is fetched, and `status=Error errorCode=4000 desc=External Error` for a provider
+failure. A pattern on `cl_credit` or `consumeTaskId=\d` alone misses these charges.

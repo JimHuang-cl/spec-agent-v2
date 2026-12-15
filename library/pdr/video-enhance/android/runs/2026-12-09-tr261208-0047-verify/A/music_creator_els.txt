@@ -1,0 +1,94 @@
+LinearLayout | action_bar_root |  |  | 0,0,1080,2400
+FrameLayout | content |  |  | 0,0,1080,2400
+FrameLayout | full_screen_container |  |  | 0,88,1080,2177
+ImageView | action_back |  |  | 11,88,135,135
+TextView | title_music | Music |  | 146,88,788,135
+LinearLayout | creatorMusicSearchArea |  |  | 45,234,990,113
+ImageView | creatorMusicSearchIcon |  |  | 73,263,56,56
+TextView | creatorMusicSearchText | Search by keywords |  | 152,265,883,51
+HorizontalScrollView | tab_scroll_view |  |  | 0,347,1080,147
+LinearLayout | tab_container |  |  | 0,381,1080,113
+ViewGroup | tab_creator_music_sound_clip |  |  | 45,381,268,113 | selected
+TextView | creator_music | Creator Music |  | 45,384,268,107 | selected
+ViewGroup | tab_meta_sound |  |  | 347,381,287,113
+ImageView | icon_meta_sound_try |  |  | 347,406,65,31
+ImageView | tab_meta_sound_text |  |  | 426,415,152,45
+ImageView | tab_meta_sound_info |  |  | 589,415,45,45
+ViewGroup | tab_ai_music |  |  | 668,381,404,113
+ImageView | tab_ai_music_icon |  |  | 668,415,45,45
+TextView | tab_ai_music_text | AI Music Generator |  | 724,415,348,46
+ImageView | bottom_line_ai |  |  | 668,488,404,6
+LinearLayout | library_message_area |  |  | 0,494,1080,1771
+ViewGroup | album_area |  |  | 0,494,1080,1771
+FrameLayout | fragment_container |  |  | 0,562,1080,1212
+ImageView | first_icon |  |  | 46,562,56,56
+TextView | first_title | By Theme |  | 113,562,200,56
+TextView | first_see_all | See All |  | 921,565,113,51
+GridView | first_recycler_view |  |  | 46,652,988,414
+FrameLayout | library_unit_card_view |  |  | 46,652,306,173
+ImageView | library_unit_background |  |  | 46,652,306,173
+ImageView | library_unit_thumbnail |  |  | 46,652,306,173
+TextView | library_unit_caption | Travel |  | 69,668,93,46
+FrameLayout | library_unit_card_view |  |  | 386,652,306,173
+ImageView | library_unit_background |  |  | 386,652,306,173
+ImageView | library_unit_thumbnail |  |  | 386,652,306,173
+TextView | library_unit_caption | Epic |  | 409,668,65,46
+FrameLayout | library_unit_card_view |  |  | 726,652,306,173
+ImageView | library_unit_background |  |  | 726,652,306,173
+ImageView | library_unit_thumbnail |  |  | 726,652,306,173
+TextView | library_unit_caption | Daily Life |  | 749,668,140,46
+FrameLayout | library_unit_card_view |  |  | 46,859,306,173
+ImageView | library_unit_background |  |  | 46,859,306,173
+ImageView | library_unit_thumbnail |  |  | 46,859,306,173
+TextView | library_unit_caption | Party |  | 69,875,81,46
+FrameLayout | library_unit_card_view |  |  | 386,859,306,173
+ImageView | library_unit_background |  |  | 386,859,306,173
+ImageView | library_unit_thumbnail |  |  | 386,859,306,173
+TextView | library_unit_caption | Romance |  | 409,875,143,46
+FrameLayout | library_unit_card_view |  |  | 726,859,306,173
+ImageView | library_unit_background |  |  | 726,859,306,173
+ImageView | library_unit_thumbnail |  |  | 726,859,306,173
+TextView | library_unit_caption | Sports |  | 749,875,101,46
+ImageView | second_icon |  |  | 46,1100,56,56
+TextView | second_title | By Mood |  | 113,1100,177,56
+TextView | second_see_all | See All |  | 921,1103,113,51
+GridView | second_recycler_view |  |  | 46,1190,988,414
+FrameLayout | library_unit_card_view |  |  | 46,1190,306,173
+ImageView | library_unit_background |  |  | 46,1190,306,173
+ImageView | library_unit_thumbnail |  |  | 46,1190,306,173
+TextView | library_unit_caption | Happy |  | 69,1206,97,46
+FrameLayout | library_unit_card_view |  |  | 386,1190,306,173
+ImageView | library_unit_background |  |  | 386,1190,306,173
+ImageView | library_unit_thumbnail |  |  | 386,1190,306,173
+TextView | library_unit_caption | Chill |  | 409,1206,68,46
+FrameLayout | library_unit_card_view |  |  | 726,1190,306,173
+ImageView | library_unit_background |  |  | 726,1190,306,173
+ImageView | library_unit_thumbnail |  |  | 726,1190,306,173
+TextView | library_unit_caption | Warm |  | 749,1206,90,46
+FrameLayout | library_unit_card_view |  |  | 46,1397,306,173
+ImageView | library_unit_background |  |  | 46,1397,306,173
+ImageView | library_unit_thumbnail |  |  | 46,1397,306,173
+TextView | library_unit_caption | Energetic |  | 69,1413,143,46
+FrameLayout | library_unit_card_view |  |  | 386,1397,306,173
+ImageView | library_unit_background |  |  | 386,1397,306,173
+ImageView | library_unit_thumbnail |  |  | 386,1397,306,173
+TextView | library_unit_caption | Nostalgic |  | 409,1413,145,46
+FrameLayout | library_unit_card_view |  |  | 726,1397,306,173
+ImageView | library_unit_background |  |  | 726,1397,306,173
+ImageView | library_unit_thumbnail |  |  | 726,1397,306,173
+TextView | library_unit_caption | Playful |  | 749,1413,106,46
+ViewGroup | personal_area |  |  | 0,1774,1080,491
+ImageView | icon_profile |  |  | 45,1819,56,56
+TextView | tv_personal_library | Personal Library |  | 124,1814,380,67
+ViewGroup | audio_source_area |  |  | 45,1937,307,236
+ViewGroup | card_audio_source |  |  | 45,1937,307,170
+ImageView | icon_audio_source |  |  | 165,1988,68,68
+TextView | tv_audio | My Audio Sources |  | 50,2130,297,43
+ViewGroup | favorite_area |  |  | 386,1937,308,244
+ViewGroup | card_favorite |  |  | 386,1937,308,170
+ImageView | icon_favorite |  |  | 506,1988,68,68
+TextView | tv_favorite | Favorite |  | 474,2130,132,51
+ViewGroup | recent_area |  |  | 728,1937,307,244
+ViewGroup | card_recent |  |  | 728,1937,307,170
+ImageView | icon_recent |  |  | 848,1988,68,68
+TextView | tv_recent | Recently Played |  | 751,2130,261,51

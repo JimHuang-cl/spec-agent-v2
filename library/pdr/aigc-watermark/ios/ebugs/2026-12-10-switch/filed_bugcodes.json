@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "creator": "ETHAN_HSU",
+    "creators_read_back": [
+      "ETHAN_HSU"
+    ],
+    "token_owner": "",
+    "method": "api",
+    "tr": "TR261208-0048",
+    "server": "",
+    "version": "16.8.6",
+    "build": "190051",
+    "filed_on": "2026-12-10"
+  },
+  "bugs": [
+    {
+      "bugcode": "DRI261900P0008",
+      "short": "PDR-I 16.8.6 - [AIAgent] Settings: \"Remove AIGC Watermark\" switch is shown in Menu though 16.8.6 adds C2PA metadata only",
+      "status": "BugNeedReview",
+      "severity": 2,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-10T15:29:09",
+      "build": "190051",
+      "tr": "TR261208-0048",
+      "product": "PowerDirector Mobile for iOS",
+      "template": "PowerDirector iOS 16.8",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "16.8.6",
+      "bug_source": "QA",
+      "reproduce": "3/3",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Tap the Menu button on Home\n3. Scroll to 「Settings」\n4. Check the rows under 「Settings」\n\nResult:\nSettings shows the row 「Remove AIGC Watermark」 with a working switch (Off adds the AI label to saved results).\n摘要：設定中出現「Remove AIGC Watermark」開關且可切換（關閉時存檔會加上 AI 標籤）。\n{16.8.6_awa39_settings_switch.jpg}\n\nExpect Result:\n16.8.6 has no UI to switch the AIGC watermark: the row 「Remove AIGC Watermark」 is not shown.\n摘要：16.8.6 不應有可切換 AIGC 浮水印的 UI，不顯示此列。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nSpec Link: Jira PDRIOS-722, AIGC watermark and C2PA scope (16.8.6 ships the C2PA metadata only; Remus, 2026-12-10: 「不應該有UI可以切換，那是bug」) -\nhttps://cyberlinkcorp.atlassian.net/browse/PDRIOS-722\n<Claude Reviewed>",
+      "attachments": [
+        "16.8.6_awa39_settings_switch.jpg"
+      ],
+      "key": "AIGC-Watermark-Switch-01",
+      "iss": "ISS-AWA-39",
+      "feature": "AIGC-Watermark-Switch",
+      "problem_type": "Functional"
+    }
+  ],
+  "dispositions": {}
+}

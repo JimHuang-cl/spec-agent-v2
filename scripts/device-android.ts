@@ -31,6 +31,9 @@
 //                             script reads is matched against the Design screens still to capture, and a match is saved
 //                             as `design` would (one `design: captured …` line)
 //   shot NAME                 save <run dir>/screenshots/NAME.png (device pixels; adb screencap when no session)
+//   look NAME [NAME…] [--crop Y1-Y2] [--h PX]
+//                             one small JPEG of those screenshots side by side (cropped to rows Y1–Y2, PX high, default
+//                             900) → screenshots/look/<names>.jpg: read it in place of the full PNGs (lib/look.ts)
 //   record start [max s] | record stop NAME
 //                             screen recording around a gesture (default limit 180 s) → <run dir>/recordings/NAME.mp4;
 //                             sample frames on the computer with ffmpeg (run-android.md, *Judging a drag*)
@@ -38,11 +41,13 @@
 //   texts [NAME]              the visible on-screen strings only (text and content-desc, ids dropped, duplicates merged),
 //                             top to bottom; with NAME also screenshots/NAME.png + NAME.txt
 //   source                    print the page source XML (UiAutomator2 hierarchy, bounds="[x1,y1][x2,y2]")
-//   tap X Y | hold X Y [s]    tap / long-press at pixels
+//   tap X Y | hold X Y [s]    tap / long-press at pixels; [--on A|B] presses only when the element under the spot
+//                             (id, text, content-desc, or the clickable around it) contains A or B, else fails unpressed
 //   burst X Y [n]             n rapid taps (default 10) in one touch action
 //   id NAME | lbl TEXT        tap element by resource-id / first element whose text or content-desc contains TEXT
 //   drag X1 Y1 X2 Y2 [ms]     finger drag
-//   fingerdrag X1 Y1 X2 Y2 [steps]  drag sent as adb `input motionevent` DOWN, STEPS moves (default 10), UP: use it
+//   fingerdrag X1 Y1 X2 Y2 [steps] [--then X Y …]  drag sent as adb `input motionevent` DOWN, STEPS moves (default 10), UP
+//                             (--then: more points in the same touch, STEPS moves each, for back-and-forth drags): use it
 //                             when `drag` is taken as a tap (text that scrolls inside its own box)
 //   twotap X1 Y1 X2 Y2 [n]   two fingers tapped together n times (default 1)
 //   pinch X Y FROM TO [ms]    two fingers on a horizontal line through (X, Y), FROM → TO pixels apart (TO > FROM zooms in)
@@ -66,9 +71,14 @@
 //   build                     installed app versionName / versionCode / last update time
 //   logcat start|stop|status  background capture of the app's logcat (main, system, crash buffers, app uid only) into
 //                             <run dir>/logs/.live/; the phone's ring buffer holds only ~1 MB, so start it at the
-//                             segment start or the early lines are gone by the pull
-//   pull-logs [SEGMENT]       into <run dir>/logs/<SEGMENT>-<YYYYMMDD-HHMMSS>/: the live logcat capture so far (rotated,
-//                             capture keeps running), a dump of the ring buffer, and the app's log files on shared
+//                             segment start or the early lines are gone by the pull. `start` first stops any capture
+//                             of this phone left running by an earlier run folder (2026-12-11: eight were found
+//                             writing for up to 6 days); `stop --all` stops every capture of this phone; `status`
+//                             also lists them
+//   pull-logs [SEGMENT] [--end]
+//                             into <run dir>/logs/<SEGMENT>-<YYYYMMDD-HHMMSS>/: the live logcat capture so far (rotated,
+//                             capture keeps running; with --end it is stopped instead: the run's last segment, a
+//                             phase wrap-up, a stop), a dump of the ring buffer, and the app's log files on shared
 //                             storage when it wrote any; prints a summary (failures, toasts, crash lines)
 //   wait SECONDS              sleep (keeps the session alive with a status call)
 //   waitfor "A|B" [--gone] [--bottom] [--fail "X|Y"] [--timeout S] [--every S]
@@ -107,7 +117,8 @@ import { execFileSync, spawn } from 'node:child_process';
 import { homedir } from 'node:os';
 import { basename, join } from 'node:path';
 import { productValue } from './lib/feature-config.ts';
-import { BLOCKER, env, logAction, logActivity, runRecipe, sleep, stamp, webdriver, type ActionEl } from './lib/device-common.ts';
+import { look } from './lib/look.ts';
+import { BLOCKER, env, logAction, logActivity, onMatches, runRecipe, sleep, stamp, takeOn, webdriver, type ActionEl } from './lib/device-common.ts';
 import { armWatch, blankShot, saveCapture, settledCapture, stateMismatch, watchSource } from './lib/design-watch.ts';
 import { keyboardInSource } from './lib/design-match.ts';
 import { compactViews, dumpViews, secureShot, viewdumpProblem } from './lib/android-views.ts';
@@ -336,7 +347,27 @@ async function elementByIdOrText(name: string) {
 }
 // dumpsys prints userId= up to Android 13, appId= from 14 (the Samsung A53 on 15)
 function uid() { const m = /(?:userId|appId)=(\d+)/.exec(sh(`dumpsys package ${PKG} 2>/dev/null | grep -m1 -E 'userId=|appId='`)); if (!m) throw new Error(`${PKG} is not installed`); return m[1]; }
-const logcatRunning = () => { if (!existsSync(LOGCAT_PID)) return 0; const pid = +readFileSync(LOGCAT_PID, 'utf8'); try { process.kill(pid, 0); return pid; } catch { return 0; } };
+// The pid file can outlive its capture (and its pid be reused): it counts only while that pid is one of our captures.
+const logcatRunning = () => { if (!existsSync(LOGCAT_PID)) return 0; const pid = +readFileSync(LOGCAT_PID, 'utf8'); return phoneCaptures().some(c => c.pid === pid) ? pid : 0; };
+// Every capture startLogcat spawned for this phone, whichever run folder it writes to: the adb command line is ours
+// alone (`-T 1 --uid=`), so a match is a capture this script started. Its file is read from lsof when it can be.
+function phoneCaptures(): { pid: number; file: string }[] {
+  const ps = execFileSync('ps', ['-axo', 'pid=,command='], { encoding: 'utf8' });
+  const sn = serial(); const out: { pid: number; file: string }[] = [];
+  for (const l of ps.split('\n')) {
+    const m = /^\s*(\d+)\s+(.*)$/.exec(l);
+    if (!m || !/\badb\b/.test(m[2]) || !m[2].includes(`-s ${sn} logcat -b main,system,crash -v threadtime,year -T 1 --uid=`)) continue;
+    let file = '';
+    try { file = /\s(\/\S+\.txt)\s*$/m.exec(execFileSync('lsof', ['-a', '-p', m[1], '-d', '1'], { encoding: 'utf8' }))?.[1] ?? ''; } catch {}
+    out.push({ pid: +m[1], file });
+  }
+  return out;
+}
+function stopCaptures(keep = 0) {
+  const stopped = phoneCaptures().filter(c => c.pid !== keep);
+  for (const c of stopped) { try { process.kill(c.pid); } catch {} if (c.file) try { unlinkSync(join(c.file, '..', 'logcat.pid')); } catch {} console.log(`stopped leftover capture pid ${c.pid}${c.file ? ` → ${c.file}` : ''}`); }
+  return stopped.length;
+}
 function startLogcat() {
   mkdirSync(LIVE, { recursive: true });
   const file = join(LIVE, `logcat-${stamp()}.txt`); const fd = openSync(file, 'a');
@@ -440,6 +471,7 @@ switch (cmd) {
     console.log(p);
     return p;
   }
+  case 'look': console.log(look(runDir, rest)); break;
   case 'record': {
     // Screen recording for rows judged during a gesture (Preview following a drag, motion): one screenshot taken with
     // the finger down shows one moment, not lag (video-enhance REQ-015, 2026-11-12). `record start` before the
@@ -474,8 +506,20 @@ switch (cmd) {
       console.log(`→ screenshots/${rest[0]}.png/.txt`); }
     break;
   }
-  case 'tap': await hitAt(+rest[0], +rest[1]); await tapAt(+rest[0], +rest[1]); console.log('tapped', rest[0], rest[1]); break;
-  case 'hold': await hitAt(+rest[0], +rest[1]); await mobile('longClickGesture', { x: +rest[0], y: +rest[1], duration: Math.round(+(rest[2] ?? 1.5) * 1000) }); console.log('held'); break;
+  case 'tap': case 'hold': {
+    // `--on A|B`: press only when the element under the spot matches (the page source is read for the action log
+    // anyway, so the check costs no time); otherwise nothing is pressed and the step fails (a `do` stops there).
+    const { args: r, on } = takeOn(rest); const [x, y] = [+r[0], +r[1]];
+    await hitAt(x, y);
+    if (on !== undefined && !onMatches(on, [hitEl?.id, hitEl?.text, hitEl?.desc, hitEl?.label, hitEl?.cls, hitEl?.click?.id, hitEl?.click?.text, hitEl?.click?.desc, hitEl?.click?.label])) {
+      const what = hitEl ? [hitEl.id, hitEl.text, hitEl.desc, hitEl.click?.label].filter(Boolean).join(' | ') || hitEl.cls : hitNote ?? 'nothing';
+      hitEl = hitNote = undefined;
+      throw new Error(`not pressed: the spot ${x},${y} holds ${what}, not "${on}"`);
+    }
+    if (cmd === 'tap') { await tapAt(x, y); console.log('tapped', x, y); }
+    else { await mobile('longClickGesture', { x, y, duration: Math.round(+(r[2] ?? 1.5) * 1000) }); console.log('held'); }
+    break;
+  }
   case 'burst': {
     const [x, y] = rest.map(Number); const n = +(rest[2] ?? 10); const acts: unknown[] = [{ type: 'pointerMove', duration: 0, x, y }];
     for (let i = 0; i < n; i++) acts.push({ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 40 }, { type: 'pointerUp', button: 0 }, { type: 'pause', duration: 90 });
@@ -490,14 +534,21 @@ switch (cmd) {
   case 'fingerdrag': {
     // One `input motionevent` per step (~100 ms apart) reads as a real finger; Appium's one-shot drag and `input swipe`
     // are taken as taps by some views (AI Mini Drama description box opened its editor instead of scrolling, 2026-10-30).
-    const [x1, y1, x2, y2, n] = rest.map(Number);
+    // `--then X Y` (repeatable) goes on to further points in the same touch (a back-and-forth drag, run-android.md
+    // *Judging a drag*), each leg in STEPS moves.
+    const pts: number[][] = []; const args: number[] = [];
+    for (let i = 0; i < rest.length; i++) { if (rest[i] === '--then') { pts.push([+rest[i + 1], +rest[i + 2]]); i += 2; } else args.push(+rest[i]); }
+    const [x1, y1, x2, y2, n] = args;
     const steps = Math.max(2, n || 10);
-    const moves = Array.from({ length: steps }, (_, i) => {
-      const t = (i + 1) / steps;
-      return `input motionevent MOVE ${Math.round(x1 + (x2 - x1) * t)} ${Math.round(y1 + (y2 - y1) * t)}`;
-    });
-    sh([`input motionevent DOWN ${x1} ${y1}`, ...moves, `input motionevent UP ${x2} ${y2}`].join('; '));
-    console.log('finger-dragged', steps, 'steps'); break;
+    const legs = [[x1, y1], [x2, y2], ...pts];
+    const moves: string[] = [];
+    for (let l = 1; l < legs.length; l++) {
+      const [ax, ay] = legs[l - 1], [bx, by] = legs[l];
+      for (let i = 0; i < steps; i++) { const t = (i + 1) / steps; moves.push(`input motionevent MOVE ${Math.round(ax + (bx - ax) * t)} ${Math.round(ay + (by - ay) * t)}`); }
+    }
+    const [ex, ey] = legs.at(-1)!;
+    sh([`input motionevent DOWN ${x1} ${y1}`, ...moves, `input motionevent UP ${ex} ${ey}`].join('; '));
+    console.log('finger-dragged', moves.length, 'steps'); break;
   }
   case 'twotap': {
     // Two fingers down and up together, n times (default 1): the AI Mini Drama debug-info switch is a two-finger tap
@@ -668,20 +719,36 @@ switch (cmd) {
   }
   case 'logcat': {
     const sub = rest[0] ?? 'status'; const pid = logcatRunning();
-    if (sub === 'status') { console.log(pid ? `running (pid ${pid}) → ${readFileSync(join(LIVE, 'current'), 'utf8')}` : 'not running'); break; }
-    if (sub === 'stop') { if (pid) { process.kill(pid); try { unlinkSync(LOGCAT_PID); } catch {} } console.log(pid ? `stopped (pid ${pid})` : 'not running'); break; }
-    if (sub === 'start') { if (pid) { console.log(`already running (pid ${pid})`); break; } console.log(`capturing → ${startLogcat()}`); break; }
+    if (sub === 'status') {
+      console.log(pid ? `running (pid ${pid}) → ${readFileSync(join(LIVE, 'current'), 'utf8')}` : 'not running');
+      const others = phoneCaptures().filter(c => c.pid !== pid);
+      for (const c of others) console.log(`  other capture of this phone: pid ${c.pid}${c.file ? ` → ${c.file}` : ''} (\`logcat stop --all\`)`);
+      break;
+    }
+    if (sub === 'stop') {
+      if (pid) { process.kill(pid); try { unlinkSync(LOGCAT_PID); } catch {} }
+      console.log(pid ? `stopped (pid ${pid})` : 'not running');
+      if (rest.includes('--all')) stopCaptures();
+      break;
+    }
+    if (sub === 'start') {
+      stopCaptures(pid);
+      if (pid) { console.log(`already running (pid ${pid})`); break; }
+      console.log(`capturing → ${startLogcat()}`); break;
+    }
     throw new Error('logcat start|stop|status');
   }
   case 'pull-logs': {
     // The live capture so far (rotated: a new capture file starts at once), the ring buffer (app uid, may overlap
     // the capture), and any log files the app wrote on shared storage.
-    const name = [rest[0], stamp()].filter(Boolean).join('-');
+    const end = rest.includes('--end'); const seg = rest.find(a => a !== '--end');
+    const name = [seg, stamp()].filter(Boolean).join('-');
     const dir = join(runDir, 'logs', name); mkdirSync(dir, { recursive: true });
     const pid = logcatRunning();
     if (pid) {
       const cur = readFileSync(join(LIVE, 'current'), 'utf8'); process.kill(pid); try { unlinkSync(LOGCAT_PID); } catch {}
-      await sleep(0.5); renameSync(cur, join(dir, 'logcat-live.txt')); startLogcat();
+      await sleep(0.5); renameSync(cur, join(dir, 'logcat-live.txt'));
+      if (end) console.log('live capture stopped (--end)'); else startLogcat();
     } else console.log('(no live logcat capture: run `logcat start` at the segment start; only the ring buffer is pulled)');
     writeFileSync(join(dir, 'logcat-buffer.txt'), adb(['logcat', '-d', '-b', 'main,system,crash', '-v', 'threadtime,year', `--uid=${uid()}`]));
     for (const remote of APP_LOG_DIRS) {

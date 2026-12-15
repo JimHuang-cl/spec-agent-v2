@@ -1,0 +1,5 @@
+FrameLayout | description_area |  |  | 45,1800,990,211
+ViewGroup | regenerate_area |  |  | 45,1800,990,211
+TextView | description_title | Опис |  | 79,1834,91,53
+TextView | description_content | Gracefully moves a hand to gently brush through the hair |  | 79,1896,551,79
+TextView | regenerate_button | Перегенерувати |  | 675,1834,326,79

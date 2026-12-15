@@ -1,0 +1,110 @@
+{
+  "Q-1": {
+    "state": "not-reached",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The fresh-install value cannot be observed: PowerDirector cannot be reinstalled on the QA iPhone (TC-008 Blocked test-data). Restart persistence holds (TC-007 Pass). Android filed its answer as DRA262611P0227 (other OS, not this table's)."
+  },
+  "Q-2": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The switch is free for every tier: Free, Pro and Pro+ (Pink [0] IAP) all show and toggle it with no paywall (TC-001 – TC-006 Pass). Assumption holds; no row changes."
+  },
+  "Q-3": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "A video's label follows the 12% rule: Text to Video saves at 1080 × 1920 and 1920 × 1080 carry an 86 px badge with 22 px margins = 130 px top-left at 0.0 / 1.9 s, none at 2.1 s (TC-012, TC-013 Pass). Assumption holds."
+  },
+  "Q-4": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "Image Save follows the switch: Text to Image and AI Art saves are labelled Off and unlabelled On, one CyberLink manifest each (TC-047, TC-048, TC-050, TC-051 Pass). The Instagram share rows (TC-052, TC-053) were Blocked (Instagram not signed in), so share is assumed from Save."
+  },
+  "Q-6": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "KF-011 (DRA262611P0229 / P0222 QA Propose Won't Fix): no music 「AIGC Watermark」 dialog, switch Off or On, from all four entries (TC-054, TC-056, TC-310, TC-316, TC-322; TC-055, TC-311, TC-317, TC-323 Blocked). Rows TC-054 – TC-056, TC-126 and the music entry rows change at the next draft."
+  },
+  "Q-7": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The export dialog opens on 「Export」 over the editor only with the switch Off and AI content; Cancel stays in the editor; a non-AI project exports with no dialog or label (TC-081, TC-083, TC-084, TC-126 steps 4–5 Pass). Assumption holds."
+  },
+  "Q-8": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "No music dialog exists (KF-011), so there is no music 「Don't show again」 to share; TC-126 Blocked (question) with its steps 4–5 run: the export dialog still opened unticked. The export dialog's own tick silences the next export, which still carries the label (TC-127 Pass, one-way on the QA iPhone, O-36). TC-126 is dropped or rewritten at the next draft."
+  },
+  "Q-9": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The label goes on the project's first two seconds wherever the AI clip is: a 5 s non-AI clip then AI Anime exports with the label only at 0–2 s on the non-AI clip (TC-080 Pass). Assumption holds."
+  },
+  "Q-10": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The editor preview never shows the AI label, switch Off or On, from any timeline tool or entry (TC-063, 066, 069, 072, 075, 270, 275, 280, 285, 290, 295, 300, 305 Fail question), and the TR261208-0048 RD note says previews stay badge-free. The assumption does not hold: these rows' preview step changes to 「no label in the preview」 at the next draft. (Android filed the same question as DRA262611P0224, other OS.)"
+  },
+  "Q-11": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "On 16.8.6 the video and image items are My Artwork results as assumed, except: AI Storytelling keeps its result in its own history with Export (O-10); Talking Avatar is reached from the editor's AI Magic, not the AI Magic tab; Video Object Removal is offered, labelled and signed (O-11, against KF-012); AI Cartoon / AI Sketch from the Launcher open the editor's AI Style Transfer panel and their results stay in the editor (TC-260, TC-265 Fail question); the per-tool controls are named 「Save Result」, 「Add to Timeline」, 「Full Edit」 (O-1, O-10). Rows change at the next draft."
+  },
+  "Q-12": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "Every saved image and video result carries one CyberLink manifest, no provider manifest and no ingredient, whatever the sheet line (TC-088 – TC-120 Pass where the model is offered). Songs are the exception: one Google LLC manifest (drafted as ISS-AWA-35)."
+  },
+  "Q-14": {
+    "state": "not-reached",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The PM 「AIGC Watermark Spec.pptx」 has still not been supplied; the device rows follow the Figma rules (TC-009 – TC-013 Pass)."
+  },
+  "Q-16": {
+    "state": "not-reached",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "No result under 2 s on 16.8.6: the shortest saved video was about 4 s (Vidu Q3 / Veo 3.1 4 s). Needs a tool or model that returns a result under 2 s."
+  },
+  "Q-17": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "Answered by the Android table's runs (R3, R5): Android has the feature in 16.9.0 with the same rules (Jira PDRA-649). No iOS row changes."
+  },
+  "Q-19": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "The export follows the switch: an Image to Video result never saved Off (Custom 5), opened in 「Full Editor」, exports with the label Off (TC-082) and none On (TC-155). Assumption holds."
+  },
+  "Q-20": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "KF-011: the music dialog is not made (QA Propose Won't Fix, PM to update the spec); no dialog from any entry on 16.8.6. Songs exported in a project get the dialog and label (TC-060, TC-061 Pass). Rows change at the next draft as Q-6."
+  },
+  "Q-22": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "Every place the sheet lists exists on 16.8.6 except: Video Edit by Chat is not under the Video / PIP Video toolbars' Effects (first-layer button, TC-167, TC-172; TC-168 – 171, 173 – 176 Blocked), Cinematic Reel Creator is on the Photo / PIP Photo toolbars' first layer (TC-192, TC-197), 「AI Remove」 is labelled 「Object Removal」, the PIP Tools item reads 「Text to Image」, the editor completion banner shows only for AI Anime Video (TC-331, O-25), and the Launcher has more entries than requirements.md lists (TC-156). Per the user (R2-h brief) these are table questions: the rows follow the app at the next draft, not eBugs."
+  },
+  "Q-24": {
+    "state": "determined",
+    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
+    "at": "2026-12-10",
+    "note": "A project with no AI content (clip + text + sticker) exports with no C2PA manifest (TC-334, 「No claim found」), which matches the assumption that nothing is required of it and the TR's RD note (signing on eligible saves). TC-334's 「Fail (question) for PM」 wording changes to a Pass on 「no manifest」 at the next draft."
+  }
+}

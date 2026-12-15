@@ -8,16 +8,16 @@
 // Time and usage per phase and segment: wall / test / idle (gaps over 15 min) from each run folder's activity points
 // (same as `run-log.ts time`); Claude tokens from each run folder's tokens.jsonl, which every build tops up from this
 // machine's transcripts (sessions naming the run folder, inside its active spans; lib/run-ledger.ts);
-// plan usage in % of a 1× Pro user's limits (the pages show it as % of a 6.25× Team seat, the 1× figure small: user
-// 2026-12-08, CB_SEAT in page-shared.js.tpl). Primary figure: "est. from token rate" = the row's weighted tokens (API
+// plan usage, shown only as % of a 6.25× Team seat (user, 2026-12-10: no other size on any page; the template divides
+// the stored unit, plan-% × proMultiplier, by CB_SEAT in page-shared.js.tpl). Primary figure: "est. from token rate" = the row's weighted tokens (API
 // price ratios: input 1, cache write 1.25, cache read 0.1, output 5) × a rate calibrated in
 // library/usage-calibration.json, one file for every feature and platform ({ basis: phase id, fiveHourPct, seat, source, weekPerFiveHour, basisWeightedTokens? }):
 // basisWeightedTokens carries the basis phase's weighted tokens when it ran on another platform (Android borrows iOS P1). rate = fiveHourPct ×
 // seat ÷ the basis phase's weighted tokens. Weekly (rough) = that × weekPerFiveHour, or, when null, × the weekly ÷
 // 5-hour ratio of the latest seat's readings. Secondary: "account total (shared)" from runs/usage.jsonl snapshots
 // (usage-log.ts): the account's increments during the active time. Each snapshot carries its account's seat size
-// (proMultiplier, 1 Team seat = 6.25× Pro; a row without one inherits the previous row's, else 1); Pro-% = plan-% ×
-// that value, and a seat change marks an account switch (no window spans it). Other users of a shared account are
+// (proMultiplier: 6.25 on every new reading, another value on older rows; a row without one inherits the previous
+// row's); stored unit = plan-% × that value, and a change of it marks an account switch (no window spans it). Other users of a shared account are
 // invisible to these transcripts, so the account figure is only an upper bound.
 // The page leads with the current run and puts earlier runs (their phases and time / usage table) after it. Current =
 // phases.json's "current" list when set, else the newest phase marked "round": true and every phase after it, else
@@ -47,7 +47,7 @@ const ROOT = join(import.meta.dirname, '..');
 const base = join(ROOT, 'library', feature, platform);
 const runsDir = join(base, 'runs');
 
-// fiveHour / weekly: account increments during the active time (Pro-%); models: message count per model ID.
+// fiveHour / weekly: account increments during the active time (stored unit: plan-% × proMultiplier); models: message count per model ID.
 type Stat = { first: number; last: number; test: number; idle: number; gaps: number; tokens: U; models: Record<string, number>; fiveHour: number; weekly: number; covered: boolean; approx: boolean };
 const newStat = (): Stat => ({ first: Infinity, last: -Infinity, test: 0, idle: 0, gaps: 0, tokens: zero(), models: {}, fiveHour: 0, weekly: 0, covered: false, approx: false });
 
@@ -156,7 +156,7 @@ function buildData() {
     }
   }
   for (const g of idles) for (const s of [st(g.phase), st(`${g.phase}/${g.seg}`)]) { s.idle += g.b - g.a; s.gaps++; }
-  // Plan usage, in Pro-% (plan-% × the snapshot's seat size). Account figure: each increment the run overlaps, split
+  // Plan usage, in the stored unit (plan-% × the snapshot's proMultiplier; the page shows it ÷ 6.25). Account figure: each increment the run overlaps, split
   // between its phases (and segments) by their weighted tokens inside it (active time if none).
   const { snaps, seatAssumed, readings } = readSnaps(runsDir);
   const total = { fiveHour: 0, weekly: 0, outside5: 0, outsideW: 0, approx: false };
@@ -175,7 +175,7 @@ function buildData() {
       for (const s of [st(sp.phase), st(`${sp.phase}/${sp.seg}`)]) { s[key] += pro * by[i] / sum; s.covered = true; s.approx ||= inc.approx; }
     });
   }
-  // Token-rate estimate. rate = the calibrated 5-hour Pro-% ÷ the basis phase's weighted tokens; the weekly ratio as
+  // Token-rate estimate. rate = the calibrated 5-hour figure (stored unit) ÷ the basis phase's weighted tokens; the weekly ratio as
   // lib/usage-estimate.ts weeklyRatio() explains.
   const cal = readCalibration(runsDir);
   const basisW = cal ? (stat[cal.basis] ? weight(stat[cal.basis].tokens) : cal.basisWeightedTokens ?? 0) : 0;

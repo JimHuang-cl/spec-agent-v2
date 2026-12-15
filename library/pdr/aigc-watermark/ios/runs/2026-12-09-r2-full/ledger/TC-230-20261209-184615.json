@@ -1,0 +1,38 @@
+[
+ {
+  "time": "2026-12-09 18:38",
+  "credits": "-10",
+  "feature": "Talking Avatar",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 18:22",
+  "credits": "-40",
+  "feature": "AI Anime Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 18:18",
+  "credits": "-40",
+  "feature": "AI Anime Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 18:12",
+  "credits": "-40",
+  "feature": "AI Anime Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 18:04",
+  "credits": "-25",
+  "feature": "Text to Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-09 17:54",
+  "credits": "+25",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ }
+]

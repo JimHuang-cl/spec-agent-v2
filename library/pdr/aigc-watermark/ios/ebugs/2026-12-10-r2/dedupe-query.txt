@@ -1,0 +1,41 @@
+
+3 of 5 entries have a possible duplicate (overlap >= 34%, or a shared quoted label / rare phrase, marked !). Judge each one yourself — wording varies, so this ranks candidates, it does not decide.
+2 candidate(s) were declined (NAB / Won't Fix / Not Reproducible). Resolve each before filing.
+
+[AIGC-Watermark-R2-01] PDR-I 16.8.6 - [AIAgent] Video Edit by Chat: Happy Horse charges 108 for a 6 s clip under "Charge 8 credits per second"
+      feature='Video Edit by Chat'  labels=['charge 8 credits per second']  terms=['Video Edit by Chat']  searched 139 candidate(s)
+    ! 20%  closed    DRI261871-0014  PDR-I 16.6.5 - Video Edit by Chat: The "Create Zero Gravity" and "Add UFO" inspiration g
+              shares label "happy horse"
+              why Close: old ASP ticket, no comment API — `bug DRI261871-0014 --log`
+
+[AIGC-Watermark-R2-02] PDR-I 16.8.6 - [AIAgent] AI Music Generator: Generated songs carry Google's C2PA manifest instead of CyberLink's
+      feature='AI Music Generator'  terms=['AI Music Generator', 'Music Generator']  searched 184 candidate(s)
+    ! 12%  REJECTED  DRI251692-0008  PDR-I 15.0.0 - [UX] AI Music Generator: The music file name generated at different times
+              shares label "generated"
+              ⚠ Won't Fix — RD/PM already declined this. Filing again re-raises that decision: read its status log, and only refile with new grounds (e.g. a newer spec) cited against DRI251692-0008.
+              why Won't Fix: old ASP ticket, no comment API — `bug DRI251692-0008 --log`
+    ! 12%  REJECTED  DRI241667-0014  PDR-I 14.7.0 - [UX]AI Music Generator(My AI Music): Show "Generated" and "Downloaded" fo
+              shares label "generated"
+              ⚠ Won't Fix — RD/PM already declined this. Filing again re-raises that decision: read its status log, and only refile with new grounds (e.g. a newer spec) cited against DRI241667-0014.
+              why Won't Fix: old ASP ticket, no comment API — `bug DRI241667-0014 --log`
+
+[AIGC-Watermark-R2-03] PDR-I 16.8.6 - [AIAgent][UX] Image to Video: Finished results are written to Photos without tapping Save
+      feature='Image to Video'  terms=['Image to Video']  searched 570 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R2-04] PDR-I 16.8.6 - [AIAgent] AI Cartoon: A style that times out leaves the photo unchanged with no error message
+      feature='AI Cartoon'  terms=['AI Cartoon', 'Cartoon']  searched 57 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R2-05] PDR-I 16.8.6 - [AIAgent] AI Anime Video: Leaving trim after Generate keeps 40 credits; Error task's Retry does nothing
+      feature='AI Anime Video'  terms=['AI Anime Video', 'Anime Video']  searched 319 candidate(s)
+    ! 22%  closed    DRI231561-0006  PDR-I 13.1.0 - Shortcut(AI Anime Video): "Resume upload" and "Retry" buttons cannot be u
+              shares label "retry"
+              why Close: old ASP ticket, no comment API — `bug DRI231561-0006 --log`
+    ! 22%  OPEN      DRI231559-0020  PDR-I 13.1.0 - Shortcut(AI Anime Video): There is an error task in Recent Tasks (2000000
+              shares phrase "error task"
+    ! 11%  closed    DRI231559-0003  PDR-I 13.1.0 - Shortcut(AI Anime Video): Display "Retry" for anime video that failed to 
+              shares label "retry"
+              why Close: old ASP ticket, no comment API — `bug DRI231559-0003 --log`
+
+== Open in the pool on 16.8.6: 0 ticket(s) of 1258 searched. Judge every entry against each one; the ranking above misses rewordings.

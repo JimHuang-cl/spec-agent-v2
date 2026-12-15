@@ -1,0 +1,20 @@
+Filing as Creator: ETHAN_HSU
+  Creator verified — last filed DRI261900P0007 on 2026-12-10
+  Template 「PowerDirector iOS 16.8」 (23156) = the TR's template
+Format check: PDR-I 16.8.6
+
+1 bug(s) checked — 0 error(s), 0 warning(s)
+Format OK — clear to file.
+
+[AIGC-Watermark-Switch-01] created DRI261900P0008
+  DRI261900P0008  sev 2  RD  BugNeedReview  build 190051  by ETHAN_HSU
+
+created 1 · skipped 0 · failed 0
+
+Read-back (Status: OK is not proof — Version has been seen not to persist):
+  DRI261900P0008  sev 2  RD  BugNeedReview  build 190051  by ETHAN_HSU
+
+Required fields the API cannot set — fill them on each ticket's web edit form:
+  DRI261900P0008  OS Language (Traditional Chinese / English / 9 Languages / 24 Languages / Japanese / Korean)
+
+Attachments are NOT part of create — upload them with `ecl_if3.py upload <BugCode> <files…>` (SKILL.md → IF3 attachments over the API).

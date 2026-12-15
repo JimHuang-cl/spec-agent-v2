@@ -1,0 +1,7 @@
+# 17.0.0.2612081 DRA262611P0089 — Samsung SM-A5360, Add Media taps
+# The toast is not in the app's logcat; UiAutomator2 recorded it (adb logcat, appium tag) at the two taps:
+12-09 17:57:57.721 I appium  : Adding toast message to root: This video is too short. Try to import another one.   (tap on ve-000050-720p30.mp4, 0.500 s)
+12-09 17:58:11.184 I appium  : Adding toast message to root: This video is too short. Try to import another one.   (tap on ve-000090-720p30.mp4, 0.900 s)
+# ffprobe of the files pulled from the phone: ve-000050 0.500 s, ve-000090 0.900 s, ve-000100 1.000 s, TC307-nonmp4.mkv (Matroska)
+2026-12-09 17:58:19.121  4201  4201 I VRI[VideoEnhanceSetupActivity]@537dd4e: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) relayoutAsync=false req
+2026-12-09 18:00:24.695  4201  4201 I VRI[VideoEnhanceSetupActivity]@a9d3321: Relayout returned: old=(0,0,1080,2400) new=(0,0,1080,2400) relayoutAsync=false req

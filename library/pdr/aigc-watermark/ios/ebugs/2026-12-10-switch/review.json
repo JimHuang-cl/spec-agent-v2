@@ -1,0 +1,9 @@
+{
+ "run": false,
+ "tr": "TR261208-0048",
+ "build": "190051",
+ "trNote": "TR261208-0048 is 16.8.6.190051 (Deluxe), the build the R2 run tested and the TR the other AIGC bugs are on; confirm before filing.",
+ "lede": "One card, raised on a ruling in chat (2026-12-10): Sam Chang asked whether 「iOS Add AIGC (C2PA) for GenAI features」 includes the watermark because the UI has the toggle; Remus answered 「不應該有UI可以切換，那是bug」. Evidence is from the R2 run on 190051 (TC-001 – TC-007). New on iOS: no AIGC or watermark-switch ticket in the pool.",
+ "why": { "ISS-AWA-39": "RD, Functional: 16.8.6 is the C2PA metadata item; the visible watermark and its switch are the 17.0.0 item, yet Menu › Settings shows a working 「Remove AIGC Watermark」 switch on every tier." },
+ "related": { "ISS-AWA-39": "TC-001 – TC-003, TC-006, TC-007 (R2-a). With the switch Off, saves carry the AI label (KF-017); the ruling names only the switch." }
+}

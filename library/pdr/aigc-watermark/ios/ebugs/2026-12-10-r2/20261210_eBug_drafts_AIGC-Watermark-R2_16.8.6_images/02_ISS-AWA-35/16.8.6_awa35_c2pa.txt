@@ -1,0 +1,17 @@
+c2patool 0.29.0 on the stored songs (Library/Application Support/AIMusic/Audio/*.mp3, copied with xcrun devicectl), PowerDirector iOS 16.8.6 (190051)
+
+TC-117 AI Magic, prompt only: manifests=1 signer=Google LLC / Google Media Processing Services generator=['Google C2PA Core Generator Library'] ingredients=0 validation=Valid
+  action c2pa.created Created by Google Generative AI. trainedAlgorithmicMedia
+  action c2pa.edited Applied imperceptible SynthID watermark. trainedAlgorithmicMedia
+
+TC-310 editor Global > Audio: manifests=1 signer=Google LLC / Google Media Processing Services generator=['Google C2PA Core Generator Library'] ingredients=0 validation=Valid
+  action c2pa.created Created by Google Generative AI. trainedAlgorithmicMedia
+  action c2pa.edited Applied imperceptible SynthID watermark. trainedAlgorithmicMedia
+
+TC-316 editor Global > AI Magic: manifests=1 signer=Google LLC / Google Media Processing Services generator=['Google C2PA Core Generator Library'] ingredients=0 validation=Valid
+  action c2pa.created Created by Google Generative AI. trainedAlgorithmicMedia
+  action c2pa.edited Applied imperceptible SynthID watermark. trainedAlgorithmicMedia
+
+TC-322 editor Audio > Music tab: manifests=1 signer=Google LLC / Google Media Processing Services generator=['Google C2PA Core Generator Library'] ingredients=0 validation=Valid
+  action c2pa.created Created by Google Generative AI. trainedAlgorithmicMedia
+  action c2pa.edited Applied imperceptible SynthID watermark. trainedAlgorithmicMedia

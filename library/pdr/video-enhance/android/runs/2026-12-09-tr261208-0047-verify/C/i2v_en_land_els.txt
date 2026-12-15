@@ -1,0 +1,5 @@
+FrameLayout | description_area |  |  | 1262,738,890,211
+ViewGroup | regenerate_area |  |  | 1262,738,890,211
+TextView | description_title | Description |  | 1296,772,199,53
+TextView | description_content | Gracefully moves a hand to gently brush through the hair |  | 1296,834,532,79
+TextView | regenerate_button | Regenerate |  | 1873,772,245,79

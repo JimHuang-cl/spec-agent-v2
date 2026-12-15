@@ -1,0 +1,9 @@
+# MUI truncation walk of Reel Creator Opus (TC-100 … TC-125), part 3 of 3. $1 = case ID. Starts: the preview page of
+# Walking Shift 6/6 (end of mui-walk-2.steps). ONLY after reading the credit pill below the price (◆54): the Generate tap
+# must open the credit page, never start a generation (mui.md §2). Ends: back on the preview page.
+# Split out of mui-walk-2.steps 2026-12-10 (MUI-CHT-KOR, TC-100) on 17.0.0 (2612041).
+tap 540 2100
+wait 5
+texts $1-creditpage
+back
+waitfor reelCreatorPreviewGenerateLabel --timeout 15

@@ -8,26 +8,30 @@
 # `bindMemberSuccess: 0`). If it ends on 「Account Not Found」 or 「No Internet Connection」 (KP-093; seen 2026-12-04 with
 # `UnknownHostException credit-stage` right after Wi-Fi came back), run the `?` retry lines by hand: Switch Account ›
 # Tap to Retry › Google again.
+# 2026-12-09 (R2-a): fixed waits replaced by `waitfor`, the Google-button tap guarded by a `waitfor` of the sign-in page.
 # Written 2026-12-04 on 17.0.0 (2612041), Samsung SM-A5560 (Pro Play account: 「Use credits to enjoy AI features」).
 launch --lang en-US
-wait 8
+waitfor "Get Started" --timeout 30
 lbl Get Started
-wait 4
+?waitfor "Allow|IAP_Back|Create with AI|Close|Home" --timeout 15
 ?id com.android.permissioncontroller:id/permission_allow_button
-wait 4
+?waitfor "IAP_Back|Create with AI|Close|Home" --timeout 10
+# Free Play account: the Pro paywall opens by itself (KP-074); close it
+?tapif [AID]IAP_Back
 ?tapif Create with AI
 ?tapif Close
-wait 2
+waitfor "Home" --timeout 10
 id tv_premium
-wait 3
+waitfor "User Sign in" --timeout 10
 lbl User Sign in
-wait 5
+waitfor "Forgot Password" --timeout 20
+wait 2
 # Google button of the sign-in web page (no id or label in the page source)
 tap 414 1375
-wait 8
+waitfor "all-set|All Set|Continue|Got it|Account|Retry" --timeout 30
 activate
-wait 6
+?waitfor "Continue|Got it|signed in|Credits" --timeout 15
 ?tapif Continue
 ?tapif Got it
-wait 3
+waitfor "@" --timeout 20
 expect-not User Sign in

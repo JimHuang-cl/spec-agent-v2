@@ -1,0 +1,8 @@
+  DRI261900P0003  sev 2  RD  BugNeedReview  build 190051  by ETHAN_HSU
+  DRI261900P0004  sev 3  RD  BugNeedReview  build 190051  by ETHAN_HSU
+  DRI261900P0005  sev 3  PM  BugNeedReview  build 190051  by ETHAN_HSU
+
+Required fields the API cannot set — fill them on each ticket's web edit form:
+  DRI261900P0003  OS Language (Traditional Chinese / English / 9 Languages / 24 Languages / Japanese / Korean)
+  DRI261900P0004  OS Language (Traditional Chinese / English / 9 Languages / 24 Languages / Japanese / Korean)
+  DRI261900P0005  OS Language (Traditional Chinese / English / 9 Languages / 24 Languages / Japanese / Korean)

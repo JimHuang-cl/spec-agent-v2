@@ -1,0 +1,2 @@
+# iOS pool (PowerDirector Mobile for iOS), 2026-12-10: searched "AIGC" (0), "Watermark" (60, none on the AIGC switch; all 9.x – 13.0 project / shortcut watermark tickets), "C2PA" (1); no same-OS duplicate. Candidates judged not duplicates:
+# DRI261900P0004	AI Music songs signed by Google (C2PA manifest, not the switch)	TC-001

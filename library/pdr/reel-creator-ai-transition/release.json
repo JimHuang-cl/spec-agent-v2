@@ -2,7 +2,7 @@
   "_note": "Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.",
   "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
   "tab": "PDRM Roadmap",
-  "read": "2026-12-08",
+  "read": "2026-12-09",
   "android": {
     "version": "17.0.0",
     "items": [
@@ -10,7 +10,7 @@
     ]
   },
   "ios": {
-    "version": "16.9.0",
+    "version": "17.3.0",
     "items": [
       "AI Transition in Reel Creator as new templates"
     ]

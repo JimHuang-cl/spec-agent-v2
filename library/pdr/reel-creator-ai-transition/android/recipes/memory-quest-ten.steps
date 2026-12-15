@@ -1,0 +1,25 @@
+# Memory Quest (Year-End Recap, 「Photos & Videos」, Next from 10 files) with the first ten photos of Add Media › Photo.
+# Starts: Reel Creator Home, not scrolled (Trending row on top, Year-End Recap second, Memory Quest its third card).
+# Ends: the Memory Quest preview page with 「10/40」 and 「Generate ◆70」. Taps by position where the playing
+# template video keeps UiAutomator from going idle (`id`/`lbl` can hang there, KP-192). R2-c, 2026-12-11.
+tap 930 1400
+wait 3
+expect Memory Quest
+tap 916 2064
+wait 3
+tap 763 343
+wait 2
+tap 198 760
+tap 540 760
+tap 880 760
+tap 198 1100
+tap 540 1100
+tap 880 1100
+tap 198 1440
+tap 540 1440
+tap 880 1440
+tap 198 1700
+expect 10/40 files
+id mediaPickerStoryboardOK
+wait 3
+expect 10/40

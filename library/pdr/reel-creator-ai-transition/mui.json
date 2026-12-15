@@ -3,6 +3,8 @@
   "sheet": null,
   "sheet_url": null,
   "asked": "2026-12-04",
-  "_note": "Every language of library/pdr/product.json › mui (product rule, user 2026-11-24, REQ-002); no translation sheet, so translations are judged by the run. android_prefixes are filled at the first MUI run from the build's APK (resource names of the Reel Creator strings).",
-  "android_prefixes": []
+  "_note": "Every language of library/pdr/product.json › mui (product rule, user 2026-11-24, REQ-002); no translation sheet, so translations are judged by the run. android_prefixes filled 2026-12-10 from the 17.0.0 (2612041) APK: the 18 reel_creator_* string resources.",
+  "android_prefixes": [
+    "reel_creator_"
+  ]
 }

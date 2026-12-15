@@ -52,14 +52,15 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Design, Figma, AT and pages | Design check: does the app match the Design, screen by screen | `figma` (conformance) | `design` |
 | Design, Figma, AT and pages | Full Design Figma data (geometry, styling, text, variables, arrows) | `figma` (source) | `figma-data` |
 | Design, Figma, AT and pages | Convert a finished table to an AT checklist (team sheet format) and pytest code | `at-conversion` | `at` |
-| Design, Figma, AT and pages | Refresh the Dashboard's 「To do」 summary (done by itself after every completed run) | `whats-next` | `whats-next` |
+| Design, Figma, AT and pages | Refresh the Dashboard's 「To do」 summary (done by itself after every test on a device) | `whats-next` | `whats-next` |
+| Design, Figma, AT and pages | Crash rates from iDelphiva and the product's known bugs from eCL, on the Dashboard's last tab | `crash-rate` | `crash` |
 | Design, Figma, AT and pages | Read a team's AT repo into the product's AT reference; mark a table as AT and read its AT results | `at-conversion`, `scripts/at-reference.ts`, `scripts/regression.ts` | `at` |
 | Design, Figma, AT and pages | Dashboard and pages: Cases, Progress, Results, Coverage, Design, AT, Settings | `node scripts/pages.ts` | `dashboard` |
 | Design, Figma, AT and pages | Start, share on the network, and stop the page servers | `node scripts/pages.ts` | `dashboard` |
 | Knowledge, rules and upkeep | See what the agent knows and is told: every knowledge entry and every rule, by product and platform | Settings › Rules and knowledge | `dashboard` |
 | Knowledge, rules and upkeep | Read the knowledge that applies to a feature; check it; see what is parked | `scripts/knowledge.ts` | `knowledge` |
 | Knowledge, rules and upkeep | Add or change a standing rule; a product's own rules; add a product | `AGENTS.md`, `preferences/`, `library/<product>/profile/` | `rules` |
-| Knowledge, rules and upkeep | This computer's and this browser's settings (seat size, appearance, language, name) | Settings page, `scripts/settings.ts` | `dashboard` |
+| Knowledge, rules and upkeep | This browser's settings (appearance, language, name) | Settings page, `scripts/settings.ts` | `dashboard` |
 | Knowledge, rules and upkeep | Refresh the roadmap (GM dates, versions) and a product's entry points from the team's sheets | `scripts/roadmap.ts`, `scripts/entry-points.ts`, `scripts/skip.ts` | `roadmap` |
 | Knowledge, rules and upkeep | See every table and open draft; export a table to Excel / HTML | `scripts/status.ts`, `scripts/export.ts` | `table` |
 | Knowledge, rules and upkeep | Disk used by run folders and safe clean-ups; what stays local | `scripts/runs-storage.ts` | `upkeep` |
@@ -95,10 +96,19 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 - Access: the phone on USB (Android: USB debugging; iPhone: the Mac's WebDriverAgent setup); the app signed in (on
   Android the agent uses the phone's own Google account; passwords are always typed by you). Credits a row needs are
   spent without asking; purchases only on a test sheet.
-- Equipment and time: one phone per run; a full run takes hours and is split into segments in fresh contexts. The
-  seat size (Settings page) is asked once for usage estimates.
+- Equipment and time: one phone per run; a full run takes hours and is split into segments in fresh contexts. Usage
+  is always shown as a share of a 6.25× Team seat; there is no seat size to set.
 - Stays yours: sign-ins that need a password, anything the run marks BLOCKER.
 - Makes: a run folder with `results.csv`, screenshots, logs and a report; the Progress and Results pages.
+- Scripts the run writes (2026-12-09): the run scripts what it would otherwise drive by hand where that helps
+  (`run.md` › *Scripts over hand-driving*). A tap sequence needed a second time becomes a recipe,
+  `library/<product>/<feature>/<platform>/recipes/<name>.steps` (one `device.ts` command per line, run with `do`), kept
+  for later runs. Where `device.ts` has no command for the job, the agent may write a small shell or
+  Python helper in the run folder: a loop over many similar tasks, a log or memory summary, a pixel measurement on
+  a screenshot, a timed Wi-Fi cut, or a wrapper that pins a segment to one phone when several are connected. Such a
+  helper goes in the run folder's `tools/`, says what it does at the top, uses no absolute path to the checkout,
+  is named in the results of the cases it served and is committed with the run; a second run that needs it gets
+  it as a recipe or a `scripts/` tool instead (`run.md` › *Helper scripts*).
 - Say: "Run the <feature> Android table on the phone." To recheck only what a run left open: "Do a run to check the
   open questions for <feature>." (the rows of the not-reached questions; the step that blocked them is tried first,
   and a question still blocked stays not reached with what was narrowed).
@@ -159,9 +169,17 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 - Say: "Convert the <feature> Android table to AT, P1." or "Convert the <feature> iOS table to AT, P1."
 
 **To do** (`whats-next`)
-- Bring: nothing. Access: none. It runs by itself at the end of every completed run and after a Save, a filing or an
-  AT conversion; the page's 「Ask for an update」 leaves a request the next session picks up.
+- Bring: nothing. Access: none. It runs by itself at the end of every test on a device (a run, a recheck, an MUI
+  run, a design check, a TR's bug verification) and after a Save, a filing or an AT conversion; the page's 「Ask for an update」 leaves a request the next session picks up.
 - Say: "Refresh the dashboard summary."
+
+**Crashes and known bugs** (`crash-rate`)
+- Bring: the product and platform. Access: for crash rates, the iDelphiva connector connected in Claude (eCL
+  sign-in; the team's 「iDelphiva 使用指南」 has the steps) and your account on its user list; for known bugs, the eCL
+  token (`~/.ecl_token`).
+- Stays yours: connecting the connector; any notification, schedule or alert it could send.
+- Say: "Update the crash rates of <product> <platform>." The eBug report and the Released versions tab update
+  themselves every Monday at 08:00; "Say why the escaped bugs of <version> were missed." tags them.
 
 **Starting, sharing and stopping the page servers** (`node scripts/pages.ts`)
 - **Start**: `node scripts/pages.ts` serves everything on `http://127.0.0.1:4386/` (the Dashboard; each table under
@@ -187,8 +205,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
   for the versions under way and for AT, with comments from any reader.
 - The Dashboard lists every product, platform and table; each table has Cases, Progress, Results, Coverage and Design
   tabs, and its AT pages once converted. Refreshing eBug or AT figures needs the eCL token or AT credentials.
-- **Settings** (`/settings/`): this computer's seat size (for usage estimates; also `node scripts/settings.ts seat
-  N`), and this browser's appearance, language, name and remembered views. **Settings › Rules and knowledge** shows
+- **Settings** (`/settings/`): the fixed seat as a fact (usage is a share of a 6.25× Team seat), and this browser's appearance, language, name and remembered views. **Settings › Rules and knowledge** shows
   every rule and every knowledge entry (below).
 - Say: "Open the dashboard."
 
@@ -247,7 +264,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 
 **Setting up this computer** (`scripts/capabilities.ts`, README › Setup)
 - `node scripts/capabilities.ts` says, per capability, Ready or what is missing and the fix (Node, npm packages,
-  Python, the eCL token, the Figma and Atlassian servers, each phone's tools, AT credentials, the seat size).
+  Python, the eCL token, the Figma and Atlassian servers, each phone's tools, AT credentials).
   Sign-ins and tokens are yours to do; the agent walks you through each and never prints a token.
 - Say: "Is this computer ready for Android runs?"
 

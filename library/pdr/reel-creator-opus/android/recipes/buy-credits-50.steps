@@ -1,0 +1,29 @@
+# Buy the 50-credit pack on the Google Play TEST sheet, from any Reel Creator page that shows the credit pill (iv_credit).
+# Claims the daily credits first when the pill opens that dialog (the claim then lands on My Credits by itself).
+# Stops before buying unless the sheet shows the test card (「測試卡片，一律核准」, 「這是測試訂單」: the phone's Play sheet is
+# zh-Hant): a real payment method fails the expect and stops for the user (product rule). The Play button is tapped by
+# coordinates with --on: an element click on it did not take (R2-c). Ends on My Credits' pack page after the
+# 「想同時取得「50 Credits」嗎？」 offer is declined (some builds then show 「Check Backup Protection」: Later).
+# Ends on My Credits: ONE system Back returns to the page it started from (R2-d: a second Back left that page).
+# Written 2026-12-10 (R2-c TC-055) on 17.0.0 (2612041), Samsung SM-A5560, Free account.
+waitfor iv_credit --timeout 15
+tap 753 156 --on iv_credit|tv_credit|layout_credit
+waitfor "Claim daily credits|Buy More" --timeout 15
+?tapif Claim daily credits
+waitfor "Buy More" --timeout 20
+id btn_buy_more_credit
+waitfor iap_credit_50_layout --timeout 15
+id iap_credit_50_layout
+waitfor "Get 50 Credits" --timeout 8
+id btn_purchase_credits
+waitfor 一鍵購買 --timeout 25
+expect 測試卡片，一律核准
+expect 這是測試訂單
+tap 540 2114 --on 一鍵購買
+waitfor "付款成功|暫時不要|Not now" --timeout 40
+?waitfor "暫時不要|Not now" --timeout 10
+?tapif 暫時不要
+?tapif Not now
+?waitfor "Later" --timeout 4
+?tapif Later
+waitfor "Buy More|Get 50 Credits|Credits for" --timeout 15

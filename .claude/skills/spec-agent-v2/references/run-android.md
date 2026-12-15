@@ -82,6 +82,10 @@ settings, app language, Back / Home) · Logs · *Debug controls* and build downl
   files are not readable over adb and the phone keeps only ~1 MB of logcat, so `logcat start` at every segment start
   (background capture of the app's uid into `<run dir>/logs/.live/`) and `pull-logs <segment>` at the segment end,
   before a reinstall and before a hand-off (into `logs/<segment>-<time>/logcat-live.txt` plus a ring-buffer dump).
+  `pull-logs` restarts the capture, so **the run's last pull is `pull-logs <segment> --end`** (a phase's last segment,
+  an MUI or recheck run's end, a stop or blocker that ends the run), which stops it; then `logcat status` must say
+  `not running` with no other capture of the phone (`logcat stop --all` stops leftovers; `logcat start` also does).
+  2026-12-11: every earlier run had left its capture writing, eight on two phones for up to 6 days.
   Logs hold server keys: they stay in the git-ignored `logs/`, eBugs cite excerpts only.
 - **Debug controls (product profile).** Which debug controls an Android build has (debug overlay, fault switches,
   tier switch, log and server switches, QA menu rows that must never be tapped) is in the product profile, with the

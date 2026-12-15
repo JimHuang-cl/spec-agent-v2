@@ -20,7 +20,7 @@ Face Smoother / Body Reshape / Face Reshape on Video, Mask on Text), and an iOS 
 
 ## KP-110 The 2611251 editor toolbars differ from the toolbar sheet
 - kind: fact · platform: android · use: analysis, run, ebug · tags: entry-point, toolbar, editor, cinematic-reel, video-edit-by-chat
-- source: AIGC Watermark Android run 2026-11-26-e1-entries (inbox I-007, I-011, O-10); Cinematic Reel Recommendation Android run 2026-11-26-e1-entries TC-092 / TC-096 (inbox I-005); Recent Task Model Info Android run 2026-11-26-r1-full O-14; AIGC Watermark Android run 2026-12-01-r5-full O-25 (inbox I-050: PIP Photo Tools reads 「Text to Image」); Reel Creator Opus Android run 2026-12-04-r1-full TC-093, TC-096 (inbox I-061); Reel Creator AI Transition Android run 2026-12-04-r1-full R1-d (inbox I-065) · verified: 17.0.0 build 2612041 (2026-12-07)
+- source: AIGC Watermark Android run 2026-11-26-e1-entries (inbox I-007, I-011, O-10); Cinematic Reel Recommendation Android run 2026-11-26-e1-entries TC-092 / TC-096 (inbox I-005); Recent Task Model Info Android run 2026-11-26-r1-full O-14; AIGC Watermark Android run 2026-12-01-r5-full O-25 (inbox I-050: PIP Photo Tools reads 「Text to Image」); Reel Creator Opus Android run 2026-12-04-r1-full TC-093, TC-096 (inbox I-061); Reel Creator AI Transition Android run 2026-12-04-r1-full R1-d (inbox I-065); Reel Creator Opus Android run 2026-12-10-r3-full TC-093, TC-096 · verified: 17.0.0 build 2612041 (2026-12-10)
 - status: disputed: the sheet (KP-107) puts these tools under Effects / names 「AI Text to Image」; AIGC Watermark Q-22, drafted to PM as ISS-AWA-20
 
 Cinematic Reel Creator (labelled 「Reel Creator」 from 17.0.0, KP-183) is a first-layer button on the Photo and PIP Photo
@@ -50,8 +50,26 @@ still read 「Cinematic Reel Creator」 (CMS text, KP-184). Older entries (KP-09
 
 ## KP-185 Reel Creator's entries on 17.0.0
 - kind: fact · platform: android · use: analysis, run · tags: reel-creator, entry-point, editor, navigation
-- source: Reel Creator Opus Android run 2026-12-04-r1-full TC-086 – TC-097 (inbox I-061); Reel Creator AI Transition Android run 2026-12-04-r1-full R1-d, TC-086, TC-088 (inbox I-065) · verified: 17.0.0 build 2612041 (2026-12-07)
+- source: Reel Creator Opus Android run 2026-12-04-r1-full TC-086 – TC-097 (inbox I-061); Reel Creator AI Transition Android run 2026-12-04-r1-full R1-d, TC-086, TC-088 (inbox I-065); Reel Creator Opus Android run 2026-12-09-r2-full R2-e TC-088 – TC-098 · verified: 17.0.0 build 2612041 (2026-12-10)
 
 Every entry (Launcher shortcut, AI Magic tab card, Global › AI Magic 8th, the Photo / PIP Photo first-layer button,
 KP-110) opens the new Reel Creator Home directly once the first-entry Demo has been seen, and brings nothing of the
 selection in (KP-171). ‹ returns to the unchanged editor with the selection kept (KP-112).
+
+## KP-195 Android's Add Media has no Recents or My Cloud
+- kind: decision · platform: android · use: analysis, run, ebug · tags: add-media, picker, my-cloud, recents
+- source: eCL DRA262612P0084 and DRA262612P0085 closed NAB 2026-12-08 (read 2026-12-10, inbox I-147); Reel Creator Opus Android run 2026-12-09-r2-full TC-024, TC-042; Reel Creator Opus Android run 2026-12-10-r3-full TC-024, TC-042; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-025, TC-037, TC-024 · verified: 17.0.0 build 2612101 (2026-12-11)
+
+The Media Picker's Recents and My Cloud are a PowerDirector iOS-only feature; Android's Add Media is local media (the
+album dropdown 「All ▾」) plus third-party stock (KP-164) by design. A spec drawing them is not asserted on Android.
+
+## KP-218 iOS editor places that differ from the toolbar sheet
+- kind: fact · platform: ios · use: analysis · tags: entry-point, toolbar, editor
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-25, O-29, TC-192, TC-197 (inbox I-097, I-122, I-123, I-138) · verified: 16.8.6 build 190051 (2026-12-10)
+
+On 16.8.6: Cinematic Reel Creator is on the photo / PIP photo toolbars' first layer, not under Effects (sheet 7/E);
+the video toolbars' 「AI Remove」 reads 「Object Removal」 (KP-212); the PIP photo Tools item reads 「Text to Image」 and
+does not take the photo; Video Edit by Chat is the clip toolbar's second first-layer item (not under Effects) and asks
+for a video instead of taking the clip; the audio clip toolbar has Talking Avatar. Global › AI Magic: Image to Video,
+Text to Video, AI Art, Text to Image, Text to Speech, AI Music Generator, Talking Avatar, Cinematic Reel Creator, Video
+Edit by Chat.

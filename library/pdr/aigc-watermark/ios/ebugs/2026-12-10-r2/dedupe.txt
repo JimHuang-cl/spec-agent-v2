@@ -1,0 +1,7 @@
+# iOS pool (PowerDirector Mobile for iOS), 2026-12-10: 1258 tickets searched, 0 open on 16.8.6; no same-OS duplicate. Candidates judged not duplicates:
+# DRI261871-0014	Video Edit by Chat inspiration results (not the Happy Horse rate)	TC-159
+# DRI261873-0003	Video Edit by Chat clip length vs credits, Close 16.7.0 (not the per-second rate)	TC-159
+# DRI251692-0008, DRI241667-0014	AI Music Generator file names / labels, Won't Fix (not C2PA)	TC-117
+# DRI231561-0006	AI Anime Video Resume upload / Retry unusable after leaving, Close 13.1.0: named as related on ISS-AWA-38 (Retry dead again)	TC-219
+# DRI231559-0020, DRI231559-0003	AI Anime Video error task statusForbidden / Retry shown (other triggers)	TC-219
+# DRI261882-0009	AI Anime Video Retry on a timed-out unfinished task, Assigned (app killed during upload; another trigger)	TC-219

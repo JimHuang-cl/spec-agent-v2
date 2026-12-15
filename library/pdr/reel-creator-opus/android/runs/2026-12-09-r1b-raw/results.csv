@@ -1,0 +1,147 @@
+﻿ID,Phase,Segment,Needs,Section,Action,Expected Result,Result,Disposition,Actual,Evidence,Recorded At
+TC-024,TR,R1-b,,Add Media · Photos & Videos,"1. Tap 「Use」
+2. Look at Add Media without selecting anything
+3. Note the counter values {N} and {M}","Step 1: Add Media opens
+Step 2: the type row reads 「All」, 「Video」, 「Photo」 with 「All」 selected, and the grid shows photos and videos together
+Step 2: every video thumbnail carries its length in two-digit minutes (「00:05」) in a tag of fixed width
+Step 2: photos carry no length tag
+Step 2: the sources are 「Recents」 and 「My Cloud」 and no stock source (gettyimages, iStock, GIPHY, pixabay) shows (Q-10)
+Step 2: the bottom panel reads 「Select photos & videos」 and under it 「0/{N} files · Video 00:00 / {M}」, both times in two-digit minutes
+Step 2: 「Next」 looks disabled (or is not shown: record which, the Design draws none at 0/20)
+Step 3: {N} is at most 50 and {M} at most 05:00 (record both: whether 50 / 05:00 themselves can be set is Q-24)",Fail,defect,"Add Media with nothing picked shows no bottom panel, no counter and no 「Next」, has an album dropdown instead of 「Recents」 / 「My Cloud」, and shows stock sources on the Video and Photo tabs. Step 1 (「Use」 on Paper Play): Add Media 「Select photos & videos」 opens: pass. Step 2: type row 「All」 「Video」 「Photo」 with 「All」 selected, photos and videos together: pass; video tags in two-digit minutes (「00:21」, 「00:06」, 「30:00」), photos untagged: pass; sources: an album dropdown 「All ▾」 (Select Album: All 253, AI Video Anime, Camera, Download, Edit by Chat, Image to Image, Image to Video …), no 「Recents」 / 「My Cloud」: defect; the Video tab shows 「Pro」 gettyimages | iStock and GIPHY, the Photo tab gettyimages | iStock and Pexels: defect (Q-10); at 0 picks no bottom panel, no 「Select photos & videos」 / counter line and no 「Next」 (the panel appears only with a pick, 「1/40 files · Video 00:21 / 05:00」 with a disabled-looking 「Next」): defect. Step 3: {N} = 40, {M} = 05:00 (read from the counter at one pick): pass. Already filed from R1: DRA262612P0083 – P0085.",screenshots/TC-024-home.png screenshots/TC-024-s2.png screenshots/TC-024-albums.png screenshots/TC-024-video.png screenshots/TC-024-photo.png screenshots/TC-040-s2b.png,2026-12-09T07:52:44Z
+TC-025,TR,R1-b,,Add Media · Photos & Videos,"1. Tap 「Next」
+2. Tap one 5-s clip
+3. Tap 「Next」","Step 1: a toast shows on Add Media and Add Media stays (record its text: the minimum and its words are TBD, Q-19; PM proposes 「At least 1 photo or video is required.」)
+Step 2: the clip gets a blue frame with 「01」 (Q-8) and the counter reads 「1/{N} files · Video 00:05 / {M}」
+Step 2: the panel lists the clip with its length and ✕
+Step 3: with one item 「Next」 is enabled and opens the preview page (PM board 「最少 1 個素材」; if it toasts instead, record the toast and the minimum it names, Q-19)",Fail,question,"With one item 「Next」 answers 「At least 10 files are required.」 and stays on Add Media (minimum 10 against the PM board's 1, Q-19), and the pick is numbered 「1」, not 「01」 (Q-8). Step 1: at 0 picks there is no 「Next」 to tap (no bottom panel, see TC-024): not reachable as written. Step 2 (Video tab, one 5-s clip): blue frame with 「1」 (Q-8: Design 「01」), counter 「1/40 files · Video 00:05 / 05:00」, the panel lists the clip with 「00:05」 and ✕: pass but for the number style. Step 3: toast 「At least 10 files are required.」, Add Media stays, the counter unchanged: question (Q-19). Already filed from R1: DRA262612P0087 (ISS-RCO-08).",screenshots/TC-025-video.png screenshots/TC-025-s2.png screenshots/TC-025-s3.png,2026-12-09T07:55:01Z
+TC-026,TR,R1-b,,Add Media · Photos & Videos,"1. Tap two photos
+2. Tap two 5-s clips
+3. Tap four more photos and two more 5-s clips, mixing them
+4. Tap 「Next」","Step 1: they are numbered 「01」, 「02」 and the counter reads 「2/{N} files · Video 00:00 / {M}」
+Step 2: they are numbered 「03」, 「04」 and the counter reads 「4/{N} files · Video 00:10 / {M}」
+Step 3: the numbers run on to 「10」 across photos and videos and the counter reads 「10/{N} files · Video 00:20 / {M}」, updated at each tap
+Step 3: 「Next」 is enabled (blue) and the panel lists all ten, the clips with 「00:05」
+Step 4: the preview page opens with all ten under 「Your media」, counter 「10/{N}」",Pass,,"Step 1 (two photos): 「1」 「2」, counter 「2/40 files · Video 00:00 / 05:00」: pass. Step 2 (two 5-s clips, the 4K 5-s ones on the Video tab): 「3」 「4」, 「4/40 files · Video 00:10 / 05:00」: pass (the 05:01 and 05:00 clips fade at once, see TC-033). Step 3 (photo, clip, photo, photo, clip, photo): 5/40 00:10 → 6/40 00:15 → 8/40 00:15 → 9/40 00:20 → 10/40 · Video 00:20 / 05:00, numbers run on to 「10」 across both kinds, 「Next」 blue (enabled), the panel lists the ten with 「00:05」 on the clips: pass (numbers 「1」…「10」, not 「01」: Q-8, recorded under TC-025). Step 4: the preview page (Paper Play, Photos & Videos, 1:00) lists the ten under 「Your media」 with 「10/40」 and a ＋ cell, Language 「English (United States)」, 「Generate ◆70」: pass.",screenshots/TC-026-s1.png screenshots/TC-026-s2.png screenshots/TC-026-s3.png screenshots/TC-026-s4.png,2026-12-09T07:57:13Z
+TC-027,TR,R1-b,,Add Media · Photos & Videos,"1. Tap 「Video」 in the type row
+2. Tap one more 5-s clip
+3. Tap 「Photo」
+4. Tap one more photo
+5. Tap 「All」","Step 1: only videos show, each with its length, the two clips still framed 「03」 「04」 (or as numbered)
+Step 2: the clip is added and the counter reads 「5/{N} files · Video 00:15 / {M}」
+Step 3: only photos show, the two photos still framed
+Step 4: the counter reads 「6/{N} files · Video 00:15 / {M}」
+Step 5: photos and videos show together with all six picks framed, the counter unchanged",Pass,,"Setup: ‹ from the TC-026 preview page opens Add Media empty (KF-003); two photos and the two 4K 5-s clips picked again (4/40 · 00:10), then Photo. Step 1 (Video): only videos, each with its length, the two clips still framed 「3」 「4」: pass. Step 2 (one more 5-s clip, after a scroll): 「5/40 files · Video 00:15 / 05:00」: pass. Step 3 (Photo): only photos, 「1」 「2」 still framed: pass. Step 4 (one more photo): 「6/40 files · Video 00:15 / 05:00」: pass. Step 5 (All): photos and videos together, 「1」 「2」 「6」 framed at the top and 「3」 「4」 further down, counter unchanged: pass.",screenshots/TC-027-s1.png screenshots/TC-027-s2.png screenshots/TC-027-s3.png screenshots/TC-027-s5.png screenshots/TC-027-s5b.png,2026-12-09T07:59:01Z
+TC-028,TR,R1-b,,Add Media · Photos & Videos,"1. Tap a selected 5-s clip in the grid
+2. Tap ✕ on a photo in the bottom panel
+3. Tap ✕ on a clip in the bottom panel","Step 1: the clip is deselected and the counter reads 「5/{N} files · Video 00:10 / {M}」
+Step 1: the numbers left follow Media Room (record whether they close up)
+Step 2: the photo leaves the panel and the grid, the counter reads 「4/{N} files · Video 00:10 / {M}」
+Step 3: the counter reads 「3/{N} files · Video 00:05 / {M}」",Pass,,"Step 1 (tap the selected clip 「4」 in the All grid): deselected, 「5/40 files · Video 00:10 / 05:00」: pass; the numbers close up (the photo 「6」 now reads 「5」, 「3」 unchanged), as Media Room. Step 2 (✕ on photo 「2」 in the panel): it leaves the panel and the grid, 「4/40 files · Video 00:10 / 05:00」, the rest renumbered (photo 「4」): pass. Step 3 (✕ on a clip in the panel): 「3/40 files · Video 00:05 / 05:00」: pass.",screenshots/TC-028-s1.png screenshots/TC-028-s1b.png screenshots/TC-028-s2.png screenshots/TC-028-s3.png,2026-12-09T07:59:50Z
+TC-029,TR,R1-b,,Add Media · Photos & Videos,"1. Tap three photos and no video
+2. Tap 「Next」
+3. Look at the preview page and its 「Generate」
+4. Tap ‹ (Add Media opens empty, Q-15)
+5. Tap two 5-s clips and no photo
+6. Tap 「Next」
+7. Look at the preview page and its 「Generate」","Step 2: the preview page opens with the three photos (counter 「3/{N}」)
+Step 3: 「Generate」 is enabled
+Step 6: the preview page opens with the two clips (counter 「2/{N}」)
+Step 7: 「Generate」 is enabled
+Any toast or a disabled 「Next」 / 「Generate」 for one kind only is recorded as Fail (question) for PM (Q-26), not filed",Fail,question,"Three photos alone and two clips alone are refused with 「At least 10 files are required.」 (the 10-file minimum, Q-19), so the preview page never opens with 3 or 2 items as the row expects; one kind alone is accepted at 10 (Q-26). Step 1–2 (three photos, 「3/40 files · Video 00:00 / 05:00」, 「Next」): toast 「At least 10 files are required.」, Add Media stays: question. Extra, as R1: seven more photos (10 photos, no video) → 「Next」 opens the preview page with 「10/40」 and 「Generate ◆70」 enabled. Step 4 (‹): Add Media opens empty. Step 5–6 (two 5-s clips, 「2/40 files · Video 00:10 / 05:00」, 「Next」): the same toast: question. Extra: up to ten clips and no photo (「10/40 files · Video 00:53 / 05:00」) → 「Next」 opens the preview page, 「10/40」, 「Generate」 enabled. Not filed by this run (R1: Q-19 filed as DRA262612P0087; Q-26 settled).",screenshots/TC-029-s2.png screenshots/TC-029-s3.png screenshots/TC-029-s6.png screenshots/TC-029-s7.png,2026-12-09T08:02:12Z
+TC-030,TR,R1-b,,Add Media · Photos & Videos,"1. Tap two 5-s clips
+2. Tap photos until the counter reads 「{N} − 1」 files
+3. Look at the grid
+4. Tap one more photo
+5. Look at the grid and 「Next」","Step 2: no 「Up to … photos for this template.」 toast shows on the way, however many photos (Q-20 item 2)
+Step 3: every unselected photo and video is still enabled
+Step 4: the photo is selected and the counter reads 「{N}/{N} files · Video 00:10 / {M}」
+Step 5: every unselected thumbnail, photos and videos alike, is disabled (faded to about 30% opacity)
+Step 5: 「Next」 stays enabled",Pass,,"Step 1 (two 4K 5-s clips): 「2/40 files · Video 00:10 / 05:00」: pass. Step 2 (photos one by one, 38 taps over four scrolls of the Photo tab: 14 → 23 → 32 → 39): no 「Up to … photos」 toast on the way (none on screen; log toasts checked in the slice): pass. Step 3 (at 39/40): the unpicked photos are shown at full brightness: pass. Step 4 (one more photo): 「40」 frame, 「40/40 files · Video 00:10 / 05:00」: pass. Step 5: every unpicked thumbnail faded, photos (Photo tab) and videos (Video tab: every unpicked clip dimmed, the two picks 「1」 「2」 framed); 「Next」 blue and enabled: pass. One swipe overshot the picked rows (TC-030-scroll1); picks were read from the frames before each tap, none tapped twice.",screenshots/TC-030-scroll1.png screenshots/TC-030-scroll2.png screenshots/TC-030-scroll3.png screenshots/TC-030-s3.png screenshots/TC-030-s5.png screenshots/TC-030-s5-video.png,2026-12-09T08:05:33Z
+TC-031,TR,R1-b,,Add Media · Photos & Videos,"1. Tap an unselected photo
+2. Wait for the toast to go
+3. Tap an unselected 5-s clip
+4. Quickly tap two more unselected thumbnails
+5. Wait 5 s","Step 1: the photo is not selected and the toast 「You can add up to {N} files for this template.」 shows (Design 「… 20 files for this template.」)
+Step 3: the clip is not selected (it fits the time left, so only the file limit is broken) and the same file toast shows
+Step 4: only one toast shows at a time and the counter stays 「{N}/{N} files · Video 00:10 / {M}」
+Step 5: the toast has gone by itself",Pass,,"From TC-030's 40/40 · 00:10. Step 1 (a faded photo at the end of the Photo tab): not selected, toast 「You can add up to 40 files for this template.」: pass. Step 2: gone after 3 s (no Toast in the page source). Step 3 (a faded 5-s clip on the Video tab): not selected, the same file toast: pass. Step 4 (two more quick taps): one toast in the page source, counter still 「40/40 files · Video 00:10 / 05:00」: pass. Step 5 (5 s): no toast left: pass.",screenshots/TC-031-pre.png screenshots/TC-031-s1.png screenshots/TC-031-s3.png screenshots/TC-031-s4.png screenshots/TC-031-s5.png,2026-12-09T08:06:49Z
+TC-032,TR,R1-b,,Add Media · Photos & Videos,"1. Tap ✕ on one photo in the panel
+2. Look at the grid
+3. Tap an unselected 5-s clip
+4. Look at the grid","Step 1: the counter reads 「{N} − 1」 files
+Step 2: every thumbnail is enabled again (no faded one)
+Step 3: the clip is selected, the counter reads 「{N}/{N} files」 with video 00:15
+Step 4: every unselected thumbnail is disabled again",Pass,,"From 40/40 · 00:10. Step 1 (✕ on a photo in the panel): 「39/40 files · Video 00:10 / 05:00」: pass. Step 2: every thumbnail on the Video tab shown bright again, none faded: pass. Step 3 (an unpicked 5-s clip): selected as 「40」, 「40/40 files · Video 00:15 / 05:00」: pass. Step 4: every unpicked clip faded again: pass.",screenshots/TC-032-s2.png screenshots/TC-032-s4.png,2026-12-09T08:07:18Z
+TC-132,TR,R1-b,,Add Media · Photos & Videos,Press system Back on Add Media while the toast shows,The template preview is shown (the toast does not block Back) and no crash,Pass,,"At 40/40 a tap on a faded clip shows 「You can add up to 40 files for this template.」; system Back sent at once returns to Paper Play's template preview (「Use」, Photos & Videos, 1:00) with the toast still on screen; the app keeps running (same pid, CineStoryActivity in front), no crash.",screenshots/TC-132-s1.png,2026-12-09T08:07:25Z
+TC-033,TR,R1-b,,Add Media · Photos & Videos,"1. Tap the clip of {M} − 10 s
+2. Look at the videos
+3. Tap a 5-s clip
+4. Tap the 6-s clip
+5. Tap another 5-s clip
+6. Look at the grid and 「Next」","Step 1: the counter reads 「1/{N} files · Video {M − 10 s} / {M}」
+Step 2: every video longer than 10 s is disabled
+Step 2: the 5-s, 6-s, 3-s and shorter clips and every photo stay enabled
+Step 3: the clip is selected (it fits) and the counter reads 「2/{N} files · Video {M − 5 s} / {M}」
+Step 3: now the 6-s clip is disabled too
+Step 4: the 6-s clip (one second over) is not selected and the toast 「Videos can be up to {M} in total for this template.」 shows with {M} in two-digit minutes (Design 「Videos can be up to 01:00 in total for this template.」)
+Step 5: the clip is selected and the counter reads 「3/{N} files · Video {M} / {M}」 (exactly the total)
+Step 6: every unselected video is disabled, every photo stays enabled, 「Next」 is enabled",Pass,,"Fixtures remade for {M} = 05:00 before this row (M − 10 / M / M + 1 = 04:50 / 05:00 / 05:01). Step 1 (the 04:50 clip): 「1/40 files · Video 04:50 / 05:00」: pass. Step 2: the 05:01, 05:00 and 30:00 clips faded; the 00:06, 00:05 and shorter clips and every photo bright: pass. Step 3 (a 4K 5-s clip): selected, 「2/40 files · Video 04:55 / 05:00」; the 00:06 clips now faded: pass. Step 4 (a 6-s clip): not selected, toast 「Videos can be up to 05:00 in total for this template.」 ({M} in two-digit minutes): pass. Step 5 (the other 5-s clip): 「3/40 files · Video 05:00 / 05:00」: pass. Step 6: every unpicked video faded, every photo bright (Photo tab); 「Next」 enabled="true" but drawn dim, which is the 10-file minimum at 3 files (TC-025, Q-19), not the video total: pass.",screenshots/TC-033-s2.png screenshots/TC-033-s3.png screenshots/TC-033-s4.png screenshots/TC-033-s6.png screenshots/TC-033-s6-photo.png,2026-12-09T08:08:36Z
+TC-034,TR,R1-b,,Add Media · Photos & Videos,"1. Tap an unselected 5-s clip
+2. Wait for the toast to go
+3. Tap an unselected photo
+4. Tap a second photo","Step 1: the clip is not selected and 「Videos can be up to {M} in total for this template.」 shows
+Step 1: the file count stays 3
+Step 3: the photo is selected with no toast and the counter reads 「4/{N} files · Video {M} / {M}」 (photos still selectable)
+Step 4: selected, 「5/{N} files」",Pass,,"From TC-033's 3/40 · 05:00. Step 1 (an unpicked 5-s clip, faded): not selected, toast 「Videos can be up to 05:00 in total for this template.」, the count stays 「3/40 files · Video 05:00 / 05:00」: pass. Step 3 (a photo, after the toast went): selected with no toast, 「4/40 files · Video 05:00 / 05:00」: pass. Step 4 (a second photo): 「5/40 files · Video 05:00 / 05:00」: pass.",screenshots/TC-034-s1.png screenshots/TC-034-s4.png,2026-12-09T08:09:20Z
+TC-035,TR,R1-b,,Add Media · Photos & Videos,"1. Tap ✕ on one 5-s clip in the panel
+2. Look at the videos
+3. Tap the 3-s clip
+4. Look at the videos","Step 1: the counter shows video {M − 5 s}
+Step 2: the clips of 5 s or less are enabled again, the longer ones stay disabled
+Step 3: the 3-s clip is selected, video {M − 2 s}
+Step 4: the 5-s clips are disabled again, the 1-s clip (if supported) stays enabled",Pass,,"From TC-034's 5/40 · 05:00 (04:50 + two 5-s clips + two photos). Step 1 (✕ on a 5-s clip in the panel): 「4/40 files · Video 04:55 / 05:00」: pass. Step 2: the 4K 5-s clip and the 3-s and 1-s clips bright again; the 00:06, 30:00, 05:00 and 05:01 clips stay faded: pass. Step 3 (the 3-s clip): selected as 「5」, 「5/40 files · Video 04:58 / 05:00」: pass. Step 4: the 5-s clip faded again, the 1-s clip still bright: pass.",screenshots/TC-035-s2.png screenshots/TC-035-s4.png,2026-12-09T08:09:54Z
+TC-036,TR,R1-b,,Add Media · Photos & Videos,"1. Look at the clip of {M} + 1 s and tap it
+2. Look at the clip of exactly {M} and tap it
+3. Look at the grid","Step 1: record how the clip shows before the tap (enabled, disabled, or masked 「Unsupported File Format」) and what the tap does
+Step 1: assumption (Q-20 item 3): it is not selected and 「Videos can be up to {M} in total for this template.」 shows
+Step 1: the counter stays 「0/{N} files · Video 00:00 / {M}」
+Step 2: the clip is selected and the counter reads 「1/{N} files · Video {M} / {M}」
+Step 3: every other video is disabled and every photo enabled",Pass,,"Add Media reopened empty (‹, then 「Use」). Step 1: before the tap the 05:01 clip is already shown faded (disabled), as is 30:00; the tap does not select it and shows 「Videos can be up to 05:00 in total for this template.」; nothing picked (at 0 there is no counter line, TC-024): pass (Q-20 item 3 holds). Step 2 (the 05:00 clip): selected, 「1/40 files · Video 05:00 / 05:00」: pass. Step 3: every other video faded (Video tab), every photo bright (Photo tab): pass.",screenshots/TC-036-s1-before.png screenshots/TC-036-s1.png screenshots/TC-036-s2.png screenshots/TC-036-s3-photo.png,2026-12-09T08:10:45Z
+TC-037,TR,R1-b,,Add Media · Photos & Videos,"1. Tap the clip of {M} − 10 s
+2. Tap the 6-s clip (video {M} − 4 s: a 5-s clip no longer fits)
+3. Tap photos until the counter reads 「{N}/{N} files」
+4. Tap an unselected 5-s clip
+5. Wait for the toast to go
+6. Tap an unselected photo
+7. Wait for the toast to go
+8. Tap the 3-s clip (it still fits the 4 s left)","Step 3: the counter reads 「{N}/{N} files · Video {M − 4 s} / {M}」 and every unselected thumbnail is disabled
+Step 4: the clip is not selected and the toast 「You've reached the limit of {N} files and {M} of video.」 shows (Design 「You've reached the limit of 20 files and 01:00 of video.」)
+Step 6: the photo is not selected and only the file toast 「You can add up to {N} files for this template.」 shows
+Step 8: the clip is not selected and only the file toast shows (it breaks the file limit only)
+Steps 4–8: one toast at a time, each going by itself, the counter unchanged",Pass,,"From empty (the 05:00 pick removed). Steps 1–2 (04:50, then a 00:06 clip): 「2/40 files · Video 04:56 / 05:00」. Step 3 (38 photos over three scrolls: 14 → 23 → 32 → 40): 「40/40 files · Video 04:56 / 05:00」, every unpicked thumbnail faded: pass. Step 4 (an unpicked 4K 5-s clip): not selected, toast 「You've reached the limit of 40 files and 05:00 of video.」: pass. Step 8, done before step 6 (the 3-s clip, which fits the 4 s left): not selected, only the file toast 「You can add up to 40 files for this template.」: pass. Step 6 (a faded photo at the end of the Photo tab): not selected, only the file toast: pass. Steps 4–8: one toast at a time, each gone within 4 s, the counter unchanged at 40/40 · 04:56: pass.",screenshots/TC-037-scroll1.png screenshots/TC-037-scroll2.png screenshots/TC-037-scroll3.png screenshots/TC-037-s3.png screenshots/TC-037-s4.png screenshots/TC-037-s8.png screenshots/TC-037-s6.png,2026-12-09T08:14:15Z
+TC-038,TR,R1-b,,Add Media · Photos & Videos,"1. Find each candidate in Recents (「All」)
+2. Tap each one","Step 1: record which show the mask 「Unsupported File Format」 over the thumbnail (conditions TBD, Q-11)
+Step 2: a masked file is not selected and both counts stay unchanged (record any toast)
+Step 2: an unmasked one is selected normally or refused by the limits as the other rows say",Pass,,"Step 1: no thumbnail on the All, Video or Photo tab shows 「Unsupported File Format」 (no such text in any page source); no ProRes / AV1 clip on the phone. Step 2, each candidate tapped (Video and Photo tabs, the same files as All): 4K 30 fps 5-s clip → selected (1/40 · 00:05); 4K 60 fps 5-s clip → selected (2/40 · 00:10); 30-min clip (30:00, faded) → refused by the video total with 「Videos can be up to 05:00 in total for this template.」; 1-s clip → selected (3/40 · 00:11); 0.5-s clip (tag 「00:01」) → selected, total stays 00:11 (whole seconds cut down, KF-010); 9000 × 6000 photo → selected (5/40); rc-photo-01.jpg and rc-photo-heic.heic (MediaStore image/heic, 1080 wide) → both selected (7/40 · 00:11). No mask, so none refused for format: pass (Q-11 conditions still not reachable with these files).",screenshots/TC-038-all.png screenshots/TC-038-video.png screenshots/TC-038-halfsec.png screenshots/TC-038-photo.png screenshots/TC-038-photos-picked.png,2026-12-09T08:16:11Z
+TC-039,TR,R1-b,,Add Media · Photos & Videos,"1. Open its template preview and tap 「Use」
+2. Select files up to its file limit and tap one more photo
+3. Clear the picks, pick videos up to its video total and tap one more clip","Step 1: the counter reads 「0/{N2} files · Video 00:00 / {M2}」 with that template's own numbers
+Step 2: the toast reads 「You can add up to {N2} files for this template.」
+Step 3: the toast reads 「Videos can be up to {M2} in total for this template.」",Blocked,test-data,"No photos & videos template on Stage has other limits: all 20 read 「1/40 files · Video 00:00 / 05:00」 at one pick (「Use」, one item, read the counter, ‹): Trending: Paper Play (TC-024 – TC-038), Color Rush, Retro Poster, Pixel Play, Fashion Edit, Show Time; Year-End Recap: Cover Story, Golden Year, Memory Quest, Year in Pages, Tape Memories; Daily: Memory Map, Retro Mode, Photo Diary, Crayon Days, Comic, Flashback; Sport: Motion Scan, Full Motion, Neon Drive. Blocked until the CMS has a template with another file limit or video total (KF-001).",screenshots/TC-039-colorrush.png screenshots/TC-039-retroposter.png screenshots/TC-039-pixelplay.png screenshots/TC-039-fashionedit.png screenshots/TC-039-showtime.png screenshots/TC-039-coverstory.png screenshots/TC-039-goldenyear.png screenshots/TC-039-memoryquest.png screenshots/TC-039-yearinpages.png screenshots/TC-039-tapememories.png screenshots/TC-039-daily1.png screenshots/TC-039-retromode.png screenshots/TC-039-photodiary.png screenshots/TC-039-crayondays.png screenshots/TC-039-comic.png screenshots/TC-039-flashback.png screenshots/TC-039-sport1.png screenshots/TC-039-fullmotion.png screenshots/TC-039-neondrive.png,2026-12-09T08:24:28Z
+TC-041,TR,R1-b,,Add Media · Photos & Videos,"1. Tap ‹
+2. Tap 「Use」 again","Step 1: the template preview of the same template is shown (Q-6)
+Step 2: Add Media opens and record whether the three picks are still selected",Pass,,"On Neon Drive (Sport), two photos and one 4K 5-s clip picked: 「3/40 files · Video 00:05 / 05:00」. Step 1 (‹): the template preview of the same template, 「Neon Drive」 with 「Use」: pass. Step 2 (「Use」): Add Media opens on the All tab with nothing picked: no frames, no panel or counter; the three picks are not kept (recorded, KF-003): pass.",screenshots/TC-041-pre.png screenshots/TC-041-s1.png screenshots/TC-041-s2.png,2026-12-09T08:25:20Z
+TC-042,TR,R1-b,,Add Media · Photos & Videos,"1. Tap the camera icon at the top-right
+2. Close the camera without recording
+3. Tap the filter (slider) button at the end of the type row
+4. Close it
+5. Tap 「Recents」 ▾
+6. Close the album list
+7. Tap 「My Cloud」","Steps 1–4: each opens the existing Media Room control (camera, filter) and closes back to Add Media with nothing selected (Q-6)
+Step 5: the album list opens
+Step 7: My Cloud lists its photos and videos, the videos with their length",Fail,defect,"Add Media has no 「My Cloud」 source to tap: the only source control is the album dropdown, whose list has no My Cloud entry. Step 1 (camera, btn_camera): the system camera opens (com.sec.android.app.camera in front; the screenshot showed a person and was discarded): pass. Step 2 (Back): back to Add Media, nothing picked: pass. Step 3 (slider button, sort_button): opens 「Sort by」 (Name, Date, Duration, Resolution, File size · Ascending, Descending): pass. Step 4 (Back): closed, nothing picked: pass. Step 5 (「All ▾」, the dropdown that stands where 「Recents ▾」 is drawn): the album list opens (Downloaded 0, All 281, AI Video Anime 8, Camera 10, Download 18, Edit by Chat 13, Image to Image 3, Image to Video 14 …): pass. Step 6 (Back): closed: pass. Step 7: no 「My Cloud」 on any tab, in the dropdown or the page source: defect. Already filed from R1: DRA262612P0084.",screenshots/TC-042-s2.png screenshots/TC-042-s3.png screenshots/TC-042-s4.png screenshots/TC-042-s5.png screenshots/TC-042-s6.png,2026-12-09T08:27:21Z
+TC-131,TR,R1-b,,Add Media · Photos & Videos,Press system Back on Add Media,"The template preview of the same template is shown (as ‹, Q-6)",Pass,,"On Neon Drive with two photos and one 4K 5-s clip picked (「3/40 files · Video 00:05 / 05:00」), system Back returns to Neon Drive's template preview (「Use」), as ‹ does.",screenshots/TC-131-pre.png screenshots/TC-131-s1.png,2026-12-09T08:25:50Z
+TC-040,TR,R1-b,,Add Media · Photos & Videos,"1. Tap 「Use」
+2. Follow the permission prompt and allow access","Step 1: the app's existing photo-permission flow shows (no new Reel Creator screen)
+Step 2: photos and videos show in Recents and can be selected",Pass,,"Run first: media access was denied and not yet asked (as after R1-a's pm clear). Step 1 (「Use」 on Paper Play): the app's existing notice 「File access permission is required」 with 「Next」, then the system's two prompts (music and audio 「允許」, then photos and videos 「全部允許」), no new Reel Creator screen: pass. Step 2: the grid lists photos and videos (newest first: the 00:21, 00:20, 00:10 M clips), a tap on the 00:21 clip selects it with 「1」 and the counter 「1/40 files · Video 00:21 / 05:00」: pass. READ_MEDIA_IMAGES / VIDEO / AUDIO / VISUAL_USER_SELECTED read back granted.",screenshots/TC-040-prompt.png screenshots/TC-040-prompt2.png screenshots/TC-040-prompt3.png screenshots/TC-040-s2.png screenshots/TC-040-s2b.png,2026-12-09T07:51:45Z
