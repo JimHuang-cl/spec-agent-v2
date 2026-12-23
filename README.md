@@ -681,6 +681,8 @@ computers for a passcode once, start it with `--passcode <code>` (on the hub: `n
 **The hub: one computer that holds everyone's files and hosts the pages.** Each working computer sends its files
 straight to the hub with rsync over SSH, so the hub's Dashboard is the complete one; git is not what carries them.
 
+> **Fork setup** — This fork keeps the Hub private key local. The shared-key instructions below describe upstream. A fresh clone of this fork needs an authorized copy of the private key in the ignored path hub-key/push_ed25519 before sending to the Hub. Never commit that file.
+
 - **Sending** (any computer): `node scripts/hub.ts push [<product>[/<feature>]] [--dry-run]` sends this checkout's
   `library/` and `at/`: cases, results, run screenshots, logs, design boards and captures, committed or not. Nothing
   is deleted on the hub, and a file that is newer there is never replaced (the push's line names it). Nothing is
