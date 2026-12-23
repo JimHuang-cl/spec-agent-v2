@@ -1,0 +1,25 @@
+ppt/slides/slide1.xml PowerDirector PC  -   Sound Effect Generator PM: Steven Wu , Duncan Su 2026/11/03
+ppt/notesSlides/notesSlide1.xml 6
+ppt/slides/slide2.xml Purpose Users can generate sound effects from a text prompt inside  PowerDirector We designed this UI with reference to  MyEdit's  UI  (Link) Feature Entry Launcher: Home quick-access tile (NEW) and AI Toolbox Audio Room: AI Tools    Sound Effect Generator GenAI menu: Audio    Sound Effect Generator Audio Room Restructure   (Ref  P5 ) New: "AI Tools" groups Sound Effect Generator, Music Generator and Lyrics to Song Proposal: reorder the tabs next to Audio Room Feature Requirement 1–6 sound effects per run (default 1), 5–30 sec each (default 5 sec) Prompt max 800 characters; [Try Prompt] fills in a sample prompt Cost: 3 credits per  10 seconds Results auto-download and show in Recent Gen; full history in My AI Sound Effect Schedule 2027 Jan. 2 Executive Summary
+ppt/slides/slide3.xml 3 Feature Entry (1/4) Entry 1: Launcher    Home: click [Sound Effect Generator] to open the tool ,   s how "NEW" badge on the tile  (Icon TBD)
+ppt/slides/slide4.xml 4 Feature Entry (2/4) Entry 2: Launcher    AI Toolbox: first tile is [Sound Effect Generator] Show "NEW" badge on the tile (Thumbnail TBD)
+ppt/slides/slide5.xml 5 Feature Entry (3/4) Add  AI Tool s   as a new category   Music Generator / Lyrics to Song also move here Entry 3: Audio Room: click AI Tool s     [ Sound Effect Generator ] Current Structure New Structure The current tab order next to Audio Room is confusing, so we propose reordering it
+ppt/slides/slide6.xml 6 Feature Entry (4/4) Entry 4: GenAI menu    Audio: click [Sound Effect Generator]
+ppt/slides/slide7.xml 7 Intro Dialogue Pop-up intro dialogue when first entering the feature (Thumbnail TBD) Click [OK]
+ppt/slides/slide8.xml 8 Main UI Describe the sound effect, max 800 characters [Generate] is disabled when the prompt is empty Click [My AI Sound Effect] to see all history Hover a card to show [Try  P rompt]; click to fill the prompt in Click play to preview the sample sound effect Duration Range 5-30s (Default 5s) Number of effect ran ge 1-6 (Default  1 result ) 1120 update
+ppt/slides/slide9.xml 9 Prompt Entered Prompt entered by typing or [Try  P rompt] Click [Generate]
+ppt/slides/slide10.xml 10 Generating  Process Show progress on the result panel: "Generating your AI sound effect...XX%"
+ppt/slides/slide11.xml 11 Generated Result Name:  Sound_YYYYMMDD _<n>; second line shows the prompt Auto-switches to Recent Gen when done; newest item on top These two buttons are [Add to Library], [Open File Location] Sound Effects auto-download Click  [ My AI Sound Effect ]
+ppt/slides/slide12.xml 12 My AI Sound Effect Click [Back] to return to the main UI (P8) [Select All] checks every item These three buttons are [Add to Library], [Open File Location], [Delete] [Add to Library]: add checked items to AI Generated Sound Effect
+ppt/slides/slide13.xml Case: No Recent Gen Sound Effect UI 13
+ppt/slides/slide14.xml 14 Recent Gen Empty Status When no sound effect has been generated and the user switches to Recent Gen, show the following text
+ppt/slides/slide15.xml Case: Try Inspiration Prompt Message 15
+ppt/slides/slide16.xml 16 Try Inspiration Prompt Message  (1/2) Step 1:  Enter the prompt Step 2:  Click [Try  Prompt]
+ppt/slides/slide17.xml 17 Try Inspiration Prompt Message  (2/2) Pop up the message to inform user that the inspiration will replace the current prompt
+ppt/slides/slide18.xml Case:   No sound effect on My AI Sound Effect  18
+ppt/slides/slide19.xml 19 UI 1120   Update
+ppt/slides/slide20.xml Appendix 20
+ppt/slides/slide21.xml 21 Filmora  - Entry Step 1 : Click [Audio] Step 2 : Click [AI Sound Effect] Enter the Prompt User can adjust sound effect length from 1s to 45s (Default is 5 sec) Filmora
+ppt/slides/slide22.xml 22 Enter Prompt Click to Generate Filmora
+ppt/slides/slide23.xml 23 Generated Process Generating Process Filmora
+ppt/slides/slide24.xml 24 Generated Result Each generation produces 5 results Filmora

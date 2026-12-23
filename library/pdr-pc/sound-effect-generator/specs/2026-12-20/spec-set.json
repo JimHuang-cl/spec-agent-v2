@@ -1,0 +1,28 @@
+{
+  "feature": "pdr-pc/sound-effect-generator",
+  "folder": "2026-12-20",
+  "received_at": "2026-12-19T16:09:46.545Z",
+  "spec_set_sha256": "4218e78cfdb48461b19344c0c99d004b8d6c2b3dc751cbd6daecba5827e6114c",
+  "files": [
+    {
+      "name": "sound-effect-generator-rd-assistance (1).json",
+      "sha256": "16895bad97a3803270bd52ee3de1624846f19d3dc1706f1783ff9d114178f923",
+      "bytes": 21001
+    },
+    {
+      "name": "PDR-Sound Effect Generator_1103.pptx",
+      "sha256": "a8502aa654fd53defdab5767924499cf62ebdb635079121cc1a06550291f165f",
+      "bytes": 11274244
+    },
+    {
+      "name": "2026-12-14_sound-effect-generator-pm-handoff.html",
+      "sha256": "a96de8d21766e73b4ea479b5e4e9c9f93c064c1b10b6f5ecb69f818fd2112863",
+      "bytes": 212552
+    },
+    {
+      "name": "Sound_Effect_Generator_spec.docx",
+      "sha256": "f31a7d0245b4cf2b2270f7ed349d1bedff67645e1a302addbbfe364fba9f38ec",
+      "bytes": 36245
+    }
+  ]
+}

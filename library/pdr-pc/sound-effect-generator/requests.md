@@ -9,3 +9,4 @@
 | REQ-005 | 2026-12-15 | user | Update the existing PM handoff HTML per REQ-004. Preserve IDs and add 028 and 029 for a total of 25 questions. | analysis | pc | done |
 | REQ-006 | 2026-12-15 | user | Replace the PM handoff filter buttons with dropdowns for priority, category and RD assistance. | analysis | pc | done |
 | REQ-007 | 2026-12-15 | user | Add reply status filtering and overall progress to the PM HTML. Refresh filtered results on blur and JSON import. | analysis | pc | done |
+| REQ-008 | 2026-12-20 | user | Analyze PC slides and DOCX with JSON answers imported by HTML question ID. Create PC cases. | table | pc | open |
