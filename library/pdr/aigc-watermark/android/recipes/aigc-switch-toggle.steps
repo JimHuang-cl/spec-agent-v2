@@ -1,0 +1,14 @@
+# DRAFT, not yet played on a phone: 9 commands that 3 rows of 2026-12-21-r8-full sent in this order
+# (TC-022, TC-037, TC-035), as TC-022 sent them. Written by scripts/recipes.ts.
+# Starts on a tool result page two Backs above Launcher Home (as after a Save in TC-022 / TC-035 / TC-037) and ends on
+# Launcher Home with 「Remove AIGC Watermark」 flipped once (☰ Menu › Settings, SM-A5560 coordinates; the tap is by
+# position because the switch row has no own id; read the new state back with a screenshot before relying on it).
+back
+back
+lbl Home
+id iv_menu
+lbl Settings
+scrollto "Remove AIGC Watermark"
+tap 979 1225 --on [AID]remove_aigc_watermark
+scrollto "Remove AIGC Watermark"
+back

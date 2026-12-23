@@ -22,6 +22,8 @@
 // The page leads with the current run and puts earlier runs (their phases and time / usage table) after it. Current =
 // phases.json's "current" list when set, else the newest phase marked "round": true and every phase after it, else
 // every phase (user, 2026-10-22: a new draft or plan starts at the top; earlier runs follow in the order they ran).
+// Two or more rounds in "current" (two phones running R5 and R6 at once) are runs of their own, never one merged run
+// (user, 2026-12-15): each has its own entry in the run menu, marked current, and the page opens on the first.
 // Reads drafts/<draft>/phases.json, the approved cases.csv, every runs/*/results.csv (latest record per case wins),
 // each run folder's run-state.md checkpoints, and the "## Log" list of the run plan. Default output:
 // library/<product>/<feature>/<platform>/runs/plan.html. Re-run it whenever the run moves on.
@@ -31,7 +33,8 @@ import { networkInterfaces } from 'node:os';
 import { join } from 'node:path';
 import { readRecords } from './lib/csv.ts';
 import { zhCaseText } from './lib/zh.ts';
-import { localRunMessages, syncTokens } from './lib/run-ledger.ts';
+import { localKnown, localRunMessages, syncTokens } from './lib/run-ledger.ts';
+import { CODEX_LEDGER, codexShare, readCodexLimits, readLedger, syncCodex, weightOf, type CodexLimits } from './lib/codex-usage.ts';
 import { H5, WEEK, W, activity, inAny, estimator, series, upper, wsum, type Series, increments, readCalibration, readSnaps, weeklyRatio, weight, type Span } from './lib/usage-estimate.ts';
 import { addMsg, projectTranscripts, zero, type Msg, type U } from './token-usage.ts';
 import { withShared } from './lib/page-shared.ts';
@@ -48,8 +51,8 @@ const base = join(ROOT, 'library', feature, platform);
 const runsDir = join(base, 'runs');
 
 // fiveHour / weekly: account increments during the active time (stored unit: plan-% × proMultiplier); models: message count per model ID.
-type Stat = { first: number; last: number; test: number; idle: number; gaps: number; tokens: U; models: Record<string, number>; fiveHour: number; weekly: number; covered: boolean; approx: boolean };
-const newStat = (): Stat => ({ first: Infinity, last: -Infinity, test: 0, idle: 0, gaps: 0, tokens: zero(), models: {}, fiveHour: 0, weekly: 0, covered: false, approx: false });
+type Stat = { first: number; last: number; test: number; idle: number; gaps: number; tokens: U; models: Record<string, number>; fiveHour: number; weekly: number; covered: boolean; approx: boolean; codex: U; codexWt: number; codexH5: number | null; codexWeek: number | null };
+const newStat = (): Stat => ({ first: Infinity, last: -Infinity, test: 0, idle: 0, gaps: 0, tokens: zero(), models: {}, fiveHour: 0, weekly: 0, covered: false, approx: false, codex: zero(), codexWt: 0, codexH5: null, codexWeek: null });
 
 // Each build rereads every table and results.csv, and checks thousands of token messages against thousands of
 // activity spans. Both made a warm build take about 1.3 s, so the page was slow to open and each 10 s poll was too
@@ -125,12 +128,12 @@ function buildData() {
   // Tokens per run folder: its tokens.jsonl (committed, so every computer counts the same messages) plus what this
   // machine's transcripts add to it: messages of sessions that name the run folder, inside its active spans. A message
   // inside two runs' spans counts for the run that started later.
-  const files = projectTranscripts(ROOT), local = localRunMessages(files, new Set(Object.values(runOf)), feature);
+  const files = projectTranscripts(ROOT), local = localRunMessages(files, new Set(Object.values(runOf)), feature), known = localKnown(files);
   const claim = new Map<string, { m: Msg; ph: string }>();
   for (const [ph, d] of Object.entries(runOf).sort((a, b) => (stat[a[0]]?.first ?? 0) - (stat[b[0]]?.first ?? 0))) {
     const has = inAny(spans.filter(sp => sp.phase === ph));
     const inSpan = (m: Msg & { whole?: boolean }) => !!m.whole || has(m.t);
-    for (const m of syncTokens(join(runsDir, d, 'tokens.jsonl'), (local.get(d) ?? []).filter(inSpan))) claim.set(m.id, { m, ph });
+    for (const m of syncTokens(join(runsDir, d, 'tokens.jsonl'), (local.get(d) ?? []).filter(inSpan), { known, mine: local.get(d) ?? [] })) claim.set(m.id, { m, ph });
   }
   const byPhase: Record<string, Msg[]> = {};
   for (const { m, ph } of claim.values()) (byPhase[ph] ??= []).push(m);
@@ -153,6 +156,24 @@ function buildData() {
       if (has(m.t)) continue;
       const sp = [...mine].reverse().find(x => x.b < m.t) ?? mine[0];
       for (const s of [st(ph), st(`${ph}/${sp.seg}`)]) { addMsg(s.tokens, m); if (!m.model.startsWith('<')) s.models[m.model] = (s.models[m.model] ?? 0) + 1; }
+    }
+  }
+  // Codex's usage of a run made with it (2026-12-15: R4 showed 1.3M Claude tokens for a run that used 67M of Codex's):
+  // the run folder's tokens-codex.jsonl (lib/codex-usage.ts), kept apart from `tokens` so that the seat estimate
+  // below stays Claude's. A run active in the last 36 hours is topped up from this computer's Codex sessions first,
+  // as tokens.jsonl is from Claude's; each message goes to the span it falls in, else the nearest one before it.
+  // Its share of the Codex plan (codex-limits.json beside the ledger: the account's own readings and a rate from
+  // the run's own limit window, lib/codex-usage.ts) is summed per message, as the tokens are.
+  let codexMessages = 0; const codexPlan: Record<string, CodexLimits> = {};
+  for (const [ph, d] of Object.entries(runOf)) {
+    const dir = join(runsDir, d), mine = spans.filter(sp => sp.phase === ph).sort((a, b) => a.a - b.a); if (!mine.length) continue;
+    if ((stat[ph]?.last ?? 0) > Date.now() - 36 * 3_600_000) { try { syncCodex(dir, feature, records(join(dir, 'results.csv'))); } catch {} }
+    const lim = readCodexLimits(dir); if (lim?.windows.length) codexPlan[ph] = lim;
+    for (const m of readLedger(join(dir, CODEX_LEDGER))) {
+      const share = codexShare(lim, m);
+      const sp = mine.find(x => m.t > x.a && m.t <= x.b) ?? [...mine].reverse().find(x => x.b < m.t) ?? mine[0];
+      for (const s of [st(ph), st(`${ph}/${sp.seg}`)]) { addMsg(s.codex, m); s.codexWt += weightOf(m); if (share.h5 != null) s.codexH5 = (s.codexH5 ?? 0) + share.h5; if (share.week != null) s.codexWeek = (s.codexWeek ?? 0) + share.week; }
+      codexMessages++;
     }
   }
   for (const g of idles) for (const s of [st(g.phase), st(`${g.phase}/${g.seg}`)]) { s.idle += g.b - g.a; s.gaps++; }
@@ -187,7 +208,7 @@ function buildData() {
   const seatsIn = (s: Stat) => [...new Set(snaps.filter((x, i) => { const t = Date.parse(x.at); return (t > s.first && t <= s.last) || (t <= s.first && !(snaps[i + 1] && Date.parse(snaps[i + 1].at) <= s.first)); }).map(x => x.proMultiplier))];
   const pub = (s?: Stat) => s && Number.isFinite(s.first) ? { wall: s.last - s.first, test: s.test, idle: s.idle, gaps: s.gaps, tokens: s.tokens,
     // No messages in the ledger: the run's sessions were on another computer that has not committed tokens.jsonl yet.
-    wt: weight(s.tokens), ...(s.tokens.messages ? est(weight(s.tokens)) : { est5: null, estW: null }), noTokens: !s.tokens.messages, models: s.models,
+    wt: weight(s.tokens), ...(s.tokens.messages ? est(weight(s.tokens)) : { est5: null, estW: null }), noTokens: !s.tokens.messages, models: s.models, codex: s.codex, codexWt: s.codexWt, codexH5: s.codexH5, codexWeek: s.codexWeek,
     fiveHour: s.covered ? s.fiveHour : null, weekly: s.covered ? s.weekly : null,
     seats: seatsIn(s), readings: s.covered, approx: s.approx, from: new Date(s.first).toISOString(), to: new Date(s.last).toISOString() } : null;
   const last = readings.at(-1);
@@ -205,7 +226,7 @@ function buildData() {
     const tokens = sumU(r.s.map(x => x.tokens)), models: Record<string, number> = {};
     for (const x of r.s) for (const [m, n] of Object.entries(x.models)) models[m] = (models[m] ?? 0) + n;
     return { n: i + 1, phases: r.phases, seats: r.seats, wall: r.s.reduce((a, x) => a + x.wall, 0), test: r.s.reduce((a, x) => a + x.test, 0),
-      idle: r.s.reduce((a, x) => a + x.idle, 0), gaps: r.s.reduce((a, x) => a + x.gaps, 0), tokens, wt: weight(tokens), ...(tokens.messages ? est(weight(tokens)) : { est5: null, estW: null }), noTokens: !tokens.messages, models,
+      idle: r.s.reduce((a, x) => a + x.idle, 0), gaps: r.s.reduce((a, x) => a + x.gaps, 0), tokens, wt: weight(tokens), ...(tokens.messages ? est(weight(tokens)) : { est5: null, estW: null }), noTokens: !tokens.messages, models, codex: sumU(r.s.map(x => x.codex)), codexWt: r.s.reduce((a, x) => a + x.codexWt, 0), codexH5: add(r.s.map(x => x.codexH5)), codexWeek: add(r.s.map(x => x.codexWeek)),
       fiveHour: add(r.s.map(x => x.fiveHour)), weekly: add(r.s.map(x => x.weekly)), readings: r.s.some(x => x.readings), approx: r.s.some(x => x.approx) };
   });
   const allTok = sumU(roundOut.map(r => r.tokens));
@@ -241,7 +262,7 @@ function buildData() {
     feature: manifest.title ?? feature, version: manifest.version ?? '?', totalCases: records(join(base, 'cases.csv')).length,
     build: build || '?', unavailable: phasesFile.unavailable ?? {}, generated: new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC',
     phases: phases.map((p: any) => ({
-      id: p.id, name: p.name, current: currentIds.has(p.id), build: phaseBuild[p.id] ?? '', fromDraft: p.fromDraft ?? '',
+      id: p.id, name: p.name, current: currentIds.has(p.id), round: !!p.round, build: phaseBuild[p.id] ?? '', fromDraft: p.fromDraft ?? '',
       log: currentIds.has(p.id) && planFor(p.id) === planPath ? null : logOf(planFor(p.id)), note: p.note ?? '', skip: p.skip ?? '', hold: p.hold ?? '', runDir: phaseRun[p.id] ?? '', stats: pub(stat[p.id]),
       wrapUp: pub(stat[`${p.id}/wrap-up`]),
       segments: p.segments.map((s: any) => ({ id: s.id, name: s.name, stats: pub(stat[`${p.id}/${s.id}`]), cases: s.cases.map((id: string) => {
@@ -256,7 +277,7 @@ function buildData() {
       fiveHour: total.fiveHour, weekly: total.weekly, outside5: total.outside5, outsideW: total.outsideW,
       rounds: roundOut, wt: weight(allTok), ...est(weight(allTok)),
       calibration: cal ? { ...cal, basisWt: basisW, rate, weekRatio, weekBasis } : null,
-      transcripts: files.length, ledgerMessages: claim.size,
+      transcripts: files.length, ledgerMessages: claim.size, codexMessages, codexPlan,
       latest: last ? { at: last.at, seat: last.proMultiplier, fiveHourPct: last.fiveHourPct, weeklyPct: last.weeklyPct, fiveHourResetsAt: last.fiveHourResetsAt, weeklyResetsAt: last.weeklyResetsAt } : null },
     // Checkpoints of the run folders of phases, the last six of each: the page shows those of the run it shows.
     checkpoints: Object.values(runOf).flatMap(d => checkpoints.filter(c => c.run === d).slice(-6)).reverse(),

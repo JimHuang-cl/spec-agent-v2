@@ -1,0 +1,99 @@
+=== Template
+Standard Report
+
+=== Short Description
+17.0.0.2612111 - Bug verify report (ETHAN_HSU)
+
+=== Test Result
+PDR-A - Bug verification [OK=7, Fail=1]
+
+=== Testing Date
+2026/12/14
+
+=== Product Version
+17.0.0
+
+=== Build Day
+1211
+
+=== Build No.
+2612111
+
+=== Operation System
+Android 15
+
+=== Test Result Details
+a. Device: Samsung Galaxy A53 (SM-A5360) / Android 15
+
+b. Build: 17.0.0.2612111 (TR261211-0046), APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612081
+
+c. Server: Stage
+
+d. Account: cltqauiap2@gmail.com (Free; Pro test subscription for the Video Enhance check)
+
+e. Tested by: AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU
+
+f. Scope: the 9 eBugs created by ETHAN_HSU attached to this TR after QR261214-0028 (second round)
+
+g. OK (7)
+g1. DRA262610P0388 - after Wi-Fi drops during a chat image update, failed scenes show 「Couldn't create image / Something went wrong. Give it another try.」 with Edit and no refund claim; the chat does not claim success; failed images were not charged
+g2. DRA262610P0415 - storyboard images that fail after Wi-Fi drops show the new message with no refund claim; Credit Details shows no charge for them
+g3. DRA262611P0080 - View on the completion banner opens that task's Result, which plays, Original included (2/2)
+g4. DRA262612P0090 - the Photos template panel reads 「Select 6 photos (1/6)」 … 「(6/6)」 with a live count; the top bar reads 「Add Media」
+g5. DRA262612P0092 - Template Preview shows the cover in its first frame, with no dark page, cold and warm (6 opens)
+g6. DRA262612P0093 - the new task card shows 「Processing…」 from its first frame; Retry never appears
+g7. DRA262612P0099 - feedback from the result page opens Send Feedback on 「AI Issues」 with the result still attached
+
+h. FAIL (1)
+h1. DRA262612P0094 - the card still stays at 「7 minutes left…」 with the bar at half for 4 min 39 s, then turns View
+
+i. Other observations, not filed (4)
+i1. Reel Creator Photos templates: Add Media shows no bottom panel at 0 picks (the bug's spec string reads 「Select 2–10 photos (0/10)」).
+i2. AI Mini Drama: after a Wi-Fi drop the storyboard narration failed silently and its 1 credit was not refunded.
+i3. AI Mini Drama: a failed scene's Regenerate button reads 7 credits while the line under it says 「Charge 3 credits per image」.
+i4. AI Mini Drama: 「1 characters isn't set yetThey need a look before you can continue.」 (plural and a missing space).
+
+j. Evidence: screenshots and logs are attached to each eBug and named in its Reason.
+
+=== DRA262610P0388  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Held to RD's solution (refund promised only on a server error code). In three tries, images already charged finished after Wi-Fi returned; the two that failed were never charged.
+Evidence: {17.0.0.2612111_DRA262610P0388_chat_card_failed_scenes.png} {17.0.0.2612111_DRA262610P0388_scene1_message.png} {17.0.0.2612111_DRA262610P0388_details.png} {17.0.0.2612111_DRA262610P0388_log.txt}
+
+=== DRA262610P0415  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Held to RD's solution (refund promised only on a server error code).
+Evidence: {17.0.0.2612111_DRA262610P0415_storyboard_failed_bottom.png} {17.0.0.2612111_DRA262610P0415_scene1_message.png} {17.0.0.2612111_DRA262610P0415_details.png} {17.0.0.2612111_DRA262610P0415_log.txt}
+
+=== DRA262611P0080  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0080_banner.png} {17.0.0.2612111_DRA262611P0080_result_playing.png} {17.0.0.2612111_DRA262611P0080_original_playing.png} {17.0.0.2612111_DRA262611P0080_log.txt}
+
+=== DRA262612P0090  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0090_zero_picked.png} {17.0.0.2612111_DRA262612P0090_one_of_six.png} {17.0.0.2612111_DRA262612P0090_six_of_six.png} {17.0.0.2612111_DRA262612P0090_limit_toast.png}
+
+=== DRA262612P0092  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0092_open_frames.jpg}
+
+=== DRA262612P0093  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0093_first_frames.jpg} {17.0.0.2612111_DRA262612P0093_processing_at_once.png}
+
+=== DRA262612P0094  [Fail]
+Verify Fail with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+
+Result:
+The card stays at 「7 minutes left…」 with the bar at half for 4 min 39 s, then turns straight to View; the server repeats 「Applying 50」 and the time estimate never passes it.
+
+Expected Result:
+The time left and the progress bar keep moving until 「Downloading...」 and 「View」.
+
+Evidence: {17.0.0.2612111_DRA262612P0094_1308_7min_half.png} {17.0.0.2612111_DRA262612P0094_1311_7min_half.png} {17.0.0.2612111_DRA262612P0094_1312_done.png} {17.0.0.2612111_DRA262612P0094_log.txt}
+
+=== DRA262612P0099  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0099_result_page.png} {17.0.0.2612111_DRA262612P0099_microcinema_attached.png} {17.0.0.2612111_DRA262612P0099_paperplay_attached_0.3MB.png}
+
+=== Held, left unchanged on the form: DRA262612P0097

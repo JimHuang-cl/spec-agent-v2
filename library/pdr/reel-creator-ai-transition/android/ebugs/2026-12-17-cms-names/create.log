@@ -1,0 +1,20 @@
+Filing as Creator: ETHAN_HSU
+  Creator verified — last filed DRA262612P0218 on 2026-12-15
+  Template 「Generic v17.0」 (23178) = the TR's template
+Format check: PDR-A 17.0.0
+
+1 bug(s) checked — 0 error(s), 0 warning(s)
+Format OK — clear to file.
+
+[Reel-Creator-CMS-Names-01] created DRA262612P0237
+  DRA262612P0237  sev 3  PM  BugNeedReview  build 2612161  by ETHAN_HSU
+
+created 1 · skipped 0 · failed 0
+
+Read-back (Status: OK is not proof — Version has been seen not to persist):
+  DRA262612P0237  sev 3  PM  BugNeedReview  build 2612161  by ETHAN_HSU
+
+Required fields the API cannot set — fill them on each ticket's web edit form:
+  DRA262612P0237  OS Language (Traditional Chinese / English / 9 Languages / 24 Languages / Japanese / Korean)
+
+Attachments are NOT part of create — upload them with `ecl_if3.py upload <BugCode> <files…>` (SKILL.md → IF3 attachments over the API).

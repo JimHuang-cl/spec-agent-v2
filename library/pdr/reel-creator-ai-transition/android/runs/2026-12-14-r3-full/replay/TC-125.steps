@@ -1,0 +1,11 @@
+# Replay of TC-125: the commands that passed it in 2026-12-11-r2-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 3 screenshot(s) (`look TC-125-replay-1 TC-125-replay-2 TC-125-replay-3`) and record the result.
+case TC-125
+tap 214 654 --on image_template_card
+tap 720 2025 --on "A seamless slow camera reveal. One photo becomes a smooth cine… More"
+shot TC-125-replay-1
+back
+shot TC-125-replay-2
+shot TC-125-replay-3

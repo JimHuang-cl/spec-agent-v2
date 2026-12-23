@@ -1,0 +1,49 @@
+{
+ "steps": {
+  "logs": {
+   "state": "done",
+   "note": "last pull logs/RE1-a-20261215-110107 with --end; logcat status: not running",
+   "at": "2026-12-15T03:03:58.089Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "ebugs/2026-12-15-re1, ISS-RCATRE1-01 (supersedes R4's ISS-RCAT4-01); TC-058 and O-1 … O-4 in the reconciliation",
+   "at": "2026-12-15T03:03:58.301Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "213 candidates, the 87 open on 17.0.0 all read by title, no duplicate; P0131 and P0089 on # lines of dedupe.txt",
+   "at": "2026-12-15T03:03:58.470Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "opened in the browser pane at 600 px by the orchestrator: no sideways scroll, 3 images load, 1 card",
+   "at": "2026-12-15T03:05:09.173Z"
+  },
+  "questions": {
+   "state": "n/a",
+   "note": "TC-058 touches no Open question; question-status.json is as R4 left it",
+   "at": "2026-12-15T03:03:58.799Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "rebuilt from all runs: 70 controls exercised, 65 N/A, 4 blocked; 51 arrows walked, 6 N/A, 1 blocked (unchanged by a one-row recheck)",
+   "at": "2026-12-15T03:03:58.958Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "I-240 … I-245 processed by a fresh subagent: KP-266 … KP-269 new, KP-254, KP-246, KP-189, KP-008 corrected; knowledge check passes",
+   "at": "2026-12-15T03:06:30.973Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "account readings logged in runs/usage.jsonl: 5-hour 13% → 45%, weekly 18% → 23% (shared account, other sessions ran at the same time)",
+   "at": "2026-12-15T03:05:09.353Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "whats-next refresh by a fresh subagent: library/pdr/summary.android.json saved, 1 version (12 steps), 8 AT steps",
+   "at": "2026-12-15T03:05:19.074Z"
+  }
+ }
+}

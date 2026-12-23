@@ -1,0 +1,59 @@
+{
+ "steps": {
+  "logs": {
+   "state": "done",
+   "note": "last pull R7-h-20261219-073719 with --end (07:37); live capture stopped, no adb logcat process on the host",
+   "at": "2026-12-18T23:39:44.129Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "ebugs/2026-12-19-r7: 7 entries (new: ISS-AWA-46 TC-252/O-16; seen again on R7: ISS-AWA-32, -45, -31 Q-22, -17; kept from R6 not re-walked: ISS-AWA-42 TC-368 mis-carried under P0351, ISS-AWA-44); O-7 held for a phone recheck; every Fail, Blocked and O-1..O-23 mapped; boxes.json applied",
+   "at": "2026-12-18T23:44:41.887Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "ecl_query.py dedupe (Android pool, 7 entries, 0 open on 17.0.0 of 326) + bugs --text Talking Avatar, Voice Changer, empty, first layer, Effects, My Artwork, thumbnail, C2PA, black; every candidate and the 16 cited tickets read 2026-12-19 (unchanged since R6); dedupe.txt written; nothing commented on",
+   "at": "2026-12-18T23:44:42.034Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "ebug-review.ts → ebugs/2026-12-19-r7/20261219_eBug_review_AIGC-Watermark-R7_17.0.0.html (7 cards, format 0 errors, TR261216-0056); looked at 600 px with all 10 details open: scrollWidth 600, nothing past the edge, all frames load; open in the browser pane at http://127.0.0.1:4399/ (static server on the batch folder)",
+   "at": "2026-12-18T23:44:42.178Z"
+  },
+  "questions": {
+   "state": "done",
+   "note": "question-status.json: 18 settled — 12 determined, 4 filed (Q-1 P0227, Q-10 P0224, Q-13 P0322, Q-22 P0088 + draft ISS-AWA-31), 2 not-reached (Q-14 pptx not supplied, Q-16 no result under 2 s); filed and not-reached re-read on R7",
+   "at": "2026-12-18T23:44:55.234Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "coverage-page.ts pdr/aigc-watermark android --draft 20261201-130000 --runs 2026-12-18-r7-full → android/coverage.html: controls 8 pressed (row) / 32 n/a / 1 blocked of 41, arrows 9 walked / 1 blocked of 10, PM notes 32/32 (18 ran, 14 n/a); 0 tap-log proofs (Android writes no taps.jsonl; actions.jsonl 5,014 commands)",
+   "at": "2026-12-18T23:46:02.718Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "report.md › AI usage: wall/test 10h39m; 3,223 AI steps, 66.3 M weighted (Claude Opus 5.5); account weekly 53 % → 66 % (6.25× seat, shared) from runs/usage.jsonl, end reading logged 23:46Z",
+   "at": "2026-12-18T23:46:36.719Z"
+  },
+  "storage": {
+   "state": "done",
+   "note": "logs: 0 MB of unzipped copies removed; dedupe: up to 2,518 MB of identical files cloned",
+   "at": "2026-12-18T23:47:26.766Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "18 inbox items (I-246/247/292-295/311/312/356/369-377) filed: new KP-291-296, KF-029-030; updated KP-002/068/096/102/132/204/235/240/241/286/288 (+verified KP-075/264); KP-226→KP-294, KF-025→KF-030 superseded; --check OK",
+   "at": "2026-12-18T23:50:16.685Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "Saved library/pdr/summary.android.json: 1 version (3 steps), 9 AT steps",
+   "at": "2026-12-18T23:51:26.176Z"
+  },
+  "hub": {
+   "state": "done",
+   "note": "Hub: sent 3 files (1 MB) to the hub (spec-agent-v2-hub)",
+   "at": "2026-12-18T23:51:37.005Z"
+  }
+ }
+}

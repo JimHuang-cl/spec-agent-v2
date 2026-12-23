@@ -1,0 +1,29 @@
+# From the Reel Creator Home scrolled to the top (English, Stage): open photo template 〈Selfie Shake〉 (first card of
+# 「Transitions」), 「Use」, pick four real photos of album 00PDRa_Testing_Material (no celebrity or game-character
+# photos: moderation, KF-024) and 「Next」. Ends on the Selfie Shake preview page 「4/4」 with 「Generate ◆36」.
+# Coordinates are for the Sony XQ-BT52 (1080 × 2520) and the Stage shelf of 2026-12-15 (Trending, Year-End Recap,
+# Cinematic, Transitions, Daily, Sport); grid cells have no ids. Written 2026-12-15 (R4-d, 17.0.0 2612101) for the
+# rows that need any finished Reel Creator task while every photos & videos task fails (TC-055).
+fingerdrag 540 2000 540 800
+wait 2
+expect Transitions
+tap 218 1835 --on image_template_card
+waitfor tv_use --timeout 15
+expect Selfie Shake
+tap 913 1978 --on tv_use
+wait 4
+id select_album_area
+wait 2
+lbl 00PDRa_Testing_Material
+wait 3
+id photo_switch
+wait 2
+tap 198 760 --on select_view|source_image_view|album_area
+tap 881 760 --on select_view|source_image_view|album_area
+tap 539 1100 --on select_view|source_image_view|album_area
+tap 198 1440 --on select_view|source_image_view|album_area
+wait 2
+expect 4 clips selected
+lbl Next
+waitfor Your media --timeout 20
+expect 4/4

@@ -1,0 +1,49 @@
+{
+ "at": "2026-12-14T01:44:39.711Z",
+ "carried": [
+  {
+   "id": "TC-001",
+   "result": "Fail",
+   "run": "2026-12-11-r2-full",
+   "bugs": [
+    {
+     "code": "DRA262612P0081",
+     "status": "NewCreated"
+    }
+   ]
+  },
+  {
+   "id": "TC-018",
+   "result": "Fail",
+   "run": "2026-12-11-r2-full",
+   "bugs": [
+    {
+     "code": "DRA262612P0188",
+     "status": "Assigned"
+    }
+   ]
+  },
+  {
+   "id": "TC-075",
+   "result": "Fail",
+   "run": "2026-12-11-r2-full",
+   "bugs": [
+    {
+     "code": "DRA262612P0098",
+     "status": "NewCreated"
+    }
+   ]
+  },
+  {
+   "id": "TC-082",
+   "result": "Fail",
+   "run": "2026-12-11-r2-full",
+   "bugs": [
+    {
+     "code": "DRA262612P0081",
+     "status": "NewCreated"
+    }
+   ]
+  }
+ ]
+}

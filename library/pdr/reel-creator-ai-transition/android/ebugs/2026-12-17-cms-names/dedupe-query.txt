@@ -1,0 +1,118 @@
+DRA262612P0236    Assigned        2    RD         2612161    SAM_CHANG       PDR-A 17.0.0 - [AIAgent] Reel Creator: Recent task progress bar stays empty until Paper Play finishes
+DRA262612P0235    NeedCodeReview  2    RD         2612161    SAM_CHANG       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: The Add Media counter sits too close to the bottom edge of the panel
+DRA262612P0234    Assigned        1    PM         2612161    SAM_CHANG       PDR-A 17.0.0 - [AIFound][Prod] Reel Creator (CreativeReel): fails to generate Retro Poster and Golden Year reels on builds 2612151 and 2612161
+DRA262612P0232    Close           2    PM         2612151    ALLENCW_CHEN    PDR-A 17.0.0 - [SideEffect] Reel Creator: Category's emoji is broken
+DRA262612P0220    Close           2    PC-Doc     2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][MUI] Opening Intro: Reel Creator title and description stay in English in 26 non-English locales
+DRA262612P0218    Close           2    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: First View of a completed Travel Recap closes during loading
+DRA262612P0217    Close           2    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Opening the Micro Cinema completion notification drops back to Launcher
+DRA262612P0216    Assigned        3    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Memory Quest fails after ten uploads and View Details only offers support
+DRA262612P0215    Assigned        3    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: After View on the done notice, Back from Recent Task exits to the Launcher
+DRA262612P0214    Assigned        3    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Generate waits about 10 s on the preview page before Recent Task opens
+DRA262612P0213    Close           2    RD         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound] MixPanel(Reel Creator): Generate click sends template_guid instead of template
+DRA262612P0212    Assigned        3    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Memory Quest leaves one of ten selected photos out of the reel and repeats others
+DRA262612P0210    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][CHT/CHS/KOR] Reel Creator(Template Description):  Descriptions leave a single character on the final line
+DRA262612P0209    Close           3    PCDoc      2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][HEB] Reel Creator(Snap & Sway):  Snap & Sway describes tapping instead of snapping fingers
+DRA262612P0208    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][MAY] Reel Creator(Template Description):  Template descriptions remain in English
+DRA262612P0207    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][THA] Reel Creator(Paper Play):  Paper Play description ends with an ellipsis without a visible More label
+DRA262612P0206    Close           3    PCDoc      2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][VIT] Reel Creator(Tape Memories):  Tape Memories refers to adhesive tape instead of VHS
+DRA262612P0205    Close           3    PCDoc      2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][SVE/NOR] Reel Creator(Show Time):  Show Time reads as a command to display the time
+DRA262612P0204    Close           3    PCDoc      2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][DEU] Reel Creator(One Shot Flow):  One Shot Flow suggests a single photo instead of one continuous shot
+DRA262612P0203    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][DEU/IND/MAY] Reel Creator(Template Title):  Template titles remain in English
+DRA262612P0202    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][RUS] Reel Creator(One Shot Flow):  One Shot Flow title ends with an ellipsis
+DRA262612P0201    Close           2    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][CHT/ESP/FRA/ITA/PTB/NLD/HIN/VIT/PLK/HEB/ARA/FAR] Reel Creator(Time Lapse):  Time Lapse title differs from CMS
+DRA262612P0200    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][MAY/HIN/VIT/PLK/TRK/DAN/NOR/UKR/HEB/ARA/FAR] Reel Creator(One-Take Shot):  One-Take Shot title differs from CMS
+DRA262612P0199    Close           2    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][JPN/ESP/KOR/FRA/ITA/RUS/PTB/NLD/IND/THA] Reel Creator(One-Take Shot):  One-Take Shot title differs from CMS
+DRA262612P0198    Close           2    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][JPN/CHT/CHS/ESM/DEU/ITA/RUS/PTB/NLD/MAY/HIN/VIT/TRK/NOR/UKR/HEB] Reel Creator(Micro Cinema):  Title ≠ CMS
+DRA262612P0197    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][MAY/VIT] Reel Creator(Horror Movie):  Horror Movie title differs from CMS
+DRA262612P0196    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][ESP/ESM/KOR/DEU/FRA/ITA/RUS/PTB/THA/MAY/VIT/TRK/NOR/HEB/ARA] Reel Creator(Handheld Camera):  Title differs from CMS
+DRA262612P0195    Close           2    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][JPN/ESP/KOR/DEU/FRA/PTB/NLD/THA/MAY/HIN/VIT/TRK/SVE/NOR/UKR/HEB] Reel Creator(Fast Cut):  Title differs from CMS
+DRA262612P0194    Close           3    PM         2612111    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][MAY] Reel Creator(Category):  All six category names remain in English
+DRA262612P0193    Close           2    PM         2612101    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound] Reel Creator (Fast Cut): Fast Cut generation times out with one photo on Stage
+DRA262612P0191    Close           2    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Editor: Time reads past the project end (00:07/00:05) after a Reel Creator reel
+DRA262612P0190    Assigned        3    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][Performance] Reel Creator: 「Photos & Videos」 reel takes 12 min 51 s on average, over the 5 min limit
+DRA262612P0189    QA Propose Won  2    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: 「Photos & Videos」 task card shows no time left and an empty bar for 12 min
+DRA262612P0188    Assigned        3    RD         2612101    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Template preview volume icon and sound disagree after swiping templates
+DRA262612P0166    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UKR] Reel Creator: feature name differs between screens
+DRA262612P0165    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][NOR] Reel Creator: English title case on the failed-task dialog and template names
+DRA262612P0164    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][DAN] Reel Creator: English title case on the failed-task dialog and template names
+DRA262612P0163    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][TRK] Reel Creator: leave dialog No reads 「Medya yok」
+DRA262612P0162    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][PLK] Reel Creator: leave dialog 「Czy na pewno chcesz opuścić?」 is incomplete
+DRA262612P0161    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][VIT] Reel Creator: Send Feedback consent line is in English
+DRA262612P0160    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][ARA] Reel Creator: leave dialog 「لا يوجد」 and 「٧ يومًا」
+DRA262612P0159    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][ESM] Reel Creator: Send Feedback 「1. AI Feature Name」 is in English
+DRA262612P0158    Assigned        3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][MAY] Reel Creator: Home titles, template names and descriptions are in English
+DRA262612P0157    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][THA] Reel Creator: 「Order Issues」 tab means sorting problems
+DRA262612P0156    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][IND] Reel Creator: Send Feedback title and field 3 are wrong
+DRA262612P0155    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][NLD] Reel Creator: English title case in three strings
+DRA262612P0154    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][RUS] Reel Creator: title case and imperative 「Выберите」
+DRA262612P0153    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][ITA] Reel Creator: feature name differs between screens
+DRA262612P0152    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][FRA] Reel Creator: sheet title, Auto Pass banner and Feedback field 3 are mistranslated
+DRA262612P0151    NeedMoreInfo    3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][DEU] Reel Creator: feature name 「Reel-Creator」 vs 「Reel Creator」
+DRA262612P0150    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][KOR] Reel Creator: feature name differs between the 「?」 sheet and its pages
+DRA262612P0149    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][ESP] Reel Creator: Send Feedback and Recent Task switch between tú and usted
+DRA262612P0148    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][CHS] Reel Creator: Send Feedback mixes 「你」 and 「您」
+DRA262612P0147    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][PLK][FAR][HEB][SVE][DAN][NOR][UKR] Reel Creator: Send Feedback 「*」 is white, not red
+DRA262612P0146    Close           3    PC-Doc     2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][ARA][TRK] Reel Creator: Send Feedback field labels show raw 「<font color=…>」 markup
+DRA262612P0145    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][MUI] Reel Creator: 「Use」, 「Your media」, Add Media titles and toasts are not translated
+DRA262612P0144    RDResolved      3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][PLK] Reel Creator: 「Przesunięcie podczas chodzenia」 template name is truncated
+DRA262612P0143    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Home section titles are cut off at the bottom in every language
+DRA262612P0137    Close           2    RD         2612081    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent] Reel Creator: template preview stays on its cover until the pager is swiped
+DRA262612P0136    Close           2    RD         2612081    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent] Reel Creator: example video keeps playing with sound on the preview page
+DRA262612P0134    Close           2    RD         2612041    SAM_CHANG       PDR-A 17.0.0 - [AIFound] Reel Creator: A later thumbnail appears before the upper-left thumbnail
+DRA262612P0133    Close           2    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][Performance] Reel Creator: Template thumbnails stay blank for 9-18 s on first view
+DRA262612P0132    NAB             2    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - Reel Creator(Template): The demo page doesn't support swiping left/right to switch templates.
+DRA262612P0131    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound] Reel Creator: Selfie Shake shots do not follow the media order and skip photos
+DRA262612P0130    NewCreated      3    PM         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound] Reel Creator: Selfie Shake inserts an invented person when photos contain no people
+DRA262612P0129    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][UX] Reel Creator: Share > More shows the video as a numbered file with no preview
+DRA262612P0128    NewCreated      3    PM         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIFound][UX] Reel Creator: Minimum of 10 files is only revealed after tapping Next
+DRA262612P0127    Close           3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Credit page 「My Credits」 is Medium (500), not Regular (400)
+DRA262612P0126    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback title and tabs are Bold (700), not Medium (500)
+DRA262612P0125    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback 「Submit」 is 14 sp, not 17 pt; disabled grey #8C8C8C
+DRA262612P0124    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback 「Attach Screenshots (Images)」 is 14 sp, not 16 pt
+DRA262612P0123    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback fields have no border; text 11 pt from the edge, not 16 pt
+DRA262612P0122    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Send Feedback consent drops 「us」: 「agree to send your feedback」
+DRA262612P0121    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result quick action labels are white, not #CCD5E1
+DRA262612P0120    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result quick action tiles are 65 pt wide, not 72 pt; labels shift left
+DRA262612P0119    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Completion banner shows a different, smaller icon; text starts 4 pt closer
+DRA262612P0118    NewCreated      3    PM         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Launcher Reel Creator tile has no 「NEW」 badge
+DRA262612P0117    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Recent Task card thumbnail is 88 pt, text column 12 pt left of the Design
+DRA262612P0116    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview media grid tiles are 55 pt, not 60 pt; grid ends short of the margin
+DRA262612P0115    RDResolved      3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview Language reads 「English (United States)」, not 「English」
+DRA262612P0114    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview 「Generate」 label sits 4 pt right of the button's centre
+DRA262612P0113    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Reel Creator credit pill is 62 pt wide, about 2 pt tighter around the number
+DRA262612P0112    Close           3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UX] Reel Creator: Preview media ✕ has a 10 × 8 pt touch area; taps on it miss
+DRA262612P0111    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media grid shows no 「Unsupported File Format」 label on a refused file
+DRA262612P0110    RDResolved      3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media tray counter is 15 sp white, not 12 pt grey
+DRA262612P0109    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media tray thumbnail durations are 9 sp Regular, not 11 pt Medium
+DRA262612P0108    RDResolved      3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media grid video durations are 12 sp Regular, not 11 pt Medium
+DRA262612P0107    RDResolved      3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media limit messages show as system toasts at the bottom, not in-app
+DRA262612P0106    Assigned        3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media 「Next」 is Regular (400), not Medium (500)
+DRA262612P0105    NeedCodeReview  3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media selection number is 25 sp Bold 「1」, not 16 pt Medium 「01」
+DRA262612P0104    RDResolved      3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media draws a grey divider under the title bar
+DRA262612P0103    Close           3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media type buttons (All / Video / Photo) are 45 pt tall, not 54 pt
+DRA262612P0102    Close           2    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media title reads the prompt (「Select 6 photos」), not 「Add Media」
+DRA262612P0101    Close           3    RD         2612041    ALLENCW_CHEN    PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media title is 20 sp Bold and 11 pt further right, not 18 pt Medium
+DRA262612P0100    Assigned        3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Generation error shows 「Try Different Content」 for photos that generate fine
+DRA262612P0099    Close           3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Send Feedback from the result page attaches no result screenshot
+DRA262612P0098    NewCreated      3    PM         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Back from 「Add Text」 / 「Edit Music」 goes to Recent Task, not the result page
+DRA262612P0097    Close           3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」
+DRA262612P0096    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Offline task card never shows 「Retry」 and stays 「Processing…」 after reconnecting
+DRA262612P0095    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Leaving Recent Task during upload stops the task until Recent Task is reopened
+DRA262612P0094    QA Propose Won  2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Task card stays at 「7 minutes left…」 and half progress for 9.5 min
+DRA262612P0093    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: New task card shows 「Retry」 for about 1 s before 「Processing…」
+DRA262612P0092    Close           3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Template preview flashes a black page before the cover picture
+DRA262612P0091    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UX][Performance] Reel Creator: Template preview frame does not follow a fast timeline drag
+DRA262612P0090    Close           3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media panel reads 「N clips selected」, not 「Select … photos (n/max)」
+DRA262612P0089    Assigned        3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Unsupported-file conditions undefined; 4K and very short clips are accepted
+DRA262612P0088    NewCreated      3    PM         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UX] Timeline (Photo/PIP Photo): Reel Creator is on the first layer, not under Effects
+DRA262612P0087    NAB             3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UX] Reel Creator: Photos & videos templates need 10 files, the PM spec says 1
+DRA262612P0086    Close           2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview page hides the ＋ cell at the file limit instead of fading it
+DRA262612P0085    NAB             3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Add Media Video and Photo tabs show gettyimages | iStock and Premium
+DRA262612P0084    NAB             2    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Add Media has no Recents or My Cloud source, only an album dropdown
+DRA262612P0083    Close           3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media has no panel or counter until a file is picked
+DRA262612P0082    Close           3    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Long template description is cut with 「…」 but has no 「More」
+DRA262612P0081    Fail            2    PM         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent][UI] Launcher/AI Magic: Reel Creator shortcut and card still read 「Cinematic Reel Creator」
+DRA262612P0080    Close           1    RD         2612041    ETHAN_HSU       PDR-A 17.0.0 - [AIAgent] Reel Creator: Generate always shows 「An error has occurred」 and starts no reel
+DRA262612P0037    Assigned        3    RD         2612022    ALLENCW_CHEN    PDR-A 16.9.0 - [AIFound][Foldable][Tier3][Cover-Portrait] Cinematic Reel Creator: The card description is cut off and no start button shows
+DRA262612P0036    Assigned        2    RD         2612022    ALLENCW_CHEN    PDR-A 16.9.0 - [AIFound][Foldable][Tier3][Inner-Portrait] Cinematic Reel Creator: The card fills the screen with no start button
+DRA262612P0035    Assigned        2    RD         2612022    ALLENCW_CHEN    PDR-A 16.9.0 - [AIFound][Foldable][Tier2][Inner-Landscape] Cinematic Reel Creator: The card fills the screen with no start button

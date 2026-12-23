@@ -1,0 +1,7 @@
+AI Text to Speech, editor Text toolbar, 16.9.0 (190163), 2026-12-18 (cl_myedit / pdr logs, tokens removed)
+10:55:54 Generate voice for 2 pressed with 「Hello, this is a test of the AI voice.」 -> about 2 min later 「Try Different Content」; no createSession line for that attempt:
+2026-12-18 10:59:11:329 [MyEditServerAPI] [#2314] queryServerStatus, category: ttsp
+2026-12-18 10:59:11:438 [MyEditServerAPI] [#2336] queryServerStatus result, category: ttsp, busy: false
+2026-12-18 10:59:11:438 [MyEditServerAPI] [#144] createSession, category: ttsp, pTokenPresent: false, param: [:]
+2026-12-18 10:59:11:563 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+10:59 the same script with 「a」 replaced by 「one」 -> createSession ttsp above, voice generated, 2 credits.

@@ -1,0 +1,24 @@
+# A53 Memory Quest empty picker, All active. Choose ten distinct images and open preview. $1 evidence prefix.
+id photo_switch
+wait 1
+tap 126 514
+lbl 00PDRa_Testing_Material
+wait 1
+expect 00PDRa
+shot $1-grid
+tap 880 758
+tap 190 1098
+tap 880 1098
+tap 190 1438
+tap 540 1438
+tap 880 1438
+shot $1-six
+tap 190 1778
+tap 540 1778
+tap 880 1778
+tap 540 758
+expect 10/40 files
+shot $1-ten
+id mediaPickerStoryboardOK
+waitfor Generate
+shot $1-preview

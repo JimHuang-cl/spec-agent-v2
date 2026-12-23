@@ -14,9 +14,13 @@
 //   server                        print the backend label shown on the Launcher (expect "Developer Server")
 //   credits                       open AI Magic › credit pill › Credits page and print the balance
 //   claim-daily                   on the Credits page, tap Claim for the complimentary daily credits (free)
-//   topup                         sandbox credit pack (2000) up to Apple's sheet; taps Purchase only when the sheet
-//                                 says "You will not be charged". Stops at a password prompt: never types one.
-//                                 Needs --confirm and the user's go-ahead for this run.
+//   topup --confirm [--need auto|<N>] [--segment <id>] [--wait <minutes>]
+//                                 buy sandbox credit packs (2000 each). Taps Purchase only when Apple's sheet says "You
+//                                 will not be charged". --need buys as many packs as it takes to reach N (auto: what the
+//                                 run's open rows need, lib/credits.ts), none when the balance covers it, and records the
+//                                 check; without it, one pack. When Apple asks for the account's password it waits for
+//                                 the user to answer on the phone (--wait, 10 minutes by default) and goes on; exit 3
+//                                 when nobody does. It never types one.
 //   pink-switch "<name>" on|off   with a Pink › Tweaks list open (the feature's menu in feature.json `pink.menu`), scroll the small panel to
 //                                 the named switch, set it, and read its value back
 //   devserver                     ⋯ debug page: Write Log ON and 「Use developer server:」 ON (alert › OK), relaunch,
@@ -32,6 +36,7 @@
 import './lib/legacy-names.ts';
 import { appendFileSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { packsFor, recordCheck, runNeed } from './lib/credits.ts';
 import { configForRunDir, productValue } from './lib/feature-config.ts';
 
 // Settings come from SPEC_AGENT_V2_<name>; the older PDR_<name> spellings still work.
@@ -117,6 +122,81 @@ async function openDebugPage() {
 }
 
 const LAUNCHER = 'name == "launcher.button.settings" OR (name == "launcher.UIButton.homeButton" AND value == "1")';
+
+const PACK = 2000, MAX_PACKS = 5;
+const BALANCE = 'name == "creditsHomePage.UILabel.remainingCredits"';
+async function readBalance(): Promise<number> {
+  const e = await find(BALANCE), t = e ? String(await attr(e, 'label') ?? '').replace(/[,\s]/g, '') : '';
+  return /^\d+$/.test(t) ? Number(t) : NaN;
+}
+/** Bring the app to the front, open AI Magic › credit pill › Credits (unless it is showing) and read the balance. */
+async function openCredits(): Promise<number> {
+  await mobile('activateApp', { bundleId: APP });
+  if (!(await waitFor(`${BALANCE} OR ${LAUNCHER} OR name == "launcher.UIButton.homeButton"`, 20))) {   // a start-up page is in the way
+    const { execFileSync } = await import('node:child_process');
+    execFileSync('node', [join(import.meta.dirname, 'app-setup.ts'), runDir, 'first-launch'], { stdio: 'inherit' });
+  }
+  if (!(await find(BALANCE))) {
+    if (!(await find(LAUNCHER))) await tapIf('name == "launcher.UIButton.homeButton"', 'Home');
+    await tapIf('name == "launcher.button.aiMagic"', 'AI Magic'); await sleep(1);
+    if (!(await tapIf('name == "launcher.button.creditEntry" OR name == "creditEntry.UIView.background"', 'credit pill')))
+      throw new Error('Credit pill not found on AI Magic');
+    await sleep(2);
+  }
+  await waitFor(BALANCE, 15);
+  return readBalance();
+}
+/** Apple wants the account's password or verification: only a person answers that. Wait for them (--wait minutes, 10 by
+ *  default; true once the prompt is gone), else exit 3 with the prompt left on the phone. Nothing is ever typed here. */
+async function waitAtPassword(): Promise<boolean> {
+  const asks = () => find('type == "XCUIElementTypeSecureTextField" OR (type == "XCUIElementTypeAlert" AND label CONTAINS "Apple Account Verification")');
+  if (!(await asks())) return false;
+  const wi = rest.indexOf('--wait'), mins = wi >= 0 ? Number(rest[wi + 1]) : 10;
+  console.log(await shot('topup-password'));
+  console.log(`WAITING: Apple asks for the account's password. The user answers it on the phone (never the agent); up to ${mins} min.`);
+  for (const end = Date.now() + mins * 60_000; Date.now() < end;) {
+    await sleep(3);
+    // the page source can miss the sheet for a moment while it is being confirmed: gone means gone twice
+    if (!(await asks())) { await sleep(2); if (!(await asks())) { console.log('  the prompt was answered or closed'); return true; } }
+  }
+  console.log('STOP: nobody answered the prompt; it is still on the phone. Answer it, then run this command again.');
+  process.exit(3);
+}
+/** Buy one sandbox pack from the Credits page; the new balance. Purchase is tapped only on Apple's no-charge sheet. */
+async function buyPack(before: number): Promise<number> {
+  if (!(await tapIf('name == "creditsHomePage.UIButton.purchase"', 'Buy More'))) throw new Error('Buy More not found');
+  await sleep(3);
+  const label = await waitFor(`name == "subscribePlanRadioButton.UILabel.label" AND label == "${PACK}"`, 10);
+  if (!label) throw new Error(`No ${PACK}-credit pack listed`);
+  const lr = await rect(label);
+  for (const c of await findAll('name == "subscribePlanButtonType.SubscribePlanRadioButton.button"')) {
+    const cr = await rect(c);
+    if (cr.x <= lr.x && lr.x <= cr.x + cr.width && cr.y <= lr.y && lr.y <= cr.y + cr.height) { await mobile('tap', { x: cr.x + cr.width / 2, y: cr.y + cr.height / 2 }); break; }
+  }
+  await sleep(1);
+  const get = await find('name == "creditsIAPVC.UIButton.confirm"');
+  const getText = get ? String(await attr(get, 'label')) : '';
+  if (!getText.includes(`Get ${PACK} Credits`)) throw new Error(`${PACK} pack not selected (button reads ${getText})`);
+  await click(get!);
+  for (let end = Date.now() + 60_000; !(await find('name == "payment-sheet"')); await sleep(1)) {
+    if (await waitAtPassword()) end = Date.now() + 60_000;
+    if (Date.now() > end) { console.log(await shot('topup-no-sheet')); throw new Error('Apple payment sheet did not appear (relaunch the app; a second purchase in one session spins)'); }
+  }
+  if (!(await find('label CONTAINS "You will not be charged"'))) { console.log(await shot('topup-not-sandbox')); throw new Error('Sheet does not say "You will not be charged": not tapping Purchase'); }
+  console.log('  sandbox sheet confirmed', await shot('topup-sheet'));
+  if (!(await tapIf('type == "XCUIElementTypeButton" AND name == "footer" AND label == "Purchase"', 'Purchase'))) throw new Error('Purchase button not found on the sheet');
+  for (let end = Date.now() + 60_000; !(await find('type == "XCUIElementTypeAlert" AND label CONTAINS "all set"')); await sleep(2)) {
+    if (await waitAtPassword()) end = Date.now() + 60_000;
+    // Never tried again here: the purchase may have gone through, so the balance is read first.
+    if (Date.now() > end) { console.log(await shot('topup-no-result')); throw new Error('Neither "You\'re all set" nor an account prompt within 60 s: read `credits` before buying again'); }
+  }
+  await tapIf('type == "XCUIElementTypeButton" AND name == "OK"', 'OK');
+  let after = NaN;
+  for (const end = Date.now() + 30_000; Date.now() < end; await sleep(2)) { after = await readBalance(); if (after > before) break; }
+  console.log(`balance ${before} → ${after} (expected +${PACK})`);
+  if (!(after >= before + PACK)) { console.log(await shot('topup-balance')); throw new Error(`The balance did not rise by ${PACK}: check the credit history before buying again`); }
+  return after;
+}
 
 switch (cmd) {
   case 'build': console.log(JSON.stringify(await installed())); break;
@@ -217,53 +297,39 @@ switch (cmd) {
   }
 
   case 'credits': case 'claim-daily': case 'topup': {
-    if (!(await find('name == "creditsHomePage.UILabel.remainingCredits"'))) {
-      if (!(await find(LAUNCHER))) await tapIf('name == "launcher.UIButton.homeButton"', 'Home');
-      await tapIf('name == "launcher.button.aiMagic"', 'AI Magic'); await sleep(1);
-      if (!(await tapIf('name == "launcher.button.creditEntry" OR name == "creditEntry.UIView.background"', 'credit pill')))
-        throw new Error('Credit pill not found on AI Magic');
-      await sleep(2);
-    }
-    const bal = await waitFor('name == "creditsHomePage.UILabel.remainingCredits"', 15);
-    const before = bal ? Number(await attr(bal, 'label')) : NaN;
+    const before = await openCredits();
     console.log('balance:', before);
     if (cmd === 'credits') break;
     if (cmd === 'claim-daily') {
       if (!(await tapIf('name == "creditsHomePage.UIButton.claim" OR name == "freeCreditsClaimDialog.UIButton.claim"', 'Claim'))) { console.log('no Claim button (already claimed today?)'); break; }
-      await sleep(3); const b2 = await find('name == "creditsHomePage.UILabel.remainingCredits"');
-      console.log('balance after claim:', b2 ? await attr(b2, 'label') : '?', await shot('claim-daily'));
+      await sleep(3); console.log('balance after claim:', await readBalance(), await shot('claim-daily'));
       break;
     }
-    if (!rest.includes('--confirm')) throw new Error('topup needs --confirm (and the user\'s go-ahead for this run)');
-    if (!(await tapIf('name == "creditsHomePage.UIButton.purchase"', 'Buy More'))) throw new Error('Buy More not found');
-    await sleep(3);
-    const label = await waitFor('name == "subscribePlanRadioButton.UILabel.label" AND label == "2000"', 10);
-    if (!label) throw new Error('No 2000-credit pack listed');
-    const lr = await rect(label);
-    for (const c of await findAll('name == "subscribePlanButtonType.SubscribePlanRadioButton.button"')) {
-      const cr = await rect(c);
-      if (cr.x <= lr.x && lr.x <= cr.x + cr.width && cr.y <= lr.y && lr.y <= cr.y + cr.height) { await mobile('tap', { x: cr.x + cr.width / 2, y: cr.y + cr.height / 2 }); break; }
+    if (!Number.isFinite(before)) throw new Error('Could not read the balance: nothing bought');
+    // --need: buy as many packs as the rows still to run call for, none when the balance covers them.
+    const ni = rest.indexOf('--need'), si = rest.indexOf('--segment'), segment = si >= 0 ? rest[si + 1] : undefined;
+    const needArg = ni >= 0 ? rest[ni + 1] : undefined;
+    if (ni >= 0 && needArg !== 'auto' && !/^\d+$/.test(needArg ?? '')) throw new Error('--need auto|<credits>');
+    const need = needArg === undefined ? null : needArg === 'auto' ? runNeed(runDir, segment).need : Number(needArg);
+    const packs = need === null ? 1 : packsFor(before, need, PACK);
+    if (need !== null) console.log(`need ${need}: ${packs ? `${packs} pack(s) of ${PACK} to buy` : 'the balance covers it'}`);
+    if (packs > MAX_PACKS) throw new Error(`${packs} packs needed, more than ${MAX_PACKS} in one go: check the figures in phases.json › "credits"`);
+    if (packs && !rest.includes('--confirm')) throw new Error('topup buys only with --confirm');
+    const wi = rest.indexOf('--wait');
+    if (wi >= 0 && !(Number(rest[wi + 1]) >= 0)) throw new Error('--wait <minutes>');
+    let now = before;
+    for (let i = 0; i < packs; i++) {
+      // a second purchase in one app session spins, and an earlier command may have made the first: relaunch every time
+      await mobile('terminateApp', { bundleId: APP }); await sleep(2);
+      now = await openCredits();
+      if (!Number.isFinite(now)) throw new Error('Could not read the balance after the relaunch: nothing more bought');
+      now = await buyPack(now);
     }
-    await sleep(1);
-    const get = await find('name == "creditsIAPVC.UIButton.confirm"');
-    const getText = get ? String(await attr(get, 'label')) : '';
-    if (!getText.includes('Get 2000 Credits')) throw new Error(`2000 pack not selected (button reads ${getText})`);
-    await click(get!);
-    if (!(await waitFor('name == "payment-sheet"', 60))) throw new Error('Apple payment sheet did not appear (relaunch the app; a second purchase in one session spins)');
-    if (!(await find('label CONTAINS "You will not be charged"'))) { console.log(await shot('topup-not-sandbox')); throw new Error('Sheet does not say "You will not be charged": not tapping Purchase'); }
-    console.log('  sandbox sheet confirmed', await shot('topup-sheet'));
-    await tapIf('type == "XCUIElementTypeButton" AND name == "footer" AND label == "Purchase"', 'Purchase');
-    const end = Date.now() + 60_000; let result = '';
-    while (Date.now() < end && !result) {
-      if (await find('type == "XCUIElementTypeSecureTextField"')) result = 'password';
-      else if (await find('type == "XCUIElementTypeAlert" AND label CONTAINS "all set"')) result = 'done';
-      else await sleep(2);
+    if (need !== null) {
+      recordCheck(runDir, now, need, segment);
+      if (now < need) throw new Error(`Balance ${now} is still under ${need}`);
+      console.log(`enough: ${now} for ${need}`);
     }
-    if (result === 'password') { console.log(await shot('topup-password')); console.log('STOP: Apple asks for the sandbox password. Ask the user to enter it on the phone, then run `credits`.'); break; }
-    if (result !== 'done') throw new Error('Neither "You\'re all set" nor a password prompt within 60 s');
-    await tapIf('type == "XCUIElementTypeButton" AND name == "OK"', 'OK'); await sleep(4);
-    const b3 = await find('name == "creditsHomePage.UILabel.remainingCredits"');
-    console.log(`balance ${before} → ${b3 ? await attr(b3, 'label') : '?'} (expected +2000)`);
     break;
   }
   case 'pink-switch': {

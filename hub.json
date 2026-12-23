@@ -1,0 +1,6 @@
+{
+  "about": "The computer that hosts the Spec Agent v2 pages for everyone (scripts/hub.ts). address: its pages. ssh and folder: where `hub.ts push` sends files with rsync (the folder is under that account's home). A computer is the hub when its own setting says so. No passcode is committed, and the one key that is (hub-key/) can only send files into that folder.",
+  "address": "http://ethans-mac-mini.clt.gocyberlink.com:4386/",
+  "ssh": "ethanhsuqa2@ethans-mac-mini.clt.gocyberlink.com",
+  "folder": "spec-agent-v2-hub"
+}

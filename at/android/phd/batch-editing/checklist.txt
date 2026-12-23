@@ -1,0 +1,400 @@
+Batch Photo Picker as a Premium user
+	Launch AP → Enter launcher
+	Turn on 'Set to subscriber' in the debug settings → 'Mine' shows 'Hello VIP!'
+	Tap 'Edit' → 'Single' tab is selected in Photo Picker
+	Check 'Batch' tab → 'Batch' tab is shown and not selected
+	Select one photo → Enter Edit Room
+	Check the Edit Room toolbar → All five tabs of Edit Room are shown
+	Tap system back → Back to Photo Picker
+	Tap 'Batch' → 'Batch' tab is selected
+	Check the hint of the bottom bar → Show 'Select 1 to 20 photos to continue.'
+	Check the photo counter → Show '(0/20)'
+	Check 'Next' button with no photo → 'Next' is disabled
+	Tap back button of Photo Picker → Back to launcher
+	Tap 'AI Enhance' shortcut → 'Single' tab is selected in Photo Picker
+	Check 'Batch' tab from 'AI Enhance' → 'Batch' tab is shown
+	Tap back button
+	Tap 'Edit'
+	Tap 'Batch' → 'Batch' tab is selected
+	Select the 3rd, 1st and 5th photo of 'Sample Photos' → Photos are numbered 1, 2, 3 in tap order
+	Check the photo counter of 3 photos → Show '(3/20)'
+	Check the tray under the bar → 3 photos are listed
+	Check 'Next' button with 3 photos → 'Next' is enabled
+	Tap 'Next' → Enter Batch Edit Room
+	Check the order of the thumbnail strip → Photos are in the selection order
+	Tap system back
+	Tap back button of Photo Picker
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 1 photo → Counter shows '(1/20)'
+	Tap 'Next' with 1 photo → Enter Edit Room, not Batch Edit Room
+	Tap system back
+	Tap back button of Photo Picker
+	Tap 'AI Enhance' shortcut
+	Tap 'Batch'
+	Select 3 photos → Counter shows '(3/20)'
+	Tap 'Next' from 'AI Enhance' → AI Enhance page opens directly
+	Check the strip of AI Enhance page → 3 photos are in the strip
+	Tap system back twice
+	Tap back button of Photo Picker
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos → Counter shows '(12/20)'
+	Tap 'Next' with 12 photos → Enter Batch Edit Room
+	Check the photo of the main screen → Photo 1 of 12 is the current one
+	Check the tools of Batch Edit Room → Crop & Rotate, Adjustments and AI Enhance are shown
+	Tap system back
+	Select 8 more photos → Counter shows '(20/20)'
+	Check the numbers of the last photos → Numbers 13 to 20 are on the 8 photos
+	Tap a 21st photo → Toast shows 'You can only select 20 photos.'
+	Check the counter after the 21st photo → Show '(20/20)'
+	Tap back button of Photo Picker
+	Tap 'Edit'
+	Select one photo → Enter Edit Room
+	Tap replace photo button
+	Tap 'Batch' → 'Batch' tab is selected
+	Select 3 photos
+	Tap 'Next' → Enter Batch Edit Room with 3 photos
+Batch Edit Room and Crop
+	Launch AP → Enter launcher
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos → Counter shows '(12/20)'
+	Tap 'Next' → Enter Batch Edit Room
+	Check the tools of the bottom bar → Only Crop & Rotate, Adjustments, AI Enhance
+	Check the Edit Room buttons → Home, replace photo, save, undo, redo are shown
+	Tap thumbnail 5 → Thumbnail 5 is highlighted
+	Check the large photo after thumbnail 5 → Photo 5 is shown
+	Tap thumbnail 12 → Thumbnail 12 is highlighted
+	Check the large photo after thumbnail 12 → Photo 12 is shown
+	Tap thumbnail 1 → Thumbnail 1 is highlighted
+	Check the large photo after thumbnail 1 → Photo 1 is shown
+	Tap thumbnail 2
+	Tap 'Crop & Rotate' → Crop & Rotate room opens
+	Check the current photo of the room → Photo 2 is the current one
+	Tap close button
+	Tap thumbnail 1
+	Tap 'Crop & Rotate'
+	Select 'Square'
+	Tap apply button → Photo 1 is cropped on the main screen
+	Tap thumbnail 2
+	Tap 'Crop & Rotate'
+	Select '3:2'
+	Tap apply button → Photo 2 is cropped on the main screen
+	Tap undo button on photo 2 → Photo 2 is uncropped
+	Check photo 1 after the undo → Photo 1 is still Square
+	Tap undo button on photo 1 → Photo 1 is uncropped
+	Tap redo button on photo 1 → Photo 1 is Square again
+	Check photo 2 after the redo → Photo 2 is still uncropped
+	Tap thumbnail 1
+	Tap undo button
+	Tap 'Crop & Rotate' → Photo 1 is uncropped in the room
+	Select '3:2'
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Check the screen after 'All' → Crop & Rotate room stays open
+	Check the thumbnails after 'All' → Thumbnails show the cropped photos
+	Check the size of every photo → Each photo has its own 3:2 box
+	Tap thumbnail 4
+	Select 'Square' → Photo 4 is Square
+	Check the other photos after 'Square' → The others keep 3:2
+	Tap thumbnail 7
+	Tap undo button → The room switches to photo 4
+	Check photo 4 after the undo → Photo 4 is back to 3:2
+	Check photo 7 after the undo → Photo 7 keeps 3:2
+	Tap thumbnail 4
+	Select 'Square' again → Photo 4 is Square
+	Tap close button of the room → Back to Batch Edit Room
+	Check the photos after close → Every photo is as before the room
+	Tap thumbnail 1
+	Tap 'Crop & Rotate'
+	Select '3:2'
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Tap undo button once → The 11 other photos are uncropped
+	Check photo 1 after the undo of 'All' → Photo 1 is uncropped together with the others
+	Check 'All' after the undo → 'All' is enabled
+	Tap redo button once → All photos have 3:2 again
+	Check 'All' after the redo → 'All' is disabled
+	Tap thumbnail 4
+	Select 'Square'
+	Tap thumbnail 1
+	Select '2:3'
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Check the thumbnails after '2:3' → Thumbnails show the new crop
+	Check the size of every photo after '2:3' → Each photo has the 2:3 box of its original
+	Tap close button
+	Tap thumbnail 1
+	Tap 'Crop & Rotate'
+	Tap 'Rotate'
+	Tap 'Flip Horizontally'
+	Tap 'Flip Vertically'
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Check the size of the rotated photos → Width and height of every photo are swapped
+	Check the direction of the photos → Photos 2 and 4 are turned as photo 1
+	Tap close button
+	Tap thumbnail 1
+	Tap 'Crop & Rotate'
+	Drag the angle slider to +10 → Angle shows 10 degrees
+	Tap 'All' with the angle → Toast shows 'Applied to 11 photos'
+	Check the angle of the other photos → Each photo shows 10 degrees
+	Check the crop box of the other photos → Each box is the largest inside its turned photo
+	Tap close button
+	Tap thumbnail 1
+	Tap 'Crop & Rotate'
+	Select '3:2'
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Tap thumbnail 3
+	Tap 'Rotate'
+	Tap apply button → Back to Batch Edit Room
+	Check the photos after apply → Every photo keeps its crop
+	Tap thumbnail 3
+	Tap undo button once → Photo 3 is as before the room
+	Check the other photos after the undo → The other photos keep 3:2
+Crop Rules
+	Launch AP → Enter launcher
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 4 photos → Counter shows '(4/20)'
+	Tap 'Next'
+	Tap 'Crop & Rotate' → Crop & Rotate room opens
+	Select '3:2' on photo 1
+	Tap 'All' → Toast shows 'Applied to 3 photos'
+	Check the 3:2 boxes of the four photos → Each photo has its own largest 3:2 box
+	Tap close button
+	Tap 'Crop & Rotate'
+	Tap thumbnail 2
+	Select 'Square'
+	Tap 'All' → Toast shows 'Applied to 3 photos'
+	Drag the box of photo 2 fully down
+	Tap 'All' → Toast shows 'Applied to 3 photos'
+	Check the square boxes of the four photos → Each photo has its own largest square
+	Check photo 1 after the drag → Its box moved as the box of photo 2
+	Check photos 3 and 4 after the drag → Their boxes did not move
+	Tap close button
+	Tap 'Crop & Rotate'
+	Tap thumbnail 4
+	Select 'Square'
+	Drag the box to the right edge
+	Drag the top left corner of the box inwards → The box of photo 4 is smaller
+	Tap 'All' with the small square → Toast shows 'Applied to 3 photos'
+	Check photo 4 after the small square → Photo 4 keeps its small box
+	Check the size of photos 1, 2 and 3 → Each has its largest square, not a shrunk one
+	Check the position of photos 1 and 2 → Their boxes are at the bottom
+	Tap close button
+	Tap 'Crop & Rotate'
+	Tap thumbnail 1
+	Select 'Custom'
+	Drag the bottom right corner of the box to about 2:1 → The box is about 2:1
+	Tap 'All' with the 'Custom' box → Toast shows 'Applied to 3 photos'
+	Check the boxes of photos 2, 3 and 4 → Each has its largest box of the same ratio
+	Tap close button
+	Tap 'Crop & Rotate'
+	Select '3:2' on photo 1
+	Tap 'All'
+	Tap thumbnail 2
+	Select 'Original' → 'All' is enabled
+	Tap 'All' with 'Original' → Toast shows 'Applied to 3 photos'
+	Check the size of the four photos → Every photo is uncropped
+	Tap close button
+	Tap 'Crop & Rotate'
+	Tap thumbnail 4
+	Tap the pencil of the size
+	Unlink width and height
+	Input 1000 and 500
+	Tap 'OK' → Photo 4 shows '1000 x 500'
+	Check the ratio after the resolution → 'Custom' is selected
+	Check 'All' after the resolution → 'All' is enabled
+	Tap 'All' with the resolution → Toast shows 'Applied to 3 photos'
+	Check the boxes after the resolution → Photos 1, 2 and 3 have their largest 2:1 box
+Batch Adjustment
+	Launch AP → Enter launcher
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos → Counter shows '(12/20)'
+	Tap 'Next' → Enter Batch Edit Room
+	Tap 'Adjustments' → Adjustment room opens
+	Check the current photo of Adjustment room → Photo 1 is the current one
+	Drag 'Exposure' slider of photo 1 to the right → 'Exposure' value is above 0
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Check the screen after 'All' → Adjustment room stays open
+	Check the thumbnails after 'All' → Every thumbnail shows the brighter photo
+	Tap undo button once → The other photos lose 'Exposure'
+	Check photo 1 after the undo → 'Exposure' of photo 1 is 0
+	Check 'All' after the undo → 'All' is enabled
+	Tap redo button → The other photos are brighter again
+	Tap thumbnail 3
+	Tap 'Contrast'
+	Drag 'Contrast' slider to the right → 'Contrast' of photo 3 is above 0
+	Check the other photos after 'Contrast' → The other photos are not changed
+	Tap thumbnail 6
+	Tap undo button → The room switches to photo 3
+	Check photo 3 after the undo → Only 'Contrast' of photo 3 is undone
+	Tap redo button on photo 3 → 'Contrast' of photo 3 is back
+	Tap thumbnail 1
+	Tap 'Exposure'
+	Drag 'Exposure' slider further right
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Check photos 3 and 5 after 'All' → Their 'Exposure' is the one of photo 1
+	Check 'Contrast' of photos 3 and 5 → 'Contrast' is 0
+	Tap thumbnail 3
+	Drag 'Contrast' slider to the right
+	Tap close button → Back to Batch Edit Room
+	Check the photos after close → Every photo is as before the room
+	Tap thumbnail 1
+	Tap 'Adjustments'
+	Open 'Curve' of photos 2 and 5 → Curve panel is shown
+	Tap thumbnail 1
+	Drag 'Exposure' slider to the right
+	Tap 'HSL'
+	Set red 'Hue' as +20 → 'Hue' shows '(20)'
+	Tap 'Curve'
+	Drag the middle of the curve up
+	Tap 'All' → Toast shows 'Applied to 11 photos'
+	Check 'HSL' of photos 2 and 5 → Red 'Hue' shows '(20)'
+	Check 'Curve' of photos 2 and 5 → The curve is raised
+	Tap thumbnail 4
+	Drag 'Contrast' slider to the right
+	Drag 'Saturation' slider to the right → Both values are raised
+	Tap apply button of Adjustment room → Back to Batch Edit Room
+	Check the photos after apply → All photos keep the adjustment
+	Tap thumbnail 4
+	Tap undo button once → Photo 4 is as before the room
+	Check the other photos after the undo → The other photos keep the adjustment
+Batch AI Enhance as a Premium user
+	Launch AP → Enter launcher
+	Turn on 'Set to subscriber' in the debug settings → 'Mine' shows 'Hello VIP!'
+	Tap 'Mine' → Credit balance is shown
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos → Counter shows '(12/20)'
+	Tap 'Next' → Enter Batch Edit Room
+	Tap 'AI Enhance' → 'Enhance' button is enabled
+	Check the hint under 'Enhance' → Show 'Maximize detail and clarity with advanced AI.'
+	Check the modes of the page → No 'Standard' or 'Advanced' tab is shown
+	Check the presets of the page → No scene preset is shown
+	Check the thumbnail strip of the page → The strip is above 'Enhance' button
+	Check the credits of 'Enhance' → No credit count is shown
+	Check the credit pill → No credit pill is shown
+	Tap 'Enhance' → Dialog shows 'Enhance 12 photos?'
+	Check the message of the dialog → Show 'Processing takes a moment and cannot be canceled once started.'
+	Check the buttons of the dialog → 'Cancel' and 'Start' are shown without credits
+	Tap 'Cancel' → Back to AI Enhance page
+	Check the photos after 'Cancel' → Nothing is processed
+	Tap 'Enhance'
+	Tap 'Start' → Loading screen shows 'Creating Your AI Image'
+	Check the progress count → 'Enhancing k / 12' counts up
+	Press Home
+	Wait 30 s
+	Return to the app → Processing continues
+	Check the mask of the loading screen → The mask covers the page over the strip
+	Tap system back while processing → Processing goes on under the mask
+	Tap thumbnail 4 while processing
+	Tap close button
+	Tap apply button
+	Tap the places of the tools and save button → Processing goes on and nothing responds
+	Wait for the batch to finish → Button reads 'Enhanced' and is disabled
+	Check the photos after the batch → Thumbnails show the enhanced photos
+	Tap 'Enhanced' → Nothing happens
+	Tap close button after the batch → Dialog shows 'Discard changes?'
+	Tap 'Keep' → The page stays with the results
+	Tap apply button → Batch Edit Room is shown
+	Check the strip of Batch Edit Room → Thumbnails show the enhanced photos
+	Tap thumbnail 2
+	Tap undo button → Photo 2 is as before 'Enhance'
+	Check photos 1 and 3 after the undo → Photos 1 and 3 stay enhanced
+	Tap redo button → Photo 2 is enhanced again
+	Tap undo button
+	Tap 'Crop & Rotate'
+	Select 'Square'
+	Tap apply button → Redo button is disabled
+	Tap 'AI Enhance' on photo 2 → Button reads 'Enhance' and is enabled
+	Tap 'Enhance' on the new visit → Dialog shows 'Enhance 12 photos?'
+	Kill the app
+	Launch the app again → Launcher is shown without a restored batch
+	Check the gallery after the relaunch → No enhanced photo is saved
+	Check the credit balance on 'Mine' → The balance is unchanged
+Leave and Save Batch
+	Launch AP → Enter launcher
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos → Counter shows '(12/20)'
+	Tap 'Next' → Enter Batch Edit Room
+	Tap home button without an edit → Back to launcher without a dialog
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos
+	Tap 'Next'
+	Tap replace photo button → Photo Picker on 'Batch' shows '(12/20)'
+	Check the numbers of the photos → The photos of the album keep their numbers
+	Tap 'Next'
+	Tap system back → Photo Picker on 'Batch' shows '(12/20)'
+	Tap 'Next'
+	Tap 'Crop & Rotate'
+	Select 'Square' on photo 1
+	Tap apply button
+	Tap home button → Dialog shows 'Discard changes?'
+	Check the message of the dialog → Show 'Your edits to these photos will be lost.'
+	Check the buttons of the dialog → Show 'Keep' and 'Discard'
+	Tap 'Keep' → Batch Edit Room stays
+	Check photo 1 after 'Keep' → Photo 1 is still Square
+	Tap undo button → Photo 1 is uncropped
+	Tap redo button
+	Tap system back → Dialog shows 'Discard changes?'
+	Tap 'Discard' → Photo Picker on 'Batch' shows '(12/20)'
+	Tap 'Next'
+	Tap 'Crop & Rotate'
+	Select 'Square' on photo 1
+	Tap apply button
+	Tap replace photo button
+	Tap 'Discard' → Photo Picker on 'Batch' shows '(12/20)'
+	Tap 'Next' after 'Discard' → Every photo is unedited
+	Tap 'Crop & Rotate'
+	Select 'Square' on photo 1
+	Tap apply button
+	Tap home button
+	Tap 'Discard' → Back to launcher
+	Check the gallery after 'Discard' → Nothing is saved
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 12 photos
+	Tap 'Next'
+	Tap 'Crop & Rotate'
+	Select 'Square' on photo 1
+	Tap apply button
+	Tap save button → Title is 'Saved 12 photos'
+	Check the grid of the page → 12 photos are in the grid
+	Check the buttons of the page → Back top left, home top right, 'Edit Next Batch' at bottom
+	Check the video entries of the page → No 'Video' tab and no 'Turn it to video'
+	Tap back button of the page → Back to Batch Edit Room
+	Tap save button again
+	Tap 'Edit Next Batch' → Photo Picker on 'Batch' shows '(0/20)'
+	Tap back button of Photo Picker → Back to Batch Edit Room
+	Check photo 1 after 'Edit Next Batch' → Photo 1 is still Square
+	Launch AP again
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 20 photos
+	Tap 'Next' → Batch Edit Room opens with 20 photos
+	Tap 'Crop & Rotate'
+	Select 'Square' on each of photos 1 to 5
+	Tap apply button → Back to Batch Edit Room
+	Tap save button
+	Tap home button while saving → Box shows 'Saving k / 20'
+	Check the message of the saving box → Show 'Please do not leave this page or quit the app.'
+	Check the count of the saving box → The count goes up
+	Check the top bar while saving → Home button does not respond
+	Check the page after saving → 'Saved 20 photos' shows after the last count
+	Check the new files of the gallery → 20 new files are saved
+	Check the original photos of the gallery → The originals are still there unchanged
+	Tap home button of the page → Back to launcher
+Batch as a Free user
+	Launch AP → Enter launcher
+	Turn off 'Set to subscriber' in the debug settings → 'Mine' shows 'Upgrade to Premium!'
+	Tap 'Edit'
+	Tap 'Batch'
+	Select 20 photos one by one → Every tap adds a photo without a Premium page
+	Check the photo counter of a Free user → Show '(20/20)'
+	Tap 'Next' → Batch Edit Room opens with 20 photos
+	Tap 'AI Enhance'
+	Tap 'Enhance' → Premium IAP page opens
+	Check the confirm dialog of a Free user → No confirm dialog is shown before the IAP page
+	Tap system back on the IAP page → AI Enhance page shows with nothing processed

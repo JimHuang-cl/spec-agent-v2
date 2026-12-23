@@ -1,12 +1,12 @@
 {
   "Q-1": {
     "state": "filed",
-    "by": "R5 (2026-12-01-r5-full, 16.9.0.2611301)",
-    "at": "2026-12-02",
+    "by": "R8 (2026-12-21-r8-full, 17.0.0.2612161)",
+    "at": "2026-12-22",
     "codes": [
       "DRA262611P0227"
     ],
-    "note": "After pm clear (fresh app data) 「Remove AIGC Watermark」 reads On signed out and after signing in again (TC-008 Fail question, as R1/R3); the assumption (Off on a fresh install) does not hold. Filed to PM as DRA262611P0227 (R1, NewCreated); restart persistence holds (TC-007 Pass)."
+    "note": "R8: the same (TC-008 Fail question after pm clear, On signed out and signed in, Pro recognised this time, O-16); DRA262611P0227 unchanged (NewCreated). After pm clear (fresh app data) 「Remove AIGC Watermark」 reads On signed out and after signing in again (TC-008 Fail question, as R1/R3); the assumption (Off on a fresh install) does not hold. Filed to PM as DRA262611P0227 (R1, NewCreated); restart persistence holds (TC-007 Pass). R6 (2612161): TC-008 the same after pm clear, now with the app Free and signed out (the Pro test subscription had lapsed), so the On default does not depend on Pro (O-17, KF-028); DRA262611P0227 NewCreated. Still filed. Same on R7 (TC-008: On after pm clear, signed out and in again); DRA262611P0227 still NewCreated, read 2026-12-19."
   },
   "Q-2": {
     "state": "determined",
@@ -55,12 +55,12 @@
   },
   "Q-10": {
     "state": "filed",
-    "by": "R5 (2026-12-01-r5-full, 16.9.0.2611301)",
-    "at": "2026-12-02",
+    "by": "R8 (2026-12-21-r8-full, 17.0.0.2612161)",
+    "at": "2026-12-22",
     "codes": [
       "DRA262611P0224"
     ],
-    "note": "Still no AI label in the editor preview on 2611251 for Text to Speech, AI Voice Changer (Pro voices), AI Cartoon and AI Sketch from every editor entry (TC-295, TC-301, TC-307, TC-313, TC-319, TC-325, TC-331, TC-337); the exports carry the label. Filed as DRA262611P0224 (R1). R5 (2611301): the same on every editor entry (TC-064 – TC-076, TC-295 – TC-337 Fail question); DRA262611P0224 NewCreated (SAM_CHANG: 「Check PDR PC」). Still filed."
+    "note": "R8: the same from every editor entry (TC-064 – TC-076, TC-295, TC-301, TC-307 – TC-337 Fail question); DRA262611P0224 unchanged (NewCreated). Still no AI label in the editor preview on 2611251 for Text to Speech, AI Voice Changer (Pro voices), AI Cartoon and AI Sketch from every editor entry (TC-295, TC-301, TC-307, TC-313, TC-319, TC-325, TC-331, TC-337); the exports carry the label. Filed as DRA262611P0224 (R1). R5 (2611301): the same on every editor entry (TC-064 – TC-076, TC-295 – TC-337 Fail question); DRA262611P0224 NewCreated (SAM_CHANG: 「Check PDR PC」). Still filed. R6 (2612161): the same on every editor entry (TC-064 – TC-076, TC-295 – TC-337 Fail question); DRA262611P0224 NewCreated. Still filed. Same on R7 (TC-064/067/070/073/076, TC-295 – TC-337 step 3); DRA262611P0224 still NewCreated, read 2026-12-19."
   },
   "Q-11": {
     "state": "determined",
@@ -76,25 +76,25 @@
   },
   "Q-13": {
     "state": "filed",
-    "by": "R5 (2026-12-01-r5-full, 16.9.0.2611301)",
-    "at": "2026-12-02",
+    "by": "R8 (2026-12-21-r8-full, 17.0.0.2612161)",
+    "at": "2026-12-22",
     "drafted": "ISS-AWA-19 (ebugs/2026-11-26-q1, [AIAgent] Functional, BugBelong PM; filed DRA262611P0322 on TR261123-0070, 2026-11-26)",
     "codes": [
       "DRA262611P0322"
     ],
-    "note": "c2patool on the editor exports: TC-065 (AI Text to Speech, switch Off), TC-071 (AI Anime, Off), TC-066 (the TC-065 project, switch On) and TC-158 (Image to Video result in Full Editor, On) all carry one CyberLink-signed manifest: one c2pa.created action with digitalSourceType compositeWithTrainedAlgorithmicMedia, no ingredient, validation Valid (TC-157 Fail question). The switch On export differs only in IDs and hash, which matches Jira's 「the switch controls only the visible watermark」. A photo + song project exports with none (KF-008). The assumption 「none」 does not hold; PM decides whether such exports carry a manifest, what it states, and how the timeline tools' own assets (TC-123 – TC-127) are to be checked. Row to change at the next draft: TC-157's Expected Result (record → the ruling). E1 (2611251): the eight editor-entry exports (TC-295 … TC-337) carry the same single CyberLink manifest; no new filing. R5 (2611301): the same single CyberLink manifest on every editor export (TC-157 and the entry rows); the tool files are now readable (O-16): TTS, anime, cartoon, sketch signed, the Voice Changer file not (ISS-AWA-32). Still filed."
+    "note": "R8: every editor export read, Off and On, carries one CyberLink manifest (TC-157 and the export steps); DRA262611P0322 unchanged (NewCreated). c2patool on the editor exports: TC-065 (AI Text to Speech, switch Off), TC-071 (AI Anime, Off), TC-066 (the TC-065 project, switch On) and TC-158 (Image to Video result in Full Editor, On) all carry one CyberLink-signed manifest: one c2pa.created action with digitalSourceType compositeWithTrainedAlgorithmicMedia, no ingredient, validation Valid (TC-157 Fail question). The switch On export differs only in IDs and hash, which matches Jira's 「the switch controls only the visible watermark」. A photo + song project exports with none (KF-008). The assumption 「none」 does not hold; PM decides whether such exports carry a manifest, what it states, and how the timeline tools' own assets (TC-123 – TC-127) are to be checked. Row to change at the next draft: TC-157's Expected Result (record → the ruling). E1 (2611251): the eight editor-entry exports (TC-295 … TC-337) carry the same single CyberLink manifest; no new filing. R5 (2611301): the same single CyberLink manifest on every editor export (TC-157 and the entry rows); the tool files are now readable (O-16): TTS, anime, cartoon, sketch signed, the Voice Changer file not (ISS-AWA-32). Still filed. R6 (2612161): every editor export read carries one CyberLink manifest, Off and On (TC-157 and the entry rows); the Voice Changer files still have none (TC-126, ISS-AWA-32 redrafted in ebugs/2026-12-18-r6). DRA262611P0322 NewCreated. Still filed. Same on R7 (TC-157: one CyberLink manifest Off and On); DRA262611P0322 still NewCreated, read 2026-12-19."
   },
   "Q-14": {
     "state": "not-reached",
-    "by": "R5 (2026-12-01-r5-full, 16.9.0.2611301)",
-    "at": "2026-12-02",
-    "note": "Still not reached: the PM 「AIGC Watermark Spec.pptx」 has not been supplied, so no run can read it. The device rows follow the Figma rules (TC-009 – TC-013 Pass on 2611301). PM has to supply the file."
+    "by": "R8 (2026-12-21-r8-full, 17.0.0.2612161)",
+    "at": "2026-12-22",
+    "note": "Still not reached on R8: the PM 「AIGC Watermark Spec.pptx」 has not been supplied. Still not reached on R7: the PM 「AIGC Watermark Spec.pptx」 has not been supplied, so no run can read it (as R6)."
   },
   "Q-16": {
     "state": "not-reached",
-    "by": "R5 (2026-12-01-r5-full, 16.9.0.2611301)",
-    "at": "2026-12-02",
-    "note": "Still not reached: no row and no result under 2 s on 2611301 (the shortest saved result is ~2.94 s, a 3 s Video Edit by Chat on PixVerse V6, O-18). Needs a tool or model that returns a result under 2 s."
+    "by": "R8 (2026-12-21-r8-full, 17.0.0.2612161)",
+    "at": "2026-12-22",
+    "note": "Still not reached on R8: no result under 2 s on 2612161 (the shortest are ~5 s Image to Video results and 10 s songs). Still not reached on R7: no row and no result under 2 s on 2612161 (the shortest results are still the Video Edit by Chat / Image to Video ones of 5 s and more, as R6)."
   },
   "Q-17": {
     "state": "determined",
@@ -119,11 +119,13 @@
   },
   "Q-22": {
     "state": "filed",
-    "by": "R5 (2026-12-01-r5-full, 16.9.0.2611301)",
-    "at": "2026-12-02",
-    "drafted": "ISS-AWA-31 (ebugs/2026-12-02-r5, [AIAgent][UX], BugBelong PM; Video Edit by Chat; drafted, not filed: waits for the reviewer). The Cinematic Reel Creator half is ISS-CRA-08 (cinematic-reel-recommendation/android/ebugs/2026-12-01-r4, drafted, not filed).",
-    "note": "Same on 2611301: Video Edit by Chat is a first-layer button of the Video / PIP Video toolbars (TC-172, TC-178) and Cinematic Reel Creator of the Photo / PIP Photo toolbars (TC-202, TC-208), not under Effects as the toolbar sheet lists. Every other place is where the sheet puts it (R5-i – R5-n Pass); the PIP Tools label reads 「Text to Image」 where the sheet writes 「AI Text to Image」 (O-25). DRA262611P0341 was cancelled for its 「no AI Remove」 part only (AI Remove is iOS only), so the placement is drafted again without it. From the first-layer buttons the selected clip is not taken: ruled expected on DRA262611P0342 (Cancelled); rows TC-173/179/203/209 change at the next draft.",
-    "codes": [],
-    "cancelled": "DRA262611P0341 cancelled on eCL (user, 2026-11-27): its 「no AI Remove」 part was wrong, AI Remove is iOS only (REQ-020). No live ticket for this question."
+    "by": "R8 (2026-12-21-r8-full, 17.0.0.2612161)",
+    "at": "2026-12-22",
+    "drafted": "ISS-AWA-31 (ebugs/2026-12-18-r6, [AIAgent][UX], BugBelong PM; Video Edit by Chat on the Video / PIP Video toolbars; drafted again on 2612161, not filed: waits for the reviewer). The Reel Creator half (Photo / PIP Photo toolbars) was filed as DRA262612P0088 (NewCreated, PM; SAM_CHANG 2026-12-08: 「PM will reconsider this entry point.」).",
+    "note": "R8: the same (TC-172, TC-178, TC-202, TC-208 Fail question); DRA262612P0088 unchanged (NewCreated) and the Video Edit by Chat half drafted again as ISS-AWA-31 (ebugs/2026-12-21-r8). Same on 2611301: Video Edit by Chat is a first-layer button of the Video / PIP Video toolbars (TC-172, TC-178) and Cinematic Reel Creator of the Photo / PIP Photo toolbars (TC-202, TC-208), not under Effects as the toolbar sheet lists. Every other place is where the sheet puts it (R5-i – R5-n Pass); the PIP Tools label reads 「Text to Image」 where the sheet writes 「AI Text to Image」 (O-25). DRA262611P0341 was cancelled for its 「no AI Remove」 part only (AI Remove is iOS only), so the placement is drafted again without it. From the first-layer buttons the selected clip is not taken: ruled expected on DRA262611P0342 (Cancelled); rows TC-173/179/203/209 change at the next draft. R6 (2612161): unchanged: Video Edit by Chat is a first-layer button of the Video / PIP Video toolbars (TC-172, TC-178) and Reel Creator (Cinematic Reel Creator) of the Photo / PIP Photo toolbars (TC-202, TC-208); every other place is where the sheet puts it. The selected clip / photo is still not taken (ruled expected, DRA262611P0342, KP-171). Same on R7 (TC-172/178 Video Edit by Chat, TC-202/208 Reel Creator on the first layer); Reel Creator half DRA262612P0088 (NewCreated), Video Edit by Chat half drafted again as ISS-AWA-31 in ebugs/2026-12-19-r7 (not filed).",
+    "codes": [
+      "DRA262612P0088"
+    ],
+    "cancelled": "DRA262611P0341 cancelled on eCL (2026-11-27) for its 「no AI Remove」 part only (AI Remove is iOS only, REQ-020)."
   }
 }

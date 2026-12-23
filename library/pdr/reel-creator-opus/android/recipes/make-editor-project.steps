@@ -18,6 +18,9 @@ waitfor "Add Media|Photo" --timeout 8
 ?lbl Photo
 waitfor select_view|source_image_view --timeout 10
 tap 540 790
+# R5-e (2026-12-16): after a pm clear the first overlay shows the 「Swipe anywhere on the preview …」 hint; a tap closes it
+waitfor "TimeLine_Btn_Pin|tv_hint" --timeout 10
+?tap 540 1560 --on tv_hint
 waitfor TimeLine_Btn_Pin --timeout 10
 # deselect: the toolbar's ‹ at the lower left
 tap 80 2223 --on btn_session_back|icon

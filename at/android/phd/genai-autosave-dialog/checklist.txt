@@ -1,0 +1,16 @@
+AI Headshot result page on a fresh install
+	Launch AP → Enter launcher
+	Tap 'AI Photos'
+	Tap 'AI Headshot'
+	Tap 'Try now' → Enter AI Headshot page
+	Tap 'Import'
+	Tap 'Continue' on the photo guide → Enter photo picker
+	Select a portrait photo → The photo is imported
+	Tap 'Generate' → The new item shows 'Processing...'
+	Wait for the generation to finish → The result thumbnail shows
+	Tap the result → Enter result page
+	Check the Home button on the result page → Home button shows
+	Tap the Home button → Pop up 'Results Are Saved Automatically' dialog
+	Check the dialog text → Show 'Your generated results are saved in My AI Artwork for 1 year. Download them to keep them permanently.'
+	Check the dialog button → 'Ok' is the only button
+	Check the dialog for a check box → 'Don't show again' is not shown

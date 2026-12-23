@@ -1,0 +1,29 @@
+# Replay of TC-008: the commands that passed it in 2026-12-14-r3-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 8 screenshot(s) (`look TC-008-replay-1 TC-008-replay-2 TC-008-replay-3 TC-008-replay-4 TC-008-replay-5 TC-008-replay-6 TC-008-replay-7 TC-008-replay-8`) and record the result.
+case TC-008
+launch --lang en-US
+?tapif "More subscription plan"
+lbl "Cinematic Reel Creator"
+wait 3
+shot TC-008-replay-1 --settle
+id iv_tutorial
+wait 2
+shot TC-008-replay-2 --settle
+id iv_close
+wait 2
+id iv_history
+wait 3
+shot TC-008-replay-3 --settle
+id btnBack
+wait 2
+shot TC-008-replay-4 --settle
+id layout_credit
+wait 3
+shot TC-008-replay-5 --settle
+shot TC-008-replay-6 --settle
+back
+id btn_back
+shot TC-008-replay-7 --settle
+shot TC-008-replay-8 --settle

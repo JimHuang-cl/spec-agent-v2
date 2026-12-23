@@ -12,7 +12,7 @@ pointer here.
 
 | Where | What | File |
 |---|---|---|
-| Coverage passes, intro | A cell the spec defines gets a row; *Every Open question gets an observing row* | here |
+| Coverage passes, intro | A cell the spec defines gets a row; *PM decisions and device questions* | here |
 | Pass 1 | Flow arrows | here |
 | Pass 2 | States per job, *Error classes* | here |
 | Pass 3 | Fields × rules | here |
@@ -39,7 +39,11 @@ requirements (cite the board as usual). A cell the spec defines becomes a requir
 spec is silent on becomes an Open question, never an invented case, except the user's QA rules (Stop notice, leave
 and return, waits), which apply to every job.
 
-**Every Open question gets an observing row (user, 2026-11-25).** A question is not left to chance: when it is
+**PM decisions and device questions (2026-12-22).** First decide who can answer. A missing rule, unresolved
+conflict, unspecified wording, timing threshold or product decision goes to `[PM]` in Open questions. Follow
+`pm-questions.md` before writing rows. This applies throughout the passes, including references to assumptions.
+An observation of the current app cannot decide intended behaviour. Keep any independent requirement covered.
+Only device questions get observing rows. When a device question is
 written (in an analysis, from a ruling, or at a phase wrap-up), a row is written with it that takes the app to the
 point in question and records what it does. Where the rows can rest on an assumption, the row asserts the assumption;
 where nothing can be assumed (「stop, jump back or loop?」), the row's Expected Result says what to record and that any
@@ -86,8 +90,8 @@ question that says 「No row asserts it」 stays open run after run.
    frame following a handle, a time following a knob) is a timing rule: its row's Notes say 「Evidence: screen
    recording of the whole drag」 (`run-android.md`, *Judging a drag*; on iOS a recording through the run tools), its
    Expected Result checks several moments during the movement, not only the end, and when the spec gives no allowed
-   delay the analysis opens an Open question for PM with the row's assumption (until answered: no visible lag,
-   the frame keeps up with the handle). One screenshot per row passes a lag a recording shows.
+   delay the analysis queues the threshold as a `[PM]` question. Check the specified motion and record the delay
+   without inventing a pass threshold. One screenshot per row passes a lag a recording shows.
    **Scenarios, not only rules (user, 2026-11-12).** A row that checks a rule once does not
    cover its scenarios. Each gesture is run in both directions (a selection body dragged later *and* earlier, each
    handle dragged outward *and* inward). Each limit is approached from just under it, with a start after 00:00 as well
@@ -253,7 +257,7 @@ cites its rule (e.g. `[Rule 2: wait thresholds]`), a flow arrow cites its Figma 
    case added in the same draft); a regression row retires (`removed`) once its ticket is closed.
 4. **Results and dispositions.** Results are Pass, Fail, Blocked, Inconclusive and Not run. Every Fail and Blocked
    carries a disposition (`run-log.ts set … --as <d>`): `defect`, `spec-addition` (runtime behavior no spec covers →
-   ask PM/Design to add it), `question` (spec covers it but is unclear → queued, asked only after the full run),
+   ask PM/Design to add it), `question` (a real check exposed an ambiguity → queue the PM decision immediately),
    `observability` (can't be observed or forced → ask RD for a diagnostic or fixture) or `test-data` (fixture,
    account or device state this run can't provide). **Missing required behavior is a Fail**, never Blocked; checks
    that depend on it are Blocked with disposition `defect` and name the failing case. Inconclusive goes to a

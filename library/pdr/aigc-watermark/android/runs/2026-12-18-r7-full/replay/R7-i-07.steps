@@ -1,0 +1,21 @@
+# Replay flow R7-i-07: TC-190, the commands that passed it in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-190
+page action_bar_root,ai_magic_recycler_view,ai_magic_title_view,card_view,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_ai_tools,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_title_view,tv_ai_magic,tv_ai_magic_title,tv_home,tv_my_artwork_title,tv_premium,tv_title,view_bottom_bg,view_bottom_divider
+lbl "AI Art"
+page action_bar_root,btn_try_it_now,button_area,content,cv_background,dont_show_again_checkbox,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,full_screen_container,iv_back,iv_history,playerView,title_area,tv_sub_title,tv_title,tv_try_it_now,vp_preview
+?tapif "Try It Now"
+page action_bar_root,btn_generate,card_view,content,cv_preview,fragment_container,generate_layout,iv_add,iv_add_src,iv_back,iv_credit,iv_history,iv_indicator,iv_style,layout_credit,layout_one_input,preview_area,rv_category,rv_style,tv_add,tv_credit,tv_generate,tv_name,tv_title,tv_try,v_dash_bg,view_is_selected
+lbl "Try with example"
+page action_bar_root,btn_generate,card_view,content,cv_preview,fragment_container,generate_layout,iv_add,iv_add_src,iv_back,iv_credit,iv_history,iv_indicator,iv_replace,iv_style,iv_thumbnail_square,layout_credit,layout_one_input,preview_area,rv_category,rv_style,tv_add,tv_credit,tv_generate,tv_name,tv_title,view_is_selected
+id btn_generate
+page action_bar_root,btn_show_more,card_view,content,fragment_container,iv_close,iv_credit,iv_home,iv_image,layout_credit,layout_normal,layout_toolbar,ll_button_container,rv_image,tv_credit,tv_generate_more,tv_prompt,tv_select
+tap 290 870 --on card_view
+shot TC-190-replay-1 --settle
+page action_bar_root,btn_show_more,card_view,content,displayed_img,download_button,export_area,feedback_button,fragment_container,iv_close,iv_credit,iv_home,iv_image,iv_sticker,layout_credit,layout_normal,layout_toolbar,ll_button_container,rv_image,share_button,share_layout,toI2v_button,tv_credit,tv_generate_more,tv_prompt,tv_select,view_is_selected
+id toI2v_button
+?tapif "Try It Now"
+shot TC-190-replay-2 --settle

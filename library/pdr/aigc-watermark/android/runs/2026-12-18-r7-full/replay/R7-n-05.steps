@@ -1,0 +1,17 @@
+# Replay flow R7-n-05: TC-364, the commands that passed it in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-364
+page about_pdr,action_bar_root,btn_demo_videos,btn_my_artwork,btn_notification,btn_preference,btn_produced_video,btn_tutorial,cl_account_email,cl_account_entry,cl_account_name,content,faq_send_feedback,iv_about,iv_about_arrow,iv_back,iv_feedback,iv_feedback_arrow,join_organization,join_organization_arrow,layout_container,log_out_entry,remove_aigc_watermark,remove_aigc_watermark_icon,remove_aigc_watermark_info,remove_aigc_watermark_splitter,remove_aigc_watermark_switch,remove_aigc_watermark_title,scrollView,top_bar,tv_title
+lbl "My Artwork"
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,card_view_date,chevron_up_icon,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_date,tv_home,tv_my_artwork_title,tv_premium,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider
+scrollto "Image to Video"
+shot TC-364-replay-1 --settle
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,card_view_date,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,root_container,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_date,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_processing_text,view_bottom_bg,view_bottom_divider,view_mask
+scrollto "Text to Image"
+shot TC-364-replay-2 --settle
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view_date,chevron_up_icon,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,root_container,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_date,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,view_bottom_bg,view_bottom_divider,view_mask
+scrollto "Image to Video"
+shot TC-364-replay-3 --settle

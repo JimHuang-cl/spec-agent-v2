@@ -22,3 +22,7 @@ A product's own form details (template id, the options its lists offer, old-ASP 
 - **The saved QR lists:** QR Code, Product, TRCode, TesterName, Short Description, Test Result, Testing Date, Test
   Result Details, Product Version, Build Day, Build No., Operation System, OS Language, Attachment, and only the
   rows set (State / BugCode / Short Description / Creator / Severity / Reason).
+- **Correcting a filed QR (only when the user asks).** The saved QR's **Edit** opens the same fields and only the rows that were
+  set (OK / Fail, no 「Not Yet Verified」). Change `qr-draft.json` first, make the form equal to the new `text` (counts,
+  Details lists, the changed rows), compare every field, press **Save** once, then read back the QR and each bug's
+  status log. Seen 2026-12-17: Fail → OK closed the two changed bugs within a minute and wrote nothing on the others.

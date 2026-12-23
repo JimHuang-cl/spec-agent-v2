@@ -2,13 +2,8 @@
  "_note": "The GM date of each app version per platform and its roadmap items (priority, category, title as on the sheet), read from the Kanban roadmap by scripts/roadmap.ts (user, 2026-12-02; the pages server re-reads it every few hours). Items are kept for releases whose GM is at most 90 days past, releases up to a year past. Do not edit by hand: the next read replaces it.",
  "source": "Kanban App Compiled Roadmap (Google Sheets 17ohWkcbvz9qhg-ZoYImtGWFcAxti4myKib4ePd1b74Q)",
  "tab": "PDRM Roadmap",
- "read": "2026-12-11",
+ "read": "2026-12-20",
  "releases": [
-  {
-   "platform": "android",
-   "version": "15.9.2",
-   "gm": "2025-12-19"
-  },
   {
    "platform": "android",
    "version": "16.0.0",
@@ -232,6 +227,18 @@
     {
      "category": "MX",
      "title": "Christmas & New Year Sales"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Large projects open smoothly with step-by-step timeline restore"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Responsive undo, redo and edits in projects with many pinned clips"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Lower memory use and steadier long editing sessions"
     }
    ]
   },
@@ -262,17 +269,41 @@
     {
      "category": "UX",
      "title": "Add Report AI Issue in generation result page (All GenAI, 列出所有需要加的GenAI result page)"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Media and Audio Picker open quickly with background media scanning"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Faster master clip moves by keeping unchanged pinned tracks"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: More reliable native rendering for titles and EGL on Adreno GPUs"
     }
    ]
   },
   {
    "platform": "android",
-   "version": "17.0.1",
+   "version": "17.0.5",
    "gm": "2026-12-30",
    "items": [
     {
      "category": "MX",
      "title": "Switch data integration from Mixpanel to UMA"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Lower Media Picker memory use when switching tabs"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Safe, reliable GIF decoding in the engine"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Mariana Project: Reliable timeline thumbnails while scrolling and zooming"
     }
    ]
   },
@@ -298,6 +329,10 @@
      "title": "(Mini Drama) Update engine to Terra/Luna"
     },
     {
+     "category": "MX",
+     "title": "Launcher data跟AI Magic的data在cms上分開"
+    },
+    {
      "category": "UI",
      "title": "AI-Generated Content Labels"
     },
@@ -307,7 +342,7 @@
     },
     {
      "category": "UX",
-     "title": "Title template panel支援拉滿全螢幕 (sync. Sticker)"
+     "title": "Title template panel支援拉滿全螢幕 (sync. Sticker) - 打字狀態"
     },
     {
      "category": "UX",
@@ -327,7 +362,23 @@
     },
     {
      "category": "UX",
+     "title": "(Mask) Add Heart and Star shapes"
+    },
+    {
+     "category": "UX",
      "title": "Support add material from AI Creations"
+    },
+    {
+     "category": "Content",
+     "title": "Auto-edit Template: JPN template (7)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: Loop >> Other (7)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: Loop >> Basic (1)"
     }
    ]
   },
@@ -399,6 +450,18 @@
     {
      "category": "MX",
      "title": "IAP Page Refinement: Price Cache"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Highlight (8)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: Out >> Bounce & Drop, Glow & Glitter (8)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Light (7)"
     }
    ]
   },
@@ -430,6 +493,18 @@
     {
      "category": "UX",
      "title": "Motion Tracking quality improvement"
+    },
+    {
+     "category": "Content",
+     "title": "T2V Inspiration (10)"
+    },
+    {
+     "category": "Content",
+     "title": "V2V Template: Template page (5)"
+    },
+    {
+     "category": "Content",
+     "title": "V2V Template (10)"
     }
    ]
   },
@@ -449,6 +524,18 @@
     {
      "category": "Feature",
      "title": "Text to SFX (11Labs)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: In >> Other (6)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: In >> Bounce & Drop (3)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: Out >> Sliding (3)"
     }
    ]
   },
@@ -472,6 +559,18 @@
     {
      "category": "Feature",
      "title": "AI Video Generator (Video Extend)(Makes video longer)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Nature (10)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Motion (7)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Border (10)"
     }
    ]
   },
@@ -702,7 +801,7 @@
   {
    "platform": "ios",
    "version": "16.9.0",
-   "gm": "2026-12-15",
+   "gm": "2026-12-18",
    "items": [
     {
      "category": "UX",
@@ -715,6 +814,18 @@
     {
      "category": "UX",
      "title": "Add Report AI Issue in generation result page (All GenAI, 列出所有需要加的GenAI result page)"
+    },
+    {
+     "category": "UX",
+     "title": "拔掉Intro/Outro template的share功能"
+    },
+    {
+     "category": "MX",
+     "title": "拔掉Chritmas & New Year sales的雲控機制"
+    },
+    {
+     "category": "MX",
+     "title": "做nsfw prompt跟image以及名人的檢查(all AI features)"
     },
     {
      "category": "MX",
@@ -739,8 +850,46 @@
    "gm": "2027-01-18",
    "items": [
     {
+     "priority": "1",
+     "category": "Feature",
+     "title": "Video Enhance add BytePlus solution + UIUX revamp [Portrait]"
+    },
+    {
+     "category": "Feature",
+     "title": "Cinematic Reel Creator supports seedance 2.0 templates"
+    },
+    {
+     "priority": "1",
+     "category": "Feature",
+     "title": "Support Photo Enhancer in Timeline"
+    },
+    {
+     "category": "MX",
+     "title": "Ultra Subscription Plan [Portrait]"
+    },
+    {
+     "category": "MX",
+     "title": "Ultra Subscription Plan [Landscape]"
+    },
+    {
+     "category": "RD excellent",
+     "title": "Credit security enhancement"
+    },
+    {
+     "category": "UI",
+     "title": "Result video, image with AIGC Watermark (visible)"
+    },
+    {
      "category": "UI",
      "title": "AI-Generated Content Labels"
+    },
+    {
+     "category": "Content",
+     "title": "T2V Inspiration (10)"
+    },
+    {
+     "category": "Content",
+     "title": "V2V Template: Template page (5)"
     }
    ]
   },
@@ -788,6 +937,18 @@
     {
      "category": "MX",
      "title": "IAP Page Refinement: Price Cache"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Highlight (8)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: Out >> Bounce & Drop, Glow & Glitter (8)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Light (7)"
     }
    ]
   },
@@ -802,11 +963,11 @@
     },
     {
      "category": "Feature",
-     "title": "AI Transition in Reel Creator as new templates"
+     "title": "AI Transition in Reel Creator and new templates"
     },
     {
      "category": "Feature",
-     "title": "Opus5.5 in Reel Creator as new templates"
+     "title": "Opus5.5 in Reel Creator and new templates"
     },
     {
      "category": "Feature",
@@ -876,6 +1037,14 @@
      "priority": "3",
      "category": "MX",
      "title": "Inapp-to-Appstore Review Guide"
+    },
+    {
+     "category": "Content",
+     "title": "V2V Template (10)"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: Loop >> Basic (1)"
     }
    ]
   },
@@ -905,6 +1074,18 @@
      "priority": "1",
      "category": "RD excellent",
      "title": "Credit security enhancement"
+    },
+    {
+     "category": "Content",
+     "title": "Title Animation: In >> Emphasis & Spinning (5)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Motion (8)"
+    },
+    {
+     "category": "Content",
+     "title": "Video Effect: Light (8)"
     }
    ]
   },

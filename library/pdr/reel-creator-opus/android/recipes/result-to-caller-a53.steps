@@ -1,0 +1,32 @@
+# Samsung SM-A5360 (A53, 1080 × 2400): from Reel Creator's result page (reel ready, opened by 「View」 in the Recent Task that
+# 「Generate」 opened) play the reel full screen, then ‹ all the way out to the page Reel Creator was entered from: result →
+# Recent Task → preview page → Add Media → template preview → Home → caller. $1 = case ID (screenshot prefix).
+# Ends: the caller, 3 s after the last ‹, screenshot $1-3b.
+# Written 2026-12-16 (R5-e, TC-092 / TC-098) on 17.0.0 (2612151); positions of R4-e's replay list.
+tap 540 859 --on iv_play
+wait 3
+shot $1-2b
+wait 4
+shot $1-2c
+back
+waitfor iv_action_save --timeout 10
+wait 1
+tap 80 156 --on iv_back
+waitfor action_pill --timeout 10
+wait 1
+id btnBack
+waitfor reelCreatorPreviewGenerateLabel --timeout 10
+wait 2
+shot $1-3a
+tap 80 156 --on iv_back
+waitfor "Select photos" --timeout 10
+wait 1
+tap 85 165 --on top_toolbar_back
+waitfor tv_use --timeout 10
+wait 1
+tap 80 156 --on iv_back
+waitfor image_template_card --timeout 10
+wait 1
+tap 80 156 --on iv_back
+wait 3
+shot $1-3b

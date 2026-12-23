@@ -1,0 +1,14 @@
+{
+  "owners": {
+    "android": [
+      "Ethan Hsu"
+    ]
+  },
+  "logs": {
+    "files": "[_/](logcat-live|cl_credit)\\.txt$",
+    "failure": "(music|lyria|lyrics|applyEffect|upload|createSession).*(fail|error|exception)|status=fail|status=Error|errorCode=|error=",
+    "toast": "Toast|toast for",
+    "credit": "CreditSystemManager|credit=|refund|returned|consumeTaskId|total_credit",
+    "timing": "(music|lyria|lyrics|applyEffect|upload|createSession)"
+  }
+}

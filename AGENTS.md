@@ -62,10 +62,10 @@ them all):
 | Drafting, reviewing, deduping or filing an eBug, and any eBug step of a run wrap-up | `preferences/ebugs.md` (15 rules) |
 | Reading a spec, writing or changing a table or its drafts, MUI rows, and taking in domain knowledge | `preferences/analysis.md` (21 rules) |
 | Any Figma read, the control and arrow inventory, and the design check | `preferences/figma.md` (19 rules) |
-| Planning or running any segment on a phone, a recheck, or a phase wrap-up | `preferences/runs.md` (18 rules) |
-| Verifying bugs on a TR or writing a QA Report | `preferences/qa-reports.md` (8 rules) |
-| Making or changing any HTML page, the Dashboard, the To do summaries or the roadmap | `preferences/pages.md` (18 rules) |
-| Converting a table to AT or reading an AT repo | `preferences/at.md` (4 rules) |
+| Planning or running any segment on a phone, a recheck, or a phase wrap-up | `preferences/runs.md` (32 rules) |
+| Verifying bugs on a TR or writing a QA Report | `preferences/qa-reports.md` (9 rules) |
+| Making an HTML page or run comparison report, changing the Dashboard, To do summaries or roadmap | `preferences/pages.md` (33 rules) |
+| Converting a table to AT or reading an AT repo | `preferences/at.md` (5 rules) |
 
 Add a new standing preference dated, in one line, and put the full rule in the skill or reference file that applies it:
 
@@ -90,9 +90,10 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   ticket (its project's platform, e.g. `PDRIOS-…` = iOS), comment, ruling, answer or finding for one platform changes only its table; the only link
   is a new table starting from the other's rows. A new feature with no platform named still gets both tables of the
   pair; knowledge entries take `platform: pc | mac | desktop | all` (`both` stays iOS + Android) (`SKILL.md` step 0).
-- **Product rules that stop an action.** They are in the product's profile and in force: on PowerDirector, never
-  uninstall or reinstall the app on the QA iPhone (`app-setup.ts` refuses), and test purchases only on a Google Play
-  test sheet (`library/pdr/profile/preferences.md`).
+- **QA app resets (user, 2026-12-15).** In any requested QA task in this repo, app-data resets, uninstalls and
+  reinstalls of the app under test are preapproved across products and platforms, including the QA iPhone.
+  Keep requested builds, pull logs first and restore setup. Never uninstall WDA or reset the entire device.
+  Product purchase rules still apply (PowerDirector uses only Google Play test sheets). See `preferences/runs.md`.
 - **Pages shown to the user (2026-11-12).** Opened from the local pages server (`node scripts/pages.ts`) in the
   browser pane, never as a `file://` copy; the agent's own look uses `get_page_text` / `read_page`, or a tab it
   closes before the turn ends.
@@ -118,9 +119,12 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
 ### Storage and git
 
 - **Run screenshots stay local (2026-11-06).** Never commit or push a run's screenshots, not even small copies.
-- **Run folders on disk (2026-11-06).** `scripts/runs-storage.ts` measures them and clears what changes no evidence
-  (unzipped log copies, identical files). Apart from the next rule, screenshots are never removed or converted
-  without the user's decision, and the agent leaves `--apply` to the user.
+- **Run folders on disk (2026-11-06, automatic 2026-12-17).** `scripts/runs-storage.ts` measures them and clears what
+  changes no evidence (unzipped log copies, identical files). The agent runs both clean-ups itself, without asking,
+  when a run finishes: `logs <product>/<feature> --apply` then `dedupe <product>/<feature> --apply` for that feature,
+  never while another run of the feature is still being written, and reports the size freed. It is the wrap-up
+  step `storage`, which `run-log.ts <run dir> finish` asks of a run started 2026-12-17 or later. Apart from the next
+  rule, screenshots are never removed or converted without the user's decision.
 - **Local run media: newest run only (2026-11-20/24).** Keep media only for the newest run in each `runs/`: the newest
   full run plus any recheck, verify or design run made after it (an aborted run with no media doesn't count); when
   that full run is partial, the newest complete full run keeps its media too (MUI rows are not part of a full run).

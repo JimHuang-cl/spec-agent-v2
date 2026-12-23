@@ -1,0 +1,24 @@
+# Sign back in after `adb shell pm clear` (testserver.config kept) on the SM-A5560, en-US, with the phone's Google
+# account button only (no password, KP-094 / KP-093). Starts: right after pm clear (app not running). Ends: Mine,
+# signed in as PDRA. Free account: the Pro paywall after the notification prompt is closed with its ✕ (btn_close);
+# on Pro the credits dialog shows instead (system Back). 2026-12-14, 2612101 (R3-a).
+launch --lang en-US
+waitfor Get Started --timeout 30
+lbl Get Started
+wait 3
+?tap 540 1886
+wait 4
+?id btn_close
+?tapif Continue
+wait 3
+id layout_premium
+wait 3
+lbl User Sign in
+wait 4
+tap 413 1375
+wait 6
+activate
+waitfor You're signed in --timeout 30
+lbl Continue
+waitfor qaapp.pdra@gmail.com --timeout 20
+shot signedin-mine

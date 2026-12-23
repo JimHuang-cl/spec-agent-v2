@@ -1,0 +1,17 @@
+# Dedupe, Reel Creator AI Transition Android R7 (17.0.0.2612101), 2026-12-16. Android only.
+# Pool: ecl_query.py bugs --text "Reel Creator" --product "PowerDirector Mobile for Android" --open-only, every open 17.0.0 title read against each failed row; nothing filed since R6 matches a new finding. No draft entry, so no ranked search.
+# The carried rows TC-018 (P0188), TC-058 (P0212) and TC-075 (P0098) were not run and have no line here.
+# DRA262612P0091 (Q-7, closed, verified on 2612111) is not a match for TC-017: it was a sustained freeze during a fast drag, R7 saw a 0.44 s start delay.
+DRA262612P0083	No panel, counter or Next at 0 picks. Closed: fixed in 2612101, verified on 2612111 (2026-12-14); still seen on 2612101 with Snap & Sway and One Shot Flow	TC-027, TC-033
+DRA262612P0090	Panel reads 「N clips selected」, no (n/max). Closed: fixed in 2612111, later than the build run	TC-028, TC-029
+DRA262612P0089	Q-11 File limits are not in the spec; unusable photos are refused only after the tap	TC-034
+DRA262612P0111	Q-11 No 「Unsupported File Format」 label on a refused file	TC-034
+DRA262612P0115	Q-17 Language reads 「English (United States)」 and names regions	TC-047
+DRA262612P0189	Photos & Videos task card shows no time left and an empty bar. Propose Wont Fix (2026-12-15)	TC-062
+DRA262612P0097	Share to lacks IG Reels and Instagram. Closed: fixed in 2612111, later than the build run	TC-072, TC-076
+DRA262612P0099	Send Feedback attaches no result screenshot. Closed: fixed in 2612111, later than the build run	TC-079
+DRA262612P0190	Photos & Videos reel over the 5 min limit (13 min 22 s average in R7)	TC-080
+DRA262612P0087	Q-19 Photos & Videos templates need 10 files. NAB, spec changed (2026-12-08)	TC-081
+DRA262612P0081	AI Magic card still reads 「Cinematic Reel Creator」. TRCreated, CMS data updated 2026-12-15; still the old name on 2026-12-16 12:04	TC-082
+DRA262612P0191	Editor time at 00:10 of 00:05 after a Reel Creator reel. TRCreated, fixed in 2612151, later than the build run	TC-088, TC-091, TC-094
+DRA262612P0088	Q-21 Reel Creator is a first-layer button on the Photo and PIP Photo toolbars, not under Effects	TC-089, TC-092

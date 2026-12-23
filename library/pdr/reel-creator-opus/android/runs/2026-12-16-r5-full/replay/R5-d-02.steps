@@ -1,0 +1,23 @@
+# Replay flow R5-d-02: TC-082 … TC-138 (2 rows: TC-082, TC-138), the commands that passed them in 2026-12-16-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-082
+shot TC-082-replay-1 --settle
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+tap 79 156 --on iv_back
+wait 3
+shot TC-082-replay-2 --settle
+shot TC-082-replay-3 --settle
+case TC-138
+page action_bar_root,action_container,action_pill,btnBack,btnHome,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+tap 915 668 --on View
+waitfor iv_feedback --timeout 15
+wait 1
+shot TC-138-replay-1 --settle
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+back
+wait 3
+shot TC-138-replay-2 --settle
+shot TC-138-replay-3 --settle

@@ -5,7 +5,7 @@
 // every ticket with no permission filter. Reading only: nothing is written to a ticket (AGENTS.md, No comments on
 // existing eBugs).
 import { STATE_HOME } from './legacy-names.ts';
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 
@@ -15,10 +15,14 @@ const BASE = process.env.ECL_BASE ?? 'https://ecl.cyberlink.com';
 const CLOSED = new Set(['close', 'closed', 'cancelled', 'canceled', 'nab', "won't fix", 'wont fix', 'notreproducible', 'creatorclose', 'external issue']);
 export const isOpenStatus = (status: string) => !CLOSED.has(status.trim().toLowerCase());
 
-type Entry = { status: string; at: number };
+// closed: when eCL says the bug was closed (CloseTime, Taipei), 0 while it is open
+type Entry = { status: string; at: number; closed?: number };
 let cache: Record<string, Entry> | null = null;
-const load = () => cache ??= (() => { try { return JSON.parse(readFileSync(CACHE, 'utf8')); } catch { return {}; } })();
-const save = () => { try { mkdirSync(STATE_HOME, { recursive: true }); writeFileSync(CACHE, JSON.stringify(cache, null, 1), { mode: 0o600 }); } catch {} };
+// read again when the file changed: each page is its own server, and Results must see what the Dashboard's refresh read
+let cacheAt = -1, reading = false;
+const stamp = () => { try { return statSync(CACHE).mtimeMs; } catch { return 0; } };
+const load = (): Record<string, Entry> => { const at = reading ? cacheAt : stamp(); if (!cache || at !== cacheAt) { cacheAt = at; try { cache = JSON.parse(readFileSync(CACHE, 'utf8')); } catch { cache = {}; } } return cache!; };
+const save = () => { try { mkdirSync(STATE_HOME, { recursive: true }); writeFileSync(CACHE, JSON.stringify(cache, null, 1), { mode: 0o600 }); cacheAt = stamp(); } catch {} };
 export function token(): string {
   const env = (process.env.ECL_TOKEN ?? '').trim();
   if (env) return env;
@@ -65,7 +69,7 @@ export async function eclOldStatusLog(code: string, t = token()): Promise<any[]>
     return rows;
   }
 }
-const keepRow = (row: any, want: Set<string>) => { const code = String(row?.BugCode ?? '').toUpperCase(); if (want.delete(code)) { load()[code] = { status: String(row.Status ?? ''), at: Date.now() }; return 1; } return 0; };
+const keepRow = (row: any, want: Set<string>) => { const code = String(row?.BugCode ?? '').toUpperCase(); if (want.delete(code)) { const c = String(row.CloseTime ?? ''); load()[code] = { status: String(row.Status ?? ''), at: Date.now(), closed: c ? Date.parse(/[zZ]|[+-]\d\d:?\d\d$/.test(c) ? c : `${c}+08:00`) || 0 : 0 }; return 1; } return 0; };
 /** Every wanted bug under one code prefix, newest first, a page at a time until all are found; returns how many were read. */
 async function fetchPrefix(prefix: string, want: Set<string>, t: string): Promise<number> {
   let read = 0;
@@ -92,7 +96,7 @@ export async function refreshBugs(codes: string[]): Promise<{ asked: number; rea
   for (const x of list) { const k = x.slice(0, -4); groups.set(k, (groups.get(k) ?? new Set()).add(x)); }
   let read = 0, error = '';
   const run = (async () => { for (const [prefix, want] of groups) { try { read += await fetchPrefix(prefix, want, t); } catch (e) { error = String((e as Error).message ?? e).slice(0, 120); break; } await wait(SPACING_MS); } })();
-  busy = run;
-  try { await run; } finally { busy = null; save(); }
+  busy = run; reading = true;   // what this read holds is not dropped for the file before it is saved
+  try { await run; } finally { busy = null; save(); reading = false; }
   return { asked: all.length, read, fresh: all.length - list.length, ...(error ? { error } : {}) };
 }

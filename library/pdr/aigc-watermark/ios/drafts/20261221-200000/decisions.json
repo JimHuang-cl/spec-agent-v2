@@ -1,0 +1,353 @@
+{
+  "saved_at": "2026-12-21T10:06:07.461Z",
+  "version": 11,
+  "decisions": [
+    {
+      "type": "delete",
+      "id": "TC-009",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-010",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-011",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-012",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-013",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-017",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-018",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-021",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-023",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-024",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-026",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-027",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-029",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-030",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-032",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-033",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-035",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-036",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-038",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-039",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-041",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-042",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-046",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-047",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-049",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-050",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-054",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-055",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-063",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-066",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-069",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-072",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-075",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-080",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-081",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-082",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-083",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-084",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-311",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-317",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-323",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-126",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-127",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-128",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-129",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-130",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-131",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-132",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-133",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-134",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-135",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-136",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-137",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-138",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-139",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-140",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-141",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-142",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-143",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-144",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-145",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-146",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-147",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-148",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-149",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-150",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-151",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-152",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-153",
+      "was_change": "removed"
+    }
+  ],
+  "summary": "Review: pdr/aigc-watermark / ios · draft 20261221-200000\nFinal table: 228 cases · kept 228 · edited 0 · added 0 · deleted 69\n\nDELETE TC-009\nDELETE TC-010\nDELETE TC-011\nDELETE TC-012\nDELETE TC-013\nDELETE TC-017\nDELETE TC-018\nDELETE TC-021\nDELETE TC-023\nDELETE TC-024\nDELETE TC-026\nDELETE TC-027\nDELETE TC-029\nDELETE TC-030\nDELETE TC-032\nDELETE TC-033\nDELETE TC-035\nDELETE TC-036\nDELETE TC-038\nDELETE TC-039\nDELETE TC-041\nDELETE TC-042\nDELETE TC-046\nDELETE TC-047\nDELETE TC-049\nDELETE TC-050\nDELETE TC-054\nDELETE TC-055\nDELETE TC-063\nDELETE TC-066\nDELETE TC-069\nDELETE TC-072\nDELETE TC-075\nDELETE TC-080\nDELETE TC-081\nDELETE TC-082\nDELETE TC-083\nDELETE TC-084\nDELETE TC-311\nDELETE TC-317\nDELETE TC-323\nDELETE TC-126\nDELETE TC-127\nDELETE TC-128\nDELETE TC-129\nDELETE TC-130\nDELETE TC-131\nDELETE TC-132\nDELETE TC-133\nDELETE TC-134\nDELETE TC-135\nDELETE TC-136\nDELETE TC-137\nDELETE TC-138\nDELETE TC-139\nDELETE TC-140\nDELETE TC-141\nDELETE TC-142\nDELETE TC-143\nDELETE TC-144\nDELETE TC-145\nDELETE TC-146\nDELETE TC-147\nDELETE TC-148\nDELETE TC-149\nDELETE TC-150\nDELETE TC-151\nDELETE TC-152\nDELETE TC-153",
+  "notes": []
+}

@@ -1,0 +1,15 @@
+# c2patool 0.29.0, PowerDirector 17.0.0 (2612161), Samsung SM-A5560; songs from Music/cyberlink/PowerDirector/AI Music Generator
+$ c2patool r6f-off-song1.m4a
+Error: No claim found
+$ c2patool r6f-off-song2.m4a
+Error: No claim found
+$ c2patool r6f-on-song1.m4a
+Error: No claim found
+$ c2patool r6f-on-song2.m4a
+Error: No claim found
+$ c2patool TC-343-song.m4a
+Error: No claim found
+$ c2patool TC-351-song.m4a
+Error: No claim found
+$ c2patool TC-359-song.m4a
+Error: No claim found

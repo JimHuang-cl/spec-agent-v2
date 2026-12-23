@@ -1,0 +1,39 @@
+{
+ "checked_at": "2026-12-22",
+ "how": "Figma-only spec set from Jira PDRA-647 (portrait) and PDRA-607 (landscape), REQ-001; both name the same PM and Design links. Design page 2842:10768 「26.Lyria3」 (figma-design, qa-dm): sections 2918:5933 「26.08_Lyria3_portrait」 and 3007:20053 「Landscape」, every frame read (ds-* boards). PM page 0:1 「Portrait」 (figma-pm, qa1): loose layers read as five regions (pm-*); every region of the page is covered. pm-draft holds the older drafts (Music / Song tabs, 0/2000, lyrics box, 3 credits per song) and reference images, superseded by pm-form. Board screenshots: one 1:1 render per holder, cut per board with figma-cut.ts.",
+ "pm_checked_at": "2026-12-22",
+ "files": {
+  "pm": {
+   "fileKey": "wOkaeCz5YYpjBQtUlUZy75",
+   "page": "0:1",
+   "url": "https://www.figma.com/design/wOkaeCz5YYpjBQtUlUZy75/Music-Generator--Lyria-3-?node-id=0-1",
+   "account": "qa1@cyberlink.com"
+  },
+  "design": {
+   "fileKey": "800JBuZzygF16uBSMQB9wQ",
+   "page": "2842:10768",
+   "url": "https://www.figma.com/design/800JBuZzygF16uBSMQB9wQ/AI-Music-Generator?node-id=3007-20053",
+   "account": "qa-dm@cyberlink.com"
+  }
+ },
+ "frames": [
+  {
+   "label": "0819 update Languages",
+   "node": "0:1/pm-form",
+   "in_pdf": false,
+   "read": "pm-form"
+  },
+  {
+   "label": "0826 Add Bubble Hint to remind user",
+   "node": "0:1/pm-form",
+   "in_pdf": false,
+   "read": "pm-form"
+  },
+  {
+   "label": "0826 Add more info for copy&generate",
+   "node": "0:1/pm-recent-task",
+   "in_pdf": false,
+   "read": "pm-recent-task"
+  }
+ ]
+}

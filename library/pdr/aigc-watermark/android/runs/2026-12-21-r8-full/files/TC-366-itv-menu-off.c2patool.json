@@ -1,0 +1,130 @@
+{
+  "active_manifest": "urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b",
+  "manifests": {
+    "urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b": {
+      "assertions": [
+        {
+          "created": true,
+          "data": {
+            "actions": [
+              {
+                "action": "c2pa.created",
+                "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+              }
+            ]
+          },
+          "label": "c2pa.actions.v2"
+        },
+        {
+          "created": true,
+          "data": {
+            "alg": "sha256",
+            "exclusions": [
+              {
+                "data": [
+                  {
+                    "offset": 8,
+                    "value": "b64'2P7D1hsOSDySl1goh37EgQ=='"
+                  }
+                ],
+                "xpath": "/uuid"
+              },
+              {
+                "xpath": "/ftyp"
+              },
+              {
+                "xpath": "/mfra"
+              },
+              {
+                "xpath": "/free"
+              },
+              {
+                "xpath": "/skip"
+              }
+            ],
+            "hash": "b64'Zz96IcjMf9dnXYx5pPrDbOEewe6T3ocp7cNNv24yd1k='",
+            "name": "jumbf manifest"
+          },
+          "label": "c2pa.hash.bmff.v3"
+        }
+      ],
+      "claim_generator_info": [
+        {
+          "com.cyberlink.clc2pa": "1.0",
+          "name": "PowerDirector Mobile for Android",
+          "org.contentauth.c2pa_rs": "0.90.20",
+          "version": "17.0.0"
+        }
+      ],
+      "claim_version": 2,
+      "instance_id": "xmp:iid:4c5e2c25-b6af-421f-86f8-b0ec8ac94573",
+      "label": "urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b",
+      "signature_info": {
+        "alg": "Es256",
+        "cert_serial_number": "108980691794537005873302804757915270669",
+        "common_name": "CyberLink",
+        "issuer": "CyberLink"
+      },
+      "title": "ImageToVideo - Dec 22 - 2 - 1797881426264.mp4"
+    }
+  },
+  "validation_results": {
+    "activeManifest": {
+      "failure": [
+        {
+          "code": "signingCredential.untrusted",
+          "explanation": "signing certificate untrusted",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.signature"
+        }
+      ],
+      "informational": [
+        {
+          "code": "signingCredential.ocsp.skipped",
+          "explanation": "OCSP fetching skipped",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.signature"
+        },
+        {
+          "code": "assertion.bmffHash.additionalExclusionsPresent",
+          "explanation": "extra BMFF hash exclusion(s) found",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.assertions/c2pa.hash.bmff.v3"
+        }
+      ],
+      "success": [
+        {
+          "code": "claimSignature.insideValidity",
+          "explanation": "claim signature valid",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.signature"
+        },
+        {
+          "code": "claimSignature.validated",
+          "explanation": "claim signature valid",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.signature"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.assertions/c2pa.actions.v2"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.bmff.v3",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.assertions/c2pa.hash.bmff.v3"
+        },
+        {
+          "code": "assertion.bmffHash.match",
+          "explanation": "BMFF hash valid",
+          "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.assertions/c2pa.hash.bmff.v3"
+        }
+      ]
+    },
+    "specVersion": "2.4.0"
+  },
+  "validation_state": "Valid",
+  "validation_status": [
+    {
+      "code": "signingCredential.untrusted",
+      "explanation": "signing certificate untrusted",
+      "url": "self#jumbf=/c2pa/urn:c2pa:9bd1b750-502e-4bea-a15f-6ba62b8cea5b/c2pa.signature"
+    }
+  ]
+}

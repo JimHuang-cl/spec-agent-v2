@@ -1,0 +1,10 @@
+PowerDirector 17.0.0.2612151, SM-A5360, 2026-12-16 (UTC+8). logcat excerpt, two reels; taps from the run record.
+Reel 1: 「View」 tapped 15:19:03, reel shown about 54 s later
+2026-12-16 15:18:46.047 21306 25762 D FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed. Tap here to view your results.
+2026-12-16 15:18:55.189 21306 23275 D DownloadUriTask: doInBackground
+2026-12-16 15:19:56.548 21306 23275 D DownloadUriTask: finally
+2026-12-16 15:19:56.548 21306 23275 D DownloadUriTask: call mCallback.complete()
+Reel 2: card reads 「View」 from 15:34:53, tapped 15:35:43, reel shown about 36 s later
+2026-12-16 15:34:53.211 21306 23275 D DownloadUriTask: doInBackground
+2026-12-16 15:36:19.440 21306 23275 D DownloadUriTask: finally
+2026-12-16 15:36:19.440 21306 23275 D DownloadUriTask: call mCallback.complete()

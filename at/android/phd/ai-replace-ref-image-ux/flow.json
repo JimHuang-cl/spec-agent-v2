@@ -1,0 +1,202 @@
+{
+  "feature": "ai_replace",
+  "title": "AI Replace",
+  "scenario": {
+    "id": "G01_01_05",
+    "suite": "gai",
+    "sibling": "test_aPHD_SFT_Scenario_G01_01_05_ai_replace.py"
+  },
+  "classes": [
+    {
+      "title": "Reference image page",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "Enter photo picker",
+          "title": "Enter Photo Picker"
+        },
+        {
+          "action": "Select photo 2 of \"Sample Photos\""
+        },
+        {
+          "action": "Tap \"AI Replace\"",
+          "expect": "Mask step opens with \"Brush\" selected",
+          "title": "Enter Mask Step"
+        },
+        {
+          "action": "Brush the object on the photo",
+          "expect": "Mask is shown on the photo",
+          "title": "Add Mask"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "\"Upload a reference image\" is listed",
+          "title": "Show Replace Options"
+        },
+        {
+          "action": "Tap \"Upload a reference image\"",
+          "expect": "Tips sheet shows the \"For the best results\" advice",
+          "title": "Show Tips Sheet",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Continue\" on the tips sheet",
+          "expect": "\"Continue\" is displayed",
+          "title": "Tips Continue Button",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Don't show again\" on the tips sheet",
+          "expect": "\"Don't show again\" is displayed",
+          "title": "Tips Do Not Show Again",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Tap \"Continue\"",
+          "expect": "Enter photo picker with the \"Stock\" tab",
+          "title": "Enter Reference Photo Picker",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check the album tab",
+          "expect": "Album tab is displayed",
+          "title": "Picker Album Tab",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Select photo 5 of \"Sample Photos\"",
+          "expect": "Reference image page shows \"Replace Area\"",
+          "title": "Enter Reference Image Page",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Reference image\"",
+          "expect": "Reference photo is displayed",
+          "title": "Reference Image Thumbnail",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Replace\"",
+          "expect": "\"Replace\" is enabled",
+          "title": "Replace Button Enabled",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Check the price on \"Replace\"",
+          "expect": "Show \"6\"",
+          "title": "Replace Button Price",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Mask step opens with \"Next\"",
+          "title": "Back to Mask Step",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the mask",
+          "expect": "Mask is kept on the photo",
+          "title": "Mask Kept",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the mask tools",
+          "expect": "\"Size\", \"Brush\" and \"Eraser\" are displayed",
+          "title": "Mask Tools",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the replace options sheet",
+          "expect": "Sheet is not displayed",
+          "title": "Options Sheet Not Reopened",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Tap \"Next\""
+        },
+        {
+          "action": "Tap \"Upload a reference image\""
+        },
+        {
+          "action": "Tap \"Continue\""
+        },
+        {
+          "action": "Select photo 5 of \"Sample Photos\"",
+          "expect": "Enter reference image page again",
+          "title": "Reenter Reference Image Page"
+        },
+        {
+          "action": "Tap \"Replace\"",
+          "expect": "Go to artwork and \"Processing\" is displayed",
+          "title": "Generate",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Wait for the generation to finish",
+          "expect": "Result is displayed",
+          "title": "Wait for Generation Finish",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to reference image page",
+          "title": "Back from Artwork"
+        },
+        {
+          "action": "Check the credit balance",
+          "expect": "Balance dropped by the price on \"Replace\"",
+          "title": "Credit Balance Drop",
+          "cases": [
+            "TC-004"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-002",
+      "why": "The masked photo under \"Replace Area\" is not checked: no run recorded the element of that picture, only the section title. The tips sheet's advice is checked by its opening words, because the app's sentence goes on differently from the table's (run note O-1, KP-135)."
+    },
+    {
+      "case": "TC-004",
+      "why": "That the masked area was replaced with the object of the reference photo is a judgement of picture content no script makes; the finished result tile and the credit drop are checked."
+    }
+  ],
+  "left_out": []
+}

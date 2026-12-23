@@ -1,0 +1,16 @@
+# Replay of TC-068: the commands that passed it in 2026-12-14-r3-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 6 screenshot(s) (`look TC-068-replay-1 TC-068-replay-2 TC-068-replay-3 TC-068-replay-4 TC-068-replay-5 TC-068-replay-6`) and record the result.
+case TC-068
+id iv_back
+shot TC-068-replay-1 --settle
+id btnMultiselect
+shot TC-068-replay-2 --settle
+tap 540 900 --on "Memory Quest"
+shot TC-068-replay-3 --settle
+lbl Cancel
+shot TC-068-replay-4 --settle
+tap 90 197 --on btnBack
+shot TC-068-replay-5 --settle
+shot TC-068-replay-6 --settle

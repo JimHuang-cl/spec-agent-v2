@@ -1,0 +1,28 @@
+Reference image page
+	Launch AP → Enter launcher
+	Tap 'Edit' → Enter photo picker
+	Select photo 2 of 'Sample Photos'
+	Tap 'AI Replace' → Mask step opens with 'Brush' selected
+	Brush the object on the photo → Mask is shown on the photo
+	Tap 'Next' → 'Upload a reference image' is listed
+	Tap 'Upload a reference image' → Tips sheet shows the 'For the best results' advice
+	Check 'Continue' on the tips sheet → 'Continue' is displayed
+	Check 'Don't show again' on the tips sheet → 'Don't show again' is displayed
+	Tap 'Continue' → Enter photo picker with the 'Stock' tab
+	Check the album tab → Album tab is displayed
+	Select photo 5 of 'Sample Photos' → Reference image page shows 'Replace Area'
+	Check 'Reference image' → Reference photo is displayed
+	Check 'Replace' → 'Replace' is enabled
+	Check the price on 'Replace' → Show '6'
+	Tap back button → Mask step opens with 'Next'
+	Check the mask → Mask is kept on the photo
+	Check the mask tools → 'Size', 'Brush' and 'Eraser' are displayed
+	Check the replace options sheet → Sheet is not displayed
+	Tap 'Next'
+	Tap 'Upload a reference image'
+	Tap 'Continue'
+	Select photo 5 of 'Sample Photos' → Enter reference image page again
+	Tap 'Replace' → Go to artwork and 'Processing' is displayed
+	Wait for the generation to finish → Result is displayed
+	Tap back button → Back to reference image page
+	Check the credit balance → Balance dropped by the price on 'Replace'

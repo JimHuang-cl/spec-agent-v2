@@ -1,0 +1,5 @@
+# A53 Recents with PowerDirector centred. Swipe away its card only. $1 = case prefix.
+drag 540 1460 540 190 350
+wait 1
+shot $1-closed
+home

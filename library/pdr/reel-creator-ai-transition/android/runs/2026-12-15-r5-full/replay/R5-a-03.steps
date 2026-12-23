@@ -1,0 +1,24 @@
+# Replay flow R5-a-03: TC-125 … TC-016 (2 rows: TC-125, TC-016), the commands that passed them in 2026-12-14-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-125
+tap 724 2024 --on "Handheld camera motion with focus shifts. One photo becomes a h… More"
+shot TC-125-replay-1 --settle
+back
+wait 1
+shot TC-125-replay-2 --settle
+shot TC-125-replay-3 --settle
+case TC-016
+tap 190 600 --on image_template_card
+wait 2
+shot TC-016-replay-1 --settle
+tap 531 1150 --on "Paper Play"
+shot TC-016-replay-2 --settle
+wait 1
+tap 531 1150 --on "Paper Play"
+shot TC-016-replay-3 --settle
+wait 1
+shot TC-016-replay-4 --settle
+shot TC-016-replay-5 --settle

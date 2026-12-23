@@ -1,0 +1,49 @@
+{
+ "steps": {
+  "questions": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T12:45:09.073Z"
+  },
+  "logs": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T13:08:16.453Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T13:08:16.595Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T13:08:16.744Z"
+  },
+  "ebug-drafts": {
+   "state": "not-done",
+   "note": "Two cards written and format check passed. verify_ebug_drafts.py rejects GPT review markers, requiring Claude.",
+   "at": "2026-12-15T13:08:16.889Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T13:08:56.099Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "Opened in parent browser pane. Rendered at 320–1100 px in Chrome, including 600 px with all sections open.",
+   "at": "2026-12-15T13:09:16.833Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T13:09:03.767Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-15T13:10:25.850Z"
+  }
+ }
+}

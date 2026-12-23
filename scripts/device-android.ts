@@ -30,7 +30,8 @@
 //                             also arms the automatic design captures (lib/design-watch.ts): every page source this
 //                             script reads is matched against the Design screens still to capture, and a match is saved
 //                             as `design` would (one `design: captured …` line)
-//   shot NAME                 save <run dir>/screenshots/NAME.png (device pixels; adb screencap when no session)
+//   shot NAME [--settle]      save <run dir>/screenshots/NAME.png (device pixels; adb screencap when no session);
+//                             --settle waits first until the screen holds still (replay lists)
 //   look NAME [NAME…] [--crop Y1-Y2] [--h PX]
 //                             one small JPEG of those screenshots side by side (cropped to rows Y1–Y2, PX high, default
 //                             900) → screenshots/look/<names>.jpg: read it in place of the full PNGs (lib/look.ts)
@@ -90,7 +91,8 @@
 //   bottom                    tap the chat's ↓ if shown (else says it is already at the bottom)
 //   tapif TEXT                tap the element whose text/content-desc is exactly TEXT (else contains it) if visible
 //   expect "A|B" [--bottom] | expect-not "A|B" [--bottom]   fail unless one is visible / if any is (--bottom: ↓ first)
-//   do <file.steps> [args…] | do "cmd ;; cmd ;; …"
+//   page ID,ID,… [--timeout s] the screen is the page an action was done on last time (a replay flow's check; fails otherwise)
+//   do <file.steps> [args…] [--from N] | do "cmd ;; cmd ;; …"
 //                             many commands as one call (recipes: library/<product>/<feature>/android/recipes/*.steps, "$1".."$9"
 //                             from args, "?" before a line = may fail); stops at the first failure with a screenshot
 //                             and the visible elements
@@ -118,8 +120,8 @@ import { homedir } from 'node:os';
 import { basename, join } from 'node:path';
 import { productValue } from './lib/feature-config.ts';
 import { look } from './lib/look.ts';
-import { BLOCKER, env, logAction, logActivity, onMatches, runRecipe, sleep, stamp, takeOn, webdriver, type ActionEl } from './lib/device-common.ts';
-import { armWatch, blankShot, saveCapture, settledCapture, stateMismatch, watchSource } from './lib/design-watch.ts';
+import { BLOCKER, PAGE_IDS, env, logAction, logActivity, onMatches, pageMatch, runRecipe, sleep, stamp, takeOn, webdriver, type ActionEl } from './lib/device-common.ts';
+import { armWatch, blankShot, saveCapture, settledCapture, stateMismatch, waitStill, watchSource } from './lib/design-watch.ts';
 import { keyboardInSource } from './lib/design-match.ts';
 import { compactViews, dumpViews, secureShot, viewdumpProblem } from './lib/android-views.ts';
 import { appiumServersLine, ensureAppium } from './lib/appium-server.ts';
@@ -295,6 +297,17 @@ const tapAt = (x: number, y: number) => mobile('clickGesture', { x, y });
 const RECORDED = new Set(['tap', 'hold', 'burst', 'id', 'lbl', 'tapif', 'drag', 'fingerdrag', 'twotap', 'pinch', 'scrollto', 'type', 'clear', 'setval',
   'hidekb', 'back', 'home', 'launch', 'terminate', 'waitfor', 'expect', 'expect-not', 'wifi', 'locale']);
 let hitEl: ActionEl | undefined, hitNote: string | undefined;
+// The page an action is done on (2026-12-15): the resource ids shown just before it, kept with the action so a replay
+// flow can tell a page the last run did not have (lib/replay.ts). Read for the commands that press, type or go back;
+// a `tap` / `hold` uses the same read to name the element under the spot. SPEC_AGENT_V2_NO_PAGE_LOG=1 turns it off.
+const PAGED = new Set(['tap', 'hold', 'id', 'lbl', 'tapif', 'scrollto', 'type', 'clear', 'setval', 'back']);
+let preXml: string | undefined, prePage: string[] | undefined;
+const pageIds = (xml: string) => [...new Set(parse(xml).filter(shown).map(e => e.id).filter(i => /^[\w.:-]+$/.test(i)))].sort().slice(0, PAGE_IDS);
+async function readPage(c: string) {
+  preXml = prePage = undefined;
+  if (!PAGED.has(c) || process.env.SPEC_AGENT_V2_NO_ACTION_LOG || process.env.SPEC_AGENT_V2_NO_PAGE_LOG) return;
+  try { preXml = c === 'tap' || c === 'hold' ? await source() : (await s('GET', '/source')).value; prePage = pageIds(preXml!); } catch {}
+}
 const firstLabel = (e: El): string => e.text || e.desc || e.kids.map(firstLabel).find(Boolean) || '';
 function describeEl(e: El, els: El[]): ActionEl {
   const same = e.id ? els.filter(o => shown(o) && o.id === e.id) : [];
@@ -309,7 +322,7 @@ function elAt(els: El[], x: number, y: number): ActionEl | undefined {
   const d = describeEl(named ?? click!, els);
   return click && click !== named && named ? { ...d, click: describeEl(click, els) } : d;
 }
-const hitAt = async (x: number, y: number) => { try { hitEl = elAt(parse(await source()), x, y); if (!hitEl) hitNote = 'no element under the spot in the page source'; } catch { hitNote = 'page source not read'; } };
+const hitAt = async (x: number, y: number) => { try { hitEl = elAt(parse(preXml ?? await source()), x, y); if (!hitEl) hitNote = 'no element under the spot in the page source'; } catch { hitNote = 'page source not read'; } };
 // The element an Appium lookup returned (`id`, `lbl`): a few attribute reads, no page source.
 async function hitHandle(handle: string) {
   const attr = async (n: string) => { try { return String((await s('GET', `/element/${handle}/attribute/${n}`)).value ?? ''); } catch { return ''; } };
@@ -379,8 +392,8 @@ function startLogcat() {
 
 // One automatic UiAutomator2 restart per command when it has gone away; start / restart / stop / status never retry.
 async function runRecovering(c: string, a: string[]) {
-  const record = <T,>(r: T) => { if (RECORDED.has(c)) logAction(runDir, c, a, hitEl, hitNote); hitEl = hitNote = undefined; return r; };
-  try { return record(await run(c, a)); }
+  const record = <T,>(r: T) => { if (RECORDED.has(c)) logAction(runDir, c, a, hitEl, hitNote, prePage); hitEl = hitNote = undefined; return r; };
+  try { await readPage(c); return record(await run(c, a)); }
   catch (e: any) {
     hitEl = hitNote = undefined;
     const msg = String(e?.message ?? e);
@@ -389,6 +402,7 @@ async function runRecovering(c: string, a: string[]) {
     console.error(`UiAutomator2 gone (${msg.slice(0, 120)}); restarting it once and retrying "${c}"`);
     logActivity(runDir, 'restart', [`(auto, after: ${msg.slice(0, 60)})`]);
     await run('restart', []);
+    await readPage(c);
     return record(await run(c, a));
   }
 }
@@ -410,6 +424,9 @@ switch (cmd) {
       'appium:disableWindowAnimation': false };
     const r = await call('POST', '/session', { capabilities: { alwaysMatch: caps } }, 600_000);
     writeFileSync(SID, r.value.sessionId); writeFileSync(SERIAL_FILE, sn); writeFileSync(UIA_FILE, new Date().toISOString());
+    // No wait for an idle UI: a playing video (Reel Creator's template preview) never idles, so every find and page
+    // read waited the 10 s default and `id` could hang for minutes (2026-12-14, R3-a: els 11 s → 0.4 s).
+    await call('POST', `/session/${r.value.sessionId}/appium/settings`, { settings: { waitForIdleTimeout: 0 } }).catch(() => {});
     console.log('session', r.value.sessionId, 'on', sn);
     break;
   }
@@ -465,6 +482,8 @@ switch (cmd) {
   case 'shot': {
     const dir = join(runDir, 'screenshots'); mkdirSync(dir, { recursive: true });
     const p = join(dir, `${rest[0]}.png`);
+    if (rest.includes('--settle') && existsSync(SID) && !(await waitStill(async () => (await s('GET', '/source')).value).catch(() => true)))
+      console.log('(the screen kept changing: this screenshot may show it moving)');
     try { writeFileSync(p, Buffer.from((await s('GET', '/screenshot')).value, 'base64')); }
     catch (e) { if (existsSync(SID) && !UIA_GONE.test(String(e))) throw e;
       writeFileSync(p, execFileSync(ADB, ['-s', serial(), 'exec-out', 'screencap', '-p'], { maxBuffer: 64 * 1024 * 1024 })); }
@@ -809,6 +828,19 @@ switch (cmd) {
     if (cmd === 'expect' && !hit) throw new Error(`expect: none of "${alts.join('|')}" is visible`);
     if (cmd === 'expect-not' && hit) throw new Error(`expect-not: "${hit}" is visible`);
     console.log(`${cmd} ok${hit ? `: ${hit}` : ''}`); return;
+  }
+  case 'page': {
+    // page <id,id,…> [--timeout s]: the screen is the page an action was done on last time (a replay flow's check
+    // before each press, lib/replay.ts); waits up to 6 s for it, then fails and nothing after it is pressed.
+    const ti = rest.indexOf('--timeout'), limit = ti >= 0 ? Number(rest[ti + 1]) || 6 : 6, want = (rest[0] ?? '').split(',').filter(Boolean);
+    let m = pageMatch(want, []), have: string[] = [];
+    for (const end = Date.now() + limit * 1000; ;) {
+      have = pageIds((await s('GET', '/source')).value); m = pageMatch(want, have);
+      if (m.ok || Date.now() >= end) break; await sleep(0.5);
+    }
+    if (!m.ok) throw new Error(`a page the last run did not have here: ${m.missing.length} of its ${want.length} ids are missing (${m.missing.slice(0, 8).join(', ')}${m.missing.length > 8 ? ', …' : ''}); `
+      + `on screen now and not then: ${m.extra.slice(0, 12).join(', ') || 'nothing'}${m.extra.length > 12 ? ', …' : ''}`);
+    console.log(`page ok (${want.length - m.missing.length}/${want.length} ids)`); return;
   }
   case 'tapif': {
     const t = rest.join(' '); const all = parse(await source()), e = findText(all, t);

@@ -1,0 +1,37 @@
+{
+  "feature": "pdr/ai-music-generator",
+  "folder": "2026-12-22",
+  "received_at": "2026-12-22T02:42:17.876Z",
+  "spec_set_sha256": "d86d9de6aa76ec87e80b1beb86931688e24c43d4c16eaa3e79df2f0eecbd259d",
+  "files": [
+    {
+      "name": "PDRA-647 + PDRA-607 Jira description.md",
+      "sha256": "9447921fa1dc27077136a7f11efef481a40f8e3fa2321b7929d2bebb52a9aaba",
+      "bytes": 2722
+    },
+    {
+      "name": "AI Music Generator - PM Figma 0-1.md",
+      "sha256": "df2a75eb6b45996fdaa4007e01de85c5fa04d89d53e756011beb43e576767014",
+      "bytes": 17888
+    },
+    {
+      "name": "AI Music Generator - Design Figma 3007-20053.md",
+      "sha256": "ec50bf30786f92f62305e4d0fb23caf83db4bb7f42456eed01731aa2d66fb659",
+      "bytes": 15913
+    }
+  ],
+  "source_priority": [
+    "design",
+    "pm"
+  ],
+  "figma": {
+    "pm": "https://www.figma.com/design/wOkaeCz5YYpjBQtUlUZy75/Music-Generator--Lyria-3-?node-id=0-1",
+    "design": "https://www.figma.com/design/800JBuZzygF16uBSMQB9wQ/AI-Music-Generator?node-id=3007-20053"
+  },
+  "figma_only": true,
+  "jira": [
+    "PDRA-647",
+    "PDRA-607"
+  ],
+  "note": "Figma-only spec set from Jira PDRA-647 (Portrait) and PDRA-607 (Landscape), user 2026-12-22, REQ-001. The Jira file is both tickets as read through the atlassian MCP server, with the two PDRA-647 comments; the two Figma files are text snapshots of the reads of 2026-12-22. Attachments 26728 (supported languages image) and 27063 (U-2026-08-10.png) were not opened: Jira sign-in needed in the browser."
+}

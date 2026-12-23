@@ -1,0 +1,22 @@
+# Fill the Image to Video Custom page with the non-AI camera photo and a model, up to (not including) Generate
+# (AIGC Watermark C2PA rows, KF-015: a non-AI photo). SM-A5560 (1080 x 2340), 17.0.0 (2612161), written 2026-12-18 (R6-c).
+# Starts: the Image to Video Custom page with no photo (after 「Try It Now」 or 「Create another one」), Add Media's album
+# already set to 「Camera」 (the picker remembers it; set it once through the album dropdown).
+# Ends: the Custom page with photo, prompt and model $1 read back; Generate not tapped (read the price, then `id tvGenerateLabel`).
+# Picks the 4th Camera tile (199,1095) = DCIM/Camera/20251125_152425.jpg (pink bottle) when the Camera album holds the
+# 6 photos of 2026-12-18. $1 = model name exactly as listed. The model is picked last (KP-083).
+id importTile
+wait 3
+?tapif Continue
+expect Camera
+tap 199 1095
+wait 3
+expect Replace
+setval etPrompt "The camera slowly circles the pink bottle on the desk as soft light moves across it"
+hidekb
+id tvModelName
+wait 2
+scrollto "$1"
+lbl "$1"
+wait 2
+expect "$1"

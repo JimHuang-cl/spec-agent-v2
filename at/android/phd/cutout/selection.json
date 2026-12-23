@@ -1,0 +1,311 @@
+{
+  "feature": "phd/cutout",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 2,
+  "order_from": "2026-11-10-r1",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Entry and layout",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-002",
+      "priority": "P1",
+      "section": "Entry and layout",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-004",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-005",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-006",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-007",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-008",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-009",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-010",
+      "priority": "P1",
+      "section": "Button states",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-012",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-013",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-014",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-015",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-017",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-019",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-020",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-021",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-023",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-024",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Fail",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-025",
+      "priority": "P1",
+      "section": "Steps per operation",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-029",
+      "priority": "P1",
+      "section": "Undo across tabs",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-030",
+      "priority": "P1",
+      "section": "Undo across tabs",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-031",
+      "priority": "P1",
+      "section": "Undo across tabs",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-033",
+      "priority": "P1",
+      "section": "Reset and the cutout style",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-034",
+      "priority": "P1",
+      "section": "Reset and the cutout style",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-035",
+      "priority": "P1",
+      "section": "Reset and the cutout style",
+      "result": "Fail",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-036",
+      "priority": "P1",
+      "section": "Reset and the cutout style",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-037",
+      "priority": "P1",
+      "section": "Reset and the cutout style",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-040",
+      "priority": "P1",
+      "section": "Leaving the room",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-041",
+      "priority": "P1",
+      "section": "Leaving the room",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-042",
+      "priority": "P1",
+      "section": "Leaving the room",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-043",
+      "priority": "P1",
+      "section": "Leaving the room",
+      "result": "Pass",
+      "run": "2026-11-10-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-044",
+      "priority": "P1",
+      "section": "Other scenarios",
+      "result": "Fail",
+      "run": "2026-11-10-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    }
+  ],
+  "not_ready": []
+}

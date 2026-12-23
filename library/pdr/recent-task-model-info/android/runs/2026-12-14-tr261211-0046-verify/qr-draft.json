@@ -1,0 +1,638 @@
+{
+  "tr": "TR261211-0046",
+  "product": "PowerDirector Mobile for Android",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/14",
+  "version": "17.0.0",
+  "build": "2612111",
+  "buildDay": "1211",
+  "os": "Android 15",
+  "env": {
+    "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+    "server": "Stage",
+    "account": "cltqauiap2@gmail.com (Free)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612081",
+    "scope": "the 33 eBugs created by ETHAN_HSU in this TR's verify list"
+  },
+  "observations": [
+    "On 2612111 the app asks for the notification permission at launch, so on a fresh install the AI Mini Drama pre-prompt's own permission ask only shows if that first ask was declined.",
+    "Russian: the My Artwork tab 「Мое творчество」 runs under the credit pill and shows as 「Мое творчеств」.",
+    "The date badge on My Artwork's Text to Image tile stays English (「Dec 14」) in every language checked.",
+    "Server (CMS) names not covered by the string fixes: RUS AI Magic card 「Текст для изображения」, SVE AI Magic card 「Cinematic Reel-skapare」 and shortcut 「Filmiska reels」, THA Pixverse V6 and SVE Wan 3.0 descriptions."
+  ],
+  "rows": [
+    {
+      "bug": "DRA262610P0362",
+      "title": "PDR-A 16.8.0 - [AIAgent] AI Mini Drama: First video on a fresh install skips the 「Get notified」 pre-prompt",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the first Generate video shows 「Get notified when your video is ready?」; Notify me asks the notification permission and sends the request; the next video order shows no dialog",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262610P0362_preprompt.png",
+        "screenshots/17.0.0.2612111_DRA262610P0362_system_ask.png",
+        "screenshots/17.0.0.2612111_DRA262610P0362_video_started.png",
+        "screenshots/17.0.0.2612111_DRA262610P0362_second_order.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262610P0362_log.txt"
+      ]
+    },
+    {
+      "bug": "DRA262611P0354",
+      "title": "PDR-A 16.9.0 - [AIAgent] Text to Video: ‹ on Recent tasks after Generate skips the Text to Video page",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "‹ on Recent tasks after Generate returns to the Text to Video page, from the Launcher shortcut and from AI Magic",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0354_recent_tasks_shortcut.png",
+        "screenshots/17.0.0.2612111_DRA262611P0354_after_back_shortcut.png",
+        "screenshots/17.0.0.2612111_DRA262611P0354_after_back_aimagic.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0380",
+      "title": "PDR-A 16.9.0 - [AIAgent][JPN] Recent task: My Artwork tab 「マイ 作品集」 has a stray space",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the My Artwork tab reads 「マイ作品集」 with no space",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0380_myartwork.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0381",
+      "title": "PDR-A 16.9.0 - [AIAgent][ESP] Recent task: 「Mi dibujo artístico」 and 「video」 in tool names need Spain Spanish wording",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "My Artwork reads 「Mis creaciones」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0381_myartwork.png",
+        "screenshots/17.0.0.2612111_DRA262611P0381_t2v_recent.png"
+      ],
+      "logs": [],
+      "note": "「video」 in the tool names is kept, as the native linguist decided (RD note)."
+    },
+    {
+      "bug": "DRA262611P0383",
+      "title": "PDR-A 16.9.0 - [AIAgent][DEU] Recent task: Cloud notices read 「für die Dauer 1 Jahres」 and View reads 「Ansicht」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the cloud notices read 「… ein Jahr lang …」 in full sentences and View reads 「Anzeigen」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0383_i2v_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0383_tti.png",
+        "screenshots/17.0.0.2612111_DRA262611P0383_tti_history.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0384",
+      "title": "PDR-A 16.9.0 - [AIAgent][ITA] Recent task: My Artwork 「Grafiche」 and tool names need better Italian wording",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "My Artwork reads 「Mie Creazioni」 and the tool names follow the strings RD set",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0384_myartwork.png",
+        "screenshots/17.0.0.2612111_DRA262611P0384_myartwork_rows.png"
+      ],
+      "logs": [],
+      "note": "Section titles stay capitalised, as the native linguist decided (RD note)."
+    },
+    {
+      "bug": "DRA262611P0385",
+      "title": "PDR-A 16.9.0 - [AIAgent][RUS] Recent task: Text to Image reads 「Текст для изображения」, not 「Текст в изображение」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Text to Image reads 「Текст в изображение」 on My Artwork and its history page",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0385_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0385_tti_history.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0386",
+      "title": "PDR-A 16.9.0 - [AIAgent][NLD] Recent task: My Artwork and result page labels use English title case",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Dutch sentence case: 「Mijn creaties」, 「Meer weergeven」, 「Tekst naar afbeelding」, 「Volledige bewerker」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0386_myartwork.png",
+        "screenshots/17.0.0.2612111_DRA262611P0386_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0386_result.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0387",
+      "title": "PDR-A 16.9.0 - [AIAgent][THA] Recent task: Pixverse V6 description is misspelt and Image to Video name differs",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Image to Video reads 「สร้างวิดีโอจากรูปภาพ」 on My Artwork, its Recent page and tool page",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0387_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0387_i2v_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0387_models.png"
+      ],
+      "logs": [],
+      "note": "The Pixverse V6 description comes from the server (CMS); RD asked for a separate PM/PMA ticket for it."
+    },
+    {
+      "bug": "DRA262611P0388",
+      "title": "PDR-A 16.9.0 - [AIAgent][HIN] Recent task: Cloud notice reads 「चाहता हैं」, not 「चाहते हैं」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the cloud notice reads 「चाहते हैं」 on the three video Recent pages",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0388_i2v_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0388_t2v_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0388_crc_recent.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0389",
+      "title": "PDR-A 16.9.0 - [AIAgent][ESM] Image to Video: Result page button reads 「Regenera」, not 「Regenerar」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the result page button reads 「Regenerar」 on Image to Video and Text to Video",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0389_i2v_result.png",
+        "screenshots/17.0.0.2612111_DRA262611P0389_t2v_result.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0390",
+      "title": "PDR-A 16.9.0 - [AIAgent][ARA] Recent task: Image to Video name 「صورة إلى فيديو」 differs from its sibling tools",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Image to Video reads 「تحويل الصورة إلى فيديو」 on My Artwork and its Recent page",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0390_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0390_i2v_recent.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0391",
+      "title": "PDR-A 16.9.0 - [AIAgent][VIT] Recent task: My Artwork, tool names, Home and Full Editor need better Vietnamese wording",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "My Artwork, tool names, Home and Full Editor read the strings RD set (first word capitalised)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0391_myartwork.png",
+        "screenshots/17.0.0.2612111_DRA262611P0391_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0391_t2v_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0391_result.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0392",
+      "title": "PDR-A 16.9.0 - [AIAgent][PLK] Recent task: Labels use English title case and View reads 「Widok」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Polish sentence case on all labels and View reads 「Wyświetl」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0392_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0392_i2v_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0392_result.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0393",
+      "title": "PDR-A 16.9.0 - [AIAgent][TRK] Recent task: Text to Video has two names and View reads 「Görünüm」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Text to Video reads 「Metinden Videoya」 on My Artwork and its page; View reads 「Görüntüle」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0393_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0393_t2v_recent.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0394",
+      "title": "PDR-A 16.9.0 - [AIAgent][HEB] Recent task: Image to Video name 「מתמונה לסרטון」 differs from its sibling tools",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Image to Video reads 「תמונה לסרטון」 on My Artwork and its Recent page",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0394_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0394_i2v_recent.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0395",
+      "title": "PDR-A 16.9.0 - [AIAgent][SVE] Recent task: Cinematic Reel Creator has two names and a model description is lower case",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the app shows one name for the reel creator on My Artwork and its Recent page",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0395_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0395_crc_recent.png",
+        "screenshots/17.0.0.2612111_DRA262611P0395_aimagic.png"
+      ],
+      "logs": [],
+      "note": "The AI Magic card name and the Wan 3.0 description come from the server (CMS); RD asked for a separate PM/PMA ticket for them."
+    },
+    {
+      "bug": "DRA262611P0396",
+      "title": "PDR-A 16.9.0 - [AIAgent][DAN] Recent task: 「Billede til Video」 is capitalised and Regenerate reads 「Gendan」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "「Billede til video」 on My Artwork and its Recent page, and 「Generér igen」 on the result pages",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0396_myartwork_rows.png",
+        "screenshots/17.0.0.2612111_DRA262611P0396_i2v_result.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0397",
+      "title": "PDR-A 16.9.0 - [AIAgent][UKR] Image to Video: Result page share row reads 「Фейсбук」, not 「Facebook」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the result page share row reads 「Facebook」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0397_i2v_result.png",
+        "screenshots/17.0.0.2612111_DRA262611P0397_t2v_result.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0398",
+      "title": "PDR-A 16.9.0 - [AIAgent][KOR] Cinematic Reel Creator: Photo tips sheet button 「알았음」 should read 「확인」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Got it string RD changed reads 「확인」 (AIGC watermark info sheet)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0398_crc_template_no_tips.png",
+        "screenshots/17.0.0.2612111_DRA262611P0398_aigc_info.png"
+      ],
+      "logs": [],
+      "note": "Reel Creator on 17.0 no longer has the photo tips sheet; the same string shows 「확인」 on the AIGC watermark info sheet."
+    },
+    {
+      "bug": "DRA262611P0399",
+      "title": "PDR-A 16.9.0 - [AIAgent][ITA] Cinematic Reel Creator: Photo tips sheet button 「Fatto」 should read 「Ho capito」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Got it string RD changed reads 「Ho capito」 (AIGC watermark info sheet)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0399_template_no_tips.png",
+        "screenshots/17.0.0.2612111_DRA262611P0399_aigc_info.png"
+      ],
+      "logs": [],
+      "note": "Reel Creator on 17.0 no longer has the photo tips sheet; the same string shows 「Ho capito」 on the AIGC watermark info sheet."
+    },
+    {
+      "bug": "DRA262611P0400",
+      "title": "PDR-A 16.9.0 - [AIAgent][JPN] Cinematic Reel Creator: Photo tips heading 「NG」 should read 「非推奨」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the tips headings RD changed read 「OK 例」 / 「NG 例」 (AI Anime Video tips page), as PM decided",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0400_template_no_tips.png",
+        "screenshots/17.0.0.2612111_DRA262611P0400_anime_tips.png"
+      ],
+      "logs": [],
+      "note": "Reel Creator on 17.0 no longer has the photo tips sheet; the same headings show 「OK 例」 / 「NG 例」 on the AI Anime Video tips page, as the JPN reviewer asked."
+    },
+    {
+      "bug": "DRA262611P0401",
+      "title": "PDR-A 16.9.0 - [AIAgent][MAY] Cinematic Reel Creator: Photo tips heading 「Syor」 should read 「Cadangan」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the tips heading RD changed reads 「Cadangan」 (AI Anime Video tips page)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0401_anime_tips.png"
+      ],
+      "logs": [],
+      "note": "Reel Creator on 17.0 no longer has the photo tips sheet; the same heading shows 「Cadangan」 on the AI Anime Video tips page."
+    },
+    {
+      "bug": "DRA262611P0418",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Task list storage note and task card start 16 pt lower than drawn",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the storage note sits 4 dp under the title bar and the first card 16 dp under it, in all three states",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0418_processing.png",
+        "screenshots/17.0.0.2612111_DRA262611P0418_done.png",
+        "screenshots/17.0.0.2612111_DRA262611P0418_history.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0422",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: 「Share to」 has no Shorts button although YouTube is installed",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Share to shows Shorts before YouTube; Shorts shows the copyright notice and opens YouTube Shorts",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0422_share_to.png",
+        "screenshots/17.0.0.2612111_DRA262611P0422_shorts_notice.png",
+        "screenshots/17.0.0.2612111_DRA262611P0422_youtube_shorts.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0424",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Add Text from the result page shows a black preview, not the reel",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Add Text on a Micro Cinema reel shows the reel frame behind 「Tap to Edit」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0424_add_text.png",
+        "screenshots/17.0.0.2612111_DRA262611P0424_tap_to_edit.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0080",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Generate always shows 「An error has occurred」 and starts no reel",
+      "severity": "1",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Generate opens Recent Task with the task 「Processing…」 and no toast; the reel finishes",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0080_recent_task_processing.png",
+        "screenshots/17.0.0.2612111_DRA262612P0080_task_done.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262612P0080_log.txt"
+      ]
+    },
+    {
+      "bug": "DRA262612P0082",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Long template description is cut with 「…」 but has no 「More」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "a long description ends 「… More」; More expands it and a tap collapses it",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0082_more.png",
+        "screenshots/17.0.0.2612111_DRA262612P0082_expanded.png",
+        "screenshots/17.0.0.2612111_DRA262612P0082_collapsed_again.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0083",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media has no panel or counter until a file is picked",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Add Media shows the panel with 「0/40 files · Video 00:00 / 05:00」 before any pick",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0083_panel_at_0.png",
+        "screenshots/17.0.0.2612111_DRA262612P0083_after_unpick.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0086",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview page hides the ＋ cell at the file limit instead of fading it",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "at 40/40 the ＋ cell stays at 30% opacity and shows the limit toast; full opacity after a delete",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0086_plus_dimmed_40.png",
+        "screenshots/17.0.0.2612111_DRA262612P0086_plus_tap_toast.png",
+        "screenshots/17.0.0.2612111_DRA262612P0086_plus_full_39.png"
+      ],
+      "logs": [],
+      "note": "No 2-10 Photos template is on the server today; the 4-photo template Selfie Shake behaves the same."
+    },
+    {
+      "bug": "DRA262612P0091",
+      "title": "PDR-A 17.0.0 - [AIAgent][UX][Performance] Reel Creator: Template preview frame does not follow a fast timeline drag",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the preview frame follows a fast timeline drag (longest pause about 0.4 s)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0091_fast_drag_frames.jpg"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0095",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Leaving Recent Task during upload stops the task until Recent Task is reopened",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "after leaving Recent Task during upload the task goes on and finishes; nothing is uploaded twice",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0095_recent_task_before_home.png",
+        "screenshots/17.0.0.2612111_DRA262612P0095_reopened.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262612P0095_log.txt"
+      ]
+    },
+    {
+      "bug": "DRA262612P0096",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Offline task card never shows 「Retry」 and stays 「Processing…」 after reconnecting",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "offline the card shows Retry; Retry checks the status again and the card turns View",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0096_offline_retry.png",
+        "screenshots/17.0.0.2612111_DRA262612P0096_after_retry.png",
+        "screenshots/17.0.0.2612111_DRA262612P0096_view_after_retry.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262612P0096_log.txt"
+      ],
+      "note": "Back online the card waits for Retry, as RD's solution describes."
+    }
+  ],
+  "uploaded": {
+    "DRA262610P0362": [
+      "17.0.0.2612111_DRA262610P0362_preprompt.png",
+      "17.0.0.2612111_DRA262610P0362_system_ask.png",
+      "17.0.0.2612111_DRA262610P0362_video_started.png",
+      "17.0.0.2612111_DRA262610P0362_second_order.png",
+      "17.0.0.2612111_DRA262610P0362_log.txt"
+    ],
+    "DRA262611P0354": [
+      "17.0.0.2612111_DRA262611P0354_recent_tasks_shortcut.png",
+      "17.0.0.2612111_DRA262611P0354_after_back_shortcut.png",
+      "17.0.0.2612111_DRA262611P0354_after_back_aimagic.png"
+    ],
+    "DRA262611P0380": [
+      "17.0.0.2612111_DRA262611P0380_myartwork.png"
+    ],
+    "DRA262611P0381": [
+      "17.0.0.2612111_DRA262611P0381_myartwork.png",
+      "17.0.0.2612111_DRA262611P0381_t2v_recent.png"
+    ],
+    "DRA262611P0383": [
+      "17.0.0.2612111_DRA262611P0383_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0383_tti.png",
+      "17.0.0.2612111_DRA262611P0383_tti_history.png"
+    ],
+    "DRA262611P0384": [
+      "17.0.0.2612111_DRA262611P0384_myartwork.png",
+      "17.0.0.2612111_DRA262611P0384_myartwork_rows.png"
+    ],
+    "DRA262611P0385": [
+      "17.0.0.2612111_DRA262611P0385_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0385_tti_history.png"
+    ],
+    "DRA262611P0386": [
+      "17.0.0.2612111_DRA262611P0386_myartwork.png",
+      "17.0.0.2612111_DRA262611P0386_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0386_result.png"
+    ],
+    "DRA262611P0387": [
+      "17.0.0.2612111_DRA262611P0387_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0387_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0387_models.png"
+    ],
+    "DRA262611P0388": [
+      "17.0.0.2612111_DRA262611P0388_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0388_t2v_recent.png",
+      "17.0.0.2612111_DRA262611P0388_crc_recent.png"
+    ],
+    "DRA262611P0389": [
+      "17.0.0.2612111_DRA262611P0389_i2v_result.png",
+      "17.0.0.2612111_DRA262611P0389_t2v_result.png"
+    ],
+    "DRA262611P0390": [
+      "17.0.0.2612111_DRA262611P0390_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0390_i2v_recent.png"
+    ],
+    "DRA262611P0391": [
+      "17.0.0.2612111_DRA262611P0391_myartwork.png",
+      "17.0.0.2612111_DRA262611P0391_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0391_t2v_recent.png",
+      "17.0.0.2612111_DRA262611P0391_result.png"
+    ],
+    "DRA262611P0392": [
+      "17.0.0.2612111_DRA262611P0392_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0392_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0392_result.png"
+    ],
+    "DRA262611P0393": [
+      "17.0.0.2612111_DRA262611P0393_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0393_t2v_recent.png"
+    ],
+    "DRA262611P0394": [
+      "17.0.0.2612111_DRA262611P0394_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0394_i2v_recent.png"
+    ],
+    "DRA262611P0395": [
+      "17.0.0.2612111_DRA262611P0395_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0395_crc_recent.png",
+      "17.0.0.2612111_DRA262611P0395_aimagic.png"
+    ],
+    "DRA262611P0396": [
+      "17.0.0.2612111_DRA262611P0396_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0396_i2v_result.png"
+    ],
+    "DRA262611P0397": [
+      "17.0.0.2612111_DRA262611P0397_i2v_result.png",
+      "17.0.0.2612111_DRA262611P0397_t2v_result.png"
+    ],
+    "DRA262611P0398": [
+      "17.0.0.2612111_DRA262611P0398_crc_template_no_tips.png",
+      "17.0.0.2612111_DRA262611P0398_aigc_info.png"
+    ],
+    "DRA262611P0399": [
+      "17.0.0.2612111_DRA262611P0399_template_no_tips.png",
+      "17.0.0.2612111_DRA262611P0399_aigc_info.png"
+    ],
+    "DRA262611P0400": [
+      "17.0.0.2612111_DRA262611P0400_template_no_tips.png",
+      "17.0.0.2612111_DRA262611P0400_anime_tips.png"
+    ],
+    "DRA262611P0401": [
+      "17.0.0.2612111_DRA262611P0401_anime_tips.png"
+    ],
+    "DRA262611P0418": [
+      "17.0.0.2612111_DRA262611P0418_processing.png",
+      "17.0.0.2612111_DRA262611P0418_done.png",
+      "17.0.0.2612111_DRA262611P0418_history.png"
+    ],
+    "DRA262611P0422": [
+      "17.0.0.2612111_DRA262611P0422_share_to.png",
+      "17.0.0.2612111_DRA262611P0422_shorts_notice.png",
+      "17.0.0.2612111_DRA262611P0422_youtube_shorts.png"
+    ],
+    "DRA262611P0424": [
+      "17.0.0.2612111_DRA262611P0424_add_text.png",
+      "17.0.0.2612111_DRA262611P0424_tap_to_edit.png"
+    ],
+    "DRA262612P0080": [
+      "17.0.0.2612111_DRA262612P0080_recent_task_processing.png",
+      "17.0.0.2612111_DRA262612P0080_task_done.png",
+      "17.0.0.2612111_DRA262612P0080_log.txt"
+    ],
+    "DRA262612P0082": [
+      "17.0.0.2612111_DRA262612P0082_more.png",
+      "17.0.0.2612111_DRA262612P0082_expanded.png",
+      "17.0.0.2612111_DRA262612P0082_collapsed_again.png"
+    ],
+    "DRA262612P0083": [
+      "17.0.0.2612111_DRA262612P0083_panel_at_0.png",
+      "17.0.0.2612111_DRA262612P0083_after_unpick.png"
+    ],
+    "DRA262612P0086": [
+      "17.0.0.2612111_DRA262612P0086_plus_dimmed_40.png",
+      "17.0.0.2612111_DRA262612P0086_plus_tap_toast.png",
+      "17.0.0.2612111_DRA262612P0086_plus_full_39.png"
+    ],
+    "DRA262612P0091": [
+      "17.0.0.2612111_DRA262612P0091_fast_drag_frames.jpg"
+    ],
+    "DRA262612P0095": [
+      "17.0.0.2612111_DRA262612P0095_recent_task_before_home.png",
+      "17.0.0.2612111_DRA262612P0095_reopened.png",
+      "17.0.0.2612111_DRA262612P0095_log.txt"
+    ],
+    "DRA262612P0096": [
+      "17.0.0.2612111_DRA262612P0096_offline_retry.png",
+      "17.0.0.2612111_DRA262612P0096_after_retry.png",
+      "17.0.0.2612111_DRA262612P0096_view_after_retry.png",
+      "17.0.0.2612111_DRA262612P0096_log.txt"
+    ]
+  }
+}

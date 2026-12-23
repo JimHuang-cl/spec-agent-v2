@@ -1,0 +1,7 @@
+{
+  "languages": "product",
+  "sheet": null,
+  "sheet_url": null,
+  "asked": "2026-12-22",
+  "_note": "Every language of library/pdr/product.json › mui (product rule, user 2026-11-24, REQ-002); no translation sheet, so translations are judged by the run. android_prefixes: fill at the first MUI run from the APK."
+}

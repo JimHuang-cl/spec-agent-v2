@@ -1,0 +1,2475 @@
+{
+  "title": "Batch Editing",
+  "feature": "batch_editing",
+  "scenario": {
+    "id": "06_04",
+    "suite": "sft",
+    "sibling": "test_aPHD_SFT_Scenario_05_01_03.py"
+  },
+  "classes": [
+    {
+      "title": "Batch Photo Picker as a Premium user",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Turn on \"Set to subscriber\" in the debug settings",
+          "expect": "\"Mine\" shows \"Hello VIP!\"",
+          "title": "Set Paid User"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "\"Single\" tab is selected in Photo Picker",
+          "title": "Single by Default",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check \"Batch\" tab",
+          "expect": "\"Batch\" tab is shown and not selected",
+          "title": "Batch Tab",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Select one photo",
+          "expect": "Enter Edit Room",
+          "title": "Single Photo Edit Room",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Check the Edit Room toolbar",
+          "expect": "All five tabs of Edit Room are shown",
+          "title": "Full Toolbar",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Tap system back",
+          "expect": "Back to Photo Picker",
+          "title": "Back to Picker"
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": "\"Batch\" tab is selected",
+          "title": "Select Batch Tab",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the hint of the bottom bar",
+          "expect": "Show \"Select 1 to 20 photos to continue.\"",
+          "title": "Batch Hint",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the photo counter",
+          "expect": "Show \"(0/20)\"",
+          "title": "Counter Zero",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check \"Next\" button with no photo",
+          "expect": "\"Next\" is disabled",
+          "title": "Next Disabled",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Tap back button of Photo Picker",
+          "expect": "Back to launcher",
+          "title": "Leave Picker"
+        },
+        {
+          "action": "Tap \"AI Enhance\" shortcut",
+          "expect": "\"Single\" tab is selected in Photo Picker",
+          "title": "AI Enhance Single",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check \"Batch\" tab from \"AI Enhance\"",
+          "expect": "\"Batch\" tab is shown",
+          "title": "AI Enhance Batch Tab",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": "\"Batch\" tab is selected",
+          "title": "Open Batch Again"
+        },
+        {
+          "action": "Select the 3rd, 1st and 5th photo of \"Sample Photos\"",
+          "expect": "Photos are numbered 1, 2, 3 in tap order",
+          "title": "Order Numbers",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check the photo counter of 3 photos",
+          "expect": "Show \"(3/20)\"",
+          "title": "Counter Three",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check the tray under the bar",
+          "expect": "3 photos are listed",
+          "title": "Tray",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check \"Next\" button with 3 photos",
+          "expect": "\"Next\" is enabled",
+          "title": "Next Enabled",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter Batch Edit Room",
+          "title": "Enter Batch Room"
+        },
+        {
+          "action": "Check the order of the thumbnail strip",
+          "expect": "Photos are in the selection order",
+          "title": "Strip Order",
+          "cases": [
+            "TC-008"
+          ]
+        },
+        {
+          "action": "Tap system back",
+          "expect": ""
+        },
+        {
+          "action": "Tap back button of Photo Picker",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 1 photo",
+          "expect": "Counter shows \"(1/20)\"",
+          "title": "Counter One"
+        },
+        {
+          "action": "Tap \"Next\" with 1 photo",
+          "expect": "Enter Edit Room, not Batch Edit Room",
+          "title": "One Photo Next",
+          "cases": [
+            "TC-014"
+          ]
+        },
+        {
+          "action": "Tap system back",
+          "expect": ""
+        },
+        {
+          "action": "Tap back button of Photo Picker",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"AI Enhance\" shortcut",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 3 photos",
+          "expect": "Counter shows \"(3/20)\"",
+          "title": "AI Enhance Counter"
+        },
+        {
+          "action": "Tap \"Next\" from \"AI Enhance\"",
+          "expect": "AI Enhance page opens directly",
+          "title": "Open AI Enhance Page",
+          "cases": [
+            "TC-019"
+          ]
+        },
+        {
+          "action": "Check the strip of AI Enhance page",
+          "expect": "3 photos are in the strip",
+          "title": "AI Enhance Strip",
+          "cases": [
+            "TC-019"
+          ]
+        },
+        {
+          "action": "Tap system back twice",
+          "expect": ""
+        },
+        {
+          "action": "Tap back button of Photo Picker",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": "Counter shows \"(12/20)\"",
+          "title": "Counter Twelve"
+        },
+        {
+          "action": "Tap \"Next\" with 12 photos",
+          "expect": "Enter Batch Edit Room",
+          "title": "Twelve Photos Next",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Check the photo of the main screen",
+          "expect": "Photo 1 of 12 is the current one",
+          "title": "First Photo Shown",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Check the tools of Batch Edit Room",
+          "expect": "Crop & Rotate, Adjustments and AI Enhance are shown",
+          "title": "Three Tools",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Tap system back",
+          "expect": ""
+        },
+        {
+          "action": "Select 8 more photos",
+          "expect": "Counter shows \"(20/20)\"",
+          "title": "Counter Twenty",
+          "cases": [
+            "TC-011"
+          ]
+        },
+        {
+          "action": "Check the numbers of the last photos",
+          "expect": "Numbers 13 to 20 are on the 8 photos",
+          "title": "Numbers to Twenty",
+          "cases": [
+            "TC-011"
+          ]
+        },
+        {
+          "action": "Tap a 21st photo",
+          "expect": "Toast shows \"You can only select 20 photos.\"",
+          "title": "Limit Toast",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the counter after the 21st photo",
+          "expect": "Show \"(20/20)\"",
+          "title": "Twenty Stay Selected",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Tap back button of Photo Picker",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Select one photo",
+          "expect": "Enter Edit Room",
+          "title": "Edit Room Again"
+        },
+        {
+          "action": "Tap replace photo button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": "\"Batch\" tab is selected",
+          "title": "Replace Photo Batch",
+          "cases": [
+            "TC-020"
+          ]
+        },
+        {
+          "action": "Select 3 photos",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter Batch Edit Room with 3 photos",
+          "title": "Replace Photo Next",
+          "cases": [
+            "TC-020"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Batch Edit Room and Crop",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": "Counter shows \"(12/20)\"",
+          "title": "Select Twelve Photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter Batch Edit Room",
+          "title": "Enter Batch Room"
+        },
+        {
+          "action": "Check the tools of the bottom bar",
+          "expect": "Only Crop & Rotate, Adjustments, AI Enhance",
+          "title": "Only Three Tools",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check the Edit Room buttons",
+          "expect": "Home, replace photo, save, undo, redo are shown",
+          "title": "Edit Room Buttons",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 5",
+          "expect": "Thumbnail 5 is highlighted",
+          "title": "Highlight Thumbnail Five",
+          "cases": [
+            "TC-027"
+          ]
+        },
+        {
+          "action": "Check the large photo after thumbnail 5",
+          "expect": "Photo 5 is shown",
+          "title": "Large Photo Five",
+          "cases": [
+            "TC-027"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 12",
+          "expect": "Thumbnail 12 is highlighted",
+          "title": "Highlight Thumbnail Twelve",
+          "cases": [
+            "TC-027"
+          ]
+        },
+        {
+          "action": "Check the large photo after thumbnail 12",
+          "expect": "Photo 12 is shown",
+          "title": "Large Photo Twelve",
+          "cases": [
+            "TC-027"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": "Thumbnail 1 is highlighted",
+          "title": "Highlight Thumbnail One",
+          "cases": [
+            "TC-027"
+          ]
+        },
+        {
+          "action": "Check the large photo after thumbnail 1",
+          "expect": "Photo 1 is shown",
+          "title": "Large Photo One",
+          "cases": [
+            "TC-027"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 2",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": "Crop & Rotate room opens",
+          "title": "Open Crop Room",
+          "cases": [
+            "TC-029"
+          ]
+        },
+        {
+          "action": "Check the current photo of the room",
+          "expect": "Photo 2 is the current one",
+          "title": "Crop Current Photo",
+          "cases": [
+            "TC-029"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Photo 1 is cropped on the main screen",
+          "title": "Crop Photo One"
+        },
+        {
+          "action": "Tap thumbnail 2",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"3:2\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Photo 2 is cropped on the main screen",
+          "title": "Crop Photo Two"
+        },
+        {
+          "action": "Tap undo button on photo 2",
+          "expect": "Photo 2 is uncropped",
+          "title": "Undo Photo Two",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Check photo 1 after the undo",
+          "expect": "Photo 1 is still Square",
+          "title": "Photo One Stays Square",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Tap undo button on photo 1",
+          "expect": "Photo 1 is uncropped",
+          "title": "Undo Photo One",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap redo button on photo 1",
+          "expect": "Photo 1 is Square again",
+          "title": "Redo Photo One",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Check photo 2 after the redo",
+          "expect": "Photo 2 is still uncropped",
+          "title": "Photo Two Untouched",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap undo button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": "Photo 1 is uncropped in the room",
+          "title": "Clean Crop Room"
+        },
+        {
+          "action": "Select \"3:2\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply Ratio to All",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Check the screen after \"All\"",
+          "expect": "Crop & Rotate room stays open",
+          "title": "Crop Room Stays",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Check the thumbnails after \"All\"",
+          "expect": "Thumbnails show the cropped photos",
+          "title": "Cropped Thumbnails",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Check the size of every photo",
+          "expect": "Each photo has its own 3:2 box",
+          "title": "Ratio on Every Photo",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\"",
+          "expect": "Photo 4 is Square",
+          "title": "Square on Photo Four",
+          "cases": [
+            "TC-043"
+          ]
+        },
+        {
+          "action": "Check the other photos after \"Square\"",
+          "expect": "The others keep 3:2",
+          "title": "Others Keep Ratio",
+          "cases": [
+            "TC-043"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 7",
+          "expect": ""
+        },
+        {
+          "action": "Tap undo button",
+          "expect": "The room switches to photo 4",
+          "title": "Undo Switches Photo",
+          "cases": [
+            "TC-064"
+          ]
+        },
+        {
+          "action": "Check photo 4 after the undo",
+          "expect": "Photo 4 is back to 3:2",
+          "title": "Photo Four Undone",
+          "cases": [
+            "TC-064"
+          ]
+        },
+        {
+          "action": "Check photo 7 after the undo",
+          "expect": "Photo 7 keeps 3:2",
+          "title": "Photo Seven Unchanged",
+          "cases": [
+            "TC-064"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\" again",
+          "expect": "Photo 4 is Square",
+          "title": "Square Again"
+        },
+        {
+          "action": "Tap close button of the room",
+          "expect": "Back to Batch Edit Room",
+          "title": "Close Crop Room",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the photos after close",
+          "expect": "Every photo is as before the room",
+          "title": "Crop Dropped",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"3:2\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply for Undo"
+        },
+        {
+          "action": "Tap undo button once",
+          "expect": "The 11 other photos are uncropped",
+          "title": "Undo Apply to All",
+          "cases": [
+            "TC-062"
+          ]
+        },
+        {
+          "action": "Check photo 1 after the undo of \"All\"",
+          "expect": "Photo 1 is uncropped together with the others",
+          "title": "Undo Photo One Too",
+          "cases": [
+            "TC-062"
+          ]
+        },
+        {
+          "action": "Check \"All\" after the undo",
+          "expect": "\"All\" is enabled",
+          "title": "All Enabled Again",
+          "cases": [
+            "TC-062"
+          ]
+        },
+        {
+          "action": "Tap redo button once",
+          "expect": "All photos have 3:2 again",
+          "title": "Redo Apply to All",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check \"All\" after the redo",
+          "expect": "\"All\" is disabled",
+          "title": "All Disabled Again",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Select \"2:3\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply Second Ratio",
+          "cases": [
+            "TC-044"
+          ]
+        },
+        {
+          "action": "Check the thumbnails after \"2:3\"",
+          "expect": "Thumbnails show the new crop",
+          "title": "Thumbnails Update",
+          "cases": [
+            "TC-044"
+          ]
+        },
+        {
+          "action": "Check the size of every photo after \"2:3\"",
+          "expect": "Each photo has the 2:3 box of its original",
+          "title": "Recrop from Original",
+          "cases": [
+            "TC-044"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Flip Horizontally\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Flip Vertically\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply Rotate and Flip",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Check the size of the rotated photos",
+          "expect": "Width and height of every photo are swapped",
+          "title": "Rotated Sizes",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Check the direction of the photos",
+          "expect": "Photos 2 and 4 are turned as photo 1",
+          "title": "Same Turn and Flip",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Drag the angle slider to +10",
+          "expect": "Angle shows 10 degrees",
+          "title": "Set Angle"
+        },
+        {
+          "action": "Tap \"All\" with the angle",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply Angle",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Check the angle of the other photos",
+          "expect": "Each photo shows 10 degrees",
+          "title": "Same Angle",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Check the crop box of the other photos",
+          "expect": "Each box is the largest inside its turned photo",
+          "title": "Box without Black Edges",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"3:2\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply before Confirm"
+        },
+        {
+          "action": "Tap thumbnail 3",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Back to Batch Edit Room",
+          "title": "Apply Crop Room",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Check the photos after apply",
+          "expect": "Every photo keeps its crop",
+          "title": "Crop Kept",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 3",
+          "expect": ""
+        },
+        {
+          "action": "Tap undo button once",
+          "expect": "Photo 3 is as before the room",
+          "title": "Undo Room Visit",
+          "cases": [
+            "TC-032"
+          ]
+        },
+        {
+          "action": "Check the other photos after the undo",
+          "expect": "The other photos keep 3:2",
+          "title": "Others Keep Crop",
+          "cases": [
+            "TC-032"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Crop Rules",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 4 photos",
+          "expect": "Counter shows \"(4/20)\"",
+          "title": "Select Four Photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": "Crop & Rotate room opens",
+          "title": "Open Crop Room"
+        },
+        {
+          "action": "Select \"3:2\" on photo 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Landscape Ratio to All",
+          "cases": [
+            "TC-050"
+          ]
+        },
+        {
+          "action": "Check the 3:2 boxes of the four photos",
+          "expect": "Each photo has its own largest 3:2 box",
+          "title": "Largest Landscape Boxes",
+          "cases": [
+            "TC-050"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 2",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Centred Square to All"
+        },
+        {
+          "action": "Drag the box of photo 2 fully down",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Bottom Square to All",
+          "cases": [
+            "TC-052"
+          ]
+        },
+        {
+          "action": "Check the square boxes of the four photos",
+          "expect": "Each photo has its own largest square",
+          "title": "Largest Squares",
+          "cases": [
+            "TC-052"
+          ]
+        },
+        {
+          "action": "Check photo 1 after the drag",
+          "expect": "Its box moved as the box of photo 2",
+          "title": "Vertical Position Synced",
+          "cases": [
+            "TC-052"
+          ]
+        },
+        {
+          "action": "Check photos 3 and 4 after the drag",
+          "expect": "Their boxes did not move",
+          "title": "No Vertical Room",
+          "cases": [
+            "TC-052"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\"",
+          "expect": ""
+        },
+        {
+          "action": "Drag the box to the right edge",
+          "expect": ""
+        },
+        {
+          "action": "Drag the top left corner of the box inwards",
+          "expect": "The box of photo 4 is smaller",
+          "title": "Shrink Square"
+        },
+        {
+          "action": "Tap \"All\" with the small square",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Small Square to All",
+          "cases": [
+            "TC-053"
+          ]
+        },
+        {
+          "action": "Check photo 4 after the small square",
+          "expect": "Photo 4 keeps its small box",
+          "title": "Small Box Kept",
+          "cases": [
+            "TC-053"
+          ]
+        },
+        {
+          "action": "Check the size of photos 1, 2 and 3",
+          "expect": "Each has its largest square, not a shrunk one",
+          "title": "Others Not Shrunk",
+          "cases": [
+            "TC-053"
+          ]
+        },
+        {
+          "action": "Check the position of photos 1 and 2",
+          "expect": "Their boxes are at the bottom",
+          "title": "Others at Bottom",
+          "cases": [
+            "TC-053"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Custom\"",
+          "expect": ""
+        },
+        {
+          "action": "Drag the bottom right corner of the box to about 2:1",
+          "expect": "The box is about 2:1",
+          "title": "Free Box"
+        },
+        {
+          "action": "Tap \"All\" with the \"Custom\" box",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Free Box to All",
+          "cases": [
+            "TC-055"
+          ]
+        },
+        {
+          "action": "Check the boxes of photos 2, 3 and 4",
+          "expect": "Each has its largest box of the same ratio",
+          "title": "Largest Free Boxes",
+          "cases": [
+            "TC-055"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"3:2\" on photo 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 2",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Original\"",
+          "expect": "\"All\" is enabled",
+          "title": "Select Original"
+        },
+        {
+          "action": "Tap \"All\" with \"Original\"",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Original to All",
+          "cases": [
+            "TC-056"
+          ]
+        },
+        {
+          "action": "Check the size of the four photos",
+          "expect": "Every photo is uncropped",
+          "title": "All Uncropped",
+          "cases": [
+            "TC-056"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Tap the pencil of the size",
+          "expect": ""
+        },
+        {
+          "action": "Unlink width and height",
+          "expect": ""
+        },
+        {
+          "action": "Input 1000 and 500",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"OK\"",
+          "expect": "Photo 4 shows \"1000 x 500\"",
+          "title": "Custom Resolution",
+          "cases": [
+            "TC-059"
+          ]
+        },
+        {
+          "action": "Check the ratio after the resolution",
+          "expect": "\"Custom\" is selected",
+          "title": "Free Ratio Selected",
+          "cases": [
+            "TC-059"
+          ]
+        },
+        {
+          "action": "Check \"All\" after the resolution",
+          "expect": "\"All\" is enabled",
+          "title": "All after Resolution",
+          "cases": [
+            "TC-059"
+          ]
+        },
+        {
+          "action": "Tap \"All\" with the resolution",
+          "expect": "Toast shows \"Applied to 3 photos\"",
+          "title": "Resolution to All",
+          "cases": [
+            "TC-059"
+          ]
+        },
+        {
+          "action": "Check the boxes after the resolution",
+          "expect": "Photos 1, 2 and 3 have their largest 2:1 box",
+          "title": "Largest Wide Boxes",
+          "cases": [
+            "TC-059"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Batch Adjustment",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": "Counter shows \"(12/20)\"",
+          "title": "Select Twelve Photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter Batch Edit Room",
+          "title": "Enter Batch Room"
+        },
+        {
+          "action": "Tap \"Adjustments\"",
+          "expect": "Adjustment room opens",
+          "title": "Open Adjustment Room",
+          "cases": [
+            "TC-069"
+          ]
+        },
+        {
+          "action": "Check the current photo of Adjustment room",
+          "expect": "Photo 1 is the current one",
+          "title": "Adjustment Current Photo",
+          "cases": [
+            "TC-069"
+          ]
+        },
+        {
+          "action": "Drag \"Exposure\" slider of photo 1 to the right",
+          "expect": "\"Exposure\" value is above 0",
+          "title": "Raise Exposure"
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply Exposure",
+          "cases": [
+            "TC-071"
+          ]
+        },
+        {
+          "action": "Check the screen after \"All\"",
+          "expect": "Adjustment room stays open",
+          "title": "Adjustment Room Stays",
+          "cases": [
+            "TC-071"
+          ]
+        },
+        {
+          "action": "Check the thumbnails after \"All\"",
+          "expect": "Every thumbnail shows the brighter photo",
+          "title": "Brighter Thumbnails",
+          "cases": [
+            "TC-071"
+          ]
+        },
+        {
+          "action": "Tap undo button once",
+          "expect": "The other photos lose \"Exposure\"",
+          "title": "Undo Exposure",
+          "cases": [
+            "TC-076"
+          ]
+        },
+        {
+          "action": "Check photo 1 after the undo",
+          "expect": "\"Exposure\" of photo 1 is 0",
+          "title": "Undo Exposure Photo One",
+          "cases": [
+            "TC-076"
+          ]
+        },
+        {
+          "action": "Check \"All\" after the undo",
+          "expect": "\"All\" is enabled",
+          "title": "All Enabled Again",
+          "cases": [
+            "TC-076"
+          ]
+        },
+        {
+          "action": "Tap redo button",
+          "expect": "The other photos are brighter again",
+          "title": "Redo Exposure"
+        },
+        {
+          "action": "Tap thumbnail 3",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Contrast\"",
+          "expect": ""
+        },
+        {
+          "action": "Drag \"Contrast\" slider to the right",
+          "expect": "\"Contrast\" of photo 3 is above 0",
+          "title": "Contrast on Photo Three",
+          "cases": [
+            "TC-072"
+          ]
+        },
+        {
+          "action": "Check the other photos after \"Contrast\"",
+          "expect": "The other photos are not changed",
+          "title": "Only Photo Three",
+          "cases": [
+            "TC-072"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 6",
+          "expect": ""
+        },
+        {
+          "action": "Tap undo button",
+          "expect": "The room switches to photo 3",
+          "title": "Undo Switches Photo",
+          "cases": [
+            "TC-077"
+          ]
+        },
+        {
+          "action": "Check photo 3 after the undo",
+          "expect": "Only \"Contrast\" of photo 3 is undone",
+          "title": "Contrast Undone",
+          "cases": [
+            "TC-077"
+          ]
+        },
+        {
+          "action": "Tap redo button on photo 3",
+          "expect": "\"Contrast\" of photo 3 is back",
+          "title": "Contrast Redone",
+          "cases": [
+            "TC-077"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Exposure\"",
+          "expect": ""
+        },
+        {
+          "action": "Drag \"Exposure\" slider further right",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply More Exposure",
+          "cases": [
+            "TC-073"
+          ]
+        },
+        {
+          "action": "Check photos 3 and 5 after \"All\"",
+          "expect": "Their \"Exposure\" is the one of photo 1",
+          "title": "Same Exposure",
+          "cases": [
+            "TC-073"
+          ]
+        },
+        {
+          "action": "Check \"Contrast\" of photos 3 and 5",
+          "expect": "\"Contrast\" is 0",
+          "title": "Contrast Overwritten",
+          "cases": [
+            "TC-073"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 3",
+          "expect": ""
+        },
+        {
+          "action": "Drag \"Contrast\" slider to the right",
+          "expect": ""
+        },
+        {
+          "action": "Tap close button",
+          "expect": "Back to Batch Edit Room",
+          "title": "Close Adjustment Room",
+          "cases": [
+            "TC-080"
+          ]
+        },
+        {
+          "action": "Check the photos after close",
+          "expect": "Every photo is as before the room",
+          "title": "Adjustment Dropped",
+          "cases": [
+            "TC-080"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Adjustments\"",
+          "expect": ""
+        },
+        {
+          "action": "Open \"Curve\" of photos 2 and 5",
+          "expect": "Curve panel is shown",
+          "title": "Straight Curve"
+        },
+        {
+          "action": "Tap thumbnail 1",
+          "expect": ""
+        },
+        {
+          "action": "Drag \"Exposure\" slider to the right",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"HSL\"",
+          "expect": ""
+        },
+        {
+          "action": "Set red \"Hue\" as +20",
+          "expect": "\"Hue\" shows \"(20)\"",
+          "title": "Set Red Hue"
+        },
+        {
+          "action": "Tap \"Curve\"",
+          "expect": ""
+        },
+        {
+          "action": "Drag the middle of the curve up",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"All\"",
+          "expect": "Toast shows \"Applied to 11 photos\"",
+          "title": "Apply HSL and Curve",
+          "cases": [
+            "TC-158"
+          ]
+        },
+        {
+          "action": "Check \"HSL\" of photos 2 and 5",
+          "expect": "Red \"Hue\" shows \"(20)\"",
+          "title": "Same Red Hue",
+          "cases": [
+            "TC-158"
+          ]
+        },
+        {
+          "action": "Check \"Curve\" of photos 2 and 5",
+          "expect": "The curve is raised",
+          "title": "Same Curve",
+          "cases": [
+            "TC-158"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Drag \"Contrast\" slider to the right",
+          "expect": ""
+        },
+        {
+          "action": "Drag \"Saturation\" slider to the right",
+          "expect": "Both values are raised",
+          "title": "Adjust Photo Four"
+        },
+        {
+          "action": "Tap apply button of Adjustment room",
+          "expect": "Back to Batch Edit Room",
+          "title": "Apply Adjustment Room",
+          "cases": [
+            "TC-081"
+          ]
+        },
+        {
+          "action": "Check the photos after apply",
+          "expect": "All photos keep the adjustment",
+          "title": "Adjustment Kept",
+          "cases": [
+            "TC-081"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 4",
+          "expect": ""
+        },
+        {
+          "action": "Tap undo button once",
+          "expect": "Photo 4 is as before the room",
+          "title": "Undo Photo Four",
+          "cases": [
+            "TC-081"
+          ]
+        },
+        {
+          "action": "Check the other photos after the undo",
+          "expect": "The other photos keep the adjustment",
+          "title": "Others Keep Adjustment",
+          "cases": [
+            "TC-081"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Batch AI Enhance as a Premium user",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Turn on \"Set to subscriber\" in the debug settings",
+          "expect": "\"Mine\" shows \"Hello VIP!\"",
+          "title": "Set Paid User"
+        },
+        {
+          "action": "Tap \"Mine\"",
+          "expect": "Credit balance is shown",
+          "title": "Note Credit Balance"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": "Counter shows \"(12/20)\"",
+          "title": "Select Twelve Photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter Batch Edit Room",
+          "title": "Enter Batch Room"
+        },
+        {
+          "action": "Tap \"AI Enhance\"",
+          "expect": "\"Enhance\" button is enabled",
+          "title": "Open AI Enhance",
+          "cases": [
+            "TC-083"
+          ]
+        },
+        {
+          "action": "Check the hint under \"Enhance\"",
+          "expect": "Show \"Maximize detail and clarity with advanced AI.\"",
+          "title": "Enhance Hint",
+          "cases": [
+            "TC-083"
+          ]
+        },
+        {
+          "action": "Check the modes of the page",
+          "expect": "No \"Standard\" or \"Advanced\" tab is shown",
+          "title": "No Mode Tabs",
+          "cases": [
+            "TC-083"
+          ]
+        },
+        {
+          "action": "Check the presets of the page",
+          "expect": "No scene preset is shown",
+          "title": "No Scene Presets",
+          "cases": [
+            "TC-083"
+          ]
+        },
+        {
+          "action": "Check the thumbnail strip of the page",
+          "expect": "The strip is above \"Enhance\" button",
+          "title": "Strip above Enhance",
+          "cases": [
+            "TC-083"
+          ]
+        },
+        {
+          "action": "Check the credits of \"Enhance\"",
+          "expect": "No credit count is shown",
+          "title": "No Credit Count",
+          "cases": [
+            "TC-084"
+          ]
+        },
+        {
+          "action": "Check the credit pill",
+          "expect": "No credit pill is shown",
+          "title": "No Credit Pill",
+          "cases": [
+            "TC-084"
+          ]
+        },
+        {
+          "action": "Tap \"Enhance\"",
+          "expect": "Dialog shows \"Enhance 12 photos?\"",
+          "title": "Confirm Dialog",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Check the message of the dialog",
+          "expect": "Show \"Processing takes a moment and cannot be canceled once started.\"",
+          "title": "Dialog Message",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Check the buttons of the dialog",
+          "expect": "\"Cancel\" and \"Start\" are shown without credits",
+          "title": "Dialog Buttons",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Tap \"Cancel\"",
+          "expect": "Back to AI Enhance page",
+          "title": "Cancel Dialog",
+          "cases": [
+            "TC-087"
+          ]
+        },
+        {
+          "action": "Check the photos after \"Cancel\"",
+          "expect": "Nothing is processed",
+          "title": "Nothing Processed",
+          "cases": [
+            "TC-087"
+          ]
+        },
+        {
+          "action": "Tap \"Enhance\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Start\"",
+          "expect": "Loading screen shows \"Creating Your AI Image\"",
+          "title": "Start Enhance",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Check the progress count",
+          "expect": "\"Enhancing k / 12\" counts up",
+          "title": "Count Up",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Press Home",
+          "expect": ""
+        },
+        {
+          "action": "Wait 30 s",
+          "expect": ""
+        },
+        {
+          "action": "Return to the app",
+          "expect": "Processing continues",
+          "title": "Return from Background",
+          "cases": [
+            "TC-110"
+          ]
+        },
+        {
+          "action": "Check the mask of the loading screen",
+          "expect": "The mask covers the page over the strip",
+          "title": "Mask Covers Page",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Tap system back while processing",
+          "expect": "Processing goes on under the mask",
+          "title": "Back while Processing",
+          "cases": [
+            "TC-143"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 4 while processing",
+          "expect": ""
+        },
+        {
+          "action": "Tap close button",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": ""
+        },
+        {
+          "action": "Tap the places of the tools and save button",
+          "expect": "Processing goes on and nothing responds",
+          "title": "Taps while Processing",
+          "cases": [
+            "TC-090"
+          ]
+        },
+        {
+          "action": "Wait for the batch to finish",
+          "expect": "Button reads \"Enhanced\" and is disabled",
+          "title": "Enhance Finished",
+          "cases": [
+            "TC-092",
+            "TC-110"
+          ]
+        },
+        {
+          "action": "Check the photos after the batch",
+          "expect": "Thumbnails show the enhanced photos",
+          "title": "Enhanced Thumbnails",
+          "cases": [
+            "TC-092"
+          ]
+        },
+        {
+          "action": "Tap \"Enhanced\"",
+          "expect": "Nothing happens",
+          "title": "Tap Enhanced",
+          "cases": [
+            "TC-157"
+          ]
+        },
+        {
+          "action": "Tap close button after the batch",
+          "expect": "Dialog shows \"Discard changes?\"",
+          "title": "Discard Dialog",
+          "cases": [
+            "TC-100"
+          ]
+        },
+        {
+          "action": "Tap \"Keep\"",
+          "expect": "The page stays with the results",
+          "title": "Keep Results",
+          "cases": [
+            "TC-100"
+          ]
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Batch Edit Room is shown",
+          "title": "Apply Enhance",
+          "cases": [
+            "TC-177"
+          ]
+        },
+        {
+          "action": "Check the strip of Batch Edit Room",
+          "expect": "Thumbnails show the enhanced photos",
+          "title": "Enhanced Strip",
+          "cases": [
+            "TC-177"
+          ]
+        },
+        {
+          "action": "Tap thumbnail 2",
+          "expect": ""
+        },
+        {
+          "action": "Tap undo button",
+          "expect": "Photo 2 is as before \"Enhance\"",
+          "title": "Undo Enhance",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Check photos 1 and 3 after the undo",
+          "expect": "Photos 1 and 3 stay enhanced",
+          "title": "Others Stay Enhanced",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Tap redo button",
+          "expect": "Photo 2 is enhanced again",
+          "title": "Redo Enhance",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Tap undo button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Redo button is disabled",
+          "title": "Redo Unavailable",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Tap \"AI Enhance\" on photo 2",
+          "expect": "Button reads \"Enhance\" and is enabled",
+          "title": "Enhance Again",
+          "cases": [
+            "TC-036",
+            "TC-097",
+            "TC-157"
+          ]
+        },
+        {
+          "action": "Tap \"Enhance\" on the new visit",
+          "expect": "Dialog shows \"Enhance 12 photos?\"",
+          "title": "Confirm Dialog Again",
+          "cases": [
+            "TC-097",
+            "TC-157"
+          ]
+        },
+        {
+          "action": "Kill the app",
+          "expect": ""
+        },
+        {
+          "action": "Launch the app again",
+          "expect": "Launcher is shown without a restored batch",
+          "title": "Kill and Relaunch",
+          "cases": [
+            "TC-111"
+          ]
+        },
+        {
+          "action": "Check the gallery after the relaunch",
+          "expect": "No enhanced photo is saved",
+          "title": "Nothing in Gallery",
+          "cases": [
+            "TC-111"
+          ]
+        },
+        {
+          "action": "Check the credit balance on \"Mine\"",
+          "expect": "The balance is unchanged",
+          "title": "Credits Unchanged",
+          "cases": [
+            "TC-092",
+            "TC-093"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leave and Save Batch",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": "Counter shows \"(12/20)\"",
+          "title": "Select Twelve Photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter Batch Edit Room",
+          "title": "Enter Batch Room"
+        },
+        {
+          "action": "Tap home button without an edit",
+          "expect": "Back to launcher without a dialog",
+          "title": "Home without Edit",
+          "cases": [
+            "TC-113"
+          ]
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap replace photo button",
+          "expect": "Photo Picker on \"Batch\" shows \"(12/20)\"",
+          "title": "Replace without Edit",
+          "cases": [
+            "TC-114"
+          ]
+        },
+        {
+          "action": "Check the numbers of the photos",
+          "expect": "The photos of the album keep their numbers",
+          "title": "Numbers Kept",
+          "cases": [
+            "TC-114"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap system back",
+          "expect": "Photo Picker on \"Batch\" shows \"(12/20)\"",
+          "title": "Back without Edit",
+          "cases": [
+            "TC-138"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\" on photo 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": ""
+        },
+        {
+          "action": "Tap home button",
+          "expect": "Dialog shows \"Discard changes?\"",
+          "title": "Home with Edit",
+          "cases": [
+            "TC-115"
+          ]
+        },
+        {
+          "action": "Check the message of the dialog",
+          "expect": "Show \"Your edits to these photos will be lost.\"",
+          "title": "Discard Message",
+          "cases": [
+            "TC-115"
+          ]
+        },
+        {
+          "action": "Check the buttons of the dialog",
+          "expect": "Show \"Keep\" and \"Discard\"",
+          "title": "Discard Buttons",
+          "cases": [
+            "TC-115"
+          ]
+        },
+        {
+          "action": "Tap \"Keep\"",
+          "expect": "Batch Edit Room stays",
+          "title": "Keep Editing",
+          "cases": [
+            "TC-118"
+          ]
+        },
+        {
+          "action": "Check photo 1 after \"Keep\"",
+          "expect": "Photo 1 is still Square",
+          "title": "Square after Keep",
+          "cases": [
+            "TC-118"
+          ]
+        },
+        {
+          "action": "Tap undo button",
+          "expect": "Photo 1 is uncropped",
+          "title": "Undo after Keep",
+          "cases": [
+            "TC-118"
+          ]
+        },
+        {
+          "action": "Tap redo button",
+          "expect": ""
+        },
+        {
+          "action": "Tap system back",
+          "expect": "Dialog shows \"Discard changes?\"",
+          "title": "Back with Edit",
+          "cases": [
+            "TC-139"
+          ]
+        },
+        {
+          "action": "Tap \"Discard\"",
+          "expect": "Photo Picker on \"Batch\" shows \"(12/20)\"",
+          "title": "Discard from Back",
+          "cases": [
+            "TC-139"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\" on photo 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": ""
+        },
+        {
+          "action": "Tap replace photo button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Discard\"",
+          "expect": "Photo Picker on \"Batch\" shows \"(12/20)\"",
+          "title": "Discard from Replace",
+          "cases": [
+            "TC-117"
+          ]
+        },
+        {
+          "action": "Tap \"Next\" after \"Discard\"",
+          "expect": "Every photo is unedited",
+          "title": "Unedited Batch",
+          "cases": [
+            "TC-117"
+          ]
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\" on photo 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": ""
+        },
+        {
+          "action": "Tap home button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Discard\"",
+          "expect": "Back to launcher",
+          "title": "Discard from Home",
+          "cases": [
+            "TC-116"
+          ]
+        },
+        {
+          "action": "Check the gallery after \"Discard\"",
+          "expect": "Nothing is saved",
+          "title": "Nothing Saved",
+          "cases": [
+            "TC-116"
+          ]
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 12 photos",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\" on photo 1",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": ""
+        },
+        {
+          "action": "Tap save button",
+          "expect": "Title is \"Saved 12 photos\"",
+          "title": "Save Twelve Photos",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the grid of the page",
+          "expect": "12 photos are in the grid",
+          "title": "Saved Photo Grid",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the buttons of the page",
+          "expect": "Back top left, home top right, \"Edit Next Batch\" at bottom",
+          "title": "Batch Save Buttons",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the video entries of the page",
+          "expect": "No \"Video\" tab and no \"Turn it to video\"",
+          "title": "No Video Entry",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Tap back button of the page",
+          "expect": "Back to Batch Edit Room",
+          "title": "Back from Save Page",
+          "cases": [
+            "TC-131"
+          ]
+        },
+        {
+          "action": "Tap save button again",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Edit Next Batch\"",
+          "expect": "Photo Picker on \"Batch\" shows \"(0/20)\"",
+          "title": "Edit Next Batch",
+          "cases": [
+            "TC-133"
+          ]
+        },
+        {
+          "action": "Tap back button of Photo Picker",
+          "expect": "Back to Batch Edit Room",
+          "title": "Back from Next Batch",
+          "cases": [
+            "TC-134"
+          ]
+        },
+        {
+          "action": "Check photo 1 after \"Edit Next Batch\"",
+          "expect": "Photo 1 is still Square",
+          "title": "Edits Kept",
+          "cases": [
+            "TC-134"
+          ]
+        },
+        {
+          "action": "Launch AP again",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 20 photos",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Batch Edit Room opens with 20 photos",
+          "title": "Open Twenty Photos"
+        },
+        {
+          "action": "Tap \"Crop & Rotate\"",
+          "expect": ""
+        },
+        {
+          "action": "Select \"Square\" on each of photos 1 to 5",
+          "expect": ""
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Back to Batch Edit Room",
+          "title": "Edit Five Photos"
+        },
+        {
+          "action": "Tap save button",
+          "expect": ""
+        },
+        {
+          "action": "Tap home button while saving",
+          "expect": "Box shows \"Saving k / 20\"",
+          "title": "Saving Box",
+          "cases": [
+            "TC-122"
+          ]
+        },
+        {
+          "action": "Check the message of the saving box",
+          "expect": "Show \"Please do not leave this page or quit the app.\"",
+          "title": "Saving Message",
+          "cases": [
+            "TC-122"
+          ]
+        },
+        {
+          "action": "Check the count of the saving box",
+          "expect": "The count goes up",
+          "title": "Saving Count",
+          "cases": [
+            "TC-122"
+          ]
+        },
+        {
+          "action": "Check the top bar while saving",
+          "expect": "Home button does not respond",
+          "title": "Top Bar while Saving",
+          "cases": [
+            "TC-122"
+          ]
+        },
+        {
+          "action": "Check the page after saving",
+          "expect": "\"Saved 20 photos\" shows after the last count",
+          "title": "Saved Twenty Photos",
+          "cases": [
+            "TC-122"
+          ]
+        },
+        {
+          "action": "Check the new files of the gallery",
+          "expect": "20 new files are saved",
+          "title": "Twenty New Files",
+          "cases": [
+            "TC-125",
+            "TC-126"
+          ]
+        },
+        {
+          "action": "Check the original photos of the gallery",
+          "expect": "The originals are still there unchanged",
+          "title": "Originals Unchanged",
+          "cases": [
+            "TC-125"
+          ]
+        },
+        {
+          "action": "Tap home button of the page",
+          "expect": "Back to launcher",
+          "title": "Home from Save Page",
+          "cases": [
+            "TC-132"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Batch as a Free user",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Turn off \"Set to subscriber\" in the debug settings",
+          "expect": "\"Mine\" shows \"Upgrade to Premium!\"",
+          "title": "Set Free User"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Batch\"",
+          "expect": ""
+        },
+        {
+          "action": "Select 20 photos one by one",
+          "expect": "Every tap adds a photo without a Premium page",
+          "title": "No Premium at Any Count",
+          "cases": [
+            "TC-156"
+          ]
+        },
+        {
+          "action": "Check the photo counter of a Free user",
+          "expect": "Show \"(20/20)\"",
+          "title": "Free Twenty Selected",
+          "cases": [
+            "TC-156"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Batch Edit Room opens with 20 photos",
+          "title": "Free Batch Room",
+          "cases": [
+            "TC-156"
+          ]
+        },
+        {
+          "action": "Tap \"AI Enhance\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Enhance\"",
+          "expect": "Premium IAP page opens",
+          "title": "Premium Page",
+          "cases": [
+            "TC-098"
+          ]
+        },
+        {
+          "action": "Check the confirm dialog of a Free user",
+          "expect": "No confirm dialog is shown before the IAP page",
+          "title": "No Confirm Dialog",
+          "cases": [
+            "TC-098"
+          ]
+        },
+        {
+          "action": "Tap system back on the IAP page",
+          "expect": "AI Enhance page shows with nothing processed",
+          "title": "Nothing Enhanced",
+          "cases": [
+            "TC-098"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-007",
+      "why": "the order of the photos in the tray: the tray photos have no recorded element (only their count is checked; the same order is checked in the strip, TC-008)"
+    },
+    {
+      "case": "TC-050",
+      "why": "that each box is centred: the crop box has no element to read; its size is checked for every photo"
+    },
+    {
+      "case": "TC-052",
+      "why": "that the boxes are flush with the bottom edge to the pixel: the crop box has no element; its size, and that it moves with photo 2 (and not on the landscape), are checked. Sample Photos stand in for the spec's set"
+    },
+    {
+      "case": "TC-053",
+      "why": "the exact 865 x 865 box and its distance to the edges: the box is dragged to about that size and has no element to read its place"
+    },
+    {
+      "case": "TC-055",
+      "why": "that the other boxes sit at the top left: the crop box has no element to read; ratio and size are checked"
+    },
+    {
+      "case": "TC-092",
+      "why": "that no tick mark is drawn on a thumbnail (no element is known for one), and the thumbnails of photos 6 to 12"
+    },
+    {
+      "case": "TC-097",
+      "why": "the second enhance itself (photo 2 from its state now, photos 1 and 3 from their results): it would be a second generation"
+    },
+    {
+      "case": "TC-100",
+      "why": "where \"Discard\" leads: it would drop the results of the one generation that the next cases need"
+    },
+    {
+      "case": "TC-111",
+      "why": "My AI Artwork: works other scenarios made there carry the same \"AI Enhance\" name, so an absence cannot be judged; the gallery and the launcher are checked"
+    },
+    {
+      "case": "TC-157",
+      "why": "the second enhance itself (all photos from their enhanced results): it would be a second generation"
+    }
+  ],
+  "left_out": [
+    {
+      "case": "TC-106",
+      "why": "needs a second batch enhance of 15 photos with Wi-Fi and mobile data cut right after the 8th photo, by hand; the checklist has one generation and the suite has no network switch"
+    },
+    {
+      "case": "TC-107",
+      "why": "starts from the connection-lost summary of TC-106, still offline: that state cannot be made without it"
+    },
+    {
+      "case": "TC-108",
+      "why": "starts from the connection-lost summary of TC-106 and enhances the 7 unfinished photos: a further generation"
+    }
+  ]
+}

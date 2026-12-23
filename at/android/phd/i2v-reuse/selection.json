@@ -1,0 +1,149 @@
+{
+  "feature": "phd/i2v-reuse",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 3,
+  "order_from": "2026-11-19-r1",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-002",
+      "priority": "P1",
+      "section": "My AI Artwork — Image to Video tab",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-003",
+      "priority": "P1",
+      "section": "My AI Artwork — Image to Video tab",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-006",
+      "priority": "P1",
+      "section": "Save & Share — Prompts & Settings",
+      "result": "Fail",
+      "run": "2026-11-19-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-007",
+      "priority": "P1",
+      "section": "Save & Share — Prompts & Settings",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-010",
+      "priority": "P1",
+      "section": "Reuse into Image to Video Custom",
+      "result": "Fail",
+      "run": "2026-11-19-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-011",
+      "priority": "P1",
+      "section": "Reuse into Image to Video Custom",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-012",
+      "priority": "P1",
+      "section": "Reuse into Image to Video Custom",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-013",
+      "priority": "P1",
+      "section": "Reuse into Image to Video Custom",
+      "result": "Fail",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-017",
+      "priority": "P1",
+      "section": "Reuse into Image to Video Custom",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-018",
+      "priority": "P1",
+      "section": "Reuse into Image to Video Custom",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-020",
+      "priority": "P1",
+      "section": "In the room after Reuse",
+      "result": "Fail",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-028",
+      "priority": "P1",
+      "section": "Create more (unchanged)",
+      "result": "Fail",
+      "run": "2026-11-19-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-023",
+      "priority": "P1",
+      "section": "Generate from Reuse",
+      "result": "Pass",
+      "run": "2026-11-19-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-024",
+      "priority": "P1",
+      "section": "Generate from Reuse",
+      "result": "Fail",
+      "run": "2026-11-19-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    }
+  ],
+  "not_ready": [
+    {
+      "case": "TC-029",
+      "why": "Blocked in 2026-11-19-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-031",
+      "why": "Blocked in 2026-11-19-r1: the run did not walk it, so nothing is recorded"
+    }
+  ]
+}

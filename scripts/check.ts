@@ -14,7 +14,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { CHANGES, COLUMNS, ROOT, arg, assertIds, draftsDir, featureDir, readManifest, readTable, tableDir } from './lib/library.ts';
 import { parseCsv } from './lib/csv.ts';
-import { parseQuestions, readAnswers, readSettled } from './lib/questions.ts';
+import { isPmQuestion, parseQuestions, readAnswers, readSettled } from './lib/questions.ts';
+import { pmProblems } from './lib/pm-questions.ts';
 import { linkBlocks } from './lib/links.ts';
 import { lintRegressions, skillDiffs, platformRegressions, provenanceErrors } from './lib/skills.ts';
 import { KB_ID, applicable, knowledgeHash, loadKnowledge } from './lib/knowledge.ts';
@@ -33,6 +34,7 @@ for (const c of COLUMNS) if (!header.includes(c)) errors.push(`Missing column "$
 const rows = readTable(csv);
 const reqPath = join(dir, 'requirements.md');
 const reqText = existsSync(reqPath) ? readFileSync(reqPath, 'utf8') : null;
+const questions = parseQuestions(reqText ?? '');
 const reqIds = reqText ? new Set(reqText.match(/\bR-\d{3,}\b/g) ?? []) : null;
 if (!reqIds) warnings.push('No requirements.md next to the table; Spec Ref cannot be checked.');
 const seen = new Set<string>();
@@ -99,12 +101,13 @@ if (reqText && reqIds) {
   }
   const unused = [...reqIds].filter(id => !used.has(id) && !new RegExp(`^- ${id}\\b.*NOT TESTABLE`, 'm').test(reqText));
   if (unused.length) warnings.push(`Requirements with no case: ${unused.join(', ')} (fine only if each is marked not testable in requirements.md)`);
-  // Every Open question is observed by a row (user, 2026-11-25): the next run then reaches it and can determine or file
+  // Device questions are observed by a row (user, 2026-11-25): the next run then reaches it and can determine or file
   // it. One no row can observe (an unread spec file) ends "No row: <why>".
   // A row observes a question when the question names it, or names a requirement an active row cites. Questions already
   // settled (answered, filed as an eBug or determined by a run: question-answers.json, question-status.json) are not held to it.
-  const answered = readAnswers(feature), settledQ = readSettled(tableDir(feature, platform));
-  const unobserved = parseQuestions(reqText).filter(q => !/\bNo row:/i.test(q.text) && !answered[q.id] && !['determined', 'filed'].includes(settledQ[q.id]?.state ?? '')
+  const answered = readAnswers(feature, platform), settledQ = readSettled(tableDir(feature, platform));
+  errors.push(...pmProblems(questions, rows));
+  const unobserved = questions.filter(q => !isPmQuestion(q) && !/\bNo row:/i.test(q.text) && !answered[q.id] && !['determined', 'filed'].includes(settledQ[q.id]?.state ?? '')
     && !tcRefs(q.text).some(tc => active.has(tc)) && !(q.text.match(/\bR-\d{3,}\b/g) ?? []).some(id => used.has(id))).map(q => q.id);
   if (unobserved.length) warnings.push(`Open questions no row observes: ${unobserved.join(', ')}; add a row that records what the app does on each and name its TC id in the question, or end the question "No row: <why none can exist>" (analysis.md, Open questions)`);
 
@@ -356,11 +359,15 @@ if (skillSpecific.length) warnings.push(`${skillSpecific.length} skill file(s) n
 
 // The table's link to the Kanban roadmap (user, 2026-12-09): a table the Dashboard cannot place, or places under the
 // wrong version, is reported on every check (lib/roadmap-links.ts; fix in the feature's release.json, then
-// node scripts/roadmap.ts <product> links). A draft of a table not saved yet has nothing to link.
+// node scripts/roadmap.ts <product> links). A first draft counts too (user, 2026-12-22): the
+// Dashboard lists it.
 try {
   for (const p of linkProblems(feature.split('/')[0], { feature, platform }))
     warnings.push(`Roadmap link (${p.kind}): ${p.text}${p.suggest ? ` → release.json "${platform}": { "version": "${p.suggest.version}", "items": ${JSON.stringify(p.suggest.items)} }` : ''}`);
 } catch (e) { warnings.push(`Roadmap link not checked: ${(e as Error).message}`); }
 
-console.log(JSON.stringify({ table: csv, rows: rows.length, errors, warnings }, null, 2));
+const pm = questions.filter(isPmQuestion).map(q => q.id);
+console.log(JSON.stringify({ table: csv, rows: rows.length, errors, warnings,
+  ...(pm.length ? { pm_questions: pm, pm_preview: `node scripts/kc-pm.ts ${feature} ${platform}${draft ? ' --draft ' + draft : ''}` } : {}),
+}, null, 2));
 process.exit(errors.length ? 1 : 0);

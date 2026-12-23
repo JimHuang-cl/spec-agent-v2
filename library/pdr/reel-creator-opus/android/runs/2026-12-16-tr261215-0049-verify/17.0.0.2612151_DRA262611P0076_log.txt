@@ -1,0 +1,7 @@
+# DRA262611P0076 — 17.0.0.2612151, Sony XQ-BT52, Stage, Pro (test subscription bought 14:1x). Source clips from the ticket's 2026-12-01_P0076_source-clips.zip (ffprobe: container and both tracks exactly 1.000/3.000/30.000/180.000 s; control_1s has no audio).
+# Screen: control_1s 00:01 → Enhance 1; source_1s 00:01 → Enhance 1; source_3s 00:03 → Enhance 3; source_30s 00:30 → Enhance 30; source_3min 03:00 → Enhance 180.
+# Enhance on source_1s tapped 14:20:27: balance 203 → 202 (1 credit).
+2026-12-16 14:20:27.606  4424  8474 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=203, data=[BonusItem(remainCredit=100, category=give_aw
+2026-12-16 14:20:27.915  4424  8474 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=203, data=[BonusItem(remainCredit=100, category=give_aw
+2026-12-16 14:20:30.246  4424 12374 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=202, data=[BonusItem(remainCredit=99, category=give_awa
+2026-12-16 14:20:31.117  4424  4424 V VideoEnhanceRecentTasksActivity: GDPRHandler.checkGDPRPrivacyPolicy: None

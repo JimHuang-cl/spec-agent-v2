@@ -1,0 +1,20 @@
+# As pick-4clips-6photos.steps, for the Samsung SM-A5360 (A53, 1080 × 2400) with the album 「rc-opus」 selected, sort Date /
+# Descending: from an empty Add Media pick four plain 5-s clips and six photos. Ends on 「10/40 files · Video 00:20 / 05:00」.
+# Coordinates: the grid has no ids per cell. Written 2026-12-16 (R4-c) on 17.0.0 (2612151), gallery fixtures of fixtures.md.
+id video_switch
+wait 2
+fingerdrag 540 1500 540 800
+wait 2
+tap 540 1140
+tap 880 1140
+tap 200 1480
+tap 540 1480
+id photo_switch
+wait 2
+tap 200 800
+tap 540 800
+tap 880 800
+tap 200 1140
+tap 540 1140
+tap 880 1140
+expect 10/40 files · Video 00:20

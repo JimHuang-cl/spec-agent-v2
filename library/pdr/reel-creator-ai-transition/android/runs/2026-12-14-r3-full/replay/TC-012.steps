@@ -1,0 +1,16 @@
+# Replay of TC-012: the commands that passed it in 2026-12-11-r2-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 3 screenshot(s) (`look TC-012-replay-1 TC-012-replay-2 TC-012-replay-3`) and record the result.
+case TC-012
+tap 214 1417 --on image_template_card
+shot TC-012-replay-1
+id iv_back
+launch --lang en-US
+?tapif Continue
+back
+lbl "Cinematic Reel Creator"
+tap 585 1417 --on image_template_card
+shot TC-012-replay-2
+id iv_back
+shot TC-012-replay-3

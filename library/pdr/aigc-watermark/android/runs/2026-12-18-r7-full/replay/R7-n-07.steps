@@ -1,0 +1,13 @@
+# Replay flow R7-n-07: TC-371, the commands that passed it in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-371
+page account_entry_switcher,action_bar_root,banner_view,content,credit_point_textview,credit_remain_area,credit_remain_click_area,credit_special_offer_badge,crown_icon,full_layout_container,image_view,iv_ai_magic,iv_credit_special_offer_gift,iv_home,iv_notification,iv_premium,layout_ai_magic,layout_container,layout_home,layout_premium,layout_project,layout_template,mine_action_rows,row_account_info,row_demo_videos,row_my_artwork,rv_explore_vip_features,scroll_view,text_view,top_bar,tv_account_email,tv_account_name,tv_ai_magic,tv_banner_description,tv_banner_title,tv_explore_vip_features,tv_home,tv_premium,tv_try_now,view_bottom_bg,view_bottom_divider
+lbl "My Artwork"
+shot TC-371-replay-1 --settle
+page action_bar_root,artwork_recycler_view,btn_back,card_view,card_view_date,chevron_up_icon,content,full_layout_container,iv_media_type,iv_sticker,iv_thumbnail,layout_normal,my_artwork_category,recent_container,root_container,rv_recent,rv_result,selection_view,tv_category,tv_date,tv_recent,tv_title,tv_view_more
+back
+shot TC-371-replay-2 --settle
+shot TC-371-replay-3 --settle

@@ -1,0 +1,44 @@
+{
+  "tr": "TR261214-0095",
+  "product": "PowerDirector Mobile for iOS",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/15",
+  "version": "16.9.0",
+  "build": "190130",
+  "buildDay": "1214",
+  "os": "iOS 26.2.1",
+  "env": {
+    "device": "iPhone Air (QADM_iPhone_17_Air) / iOS 26.2.1",
+    "server": "Developer Server",
+    "account": "Not signed in (Pro+)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "TestFlight, installed over 16.9.0 (190090) without an uninstall",
+    "scope": "the 1 eBug created by ETHAN_HSU attached to this TR"
+  },
+  "observations": [],
+  "rows": [
+    {
+      "bug": "DRI261900P0008",
+      "title": "PDR-I 16.8.6 - [AIAgent] Settings: \"Remove AIGC Watermark\" switch is shown in Menu though 16.8.6 adds C2PA metadata only",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Menu › Settings no longer shows 「Remove AIGC Watermark」 (only Preferences and User Sign in); with the switch left Off by an earlier build, saved images carry no AI label",
+      "images": [
+        "screenshots/16.9.0.190130_DRI261900P0008_menu_settings.png",
+        "screenshots/16.9.0.190130_DRI261900P0008_topleft_190090_vs_190130.png",
+        "screenshots/16.9.0.190130_DRI261900P0008_saved_image.jpg"
+      ],
+      "logs": [],
+      "note": "The switch was set Off on 16.9.0 (190090), where a saved image has the AI label; after updating to 190130 the same image saves without it, and the C2PA metadata is still there."
+    }
+  ],
+  "uploaded": {
+    "DRI261900P0008": [
+      "16.9.0.190130_DRI261900P0008_menu_settings.png",
+      "16.9.0.190130_DRI261900P0008_topleft_190090_vs_190130.png",
+      "16.9.0.190130_DRI261900P0008_saved_image.jpg"
+    ]
+  }
+}

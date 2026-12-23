@@ -1,0 +1,27 @@
+{
+ "at": "2026-12-16T09:45:01.271Z",
+ "carried": [
+  {
+   "id": "TC-017",
+   "result": "Fail",
+   "run": "2026-12-16-r4-full",
+   "bugs": [
+    {
+     "code": "DRA262612P0188",
+     "status": "Assigned"
+    }
+   ]
+  },
+  {
+   "id": "TC-080",
+   "result": "Fail",
+   "run": "2026-12-16-r4-full",
+   "bugs": [
+    {
+     "code": "DRA262612P0098",
+     "status": "NewCreated"
+    }
+   ]
+  }
+ ]
+}

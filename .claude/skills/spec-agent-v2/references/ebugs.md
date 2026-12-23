@@ -7,7 +7,9 @@ controls, and the `decision` entries (Won't Fix, NAB, PM rulings) that make a fi
 
 1. Write `ebugs/<date>/<YYYYMMDD>_eBug_drafts_<Feature>_<version>.md` with `ebug-draft-generator` rules: merge
    failed cases that share one defect, cite the case IDs on each entry's `Report step:` line, and map every
-   failed case and observation in the reconciliation. A generator script for the batch can live in
+   failed case and observation in the reconciliation. A case carried forward as a known failure (results.csv ›
+   `Carried`, `run.md` › *Known failures carried forward*) was not run: it gets no draft and no dedupe line, and the
+   reconciliation lists it under the eBug it names. A generator script for the batch can live in
    `ebugs/<date>/generators/`. Follow the reviewer rules of the eBug spec agent v2 overlay (one action per Repro step,
    a `Spec Link:` on every entry, image and log attachments, no video unless asked, no `[UX]`).
    **Spec basis check (reviewer, 2026-10-29).** Before an entry goes on the
@@ -20,36 +22,34 @@ controls, and the `decision` entries (Won't Fix, NAB, PM rulings) that make a fi
      of this feature」), quotes the proposal as the proposal and names the Q-id. Owner by the text rule (PM when the
      spec must supply the text, RD when the spec states it) or RD for behaviour. Hold only a finding whose wrongness
      itself hangs on the open question (the app's behaviour may be the intended one, e.g. a tick saved on ‹).
-   - **Open questions are filed to PM (user, 2026-11-11).** A question the run cannot settle (a string the spec has
-     not decided; a behaviour where PM's proposal and the app differ) is not left on the
-     review page as a PM question: it becomes an eBug, BugBelong PM, Class UI for text, UX for a user-experience problem (`[AIAgent][UX]`, user
-     2026-11-11) and Functional for broken behaviour,
-     asking PM to decide. One eBug per question (its Fail (question) rows on the `Report step:` line); the Result says
-     what the app does, the Expect proposes a solution (`Proposal: <behaviour> (PM to confirm).`, PM's own proposal
-     quoted when there is one, else what the rest of the app or the platform does; user, 2026-11-27,
-     `ebug-draft-generator/references/entry.md` › Expect Result), never only 「PM to decide whether …」, and the Note
-     names the Q-id. A question another PM ruling or ticket already answers (on either OS) is not filed: cite it.
-   - **No question is left open by a completed run (user, 2026-11-25).** At the phase wrap-up, go through every Open
-     question of the table's `requirements.md` and settle each one of three ways, listing all of them with their
-     outcome in `report.md` (`## Open questions`):
+   - **A PM clarification goes to Knowledge Center (2026-12-22).** Keep `[PM]` questions out of eBug batches,
+     test rows, rechecks and Fail counts. Follow `pm-questions.md`. A decision found during a run goes into the
+     next draft for this platform, with an observation linking it to the real check if relevant. Keep independently
+     provable defects in the usual filing flow. Never duplicate an existing ruling or ticket.
+   - **Account for every Open question at wrap-up.** The report lists PM decisions as `pm-pending` (unsent),
+     `pm-check` (verify delivery or reconcile a changed question) or `pm-submitted` (verified KC number).
+     They may remain pending after a completed run. Do not mark them determined, not reached or filed to close the run.
+     Use these outcomes for device checks and historical entries only:
      1. **Determined:** the device, a ruling or an existing ticket answers it. Record it in the table's
         `question-status.json` (`"Q-5": { "state": "determined", "by": "<phase> (<run id>, <version>)", "at":
         "<date>", "note": "<what the app does, with the rows; or the ticket that rules>" }`): per platform, because a
         device answers for its own app only. A row whose expectation the answer changes is named in the note and
         changed at the next draft. (`question-answers.json` is for the team's answers about the spec itself.)
-     2. **Filed:** it becomes the PM eBug above. Its draft entry and Note name the Q-id exactly (`Q-13`), and a
+     2. **Filed:** a confirmed defect has an eBug. Its draft entry and Note name the Q-id exactly (`Q-13`), and a
         question an existing same-OS ticket covers has its Q-id and that ticket's code on one line of `dedupe.txt`:
         that is how the pages link it (`lib/boards.ts` `filedQuestions`). An older batch that carries the question
-        without naming its Q-id is linked in `question-status.json` instead (`"state": "filed", "codes": ["DRA…"]`). A question no row fails on is still filed
-        when the run cannot determine it: the filing rule follows the question list, not only the Fail (question)
-        rows.
+        without naming its Q-id is linked in `question-status.json` instead (`"state": "filed", "codes": ["DRA…"]`). Only actual defects and historical filings use this outcome.
      3. **Not reached:** its rows were Blocked or not in this phase (a question with no row at all gets one now,
-        in the next draft: `analysis.md`, *Every Open question gets an observing row*): `"state": "not-reached"` with the reason. It
-        stays open for the next run and is the only kind that may. One that must be filed but needs a check first is
+        in the next draft: `analysis.md`, *PM decisions and device questions*): `"state": "not-reached"` with the reason. It
+        stays open for the next run. One that must be filed but needs a check first is
         `"state": "to-file"` with what is missing; it stays open, flagged, until it is filed.
      Settled questions (determined or filed) leave the Cases page's question list for its closed 「Settled」 list.
      The Dashboard's Questions figure counts only what is neither answered nor filed, so after a full run it should
-     be 0 or the not-reached ones.
+     include any pending KC decisions alongside device checks still to be reached.
+     **The list in `report.md` is generated (2026-12-15):** `run-log.ts <run dir> report-tables --write` writes the
+     `## Open questions` table, one line per question of `requirements.md` and `question-status.json` with its
+     outcome and eBug, and `run-log.ts <run dir> finish` fails while a question has none (`run.md` › *A run is
+     finished when the check passes*). Counts alone (「18 determined, 5 filed」) are not the list.
    - the rule is written for the screen, state and entry path in the Repro steps; when the row's own path could not
      be reached, the row is Blocked (test-data) — never a finding on a nearby screen or a substitute flow;
    - **only the named Design source (user, 2026-11-11):** when the user names the Design page or
@@ -120,3 +120,13 @@ controls, and the `decision` entries (Won't Fix, NAB, PM rulings) that make a fi
    TR, build, attachments on the page), write `filed_bugcodes.json` / `.md` (`ecl_if3.py export-filing`), rebuild the
    review page with the BugCodes, and add one line per batch to the run plan's Log. Existing same-OS tickets are
    never commented on (they stay in `dedupe.txt`).
+
+**At a phase wrap-up, each step above is recorded (2026-12-15).** `run-log.ts <run dir> wrapup ebug-drafts done`
+after step 1 (also when the run has no new finding and the batch has 0 entries), `wrapup ebug-dedupe done` after
+step 3, `wrapup ebug-review-page done` after step 4's look at 600 px, `wrapup questions done` once every question
+has its outcome. Each observation gets its outcome as the reconciliation maps it (`run-log.ts <run dir> observe
+<O-n> --outcome ebug "<ISS id>"`, `ticket "<code>"` for one in `dedupe.txt`, or the kind that fits: `run.md` run
+step 5). A step that could not be done is recorded `not-done "<what stopped it>"`: the dedupe command a
+permission refused, the review page that could not be opened in a browser. The wrap-up then ends with
+`run-log.ts <run dir> report-tables --write` and `run-log.ts <run dir> finish` (`run.md` › *A run is finished when
+the check passes*).

@@ -1,0 +1,31 @@
+# A55 TC-088/091/094 after editor return. Check the latest reel and ledger. $1 evidence prefix.
+tap 80 169
+wait 2
+shot $1projects
+id iv_ai_magic
+wait 1
+lbl My Artwork
+wait 2
+expect Reel Creator
+shot $1art
+tap 186 1000
+wait 2
+expect Travel Recap
+shot $1group
+id btnBack
+wait 1
+id layout_premium
+wait 1
+shot $1mine
+id credit_point_textview
+waitfor Details --timeout 8
+lbl Details
+wait 2
+shot $1ledger
+back
+wait 1
+back
+wait 1
+id layout_project
+wait 1
+shot $1project

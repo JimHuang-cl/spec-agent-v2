@@ -1,0 +1,13 @@
+{
+  "links": [
+    {
+      "board": "pm-recent-task", "at": [941, 3177], "node": "", "text": "Tool bar 表單有更新",
+      "target": "library/pdr/knowledge/sources/2026-11-26-toolbar-sheet (Google Sheet gid 1828286303, rows 67:75)",
+      "label": "Toolbar sheet", "read": "2026-12-22",
+      "items": [
+        { "label": "Global Toolbar › Audio", "text": "AI Music Generator is a tool of the Global Toolbar › Audio panel." },
+        { "label": "Global Toolbar › AI Magic", "text": "AI Music Generator is a tool of the Global Toolbar › AI Magic panel." }
+      ]
+    }
+  ]
+}

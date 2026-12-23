@@ -1,0 +1,64 @@
+{
+  "_note": "What was said about each bug that escaped a release: why it was missed (case: no case covered it; agent: a case covered it and the run missed it; scope: outside what the table tests) and the table that should have caught it; where it came from when eCL does not show it (source: cs, forum, qa = found by QA after the GM, or none = not an escape); where its fix went (fix: hotfix, later, open); and, for a bug added by hand, the version it escaped. summaries: what users reported on each version, written by an agent from the bugs in codes. Set on the Dashboard's Released versions tab or with scripts/quality.ts.",
+  "summaries": {
+    "20.16.1": {
+      "en": "One report: AI Enhance stopped with a “cost credit change” error.",
+      "zh": "一則回報：使用 AI Enhance 時出現「cost credit change」錯誤。",
+      "codes": [
+        "PHI262609P0001"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:04.087Z"
+    },
+    "20.14.1": {
+      "en": "One report: advanced AI Enhance takes about a minute with no way to leave the page, so the app looked stuck.",
+      "zh": "一則回報：進階 AI Enhance 約需一分鐘且無法離開頁面，看起來像是 app 卡住。",
+      "codes": [
+        "PHI262606-0088"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:04.087Z"
+    },
+    "20.13.0": {
+      "en": "Two small usability reports: the photo picker did not remember where the user last was, and the phone locked itself while recording the screen.",
+      "zh": "兩張都是較小的使用體驗問題：選照片時沒有記住上次的位置，以及螢幕錄影時手機自動鎖定。",
+      "codes": [
+        "PHI262605-0049",
+        "PHI262605-0056"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:04.087Z"
+    },
+    "20.11.0": {
+      "en": "The app hung on an iPad when entering Image to Video, photos in two Collage templates were stacked in the wrong order, and Live Elements thumbnails overlapped.",
+      "zh": "在 iPad 進入 Image to Video 時 app 卡住；兩個 Collage 範本的照片圖層順序不正確；Live Elements 的縮圖重疊。",
+      "codes": [
+        "PHI262603-0018",
+        "PHI262603-0029",
+        "PHI262603-0084"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:04.087Z"
+    },
+    "20.10.0": {
+      "en": "Fonts appeared twice in the favorites list after a restart, and photo details (EXIF) were lost when a photo was shared from another gallery app.",
+      "zh": "重新啟動後，最愛字型清單出現重複字型；從其他相簿 app 分享照片時，EXIF 資訊遺失。",
+      "codes": [
+        "PHI262602-0009",
+        "PHI262602-0010"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:04.087Z"
+    },
+    "20.9.0": {
+      "en": "One report: some long-time users could not tell how to open the album list in the new photo picker.",
+      "zh": "一則回報：部分舊使用者不知道如何在新的選照片畫面展開相簿清單。",
+      "codes": [
+        "PHI262601-0001"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:04.087Z"
+    }
+  },
+  "tags": {}
+}

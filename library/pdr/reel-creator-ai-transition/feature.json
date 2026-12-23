@@ -5,5 +5,11 @@
     "toast": "Toast|toast for",
     "credit": "CreditSystemManager|credit=|refund|returned",
     "timing": "(creativereel|creative_reel|aitransition|ai_transition|reelcreator)"
+  },
+  "owners": {
+    "android": [
+      "Ethan",
+      "Allen"
+    ]
   }
 }

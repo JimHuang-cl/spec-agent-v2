@@ -1,0 +1,23 @@
+# Replay flow R7-k-03: TC-248 … TC-249 (2 rows: TC-248, TC-249), the commands that passed them in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-248
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+lbl Continue
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,content,edit_mode_selector_layout,editor_preview_screen,effect_adjust_view_switcher,etv_input,first_mode_btn,first_mode_btn_icon,first_mode_btn_text,fragment_container,ic_arrow,item_tts,iv_back,iv_credit,iv_history,iv_tts_thumbnail,layout_credit,layout_tts,mode_main_layout,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,second_mode_btn,second_mode_btn_icon,second_mode_btn_text,sub_title_view,sv_input,text_edit_area,tts_style,tv_character_count,tv_clear,tv_credit,tv_credit_hint,tv_estimated_time,tv_generate,tv_select_voice,tv_step,tv_title,tv_tts_language,tv_tts_name,tv_voice_hint,view_input,water_mark_preview_view
+id iv_back
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+id iv_back
+shot TC-248-replay-1 --settle
+shot TC-248-replay-2 --settle
+case TC-249
+page action_bar_root,adjustable_parameter_block,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_add_music,btn_fullScreen,btn_home,btn_play,btn_redo,btn_save_menu,btn_setting,btn_timeline_expander,btn_timeline_expander_hz_bottom,btn_timeline_expander_hz_top,btn_undo,color_dropper_roi_view,container_of_tracks,container_timeline_expander,content,dummy_seekbar_view,edit_action_bar,editor_control_movie_view_left_anchor_view,editor_preview_screen,effect_adjust_view_switcher,fragment_audio_ducking_tutorial,fragment_container_font,fragment_container_shift_or_push_clips,header_container_of_not_main,ic_popup,icon,icon_import_vp_pinned,intro_video_entry,intro_video_icon,intro_video_text,item_view_beat_dot,item_view_border,item_view_thumbnail_view,item_view_type_icon,iv_add_music,label,layout_editor_actual_view,layout_editor_all,layout_import_vp_pinned,layout_timeline_container,layout_timeline_expander,layout_timeline_header,libraryEntryList,master_mute_entry,master_mute_icon,master_mute_text,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,outro_video_entry,outro_video_icon,outro_video_text,playActionBar,playingTime
+lbl "AI Magic"
+page icon,label,recycler_view
+lbl "Talking Avatar"
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+back
+shot TC-249-replay-1 --settle
+shot TC-249-replay-2 --settle

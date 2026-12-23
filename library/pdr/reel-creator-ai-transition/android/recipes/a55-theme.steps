@@ -1,0 +1,27 @@
+# A55 first preview of a shelf. $1 prefix. Read the first six names and check for a seventh.
+shot $1a
+els tv_name
+drag 540 1900 540 400 360
+wait 0.6
+shot $1b
+els tv_name
+drag 540 1900 540 400 360
+wait 0.6
+shot $1c
+els tv_name
+drag 540 1900 540 400 360
+wait 0.6
+shot $1d
+els tv_name
+drag 540 1900 540 400 360
+wait 0.6
+shot $1e
+els tv_name
+drag 540 1900 540 400 360
+wait 0.6
+shot $1f
+els tv_name
+drag 540 1900 540 400 360
+wait 0.6
+shot $1g
+els tv_name

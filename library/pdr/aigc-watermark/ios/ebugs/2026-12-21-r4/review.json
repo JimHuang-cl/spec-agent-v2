@@ -1,0 +1,16 @@
+{
+ "tr": "TR261217-0035",
+ "build": "190163",
+ "trNote": "TR261217-0035 is 16.9.0.190163 (Deluxe), the build this run tested (REQ-040); confirm before filing.",
+ "lede": "Three cards from the R4 full run on PDR-I 16.9.0 (190163), iPhone Air, C2PA metadata only, in the current run format. Every saved AI result again carries one CyberLink manifest. The songs' Google manifest is DRI261900P0004 (NAB) and the AI Anime charge DRI261900P0007 (carried). R3's two cards (ISS-AWA-40, ISS-AWA-41) are still unfiled in their own batch.",
+ "why": {
+  "ISS-AWA-47": "RD, Functional S2: a Text to Image that ends in Error after ~12 min keeps its 3 credits; the ledger was re-read 59 h later at the wrap-up and still has no refund row.",
+  "ISS-AWA-48": "RD, Functional S3: when the AI Cartoon safety check fails on the server (verdict=checkFailed), the user is told the photo may violate the Terms; the same press later passes.",
+  "ISS-AWA-49": "RD, Functional S3: ‹ on Text to Image opened from a result page's You might also like lands on Launcher Home (2/2)."
+ },
+ "related": {
+  "ISS-AWA-47": "TC-250; KP-007; ledger reads ledger/TC-250-*.json.",
+  "ISS-AWA-48": "O-14; KP-279; DRI261885-0029 and DRI261900P0006 (other causes).",
+  "ISS-AWA-49": "O-8; R-061 (Rule 12)."
+ }
+}

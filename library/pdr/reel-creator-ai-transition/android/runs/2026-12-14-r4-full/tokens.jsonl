@@ -1,0 +1,11 @@
+{"id":"msg_011Ci1NnNwqd5YfHKSrvX7m1","ts":"2026-12-14T09:24:34.697Z","model":"claude-fable-5-2","input":2,"cacheWrite":90424,"cacheRead":0,"output":648}
+{"id":"msg_011Ci1No25VyySSsbw4CXonB","ts":"2026-12-14T09:24:39.169Z","model":"claude-fable-5-2","input":2,"cacheWrite":3520,"cacheRead":90424,"output":388}
+{"id":"msg_011Ci1NoHAMVzuEgLoPhRZFV","ts":"2026-12-14T09:24:44.743Z","model":"claude-fable-5-2","input":2,"cacheWrite":10010,"cacheRead":93944,"output":549}
+{"id":"msg_011Ci1Noh24BdtgAoDEaYyok","ts":"2026-12-14T09:24:49.224Z","model":"claude-fable-5-2","input":2,"cacheWrite":11813,"cacheRead":103954,"output":459}
+{"id":"msg_011Ci1Np2AEsgN4LoRESQs1R","ts":"2026-12-14T09:24:58.477Z","model":"claude-fable-5-2","input":2,"cacheWrite":3774,"cacheRead":115767,"output":903}
+{"id":"msg_011Ci1NphvQTRk3Apazrve7v","ts":"2026-12-14T09:25:07.694Z","model":"claude-fable-5-2","input":2,"cacheWrite":1829,"cacheRead":119541,"output":910}
+{"id":"msg_011Ci1NqPFmqPE2CrChsDYow","ts":"2026-12-14T09:25:21.376Z","model":"claude-fable-5-2","input":2,"cacheWrite":2507,"cacheRead":121370,"output":1195}
+{"id":"msg_011Ci1NrUW4nFJ3kKBpZbLbv","ts":"2026-12-14T09:25:43.714Z","model":"claude-fable-5-2","input":2,"cacheWrite":3281,"cacheRead":123877,"output":2052}
+{"id":"msg_011Ci1Nt3fPcAVZSq3Lgh7yy","ts":"2026-12-14T09:25:51.079Z","model":"claude-fable-5-2","input":2,"cacheWrite":4598,"cacheRead":127158,"output":655}
+{"id":"msg_011Ci1NtaW2YRtJS7ZEa6nhU","ts":"2026-12-14T09:26:05.497Z","model":"claude-fable-5-2","input":2,"cacheWrite":2342,"cacheRead":131756,"output":1214}
+{"id":"msg_011Ci1NueFHYFuwNi5xW4ifX","ts":"2026-12-14T09:26:21.530Z","model":"claude-fable-5-2","input":2,"cacheWrite":1275,"cacheRead":134098,"output":1599}

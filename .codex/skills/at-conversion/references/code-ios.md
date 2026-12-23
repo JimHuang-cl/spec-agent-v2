@@ -1,6 +1,7 @@
 # Writing the AT code: iOS (the recorder suite)
 
-The target is an iOS AT repo of the `recorder` framework: a recorder that drives a real iPhone through
+For an iOS table of a product whose iOS AT suite is of the `recorder` framework (`product.json` ›
+`at.ios[].framework`); a `pom-chain` iOS suite is written from `code-pom-chain-ios.md`. The target is an iOS AT repo of the `recorder` framework: a recorder that drives a real iPhone through
 WebDriverAgent and exports each recording as a ready-to-run pytest file (Appium XCUITest, ReportPortal). Which repo
 it is for a product, its app id, phone and shared element ids: the product's profile
 (`library/<product>/profile/at-conversion.ios.md`) and `product.json` › `at.ios`. What follows is how its tests are

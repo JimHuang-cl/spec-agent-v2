@@ -1,0 +1,88 @@
+Before the Sale (until Dec 10)
+	Launch AP → Enter launcher
+	Check the launch → No sale interstitial popped up
+	Check the IAP icon → The regular IAP icon shows
+	Check the countdown bubble → No countdown bubble shows
+	Tap the IAP icon → Enter IAP page
+	Check the Monthly plan → Show only the regular price 'NT$199/month'
+Xmas Sale (Dec 11 to 24)
+	Launch AP → Enter launcher
+	Check the IAP icon → The sale IAP icon replaces the regular one
+	Check the countdown bubble → No countdown bubble shows
+	Tap the IAP icon → Enter IAP page
+	Check the Monthly plan → Show the regular price above the sale price
+	Check the sale price → 15% below the regular price
+	Check the Yearly plan → Show the regular price 'NT$650/year'
+	Check the tag of the Yearly plan → Show 'SAVE …%'
+	Tap the Monthly plan → The button reads 'Continue' with the sale price
+	Tap 'Continue' → Pop up Google Play sheet of a monthly subscription
+	Check the price on Google Play sheet → Same as the sale price
+	Check the log of the purchase → Name SKU 'monthly_subscription_2026_xmas_newyear'
+	Tap Back to close Google Play sheet without buying → Back to IAP page
+	Tap close button of IAP page → Back to launcher
+	Tap 'Mine'
+	Tap 'Buy Now' of 'My Credits' → Enter Credit IAP page
+	Check the offer card → Show the Santa bonus tag
+	Tap the regular 500-credit pack → The button reads 'Get 500 Credits for …'
+	Tap the offer card → The button names 500 credits and the price of the card
+	Check the price of the offer → 20% below the regular 500-credit pack
+	Tap the purchase button → Pop up Google Play sheet with the price of the card
+	Check the log of the credit purchase → Name SKU 'phd_500_credit_freeuser_summer_sale'
+	Tap Back to close Google Play sheet without buying (credits) → Back to Credit IAP page
+Xmas Sale Last 72 Hours (Dec 24 midnight)
+	Launch AP → Enter launcher
+	Check the countdown bubble → No countdown bubble shows
+	Stay on launcher until 2026-12-25 00:00:00 → A countdown bubble shows
+	Check the countdown → '72:00:00' or just under it
+Xmas Sale as a Paid User (Dec 25 to 27)
+	Launch AP
+	Set 'Set to subscriber' on in the debug dialog of 'About'
+	Launch AP again → Enter launcher
+	Check the launch → No sale interstitial popped up
+	Check the IAP icon → No sale IAP icon
+	Check the countdown bubble → No countdown bubble shows
+	Tap 'Mine' → Show 'Hello VIP!'
+	Set 'Set to subscriber' off in the debug dialog of 'About'
+	Launch AP again
+	Tap 'Mine' after the switch is off → 'Hello VIP!' is gone
+NY Sale (Dec 28 to Jan 2)
+	Launch AP → Enter launcher
+	Check the IAP icon → The sale IAP icon replaces the regular one
+	Check the countdown bubble → No countdown bubble shows
+	Tap the IAP icon → Enter IAP page
+	Check the Monthly plan → Show the regular price above the sale price
+	Tap close button of IAP page → Back to launcher
+	Tap 'Mine'
+	Tap 'Buy Now' of 'My Credits' → Enter Credit IAP page
+	Check the offer card → Show 'Year End Sale'
+	Check the tag of the Xmas Sale → No Santa bonus tag
+	Tap the offer card → The button reads 'Get 500 Credits for NT$2090', the price of the Xmas Sale
+NY Sale Last 72 Hours (Jan 2 midnight)
+	Launch AP → Enter launcher
+	Check the IAP icon → The sale IAP icon shows
+	Check the countdown bubble → No countdown bubble shows
+	Stay on launcher until 2027-01-03 00:00:00 → A countdown bubble shows
+	Check the countdown → '72:00:00' or just under it
+NY Sale as a Paid User (Jan 3 to 5)
+	Launch AP
+	Set 'Set to subscriber' on in the debug dialog of 'About'
+	Launch AP again → Enter launcher
+	Check the launch → No sale interstitial popped up
+	Check the IAP icon → No sale IAP icon
+	Check the countdown bubble → No countdown bubble shows
+	Tap 'Mine' → Show 'Hello VIP!'
+	Set 'Set to subscriber' off in the debug dialog of 'About'
+	Launch AP again
+	Tap 'Mine' after the switch is off → 'Hello VIP!' is gone
+After the Sale (from Jan 6)
+	Launch AP → Enter launcher
+	Check the launch → No sale interstitial popped up
+	Check the IAP icon → The regular IAP icon shows
+	Check the countdown bubble → No countdown bubble shows
+	Tap the IAP icon → Enter IAP page
+	Check the Monthly plan → Show only the regular price 'NT$199/month'
+	Tap close button of IAP page → Back to launcher
+	Tap 'Mine'
+	Tap 'Buy Now' of 'My Credits' → Enter Credit IAP page
+	Check the packs → The regular packs are listed
+	Check the sale packs → No discount pack of the sale

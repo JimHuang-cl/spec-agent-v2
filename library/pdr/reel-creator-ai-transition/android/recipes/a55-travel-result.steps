@@ -1,0 +1,33 @@
+# A55, TC-084/088/091/094. First Travel Recap View at y≈670. $1 evidence prefix. End on entry.
+expect View
+record start
+tap 912 670 --on View
+waitfor Quick actions --timeout 30
+shot $1result
+id iv_play
+wait 2
+shot $1play
+wait 3
+shot $1move
+record stop $1-play
+back
+wait 1
+expect Quick actions
+id iv_back
+waitfor Select
+shot $1list
+id btnBack
+waitfor Generate
+shot $1balance
+id iv_back
+wait 1
+shot $1pickback
+tap 79 157
+wait 1
+shot $1previewback
+tap 79 157
+waitfor Transitions --timeout 10
+shot $1home
+id iv_back
+wait 2
+shot $1return

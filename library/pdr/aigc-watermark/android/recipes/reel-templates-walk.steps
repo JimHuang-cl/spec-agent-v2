@@ -1,0 +1,76 @@
+# DRAFT, not yet played on a phone: 73 commands that 4 rows of 2026-12-18-r7-full sent in this order
+# (TC-196, TC-198, TC-204, TC-210), as TC-196 sent them. Written by scripts/recipes.ts.
+# Before its first use: say here where it starts and ends, and put $1… where a row's own value stands.
+tap 214 1076 --on image_template_card
+waitfor Use --timeout 10
+lbl Use
+waitfor "Add Media" --timeout 10
+tap 199 1095 --on source_image_view
+waitfor Generate --timeout 10
+id iv_back
+waitfor "Add Media" --timeout 8
+id top_toolbar_back
+waitfor Use --timeout 8
+id iv_back
+waitfor Cinematic --timeout 8
+tap 585 1076 --on image_template_card
+waitfor Use --timeout 10
+lbl Use
+waitfor "Add Media" --timeout 10
+tap 199 1095 --on source_image_view
+waitfor Generate --timeout 10
+id iv_back
+waitfor "Add Media" --timeout 8
+id top_toolbar_back
+waitfor Use --timeout 8
+id iv_back
+waitfor Cinematic --timeout 8
+tap 930 1076 --on image_template_card
+waitfor Use --timeout 10
+lbl Use
+waitfor "Add Media" --timeout 10
+tap 199 1095 --on source_image_view
+waitfor Generate --timeout 10
+id iv_back
+waitfor "Add Media" --timeout 8
+id top_toolbar_back
+waitfor Use --timeout 8
+id iv_back
+waitfor Cinematic --timeout 8
+drag 1000 1076 100 1076
+tap 146 1076 --on image_template_card
+waitfor Use --timeout 10
+lbl Use
+waitfor "Add Media" --timeout 10
+tap 199 1095 --on source_image_view
+waitfor Generate --timeout 10
+id iv_back
+waitfor "Add Media" --timeout 8
+id top_toolbar_back
+waitfor Use --timeout 8
+id iv_back
+waitfor Cinematic --timeout 8
+tap 495 1076 --on image_template_card
+waitfor Use --timeout 10
+lbl Use
+waitfor "Add Media" --timeout 10
+tap 199 1095 --on source_image_view
+waitfor Generate --timeout 10
+id iv_back
+waitfor "Add Media" --timeout 8
+id top_toolbar_back
+waitfor Use --timeout 8
+id iv_back
+waitfor Cinematic --timeout 8
+tap 866 1076 --on image_template_card
+waitfor Use --timeout 10
+lbl Use
+waitfor "Add Media" --timeout 10
+tap 199 1095 --on source_image_view
+waitfor Generate --timeout 10
+id iv_back
+waitfor "Add Media" --timeout 8
+id top_toolbar_back
+waitfor Use --timeout 8
+id iv_back
+waitfor Cinematic --timeout 8

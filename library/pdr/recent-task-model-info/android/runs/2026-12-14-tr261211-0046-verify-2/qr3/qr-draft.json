@@ -1,0 +1,92 @@
+{
+  "tr": "TR261211-0046",
+  "product": "PowerDirector Mobile for Android",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/14",
+  "version": "17.0.0",
+  "build": "2612111",
+  "buildDay": "1211",
+  "os": "Android 15",
+  "env": {
+    "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+    "server": "Stage",
+    "account": "cltqauiap2@gmail.com (Pro)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612081",
+    "scope": "DRA262612P0097, held off QR261214-0030 until Instagram was installed on the phone (third round)"
+  },
+  "observations": [
+    "Reel Creator: the shared file is named 「ImageToVideo - Dec 14 - 1 - ….mp4」 although it is a Reel Creator result."
+  ],
+  "rows": [
+    {
+      "bug": "DRA262612P0097",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "with Instagram installed, Share to reads Shorts, YouTube, IG Reels, Instagram, Facebook, More; IG Reels hands the video to Instagram's Reels share",
+      "images": [
+        "../screenshots/17.0.0.2612111_DRA262612P0097_share_to_with_instagram.png",
+        "../screenshots/17.0.0.2612111_DRA262612P0097_ig_reels_targets.png",
+        "../screenshots/17.0.0.2612111_DRA262612P0097_ig_reels_handoff.png",
+        "../screenshots/17.0.0.2612111_DRA262612P0097_share_to_no_instagram.png"
+      ],
+      "logs": [
+        "../logs/17.0.0.2612111_DRA262612P0097_log.txt"
+      ]
+    }
+  ],
+  "uploaded": {
+    "DRA262610P0388": [
+      "17.0.0.2612111_DRA262610P0388_chat_card_failed_scenes.png",
+      "17.0.0.2612111_DRA262610P0388_scene1_message.png",
+      "17.0.0.2612111_DRA262610P0388_details.png",
+      "17.0.0.2612111_DRA262610P0388_log.txt"
+    ],
+    "DRA262610P0415": [
+      "17.0.0.2612111_DRA262610P0415_storyboard_failed_bottom.png",
+      "17.0.0.2612111_DRA262610P0415_scene1_message.png",
+      "17.0.0.2612111_DRA262610P0415_details.png",
+      "17.0.0.2612111_DRA262610P0415_log.txt"
+    ],
+    "DRA262611P0080": [
+      "17.0.0.2612111_DRA262611P0080_banner.png",
+      "17.0.0.2612111_DRA262611P0080_result_playing.png",
+      "17.0.0.2612111_DRA262611P0080_original_playing.png",
+      "17.0.0.2612111_DRA262611P0080_log.txt"
+    ],
+    "DRA262612P0090": [
+      "17.0.0.2612111_DRA262612P0090_zero_picked.png",
+      "17.0.0.2612111_DRA262612P0090_one_of_six.png",
+      "17.0.0.2612111_DRA262612P0090_six_of_six.png",
+      "17.0.0.2612111_DRA262612P0090_limit_toast.png"
+    ],
+    "DRA262612P0092": [
+      "17.0.0.2612111_DRA262612P0092_open_frames.jpg"
+    ],
+    "DRA262612P0093": [
+      "17.0.0.2612111_DRA262612P0093_first_frames.jpg",
+      "17.0.0.2612111_DRA262612P0093_processing_at_once.png"
+    ],
+    "DRA262612P0094": [
+      "17.0.0.2612111_DRA262612P0094_1308_7min_half.png",
+      "17.0.0.2612111_DRA262612P0094_1311_7min_half.png",
+      "17.0.0.2612111_DRA262612P0094_1312_done.png",
+      "17.0.0.2612111_DRA262612P0094_log.txt"
+    ],
+    "DRA262612P0099": [
+      "17.0.0.2612111_DRA262612P0099_result_page.png",
+      "17.0.0.2612111_DRA262612P0099_microcinema_attached.png",
+      "17.0.0.2612111_DRA262612P0099_paperplay_attached_0.3MB.png"
+    ],
+    "DRA262612P0097": [
+      "17.0.0.2612111_DRA262612P0097_share_to_with_instagram.png",
+      "17.0.0.2612111_DRA262612P0097_ig_reels_targets.png",
+      "17.0.0.2612111_DRA262612P0097_ig_reels_handoff.png",
+      "17.0.0.2612111_DRA262612P0097_share_to_no_instagram.png",
+      "17.0.0.2612111_DRA262612P0097_log.txt"
+    ]
+  }
+}

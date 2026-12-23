@@ -1,0 +1,34 @@
+# Samsung SM-A5360 (A53, 1080 × 2400): from the Launcher Home (English, Stage) open Reel Creator, Paper Play (first
+# Trending card, Photos & Videos 1:00) and Add Media, pick four 5-s clips and six photos (the steps of pick-4clips-6photos-a53.steps, a recipe cannot call another;
+# album 「rc-opus」, Date / Descending) and go to the preview page. Ends there, nothing generated.
+# Written 2026-12-16 (R4-d, TC-057 – TC-063) on 17.0.0 (2612151).
+lbl Reel Creator
+waitfor image_template_card --timeout 20
+wait 2
+tap 214 650 --on image_template_card
+waitfor tv_use --timeout 15
+wait 1
+expect Paper Play
+tap 916 2064 --on tv_use
+waitfor album_area --timeout 15
+wait 1
+id video_switch
+wait 2
+fingerdrag 540 1500 540 800
+wait 2
+tap 540 1140
+tap 880 1140
+tap 200 1480
+tap 540 1480
+id photo_switch
+wait 2
+tap 200 800
+tap 540 800
+tap 880 800
+tap 200 1140
+tap 540 1140
+tap 880 1140
+expect 10/40 files · Video 00:20
+lbl Next
+waitfor reelCreatorPreviewGenerateLabel --timeout 15
+wait 3

@@ -1,0 +1,79 @@
+# Replay flow R7-k-04: TC-251 … TC-255 (4 rows: TC-251, TC-252, TC-254, TC-255), the commands that passed them in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-251
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id btn_trim
+shot TC-251-replay-1 --settle
+shot TC-251-replay-2 --settle
+case TC-252
+page action_bar_root,content
+tap 540 1970 --on action_bar_root
+page action_bar_root,content
+tap 78 1305 --on action_bar_root
+page action_bar_root,content
+tap 540 1970 --on action_bar_root
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id btn_voice_changer
+shot TC-252-replay-1 --settle
+page action_bar_root,content
+tap 333 1513 --on action_bar_root
+page action_bar_root,content
+tap 569 1513 --on action_bar_root
+page action_bar_root,content
+tap 742 1513 --on action_bar_root
+shot TC-252-replay-2 --settle
+page action_bar_root,content
+tap 112 1513 --on action_bar_root
+page action_bar_root,content
+tap 135 1765 --on action_bar_root
+shot TC-252-replay-3 --settle
+page action_bar_root,content
+tap 55 1385 --on action_bar_root
+shot TC-252-replay-4 --settle
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+tap 870 1820 --on waveform_scroll_view
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+tap 870 1820 --on waveform_scroll_view
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id tv_voice
+shot TC-252-replay-5 --settle
+page action_bar_root,content
+tap 78 1370 --on action_bar_root
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id layout_credit
+page action_bar_root,btn_back,btn_buy_more_credit,btn_detail,claim_daily_bonus_button,content,credit_icon,credit_info_icon,credit_info_title,credit_point_textview,daily_bonus,daily_bonus_description,daily_bonus_title,expiring_credit_in_7_days,fl_paid_thumbnail_container,fragment_container,info_separate_line,iv_paid_thumbnail,subscribed_user_bg,top_bar_area,txtSubscriberBenefitDetail,txtSubscriberBenefitTitle
+back
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_history_red_dot,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id iv_history
+page action_bar_root,btnBack,btnHome,btnMultiselect,btn_action,btn_action_container,content,create_time,hint,iv_media_type,recent_task_title,style_name,task_area,task_recycler_view,thumbnail_background,thumbnail_icon,video_thumbnail
+back
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id iv_back
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+id iv_info
+page action_bar_root,content,cv_main,iv_avoid,iv_close,iv_recommend,line_avoid,line_recommendation,ll_avoid,ll_recommendation,sv_avoid,sv_recommendation,tv_avoid,tv_avoid_description,tv_avoid_name,tv_recommend_name,tv_recommendation,tv_recommendation_description
+id iv_close
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+tap 666 1820 --on card_view
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+tap 401 1820 --on card_view
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+lbl Continue
+shot TC-252-replay-6 --settle
+case TC-254
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_generate,btn_trim,btn_voice_changer,content,editor_preview_screen,effect_adjust_view_switcher,fragment_container,iv_back,iv_credit,iv_history,iv_icon,iv_preview,layout_credit,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,preview_control_view,sub_title_view,tv_credit,tv_credit_hint,tv_generate,tv_preview,tv_step,tv_title,tv_voice,voice_edit_area,voice_item,water_mark_preview_view,waveform_container,waveform_play_head,waveform_preview_area,waveform_scroll_view
+id iv_back
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+id iv_back
+shot TC-254-replay-1 --settle
+shot TC-254-replay-2 --settle
+case TC-255
+page action_bar_root,adjustable_parameter_block,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_delete,btn_fullScreen,btn_home,btn_pin,btn_pin_img,btn_play,btn_redo,btn_save_menu,btn_session_back,btn_session_back_icon,btn_session_switcher,btn_setting,btn_timeline_expander,btn_timeline_expander_hz_bottom,btn_timeline_expander_hz_top,btn_trim_indicator,btn_undo,color_dropper_roi_view,container_of_tracks,container_timeline_expander,content,dummy_seekbar_view,edit_action_bar,editor_control_movie_view_left_anchor_view,editor_preview_screen,effect_adjust_view_switcher,entry_list,fragment_audio_ducking_tutorial,fragment_container_font,fragment_container_shift_or_push_clips,header_container_of_not_main,ic_popup,icon,icon_import_vp_pinned,icon_switcher,intro_video_entry,intro_video_icon,intro_video_text,item_view_beat_dot,item_view_bg,item_view_border,item_view_editing_keyframes,item_view_non_editing_keyframes,item_view_thumbnail_view,item_view_title,item_view_type_icon,label,layout_editor_actual_view,layout_editor_all,layout_import_vp_pinned,layout_timeline_container,layout_timeline_expander,layout_timeline_header,libraryEntryList,master_mute_entry
+tap 299 2240 --on "Talking Avatar"
+page action_bar_root,btn_continue,card_view,content,cv_preview,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_add,iv_back,iv_history,iv_info,iv_play,iv_style,playerView,preview_area,rv_style,tv_step,tv_title,tv_try_it_now,view_is_selected
+back
+shot TC-255-replay-1 --settle
+shot TC-255-replay-2 --settle

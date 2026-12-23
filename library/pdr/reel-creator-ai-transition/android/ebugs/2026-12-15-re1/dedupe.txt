@@ -1,0 +1,3 @@
+# 2026-12-15 ecl_query.py dedupe, product 「PowerDirector Mobile for Android」: 213 candidates searched for 「Reel Creator」, 87 open on 17.0.0, all read by title against ISS-RCATRE1-01. No duplicate: no ticket about Memory Quest or a 「Photos & Videos」 reel leaving out a picked photo.
+# DRA262612P0131 (Assigned, RD, 2612041, [AIFound]) 「Selfie Shake shots do not follow the media order and skip photos」: not a duplicate, a fixed-count Transitions template (other credit feature and model, KP-189); related, for the reviewer to weigh before filing TC-058.
+# DRA262612P0089 (Assigned, RD) 「Unsupported-file conditions undefined」: not a duplicate (which files Add Media accepts); the colour-bar image was accepted, uploaded and charged.

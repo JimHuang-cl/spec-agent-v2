@@ -1,0 +1,16 @@
+DRA262612P0137	Only a Home row's first card plays; other cards stay on their cover	TC-013
+DRA262612P0083	No panel / counter / Next at 0 picks (「fixed in 2612101」 but still seen)	TC-027, TC-033
+DRA262612P0090	Panel reads 「N clips selected」, no (n/max)	TC-028, TC-029, TC-033
+DRA262612P0089	Q-11 No 「Unsupported File Format」 mask; refuse dialog after the tap	TC-034
+DRA262612P0093	New task card shows 「Retry」 before 「Processing…」	TC-052, TC-056
+DRA262612P0189	「Photos & Videos」 task card shows no time left and an empty bar	TC-062
+DRA262612P0097	「Share to」 lacks IG Reels / Instagram	TC-072, TC-076
+DRA262612P0099	Send Feedback attaches no result screenshot	TC-079
+DRA262612P0190	「Photos & Videos」 reel over the 5 min limit (793.3 s average in R4)	TC-080
+DRA262612P0087	Q-19 「Photos & Videos」 templates need 10 files (NAB)	TC-081
+DRA262612P0088	Q-21 Reel Creator first-layer on Photo / PIP Photo toolbars, not under Effects	TC-089, TC-092
+DRA262612P0115	Q-17 Language reads 「English (United States)」 (design check)	TC-047
+DRA262612P0191	Editor returns at 00:08–00:09 of 00:05 after Travel Recap	TC-088, TC-091, TC-094
+# Android Reel Creator title search and Memory Quest search 2026-12-14. No Memory Quest match. Full draft-based dedupe pending.
+# DRA262612P0131 also reported skipped photos, but concerns Selfie Shake (fixed-count Transition). Different template and media mode. Review scope before filing TC-058.
+# P0083/P0090/P0093/P0097/P0099 closed on Android 2612111 per comments. These are earlier 2612101 observations, no post-fix recurrence established.

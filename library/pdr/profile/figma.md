@@ -5,7 +5,7 @@ Read with `figma` (`node scripts/profile.ts pdr figma`). Where it differs from t
 - **Android view data from inside the app (user, 2026-11-04, REQ-085/086).** The debuggable build of the design
   check is the installed PowerDirector re-signed by `scripts/android-viewdump.ts prepare` (rdqe-spec-contract-agent's
   viewdump, copied with the user's approval); the first install replaces the app with an uninstall (data cleared)
-  only with `--yes-uninstall` once agreed. Tried on the SM-A5360 with 16.8.0 (2611021): the GDPR screen read
+  only with `--yes-uninstall` (covered by standing QA app reset approval). Tried on the SM-A5360 with 16.8.0 (2611021): the GDPR screen read
   「Welcome to⏎PowerDirector」 #FFFFFFFF 40.08 sp weight 800, 2 lines (`conformance-android.md`).
 - **Phone font scale.** The SM-A5360 is at font scale 1.1, so its texts wrap differently from Figma's (the check's
   `lines` note says so); design captures are taken at font scale 1.0 (`conformance-plan.md` §1).
@@ -17,5 +17,4 @@ Read with `figma` (`node scripts/profile.ts pdr figma`). Where it differs from t
 - **Shared screens.** The Launcher is shared with other features: their shortcut tiles with labels, the 「What's
   Trending」 section with its heading and the header of other features' buttons are traced `n/a: other feature: …`
   and left out of this feature's design check (`conformance-check.md` › *Only this feature's part of a shared screen*).
-- **Design pass run rules.** No reinstall on the QA iPhone (`preferences.md`, *Never uninstall PowerDirector on the
-  QA iPhone*).
+- **Design pass run rules.** Follow `preferences.md` › *QA app resets*.

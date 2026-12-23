@@ -1,0 +1,22 @@
+{
+ "tr": "TR261216-0056",
+ "build": "2612161",
+ "trNote": "TR261216-0056 reads 「17.0.0.2612161 (Deluxe) for CyberLink 6 Languages (R6)」 (ecl_query.py tr, 2026-12-18): the build the R6 run tested.",
+ "lede": "Six cards from the R6 full run on 17.0.0.2612161 (Samsung SM-A5560, Stage). Three are new: ISS-AWA-42 (Pro tab › My Artwork draws no Text to Image thumbnails, worked on 2611301), ISS-AWA-44 (a Video Edit by Chat result opened from its own task list has no Save) and ISS-AWA-45 (My AI Music shows several rows playing at once). Three are R5 drafts never reviewed that still reproduce: ISS-AWA-32, ISS-AWA-31 (Q-22) and ISS-AWA-17 (PM). The R5 AI Storytelling draft (ISS-AWA-33) and the HappyWan finding (O-10) are left off: the dedupe found DRA262612P0225 / P0140 and DRA262612P0226 / P0227 on the same OS. Every other failure is cited against an open Android ticket or dropped by a ruling (P0229, P0342).",
+ "why": {
+  "ISS-AWA-42": "RD, Functional (TC-368): new on 2612161; the AI Magic tab's My Artwork draws the same images, so the Pro tab's copy of the page fails to load them.",
+  "ISS-AWA-44": "RD, Functional (O-4): flow arrow 86-970 draws View → result page with Full Editor and Save; the task-list open of a landscape Kling O3 result drops Save (twice), My Artwork's open keeps it.",
+  "ISS-AWA-32": "RD, Functional (TC-126): the C2PA sheet says VoiceChangerV2 is CyberLink-signed; both voice files read 「No claim found」 while TTS, anime, cartoon and sketch files are signed.",
+  "ISS-AWA-45": "RD, Functional, S4 (O-14): two or three rows show the playing state at once; AI Music is outside the watermark tool list (KF-012), so drop it if out of scope.",
+  "ISS-AWA-31": "PM decision, Type UX (Q-22): the toolbar sheet lists Video Edit by Chat under Effects on the Video and PIP Video toolbars; the build has it as a first-layer button. Reel Creator's half is DRA262612P0088.",
+  "ISS-AWA-17": "PM decision, Functional: Jira PDRA-649 / REQ-007 say every result is signed, but the sheet and RD's scope note leave Music Generator out. Drop instead if P0229's Won't Fix is taken to cover it."
+ },
+ "related": {
+  "ISS-AWA-42": "TC-368. DRA262611P0351 (Pro tab margin) is another point.",
+  "ISS-AWA-44": "TC-114 (saved from My Artwork, Pass); KP-285.",
+  "ISS-AWA-32": "TC-126; TC-123 – TC-125, TC-127 Pass. Q-13 / DRA262611P0322 is the export's manifest, a different point.",
+  "ISS-AWA-45": "TC-343, TC-351, TC-359.",
+  "ISS-AWA-31": "TC-172, TC-178. DRA262611P0341 (Cancelled for AI Remove); DRA262612P0088 (Reel Creator, photo toolbars).",
+  "ISS-AWA-17": "TC-119, TC-343, TC-351, TC-359. DRA262611P0229 / P0222 Won't Fix; KF-008."
+ }
+}

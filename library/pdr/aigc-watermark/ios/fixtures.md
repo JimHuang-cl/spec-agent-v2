@@ -11,8 +11,12 @@ first segment; a new row that needs something new adds it here in the same draft
   `app-setup.ts <run dir> install 16.8.6 190051` (no uninstall). It ships the AI badge, the 「Remove AIGC Watermark」
   switch and the C2PA signing (the TR's RD note; REQ-027), so the tier and switch fixtures below are needed.
   (The metadata-only scope of REQ-024 was written for a 17.0.0 build that has not arrived.)
-- Device commands on this computer: `export APPIUM_URL=http://127.0.0.1:4725 SPEC_AGENT_V2_WDA_BUNDLE=com.qawork200.WebDriverAgentRunner`
-  (the iOS Appium server runs on port 4725; the WDA on this phone is signed as com.qawork200, team LR55RBG94F).
+- Device commands on this computer (2026-12-18, R3): `export APPIUM_URL=http://127.0.0.1:4724
+  SPEC_AGENT_V2_WDA_BUNDLE=com.ethanhsu7J4.WebDriverAgentRunner
+  SPEC_AGENT_V2_WDA_DERIVED=~/Library/Developer/Xcode/DerivedData/WebDriverAgent-spec-agent-v2-ethan`. Appium runs on
+  port 4724 (shared, never stop it). WDA is `com.ethanhsu7J4.WebDriverAgentRunner`, team 7J45438A72, built into that
+  DerivedData folder (re-signed 2026-12-18; profile expires 2026-12-25). The qawork200 certificates (team LR55RBG94F,
+  `com.qawork200.WebDriverAgentRunner`) are revoked: do not use them.
 - Tier: Launcher › Pink › ☰ › [0] IAP › status (Free / Pro / Pro+, KP-004); restore it after the tier rows. Never buy,
   never type a password.
 - Credits: about 150 generations for a full run (one per feature and per model the C2PA rows name, plus one

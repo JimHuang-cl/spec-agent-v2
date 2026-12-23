@@ -19,9 +19,31 @@ becomes one test file with one test function. A checklist section is exactly tha
 
 `at.ts checklist --platform ios` writes `at/checklist.xlsx` and `at/checklist.txt`.
 
+## A Page Object suite (`pom-chain` on iOS)
+
+Read from such a suite on 2026-12-15. Its tests are written **row for row from the Android team's sheets**: the
+suite keeps the workbook and a CSV export of each feature's sheet, and every test file names the sheet it follows.
+So the format is the Android one (`checklist-android.md`: the sheet's layout, `Launch AP` → `Enter launcher` first,
+UI names in double quotes, one action and one check per row), titled `<Product> iOS <Feature> Standard Functional
+Test`, and:
+
+| The checklist | The suite |
+|---|---|
+| a section: one continuous walk | one `Test_<section>_sft_ios` class in the feature's test file (`code-pom-chain-ios.md`) |
+| a row | one `test_NNN` method, the row as its docstring (`action → expected result`, UI names in single quotes) |
+| a `Check …` row | a method that only reads the screen, and is no link of the dependency chain |
+| Note: the spec agent v2 cases | the class docstring (`Cases: TC-001, TC-010`) |
+
+- **Word a row for what iOS shows**, not what the Android sheet says where the two differ (one press-and-hold
+  compare button instead of two buttons, no demo page before the picker): the table's iOS row and the run decide.
+- A class is relaunched by the fixture, but each section still starts with `Launch AP` → `Enter launcher` and ends
+  on the Launcher, so a section can run alone.
+- Sections may be long (the suite's own run to 100 rows and more): a failed action skips the rest of its class, so
+  keep a section to one entry's walk.
+
 ## The sheet
 
-**No iOS team sheet has been given as a sample** (2026-12-08). Until the user gives one, `checklist.xlsx` is laid
+**No iOS team sheet has been given as a sample for a recorder suite** (2026-12-08). Until the user gives one, `checklist.xlsx` is laid
 out as the Android team's sheet (`checklist-android.md`: title bar, `Step` / `Expected Result` / `Note`, a pink row
 per section, steps numbered from 1 in every section), titled `<Product> iOS <Feature> Standard Functional Test`.
 When the iOS team's sheet differs, ask for one sample, write its layout here, dated, and change `checklistSheet`

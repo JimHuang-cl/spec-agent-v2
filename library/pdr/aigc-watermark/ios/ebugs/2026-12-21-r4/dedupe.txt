@@ -1,0 +1,7 @@
+# iOS pool (PowerDirector Mobile for iOS), 2026-12-21: dedupe searched 384 (Text to Image) and 59 (AI Cartoon) candidates; 2 tickets open on 16.9.0 of 443 read against all three entries (DRI261894P0021 AI Mini Drama ledger names, DRI261901P0003 Text to Image forbidden words: neither covers them). Extra searches: refund (15), violate our Terms (2), You might also like (7), AI Sketch, Style Transfer, Veo. Same-OS tickets covering this run's rows:
+DRI261900P0004	AI Music Generator songs carry Google's C2PA manifest (NAB 2026-12-11: songs are not signed by the app by design; only a Timeline export is)	TC-117, TC-118, TC-310, TC-316, TC-322
+# DRI251697-0202	Text to Image result page back/home buttons black in Light Mode (Close, 15.7.0): colour, not the back target	O-8
+# DRI231543-0025	Shortcut Text to Image back from an image set skips history (Close, 13.0.0): another page; ISS-AWA-49 is new	O-8
+# DRI261880-0062	AI Art: leaving during generation forfeits credits (NewCreated, 16.7.0, PM): another tool and cause; ISS-AWA-47 is new	TC-250
+# DRI261885-0029	AI Sketch terms dialog when no usable subject (NewCreated, PM): another tool and cause; named on ISS-AWA-48	O-14
+# DRI261900P0006	AI Cartoon style timeout leaves the photo unchanged with no message (Assigned): timeout, not a failed check	O-14

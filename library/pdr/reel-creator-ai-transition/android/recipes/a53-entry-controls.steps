@@ -1,0 +1,29 @@
+# TC-083/087/090/093 A53. Reel Creator Home, Year-End second. $1 evidence prefix.
+shot $1home
+id iv_tutorial
+wait 1
+shot $1help
+id iv_close
+wait 1
+tap 204 1380
+wait 2
+expect Cover Story
+shot $1preview
+tap 518 926
+shot $1pause
+tap 520 926
+wait 1
+shot $1resume
+fingerdrag 100 2143 800 2143 12
+tap 959 1843
+shot $1mute
+tap 959 1843
+shot $1sound
+tap 916 2064
+wait 2
+id photo_switch
+wait 1
+tap 126 514
+lbl 00PDRa_Testing_Material
+wait 1
+shot $1grid

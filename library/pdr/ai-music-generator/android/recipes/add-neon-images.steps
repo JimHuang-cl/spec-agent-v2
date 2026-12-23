@@ -1,0 +1,11 @@
+# Adds the three neon night-city pictures (/sdcard/Pictures/neon-city, the newest photos) as reference images.
+# Starts: generator page with no reference image. Ends: generator page with 「Import Reference Image(3/10)」 and a screenshot $1.
+id layout_reference_image_empty
+wait 4
+# the first row of Add Media
+tap 198 830
+tap 540 830
+tap 880 830
+lbl Next
+waitfor "Import Reference Image(3/10)" --timeout 20
+shot $1

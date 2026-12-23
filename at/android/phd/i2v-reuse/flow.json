@@ -1,0 +1,758 @@
+{
+  "feature": "image_to_video",
+  "title": "Image to Video",
+  "scenario": {
+    "id": "G02_02_07",
+    "suite": "gai",
+    "sibling": "test_aPHD_SFT_Scenario_G02_02_07_image_to_video.py"
+  },
+  "classes": [
+    {
+      "title": "Reuse on prepared videos",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"AI Photos\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"My Artwork\"",
+          "expect": "Enter \"My AI Artwork\"",
+          "title": "Enter My AI Artwork"
+        },
+        {
+          "action": "Tap \"Video\" filter of \"Recent\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap video A in \"Recent\"",
+          "expect": "Enter \"Save & Share\" page",
+          "title": "Open Video from Recent",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Check the settings section (from \"Recent\")",
+          "expect": "Show \"Prompts & Settings\"",
+          "title": "Settings Section (Recent)",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Check the settings card (from \"Recent\")",
+          "expect": "Show \"Reuse\"",
+          "title": "Reuse Button (Recent)",
+          "cases": [
+            "TC-003"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Image to Video\" tab",
+          "expect": "\"Image to Video\" is selected",
+          "title": "Select Image to Video Tab"
+        },
+        {
+          "action": "Tap video A",
+          "expect": "Enter \"Save & Share\" page",
+          "title": "Open Video A",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check the settings section",
+          "expect": "Show \"Prompts & Settings\"",
+          "title": "Settings Section",
+          "cases": [
+            "TC-002",
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the model",
+          "expect": "Show \"Kling 2.6\"",
+          "title": "Card Model",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check \"Reuse\" in the card",
+          "expect": "At the right of the model, in the same row",
+          "title": "Reuse Beside Model",
+          "cases": [
+            "TC-002",
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the number of \"Reuse\"",
+          "expect": "Only one \"Reuse\" on the page",
+          "title": "Only One Reuse",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the duration chip",
+          "expect": "Show \"10s\"",
+          "title": "Duration Chip",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the quality chip",
+          "expect": "Show \"Pro\"",
+          "title": "Quality Chip",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the sound chip",
+          "expect": "Show \"Sound on\"",
+          "title": "Sound Chip",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the prompt of the card",
+          "expect": "Show the prompt of video A",
+          "title": "Card Prompt",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Tap \"Reuse\"",
+          "expect": "Enter \"Custom\" tab of \"Image to Video\"",
+          "title": "Reuse Video A",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check the toast after \"Reuse\"",
+          "expect": "Show \"Settings applied\"",
+          "title": "Settings Applied Toast",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check the model of the room",
+          "expect": "Show \"Kling 2.6\"",
+          "title": "Reused Model",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check \"Specify Video Start / End\"",
+          "expect": "It is Off",
+          "title": "Start End Off",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check \"Add your image\"",
+          "expect": "It is empty",
+          "title": "Image Is Empty",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check the prompt box",
+          "expect": "Show the prompt of video A",
+          "title": "Reused Prompt",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check the prompt counter",
+          "expect": "Show the length of the prompt (\"78/2,500\")",
+          "title": "Prompt Counter",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Scroll to the settings of the model",
+          "expect": ""
+        },
+        {
+          "action": "Check \"Duration\"",
+          "expect": "\"10\" is selected",
+          "title": "Reused Duration",
+          "cases": [
+            "TC-011"
+          ]
+        },
+        {
+          "action": "Check \"Video Quality\"",
+          "expect": "\"Pro\" is selected",
+          "title": "Reused Quality",
+          "cases": [
+            "TC-011"
+          ]
+        },
+        {
+          "action": "Check \"Generate Background Sound\"",
+          "expect": "\"On\" is selected",
+          "title": "Reused Sound",
+          "cases": [
+            "TC-011"
+          ]
+        },
+        {
+          "action": "Check the price on \"Generate\"",
+          "expect": "Show the credits",
+          "title": "Reused Price",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Tap credit button",
+          "expect": "Show the balance on \"My Credits\" page",
+          "title": "Credit Balance",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap \"Detail\"",
+          "expect": "Show \"Credits Details\"",
+          "title": "Credit Detail",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap back button twice",
+          "expect": ""
+        },
+        {
+          "action": "Tap back button of the room",
+          "expect": "Back to the \"Save & Share\" page of video A",
+          "title": "Back from Reused Room",
+          "cases": [
+            "TC-020"
+          ]
+        },
+        {
+          "action": "Go back to \"My AI Artwork\" (when \"Save & Share\" page shows)",
+          "expect": ""
+        },
+        {
+          "action": "Tap video B",
+          "expect": "Enter \"Save & Share\" page",
+          "title": "Open Video B",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the model of video B",
+          "expect": "Show \"Kling 2.5 Turbo\"",
+          "title": "Card Model (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the duration chip of video B",
+          "expect": "Show \"5s\"",
+          "title": "Duration Chip (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the quality chip of video B",
+          "expect": "Show the Standard quality",
+          "title": "Quality Chip (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the sound chip of video B",
+          "expect": "Show \"Sound off\"",
+          "title": "Sound Chip (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Tap \"Reuse\" of video B",
+          "expect": "The model of the room is \"Kling 2.5 Turbo\"",
+          "title": "Reused Model (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Scroll to the settings of the model",
+          "expect": ""
+        },
+        {
+          "action": "Check \"Duration\" of video B",
+          "expect": "\"5\" is selected",
+          "title": "Reused Duration (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check \"Video Quality\" of video B",
+          "expect": "\"Standard\" is selected",
+          "title": "Reused Quality (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check \"Generate Background Sound\" of video B",
+          "expect": "\"Off\" is selected",
+          "title": "Reused Sound (Video B)",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Tap back button of the room",
+          "expect": ""
+        },
+        {
+          "action": "Go back to \"My AI Artwork\" (when \"Save & Share\" page shows)",
+          "expect": ""
+        },
+        {
+          "action": "Tap video C",
+          "expect": "Enter \"Save & Share\" page",
+          "title": "Open Video C"
+        },
+        {
+          "action": "Tap \"Reuse\" of video C",
+          "expect": "Enter \"Custom\" tab of \"Image to Video\"",
+          "title": "Reuse Video C",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the toast after \"Reuse\" of video C",
+          "expect": "Show \"Settings applied\"",
+          "title": "Settings Applied Toast (Video C)",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check \"Specify Video Start / End\" of video C",
+          "expect": "It is On",
+          "title": "Start End On",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the start photo slot",
+          "expect": "Show \"Add a first frame image\"",
+          "title": "First Frame Is Empty",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the end photo slot",
+          "expect": "Show \"Add a last frame image\"",
+          "title": "Last Frame Is Empty",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the model of video C",
+          "expect": "Show \"Kling 3.0\"",
+          "title": "Reused Model (Video C)",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the prompt box of video C",
+          "expect": "Show the prompt of video C",
+          "title": "Reused Prompt (Video C)",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap credit button after two more \"Reuse\"",
+          "expect": "The balance is unchanged",
+          "title": "Balance Unchanged",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap \"Detail\" after two more \"Reuse\"",
+          "expect": "No new entry is listed",
+          "title": "No New Credit Entry",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap back button twice",
+          "expect": ""
+        },
+        {
+          "action": "Tap back button of the room",
+          "expect": ""
+        },
+        {
+          "action": "Go back to \"My AI Artwork\" (when \"Save & Share\" page shows)",
+          "expect": ""
+        },
+        {
+          "action": "Tap the Template video",
+          "expect": "Enter \"Save & Share\" page with \"Save\"",
+          "title": "Open Template Video",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check the share row of the Template video",
+          "expect": "Show \"Share to\"",
+          "title": "Template Share Row",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check the settings section of the Template video",
+          "expect": "No \"Prompts & Settings\"",
+          "title": "No Settings for Template",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check \"Reuse\" of the Template video",
+          "expect": "No \"Reuse\"",
+          "title": "No Reuse for Template",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Scroll down \"Save & Share\" page",
+          "expect": ""
+        },
+        {
+          "action": "Check the recommendations of the Template video",
+          "expect": "Show \"You might also like\"",
+          "title": "Template Recommendations",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Create More\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Try now\" and \"Continue\" of the intro (when shown)",
+          "expect": "Enter \"Custom\" tab of \"Image to Video\"",
+          "title": "Create More",
+          "cases": [
+            "TC-028"
+          ]
+        },
+        {
+          "action": "Check the default model",
+          "expect": "Show \"Kling 3.0\"",
+          "title": "Default Model",
+          "cases": [
+            "TC-028"
+          ]
+        },
+        {
+          "action": "Check the empty prompt box",
+          "expect": "Show the placeholder \"Describe the subject, action, and overall scene, …\"",
+          "title": "Prompt Placeholder",
+          "cases": [
+            "TC-028"
+          ]
+        },
+        {
+          "action": "Check the counter of the empty prompt box",
+          "expect": "Show \"0/2,500\"",
+          "title": "Empty Prompt Counter",
+          "cases": [
+            "TC-028"
+          ]
+        },
+        {
+          "action": "Check the toast after \"Create More\"",
+          "expect": "No \"Settings applied\"",
+          "title": "No Settings Applied",
+          "cases": [
+            "TC-028"
+          ]
+        },
+        {
+          "action": "Check the room after \"Create More\"",
+          "expect": "No list of videos to reuse",
+          "title": "No Videos to Reuse",
+          "cases": [
+            "TC-028"
+          ]
+        },
+        {
+          "action": "Select model \"Kling 2.6\"",
+          "expect": "\"Kling 2.6\" is selected",
+          "title": "Select Kling Model"
+        },
+        {
+          "action": "Tap \"10\" of \"Duration\"",
+          "expect": "\"10\" is selected",
+          "title": "Select 10s Duration"
+        },
+        {
+          "action": "Tap \"On\" of \"Generate Background Sound\"",
+          "expect": "\"On\" is selected",
+          "title": "Select Sound On"
+        },
+        {
+          "action": "Check the price in the fresh room",
+          "expect": "Same price as in the reused room",
+          "title": "Same Price",
+          "cases": [
+            "TC-018"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Generate from Reuse",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"AI Photos\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"My Artwork\"",
+          "expect": "Enter \"My AI Artwork\"",
+          "title": "Enter My AI Artwork"
+        },
+        {
+          "action": "Tap \"Image to Video\" tab",
+          "expect": "\"Image to Video\" is selected",
+          "title": "Select Image to Video Tab"
+        },
+        {
+          "action": "Tap video A",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Reuse\"",
+          "expect": "Enter \"Custom\" tab of \"Image to Video\"",
+          "title": "Reuse Video A"
+        },
+        {
+          "action": "Tap credit button",
+          "expect": "Show the balance on \"My Credits\" page",
+          "title": "Balance Before Generate",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Add your image\"",
+          "expect": ""
+        },
+        {
+          "action": "Select a photo of \"Sample Photos\"",
+          "expect": "The photo is added",
+          "title": "Add a Photo",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check the price on \"Generate\"",
+          "expect": "Show the credits",
+          "title": "Price Before Generate",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap \"Generate\"",
+          "expect": "Enter \"My AI Artwork\"",
+          "title": "Generate",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check the new video",
+          "expect": "Show \"Processing...\"",
+          "title": "New Video Processing",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check video A in the list",
+          "expect": "Video A is still listed",
+          "title": "Video A Still Listed",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap \"Create More\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Try now\" and \"Continue\" of the intro (when shown)",
+          "expect": ""
+        },
+        {
+          "action": "Tap credit button of the room",
+          "expect": "The balance dropped by the price of \"Generate\"",
+          "title": "Balance After Generate",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": ""
+        },
+        {
+          "action": "Tap artwork button",
+          "expect": ""
+        },
+        {
+          "action": "Wait for the video to finish",
+          "expect": "\"Processing...\" disappears",
+          "title": "Wait for Generation Finish",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Tap the new video",
+          "expect": "Enter \"Save & Share\" page",
+          "title": "Open New Video",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the model of the new video",
+          "expect": "Show \"Kling 2.6\"",
+          "title": "New Video Model",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the duration chip of the new video",
+          "expect": "Show \"10s\"",
+          "title": "New Video Duration Chip",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the quality chip of the new video",
+          "expect": "Show \"Pro\"",
+          "title": "New Video Quality Chip",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the sound chip of the new video",
+          "expect": "Show \"Sound on\"",
+          "title": "New Video Sound Chip",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the prompt of the new video",
+          "expect": "Show the prompt of video A",
+          "title": "New Video Prompt",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Tap play button of the new video",
+          "expect": "The player shows the length \"00:10\"",
+          "title": "Play New Video",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Tap back button of the player",
+          "expect": "Back to \"Save & Share\" page",
+          "title": "Close Player"
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-006",
+      "why": "the model icon beside \"Kling 2.6\" has no recorded element (only the name, \"Reuse\", the chips and the prompt are checked)"
+    },
+    {
+      "case": "TC-023",
+      "why": "that the \"Processing...\" tile shows the chosen photo is a judgement of the picture; the tile, video A and the debit are checked"
+    },
+    {
+      "case": "TC-024",
+      "why": "the AI sound is heard or read from the saved file, not from an element; the length in the player and the \"Sound on\" chip are checked"
+    }
+  ],
+  "left_out": []
+}

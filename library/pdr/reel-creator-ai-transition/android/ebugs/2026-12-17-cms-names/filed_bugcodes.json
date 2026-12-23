@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "creator": "ETHAN_HSU",
+    "creators_read_back": [
+      "ETHAN_HSU"
+    ],
+    "token_owner": "",
+    "method": "api",
+    "tr": "TR261216-0056",
+    "server": "Stage",
+    "version": "17.0.0",
+    "build": "2612161",
+    "filed_on": "2026-12-17"
+  },
+  "bugs": [
+    {
+      "bugcode": "DRA262612P0237",
+      "short": "PDR-A 17.0.0 - [AIAgent][RUS][DAN][NOR] Reel Creator: Selfie Shake and Walking Shift names keep English title case",
+      "status": "BugNeedReview",
+      "severity": 3,
+      "priority": 5,
+      "belong": "PM",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-17T14:13:24",
+      "build": "2612161",
+      "tr": "TR261216-0056",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "3/3",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Set PowerDirector's app language to Danish (da-DK) in Android's per-app language settings\n3. Tap 「Reelskaber」 on the Launcher\n4. Tap the first template of the 「Overgange」 row\n5. Check the template name\n6. Swipe up to the fifth template\n7. Check the template name\n8. Repeat in Norwegian (nb-NO) and Russian (ru-RU)\n\nResult:\nEach word starts with a capital: DAN 「Gående Forskydning」, NOR 「Gående Forskyvning」, RUS 「Сдвиг При Ходьбе」.\n摘要：丹麥文、挪威文、俄文的兩個模板名稱沿用英文的標題大小寫。\n{17.0.0_rcms01_dan_selfie_rystelse.jpg} {17.0.0_rcms01_dan_gaaende_forskydning.jpg} {17.0.0_rcms01_nor_selfie_rystelse.jpg} {17.0.0_rcms01_nor_gaaende_forskyvning.jpg} {17.0.0_rcms01_rus_selfie.jpg} {17.0.0_rcms01_rus_walking.jpg}\n\nExpect Result:\nDAN/NOR 「Selfie-rystelse」, 「Gående forskydning」/「Gående forskyvning」; RUS 「Встряхивание селфи」, 「Сдвиг при ходьбе」\n摘要：應改為句首大寫，請於 CMS 更新這六個模板名稱。\n\nNote:\nDevice: Samsung SM-A5360 (Galaxy A53 5G) / Android 15\nMUI: translation — RUS, DAN, NOR\nRelated: DRA262612P0164, DRA262612P0165, DRA262612P0154 (RD: the names are CMS text, please file to PM)\nSpec Link: Reel Creator Design spec, Main Flow board (theme names and templates are set in the CMS) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1423-38244\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_rcms01_dan_selfie_rystelse.jpg",
+        "17.0.0_rcms01_dan_gaaende_forskydning.jpg",
+        "17.0.0_rcms01_nor_selfie_rystelse.jpg",
+        "17.0.0_rcms01_nor_gaaende_forskyvning.jpg",
+        "17.0.0_rcms01_rus_selfie.jpg",
+        "17.0.0_rcms01_rus_walking.jpg"
+      ],
+      "key": "Reel-Creator-CMS-Names-01",
+      "iss": "ISS-RCMS-01",
+      "feature": "Reel-Creator-CMS-Names",
+      "problem_type": "UI"
+    }
+  ],
+  "dispositions": {}
+}

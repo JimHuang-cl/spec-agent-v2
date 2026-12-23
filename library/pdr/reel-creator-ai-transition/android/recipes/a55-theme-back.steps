@@ -1,0 +1,27 @@
+# A55 last preview of a shelf. $1 prefix. Read the previous names through the upper end.
+shot $1a
+els tv_name
+drag 540 400 540 1900 360
+wait 0.6
+shot $1b
+els tv_name
+drag 540 400 540 1900 360
+wait 0.6
+shot $1c
+els tv_name
+drag 540 400 540 1900 360
+wait 0.6
+shot $1d
+els tv_name
+drag 540 400 540 1900 360
+wait 0.6
+shot $1e
+els tv_name
+drag 540 400 540 1900 360
+wait 0.6
+shot $1f
+els tv_name
+drag 540 400 540 1900 360
+wait 0.6
+shot $1g
+els tv_name

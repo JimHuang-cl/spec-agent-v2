@@ -1,0 +1,60 @@
+# Replay flow R8-b-01: TC-025 … TC-127 (3 rows: TC-025, TC-026, TC-127), the commands that passed them in 2026-12-16-r7-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-025
+page action_bar_root,appbar,card_container,content,content_view,first_section_layout,full_layout_container,image_style,iv_ai_magic,iv_banner_tagline_chevron,iv_home,iv_hot,iv_icon,iv_menu,iv_new,iv_notification,iv_premium,iv_premium_tag,iv_thumb_frame,iv_trending_icon,iv_trending_view_more_arrow,layout_ai_magic,layout_banner_overlay,layout_container,layout_edit_entry,layout_home,layout_instant_edits_indicator,layout_premium,layout_project,layout_template,layout_trending_view_more,layout_try_badge,layout_try_badge_container,nested_scroll_view,project_main,rv_instant_edits,rv_trending,shortcut_entry_item,tl_instant_edits,toolbar,trending_section,tv_ai_magic,tv_banner_tagline,tv_home,tv_name,tv_premium,tv_stage_server_badge,tv_title,tv_trending,tv_trending_view_more,tv_try,view_bottom_bg,view_bottom_divider,vp_instant_edits
+lbl "Reel Creator"
+waitfor Cinematic --timeout 8
+page action_bar_root,content,fragment_container,image_template_card,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,recycler_template_cards,recycler_theme_shelves,text_theme_name,tv_credit
+tap 188 2000 --on image_template_card
+shot TC-025-replay-1 --settle
+page action_bar_root,content,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_back,iv_credit,iv_duration,iv_history,iv_input_type,iv_tutorial,iv_volume,layout_credit,layout_info,layout_page,pager_templates,player_view,seek_bar_timeline,tv_credit,tv_description,tv_duration,tv_input_type,tv_name,tv_use
+lbl Use
+shot TC-025-replay-2 --settle
+shot TC-025-replay-3 --settle
+page btn_remind_ok,content,dialog_message,dialog_title
+lbl Next
+?tapif 允許
+?tapif 全部允許
+shot TC-025-replay-4 --settle
+shot TC-025-replay-5 --settle
+page content,content_container,grant_dialog,grant_singleton,permission_allow_button,permission_deny_button,permission_icon,permission_message
+tap 540 1886 --on 允許
+page content,content_container,grant_dialog,grant_singleton,permission_allow_all_button,permission_allow_selected_button,permission_deny_button,permission_icon,permission_message
+tap 540 1886 --on 全部允許
+waitfor 全部允許 --timeout 6
+shot TC-025-replay-6 --settle
+shot TC-025-replay-7 --settle
+shot TC-025-replay-8 --settle
+case TC-026
+page action_bar_root,album_area,album_arrow,album_text,appBar,btn_camera,btn_play_container,btn_preview,category_scroll_view,content,divider,fade_mask,icon_try_gettyimages,iv_sort_button,library_menu_photo_icon,library_menu_photo_text,media_tag_container,pexelsWebsiteBtn,photo_switch,pickerCategoryTabs,pickerDeviceLibrary,pickerGetty,pickerGettyTitle,pickerPexels,pickerPexelsTitle,pickerTabs,picker_area,ratio_image,select_album_area,select_view,sort_button,source_image_view,switcher_view,tabsContainer,thirdPartyMediaTabsArea,toolbarTop,top_toolbar_back,top_toolbar_title
+tap 198 758 --on source_image_view
+shot TC-026-replay-1 --settle
+shot TC-026-replay-2 --settle
+shot TC-026-replay-3 --settle
+page action_bar_root,content,fragment_container,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,reelCreatorPreviewCounter,reelCreatorPreviewCover,reelCreatorPreviewCoverCard,reelCreatorPreviewDivider,reelCreatorPreviewDurationIcon,reelCreatorPreviewDurationLabel,reelCreatorPreviewGenerateButton,reelCreatorPreviewGenerateContainer,reelCreatorPreviewGenerateCreditIcon,reelCreatorPreviewGenerateGradient,reelCreatorPreviewGenerateLabel,reelCreatorPreviewGeneratePrice,reelCreatorPreviewInputTypeIcon,reelCreatorPreviewInputTypeLabel,reelCreatorPreviewMediaDelete,reelCreatorPreviewMediaGrid,reelCreatorPreviewMediaThumbnail,reelCreatorPreviewTemplateInfo,reelCreatorPreviewTemplateName,reelCreatorPreviewYourMediaTitle,tv_credit
+back
+waitfor Photo --timeout 6
+shot TC-026-replay-4 --settle
+page action_bar_root,album_area,album_arrow,album_text,appBar,btn_camera,btn_play_container,btn_preview,category_scroll_view,content,divider,fade_mask,icon_try_gettyimages,iv_sort_button,library_menu_photo_icon,library_menu_photo_text,media_tag_container,pexelsWebsiteBtn,photo_switch,pickerCategoryTabs,pickerDeviceLibrary,pickerGetty,pickerGettyTitle,pickerPexels,pickerPexelsTitle,pickerTabs,picker_area,ratio_image,select_album_area,select_view,sort_button,source_image_view,switcher_view,tabsContainer,thirdPartyMediaTabsArea,toolbarTop,top_toolbar_back,top_toolbar_title
+tap 198 758 --on source_image_view
+shot TC-026-replay-5 --settle
+shot TC-026-replay-6 --settle
+shot TC-026-replay-7 --settle
+shot TC-026-replay-8 --settle
+shot TC-026-replay-9 --settle
+shot TC-026-replay-10 --settle
+case TC-127
+page action_bar_root,content,fragment_container,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,reelCreatorPreviewCounter,reelCreatorPreviewCover,reelCreatorPreviewCoverCard,reelCreatorPreviewDivider,reelCreatorPreviewDurationIcon,reelCreatorPreviewDurationLabel,reelCreatorPreviewGenerateButton,reelCreatorPreviewGenerateContainer,reelCreatorPreviewGenerateCreditIcon,reelCreatorPreviewGenerateGradient,reelCreatorPreviewGenerateLabel,reelCreatorPreviewGeneratePrice,reelCreatorPreviewInputTypeIcon,reelCreatorPreviewInputTypeLabel,reelCreatorPreviewMediaDelete,reelCreatorPreviewMediaGrid,reelCreatorPreviewMediaThumbnail,reelCreatorPreviewTemplateInfo,reelCreatorPreviewTemplateName,reelCreatorPreviewYourMediaTitle,tv_credit
+back
+shot TC-127-replay-1 --settle
+page action_bar_root,album_area,album_arrow,album_text,appBar,btn_camera,btn_play_container,btn_preview,category_scroll_view,content,divider,fade_mask,icon_try_gettyimages,iv_sort_button,library_menu_photo_icon,library_menu_photo_text,media_tag_container,pexelsWebsiteBtn,photo_switch,pickerCategoryTabs,pickerDeviceLibrary,pickerGetty,pickerGettyTitle,pickerPexels,pickerPexelsTitle,pickerTabs,picker_area,ratio_image,select_album_area,select_view,sort_button,source_image_view,switcher_view,tabsContainer,thirdPartyMediaTabsArea,toolbarTop,top_toolbar_back,top_toolbar_title
+back
+shot TC-127-replay-2 --settle
+shot TC-127-replay-3 --settle
+shot TC-127-replay-4 --settle
+shot TC-127-replay-5 --settle
+shot TC-127-replay-6 --settle
+shot TC-127-replay-7 --settle

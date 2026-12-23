@@ -1,0 +1,593 @@
+[
+  {
+    "bug": "DRA262610P0362",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The \"Get notified when your video is ready?\" pre-prompt in the design was never built, so the first Generate video tap sent the video request at once.",
+      "Solution": "The first video order after install now shows the \"Get notified when your video is ready?\" dialog with Notify me and Not now; either answer sends the video request and the dialog is not shown again, and on Android 13 and later Notify me also asks for the notification permission.",
+      "Function": "AI Mini Drama first Generate video order after install; image credit cards and the offline check are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/3523"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-11-19T18:27",
+        "text": "Moved from - Generic v16.8"
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:31",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0354",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "After Generate, Text to Video closed its own page before opening Recent tasks when it was entered from a shortcut or another non-feature-page source, so the back button on Recent tasks went straight to the Launcher.",
+      "Solution": "Text to Video now keeps its page open when Recent tasks is opened after Generate, the same as Image to Video, so back returns to the Text to Video page.",
+      "Function": "Text to Video: Generate, then the back or home button on Recent tasks.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/3836"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:30",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0380",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]String updates and translation maintenance.\n    <string name=\"launcher_my_artwork\">マイ作品集</string>\n    <string name=\"ai_scene_recommendation\">OK 例</string>\n    <string name=\"ai_scene_avoid\">NG 例</string>\n    <string name=\"ai_video_anime_recommendation\">OK 例</string>\n    <string name=\"ai_video_anime_avoid\">NG 例</string>\n    <string name=\"ai_video_anime_recent_task\">マイ作品集</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): jpn",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/3e4ee1eb64ca63fa92a85d0c23f1ab164299d53f"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "JACKMH_LIN",
+        "time": "2026-12-01T09:23",
+        "text": "Hi Natsuko, need your confirmation about the space. Or is it a NAB? Thanks."
+      },
+      {
+        "by": "NATSUKO_HASHIZUME",
+        "time": "2026-12-01T09:38",
+        "text": "Please change it to \"マイ作品集\". Thank you!"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0381",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]updated the translation of \"My artwork\". \n    <string name=\"launcher_my_artwork\">Mis creaciones</string>\n    <string name=\"ai_video_anime_recent_task\">Mis creaciones</string>\n\nFor \"video\", the native ESP linguist's decision is to use \"video\", instead of \"vídeo\". NAB.",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): esp",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/e4ef7ce7b0729bf591cd2e6d60f1c7855b8f0ebc"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0383",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "[Why ]String updates and translation maintenance.",
+      "Solution": "[How ]Updated DEU\n\n    <string name=\"tti_history_cloud_notice\">Vorgänge werden ein Jahr lang in der Cloud gespeichert. Laden Sie alle Ergebnisse herunter, die Sie lokal behalten möchten.</string>\n    <string name=\"ai_video_anime_view_button\">Anzeigen</string>\n    <string name=\"ai_video_anime_recent_task_message\">Vorgänge werden ein Jahr lang in der Cloud gespeichert. Laden Sie alle Ergebnisse herunter, die Sie lokal behalten möchten.</string>\n    <string name=\"ai_art_history_hint_description\">Ihre Kreationen bleiben 1 Jahr lang in der Cloud. Laden Sie rechtzeitig herunter, was Ihnen gefällt.</string>\n    <string name=\"image_to_video_recent_cloud_notice\">Vorgänge werden ein Jahr lang in der Cloud gespeichert. Laden Sie alle Ergebnisse herunter, die Sie lokal behalten möchten.</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): deu",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/15cf6cb1df2acd0ae717eee4e4ec0db7a1fddc84"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0384",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "Updated the strings only based on the native linguist's feedback: these are all section titles, they should be capitalized (as they are in ENU, I believe), so most of the AI suggestions are incorrect.\n\n\n   <string name=\"launcher_my_artwork\">Mie Creazioni</string>\n    <string name=\"main_title_page_4\">Creatore di Reel Cinematografici</string>\n    <string name=\"shortcut_text_to_image_title\">Testo in Immagine</string>\n    <string name=\"demo_shortcut_title_texttoimage\">Testo in Immagine</string>\n    <string name=\"tti_title\">Testo in Immagine</string>\n    <string name=\"ai_video_anime_recent_task\">Mie Creazioni</string>\n    <string name=\"menu_cine_story\">Creatore di Reel Cinematografici</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ita",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0385",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "[Why ]String updates and translation maintenance.",
+      "Solution": "[How ]updated RUS\n\n    <string name=\"shortcut_text_to_image_title\">Текст в изображение</string>\n    <string name=\"demo_shortcut_title_texttoimage\">Текст в изображение</string>\n    <string name=\"tti_title\">Текст в изображение</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): rus",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/d0c8573ddea2f420216f4725269a11dd4634df5d"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0386",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]Updated nld\n    <string name=\"launcher_my_artwork\">Mijn creaties</string>\n    <string name=\"shortcut_full_editor\">Volledige bewerker</string>\n    <string name=\"shortcut_text_to_image_title\">Tekst naar afbeelding</string>\n    <string name=\"demo_shortcut_title_texttoimage\">Tekst naar afbeelding</string>\n    <string name=\"tti_title\">Tekst naar afbeelding</string>\n    <string name=\"ai_video_anime_recent_task\">Mijn creaties</string>\n    <string name=\"view_more\">Meer weergeven</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nld",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/aaa3029a5bb26ac7183c9cc73d5d4667e2a8603a"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0387",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "1. Pixverse V6 description is probably located at CMS side. Please separate this issue and new create to PM/PMA.\n2. Updated Tha\n\n    <string name=\"template_video_to_video_title\">สร้างวิดีโอจากวิดีโอ</string>\n    <string name=\"menu_image_to_video\">สร้างวิดีโอจากรูปภาพ</string>\n    <string name=\"shortcut_demo_image_to_video\">สร้างวิดีโอจากรูปภาพ</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): tha",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/33b8a2808ef632e7dd6442cc47f621d06c15f164"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0388",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]Updated hin\n    <string name=\"tti_history_cloud_notice\">कार्य 1 वर्ष के लिए क्लाउड पर संग्रहीत किए जाते हैं। जो भी आप स्थानीय स्टोरेज में रखना चाहते हैं, उन्हें डाउनलोड करें।</string>\n    <string name=\"ai_video_anime_recent_task_message\">कार्य 1 वर्ष के लिए क्लाउड पर संग्रहीत किए जाते हैं। जो भी आप स्थानीय स्टोरेज में रखना चाहते हैं, उन्हें डाउनलोड करें।</string>\n    <string name=\"image_to_video_recent_cloud_notice\">कार्य 1 वर्ष के लिए क्लाउड पर संग्रहीत किए जाते हैं। जो भी आप स्थानीय स्टोरेज में रखना चाहते हैं, उन्हें डाउनलोड करें।</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): hin",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/c92d074d71c7198339010e00404971b23ba4944a"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0389",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "Updated ESM",
+      "Solution": "[How ]String updates and translation maintenance.\n    <string name=\"regenerate_btn\">Regenerar</string>\n    <string name=\"mini_drama_storyboard_scene_regenerate\">Regenerar</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): esm",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0390",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "[What]DRA262611P0390\n[Why ]String updates and translation maintenance.",
+      "Solution": "[How ]Updated ARA\n\n    <string name=\"menu_image_to_video\">تحويل الصورة إلى فيديو</string>\n    <string name=\"shortcut_demo_image_to_video\">تحويل الصورة إلى فيديو</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ara",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0391",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]Updated VIN\n\nMy Artwork → Tác phẩm của tôi. Our VIT rule follows Microsoft's guide (Vietnamese is one of the languages where Microsoft's rules come first): capitalize only the first word. So it should be Tác phẩm của tôi.\nImage to Video → Ảnh thành video\nText to Image → Văn bản thành ảnh\nText to Video → Văn bản thành video\nHome → Trang chủ\nFull Editor → Trình chỉnh sửa đầy đủ",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): vin",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0392",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "[What] DRA262611P0392\n[Why ] String updates and translation maintenance.",
+      "Solution": "[How ] Updated PLK\n\n    <string name=\"launcher_my_artwork\">Moje prace</string>\n    <string name=\"what_is_new_image_to_video\">Obraz\\nna wideo</string>\n    <string name=\"produce_panel_share_intent_title\">Udostępnij wideo do&#8230;</string>\n    <string name=\"share_video\">Udostępnij wideo</string>\n    <string name=\"open_intro_text_to_video_title\">Tekst na wideo</string>\n    <string name=\"shortcut_full_editor\">Pełny edytor</string>\n    <string name=\"shortcut_text_to_image_title\">Tekst na obraz</string>\n    <string name=\"shortcut_text_to_video_title\">Tekst na wideo</string>\n    <string name=\"template_video_to_video_title\">Wideo na wideo</string>\n    <string name=\"demo_shortcut_title_texttoimage\">Tekst na obraz</string>\n    <string name=\"tti_title\">Tekst na obraz</string>\n    <string name=\"text_to_video_title\">Tekst na wideo</string>\n    <string name=\"ai_video_anime_recent_task\">Moje prace</string>\n    <string name=\"ai_video_anime_view_button\">Wyświetl</string>\n    <string name=\"menu_image_to_video\">Obraz na wideo</string>\n    <string name=\"shortcut_demo_image_to_video\">Obraz na wideo</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): plk",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/faef3f662d746d8d2d1cec096a1443611dca788b"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0393",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[Why ] String updates and translation maintenance.\n[How ] Updated TRK\n\n    <string name=\"display_mode_settings\">Görüntüle</string>\n    <string name=\"text_to_video_title\">Metinden Videoya</string>\n    <string name=\"ai_video_anime_view_button\">Görüntüle</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): tRK",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/1318574e14f503109d545898cf601d716888a3bf"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0394",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "String updates and translation maintenance.\n\n    <string name=\"open_intro_image_to_video_models_title\">מודלים חדשים של AI עבור תמונה לסרטון</string>\n    <string name=\"template_video_to_video_title\">סרטון לסרטון</string>\n    <string name=\"menu_image_to_video\">תמונה לסרטון</string>\n    <string name=\"shortcut_demo_image_to_video\">תמונה לסרטון</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): heb",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/6bdbdc6f0d5467989f0d988035cebdd59957fb3a"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0395",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "[What]DRA262611P0395\n[Why ]String updates and translation maintenance.",
+      "Solution": "For model description, its text could be at CMS side. Please separate the issue and new create to PM/PMA.\n\nUpdated\n\n    <string name=\"main_title_page_4\">Filmisk reel-skapare</string>\n    <string name=\"menu_cine_story\">Filmisk reel-skapare</string>\n    <string name=\"cine_story_notify_description\">Bra nyheter! Din uppgift i Filmisk reel-skapare är slutförd. Tryck här för att visa dina resultat.</string>\n    <string name=\"recent_task_delete_content_cine_story\">Du kan inte återställa resultatet från Filmisk reel-skapare efter att det tagits bort. Se till att du har sparat en kopia.</string>\n    <string name=\"cine_story_tutorial_title\">Vad är Filmisk reel-skapare?</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): sve",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0396",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]Updated related strings\n\n    <string name=\"menu_image_to_video\">Billede til video</string>\n    <string name=\"shortcut_demo_image_to_video\">Billede til video</string>\n    <string name=\"regenerate_btn\">Generér igen</string>\n    <string name=\"mini_drama_storyboard_regenerate_title\">Vil du generere dette miniaturebillede igen?</string>\n    <string name=\"mini_drama_storyboard_scene_regenerate\">Generér igen</string>\n    <string name=\"mini_drama_storyboard_regenerate_image\">Generér billede igen</string>\n    <string name=\"mini_drama_video_regenerate_confirm\">Generér video igen %1$s</string>\n    <string name=\"mini_drama_video_regenerate_button\">Generér video igen</string>\n    <string name=\"mini_drama_video_regenerate_videos\">Generér videoer igen</string>\n    <string name=\"mini_drama_video_regenerate_clip\">Generér klip igen</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): dan",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/f0516bb430d92266bffe964ecb778f6e794540f8"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0397",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ] Updated ukr\n\n    <string name=\"Facebook\">Facebook</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ukr",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/04674caffa9f26ba7e517a1dea0631dcf0a4d7ae"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0398",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]String updates and translation maintenance.\n\n    <string name=\"tooltips_dialog_btn_got_it\">확인</string>\n    <string name=\"media_picker_video_enhance_notice_dialog\">길이가 일분을 초과하는 비디오는 처리하는 데 5분 넘게 걸릴 수 있습니다. 향상을 시작하려면 \\'확인\\'을 클릭하십시오.</string>\n    <string name=\"mini_drama_generation_failed\">확인</string>\n    <string name=\"mini_drama_got_it\">확인</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): kor",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/0921642c936c3af4bbbbd6a1f675bdd57bb07561"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0399",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "Updated ITA as requested.\n    <string name=\"tooltips_dialog_btn_got_it\">Ho capito</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ita",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0400",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]String updates and translation maintenance.\n    <string name=\"launcher_my_artwork\">マイ作品集</string>\n    <string name=\"ai_scene_recommendation\">OK 例</string>\n    <string name=\"ai_scene_avoid\">NG 例</string>\n    <string name=\"ai_video_anime_recommendation\">OK 例</string>\n    <string name=\"ai_video_anime_avoid\">NG 例</string>\n    <string name=\"ai_video_anime_recent_task\">マイ作品集</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): jpn",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/3e4ee1eb64ca63fa92a85d0c23f1ab164299d53f"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "JACKMH_LIN",
+        "time": "2026-12-01T09:23",
+        "text": "Hi Natsuko, please help check whether this is a NAB. Thanks."
+      },
+      {
+        "by": "NATSUKO_HASHIZUME",
+        "time": "2026-12-01T09:49",
+        "text": "「推奨 / 非推奨」 works, but sounds a bit too formal. I suggest changing both to 「OK 例 / NG 例」, which is more common in Japanese. Thank you!"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0401",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "String updates and translation maintenance.",
+      "Solution": "[How ]    <string name=\"ai_scene_recommendation\">Cadangan</string>\n    <string name=\"ai_video_anime_recommendation\">Cadangan</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): msl",
+      "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/aece84a0ec0a76456741d7802347db13d9b81646"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262611P0418",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612011",
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The shared Recent page layout placed the storage note 20dp under the title bar and the first task card 22dp under the note, while the Cinematic Reel Creator design uses 4dp and 16dp. The fail screenshots were taken on build 2612021, which does not yet contain the fix.",
+      "Solution": "Already fixed on develop by PR #3964, which sets the Cinematic Reel Creator task list note and card spacing to match the design. The first build with the fix is 2612031; please verify on 2612031 or later.",
+      "Function": "Cinematic Reel Creator task list (Recent page), entered from History and after Generate, in done and processing states. Other features' Recent pages keep the shared spacing.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/3964"
+    },
+    "resolveCount": 2,
+    "comments": [
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:30",
+        "text": "Moved from - Generic v16.9"
+      },
+      {
+        "by": "AGENT_MIRA",
+        "time": "2026-12-10T17:10",
+        "text": "[Claude analysis] Not reproducible on current develop — please re-verify on build 2612031 or later.\n\n1. The earlier fix (PR #3964, commit f32be6a889, notice spacing 4dp/10dp in CineStoryRecentTaskActivity) is already on develop. It is NOT in builds 2612011 / 2612021 / 2612022; the first build containing it is 2612031. The fail screenshots were taken on 2612021, so they show the pre-fix spacing (note ~43dp under the title centre vs 28dp in the design).\n2. On develop (Xiaomi Mi 9T, Android 10), an instrumented UI test measured the task list in 3 states (done from History, processing from Generate, done from Generate). All pass: the note sits 4dp under the 48dp title bar (~28dp under the title centre) and the first task card sits 16dp under the note, matching Figma (nav bar y44-92, note y96, card y140).\n\nPlease re-verify on 2612031+ on Galaxy A55 (Android 17) and A53 (Android 15), entering the task list from both History and Generate. If the note is still ~43dp under the title centre or the card still ~16pt low on a build >= 2612031, please reopen with the build number and a screenshot.\n\nNote: the Result is in pt and the fail comment in px; the expected values above are in Android dp. The \"Edit another one\" button in the History design is not on Android and was treated as out of scope."
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0422",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The Reel Creator result page never built a Shorts share item, and Android had no Shorts label or icon, so the Share to row started with YouTube.",
+      "Solution": "Add a Shorts item first in the Share to row, shown only when YouTube is installed; it shares through the YouTube app with the same copyright notice and share log as YouTube.",
+      "Function": "Reel Creator (CineStory) result page, Share to row.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4313"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:30",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0424",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "Add Text on the Reel Creator Result page opened the editor with the playhead at 0 s, and reels that start on a black frame (Micro Cinema, One-Take Shot) show only black there, so the preview behind Tap to Edit was black.",
+      "Solution": "The title is still added at 0 s, but the editor now moves the playhead to 0.5 s after adding it, so the reel frame shows behind Tap to Edit.",
+      "Function": "Reel Creator Result page Add Text (opens a new project in the editor); other Add Text and title entry points are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4290"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:30",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262612P0080",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The release build's R8 full-mode shrinking removed the generic type information that Retrofit 2.9.0 needs to read suspend API methods, so the Reel Creator session request failed inside the app before it was sent and the error toast appeared.",
+      "Solution": "Added a release shrinker keep rule for the coroutine Continuation type so Retrofit can read the suspend API methods again, plus a unit test that checks the rule is present.",
+      "Function": "Cinematic Reel Creator Generate (AgentArk session creation and upload) in release builds; other network APIs are not affected.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4271"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0082",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The template description was limited to two lines with a plain end ellipsis, with no More label and no expand or collapse logic.",
+      "Solution": "A description longer than two lines now ends with \"… More\"; tapping More expands the full text and tapping the expanded text collapses it, while short descriptions are unchanged.",
+      "Function": "Reel Creator Template Preview pages, description area and its tap handling.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4314"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0083",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The media picker hid the bottom panel whenever nothing was picked, and the Reel Creator counter was only set once a file was picked.",
+      "Solution": "In the Reel Creator Photos & Videos picker the bottom panel now stays visible at 0 picked and shows the counter, with Next and the storyboard still hidden.",
+      "Function": "Reel Creator Add Media picker (Photos & Videos templates), bottom panel and counter.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4315"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0086",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "The Reel Creator Preview page removed the + cell from \"Your media\" when the selection reached the file limit, following an older local spec, so there was nothing to tap and no limit toast. The live Figma note asks for the + cell to stay first at 30% opacity.",
+      "Solution": "The + cell now stays first at the limit, dimmed to 30% opacity; tapping it shows the existing limit toast (file limit for Photos & Videos, photo limit for 2-10 Photos) and does not open Add Media. It returns to full opacity after any item is deleted. Unit and UI tests were added.",
+      "Function": "Reel Creator Preview \"Your media\" grid for 2-10 Photos and Photos & Videos templates at the selection limit; below the limit and 1 Photo flows are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4272"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0091",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "Every move of the Template Preview timeline started an exact seek, which decodes from the previous keyframe; the next move cancelled it before a frame was shown, so the preview stayed frozen until the finger stopped or lifted.",
+      "Solution": "The player now turns on scrubbing mode while the timeline is being dragged and turns it off on release before playback resumes, so the preview frame follows the drag.",
+      "Function": "Reel Creator Template Preview timeline dragging for all templates; release position and playback resume are unchanged, and other players are not affected.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4291"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0095",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "2612101"
+    ],
+    "resolve": {
+      "RootCause": "Reel Creator ran the upload and apply in the screen's ViewModel scope; leaving Recent Task through the Home icon closed that screen, which cancelled the work until Recent Task was opened again.",
+      "Solution": "The upload and apply now run in an app-wide task scope with a per-task guard, so they keep running after the user leaves and the same task is never uploaded twice.",
+      "Function": "Reel Creator generation (AI Transition, Cinematic Shorts, AgentArk) and Recent Task resume and retry; other features are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4292"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0096",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612101"
+    ],
+    "resolve": {
+      "RootCause": "When a Recent Task status query failed while offline, the error was only reported to the generate screen, so the Recent Task card kept its in-progress state and polling stopped. The card also treated a network error as in progress, so it showed Processing with no Retry.",
+      "Solution": "A failed status query now marks the Reel Creator Recent Task card as a network error, which shows a Retry button. Tapping Retry polls the task status again, and the card turns to View when the task is done.",
+      "Function": "Reel Creator Recent Task list (CineStory and AgentArk tasks), including offline status polling and the Retry flow; Image to Video, Text to Video and Motion Swap recent tasks keep their old behavior.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4305"
+    },
+    "resolveCount": 1,
+    "comments": []
+  }
+]

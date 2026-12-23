@@ -1,0 +1,20 @@
+# Dedupe — Reel Creator AI Transition Android R3 (17.0.0.2612101), 2026-12-14
+# No new entry this round: every failed row matches an open same-OS ticket (statuses read by `run-log.ts carry` at the
+# run start, 2026-12-14) or a determined question. Same-OS open matches — left off the drafts (overlay rule 7):
+DRA262612P0081	Launcher tile / AI Magic card still 「Cinematic Reel Creator」 (carried, not run)	TC-001, TC-082
+DRA262612P0137	Only a Home row's first card plays; other cards stay on their cover	TC-013
+DRA262612P0092	Black page before the preview cover	TC-013
+DRA262612P0188	Volume icon and sound disagree after a swipe (carried, not run)	TC-018
+DRA262612P0083	No panel / counter / Next at 0 picks (「fixed in 2612101」 but still seen)	TC-027, TC-033
+DRA262612P0090	Panel reads 「N clips selected」, no (n/max)	TC-028, TC-029, TC-033
+DRA262612P0089	Q-11 No 「Unsupported File Format」 mask; refuse dialog after the tap	TC-034
+DRA262612P0093	New task card shows 「Retry」 before 「Processing…」	TC-052, TC-056
+DRA262612P0189	「Photos & Videos」 task card shows no time left and an empty bar	TC-062
+DRA262612P0097	「Share to」 lacks IG Reels / Instagram	TC-072, TC-076
+DRA262612P0098	Back from Add Text / Edit Music goes to Recent Task (carried, not run)	TC-075
+DRA262612P0099	Send Feedback attaches no result screenshot	TC-079
+DRA262612P0190	「Photos & Videos」 reel over the 5 min limit (13:29 average in R3)	TC-080
+DRA262612P0087	Q-19 「Photos & Videos」 templates need 10 files (NAB)	TC-081
+DRA262612P0088	Q-21 Reel Creator first-layer on Photo / PIP Photo toolbars, not under Effects	TC-089, TC-092
+DRA262612P0115	Q-17 Language reads 「English (United States)」 (design check)	TC-047
+DRA262612P0191	Editor time off 00:00 after a Reel Creator reel (R3: 00:05/00:05 at the end, R2: past it; O-9)	TC-088, TC-091, TC-094

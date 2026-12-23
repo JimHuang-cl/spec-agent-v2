@@ -1,0 +1,17 @@
+# Replay flow R6-c-03: TC-135, the commands that passed it in 2026-12-15-r5-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-135
+shot TC-135-replay-1 --settle
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+id iv_feedback
+shot TC-135-replay-2 --settle
+page action_bar_root,ai_content,btn_submit,content,edit_ai_email,edit_ai_feature_name,edit_ai_issue,edit_ai_prompt,policy_area,scroll_area,tab_ai_issues,tab_ai_issues_indicator,tab_ai_issues_text,tab_area,tab_general,tab_general_text,tab_order_problem,tab_order_problem_text,top_bar_btn_back,topbar_area,tv_title
+back
+shot TC-135-replay-3 --settle
+page action1Button,action2Button,buttonContainer,content,descriptionTextView,dialogBackground,divider1,divider2,titleTextView
+id action2Button
+shot TC-135-replay-4 --settle
+shot TC-135-replay-5 --settle

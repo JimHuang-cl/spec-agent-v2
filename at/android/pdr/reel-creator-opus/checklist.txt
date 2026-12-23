@@ -1,0 +1,221 @@
+Reel Creator Opus from launcher
+	Launch AP → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home
+	Tap back button → Back to launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home with no Demo page
+	Tap back button → Back to launcher
+	Close AP and launch it again → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home with no Demo page
+	Check back button → Back button is shown
+	Check credit button → Show the balance
+	Check help button → '?' is shown
+	Check recent task button → Recent task button is shown
+	Check the tabs → No tab is shown
+	Check the first theme → Theme name is above a row of cards
+	Check the template cards → Cards are 9:16
+	Check the first card → Example video is playing
+	Check the labels on the cards → No input label on the cards
+	Scroll to the last theme → Every theme has a name
+	Check 'See all' → 'See all' is not shown on any theme
+	Open template 'Paper Play' → Enter template preview
+	Check the example video → Video is playing
+	Check the video size → Video fills the screen
+	Check back button → Back button is shown
+	Check credit button → Show the balance
+	Check help button → '?' is shown
+	Check recent task button → Recent task button is shown
+	Check the template name → Show 'Paper Play'
+	Check the description → Description is shown
+	Check the input label → Show 'Photos & Videos' with its icon
+	Check the output length → Show the length with the clock icon
+	Check volume button → Volume button is shown
+	Check 'Use' → Show 'Use'
+	Check the timeline → Timeline runs along the bottom of the video
+	Tap 'Use' → Enter 'Add Media'
+	Check the title → Show 'Select photos & videos'
+	Check the type tabs → Show 'All', 'Video' and 'Photo'
+	Check 'All' tab → 'All' is selected
+	Check the sources → No stock source on 'All' tab
+	Check the counter → Show '0/40 files · Video 00:00 / 05:00'
+	Check 'Next' → 'Next' is not shown
+	Select the test album → Test album is shown
+	Scroll the list → Photos and videos are shown together
+	Tap 'Video' tab → Every video shows its length
+	Check the length tags → All tags have the same width
+	Tap 'Photo' tab → No length on the photos
+	Select a 5-second video → Show '1/40 files · Video 00:05 / 05:00'
+	Check the number on the video → Number 1 is shown
+	Check the length in the bottom panel → Show '00:05'
+	Check remove button in the bottom panel → Remove button is shown
+	Tap 'Next' → Show 'At least 10 files are required.'
+	Check 'Add Media' → Stay on 'Add Media'
+	Tap back button and 'Use' again → Show '0/40 files · Video 00:00 / 05:00'
+	Select two photos → Show '2/40 files · Video 00:00 / 05:00'
+	Check the numbers on the photos → Numbers 1 and 2 are shown
+	Select two videos of 00:10 in total → Show '4/40 files · Video 00:10 / 05:00'
+	Check the number on the last video → Number 4 is shown
+	Select four photos and two videos in turn → Show '10/40 files · Video 00:20 / 05:00'
+	Check the number on the last video → Number 10 is shown
+	Tap 'Next' → Enter preview page
+	Check 'Your media' → Show '10/40'
+	Check the files → Ten files are shown
+	Tap '+' → Enter 'Add Media'
+	Check the counter → Show '10/40 files · Video 00:20 / 05:00'
+	Select one more video and two photos → Show '13/40 files · Video 00:25 / 05:00'
+	Tap 'Next' → Enter preview page
+	Check 'Your media' → Show '13/40'
+	Check the files → Thirteen files are shown
+	Tap remove button on a video → Show '12/40'
+	Tap remove button on a photo → Show '11/40'
+	Check 'Generate' → 'Generate' is enabled
+	Check for a toast → No toast was shown
+	Tap 'Language' → Language menu opens
+	Check the menu → Menu is above the field
+	Check the selected language → 'English (United States)' is ticked
+	Scroll the menu → More languages are shown
+	Select 'Traditional Chinese' → 'Traditional Chinese' is shown in the field
+	Tap 'Language' → Language menu opens
+	Tap outside the menu → Menu closes
+	Check 'Language' → 'Traditional Chinese' is still shown
+	Check the price → Price is shown
+	Check 'Generate' → 'Generate' is enabled
+	Remove files until one video and one photo are left → Show '2/40'
+	Tap remove button on the photo → Show '1/40'
+	Tap remove button on the video → Show '0/40'
+	Check the toast → Showed 'At least 10 files are required.'
+	Check 'Generate' → 'Generate' is disabled
+	Tap 'Generate' → Stay on the preview page
+	Check credit button → Balance is unchanged
+	Tap '+' → Enter 'Add Media'
+	Select four videos and six photos → Show '10/40 files · Video 00:20 / 05:00'
+	Tap 'Next' → Show '10/40' on the preview page
+	Check 'Generate' → 'Generate' is enabled
+Reel Creator Opus file and video limits
+	Launch AP → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home
+	Open template 'Paper Play' → Enter template preview
+	Tap 'Use' → Enter 'Add Media'
+	Select the test album → Test album is shown
+	Select the 04:50 video → Show '1/40 files · Video 04:50 / 05:00'
+	Tap the 05:00 video → Show 'Videos can be up to 05:00 in total for this template.'
+	Check the counter → Show '1/40 files · Video 04:50 / 05:00'
+	Select the 6-second video → Show '2/40 files · Video 04:56 / 05:00'
+	Tap remove button on the 6-second video → Show '1/40 files · Video 04:50 / 05:00'
+	Select a 5-second video → Show '2/40 files · Video 04:55 / 05:00'
+	Tap the 6-second video → Show 'Videos can be up to 05:00 in total for this template.'
+	Check the counter → Show '2/40 files · Video 04:55 / 05:00'
+	Select another 5-second video → Show '3/40 files · Video 05:00 / 05:00'
+	Wait for the toast to go → No toast is shown
+	Tap a third 5-second video → Show 'Videos can be up to 05:00 in total for this template.'
+	Check the counter → Show '3/40 files · Video 05:00 / 05:00'
+	Wait for the toast to go → Toast is gone by itself
+	Select a photo → Show '4/40 files · Video 05:00 / 05:00'
+	Check for a toast → No toast was shown
+	Select a second photo → Show '5/40 files · Video 05:00 / 05:00'
+	Tap back button and 'Use' again → Show '0/40 files · Video 00:00 / 05:00'
+	Select the 04:50 and the 6-second videos → Show '2/40 files · Video 04:56 / 05:00'
+	Select 38 photos → Show '40/40 files · Video 04:56 / 05:00'
+	Tap a 5-second video → Show 'You've reached the limit of 40 files and 05:00 of video.'
+	Wait for the toast to go → Toast is gone by itself
+	Tap a photo that is not selected → Show 'You can add up to 40 files for this template.'
+	Wait for the toast to go → Toast is gone by itself
+	Tap the 3-second video → Show 'You can add up to 40 files for this template.'
+	Check the counter → Show '40/40 files · Video 04:56 / 05:00'
+	Tap back button and 'Use' again → Show '0/40 files · Video 00:00 / 05:00'
+	Select two 5-second videos → Show '2/40 files · Video 00:10 / 05:00'
+	Select 37 photos → Show '39/40 files · Video 00:10 / 05:00'
+	Check for a toast → No toast was shown
+	Select one more photo → Show '40/40 files · Video 00:10 / 05:00'
+	Tap a photo that is not selected → Show 'You can add up to 40 files for this template.'
+	Wait for the toast to go → Toast is gone by itself
+	Tap a 5-second video that is not selected → Show 'You can add up to 40 files for this template.'
+	Tap two more files quickly → Show '40/40 files · Video 00:10 / 05:00'
+	Wait for the toast to go → Toast is gone by itself
+	Tap 'Next' → Show '40/40' on the preview page
+Reel Creator Opus generation
+	Launch AP → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home
+	Open template 'Paper Play' → Enter template preview
+	Tap 'Use' → Enter 'Add Media'
+	Select the test album → Test album is shown
+	Select four videos and six photos → Ten files are selected
+	Tap 'Next' → Enter preview page
+	Check the output length → Length is shown
+	Check 'Language' → Show 'English (United States)'
+	Check the price → Price is shown
+	Check credit button → Show the balance
+	Tap 'Generate' → Enter Recent Task
+	Check for a toast after 'Generate' → No toast was shown
+	Check for a leave message → No 'View later' or 'Create another one'
+	Check the new task → Show 'Processing...'
+	Check the title → Show 'Reel Creator'
+	Check 'Select' → Show 'Select'
+	Check the notice → Show the one-year cloud storage notice
+	Check the thumbnail of the new task → Thumbnail is shown
+	Check the date of the new task → Show today's date
+	Check the name of the new task → Show 'Paper Play'
+	Check the length of the new task → Show the length of the template
+	Stay on Recent Task for one minute → New task is still in the list
+	Tap home button → Back to launcher
+	Tap 'Image to Video' → Enter 'Image to Video'
+	Wait for one minute → 'Image to Video' stays open
+	Tap back button → Back to launcher
+	Tap 'AI Magic' tab → Enter 'AI Magic' tab
+	Tap 'My Artwork' → Enter 'My Artwork'
+	Check credit button → Balance is lower by the price
+	Tap the 'Reel Creator' block → Enter Recent Task
+	Check the new task → Same task is processing or finished
+	Check the number of tasks → No extra task
+	Tap back button → Back to launcher
+	Wait for the completion notice → Notice is shown on the launcher
+	Check the text of the notice → Show the 'Reel Creator task has been completed' message
+	Check the picture of the notice → Picture is shown
+	Check the buttons of the notice → Show 'Close' and 'View'
+	Tap 'View' on the notice → Enter result page
+	Tap back button → Back to Recent Task
+	Check the new task → Show 'View'
+	Tap 'View' → Enter result page
+	Tap 'Save' → Show 'Saved to Gallery'
+	Check the gallery → New video is saved
+	Check the length of the saved video → Same length as the template
+	Check the ratio of the saved video → Ratio is 9:16
+	Go back to launcher → Launcher is shown
+	Tap 'AI Magic' tab → Enter 'AI Magic' tab
+	Tap 'My Artwork' → Enter 'My Artwork'
+	Check credit button → Price was charged only once
+	Check the time left on the new task → Card showed 'N minutes left'
+	Check the progress of the new task → Card never stood still over 10 seconds
+Reel Creator Opus from launcher My Artwork
+	Launch AP → Enter launcher
+	Tap 'AI Magic' tab → Enter 'AI Magic' tab
+	Tap 'My Artwork' → Enter 'My Artwork'
+	Scroll to 'Reel Creator' → Show 'Reel Creator' block
+	Check the name of the block → Show 'Reel Creator'
+	Check the number of tiles → Thumbnails are shown
+	Check the last tile → Show '+N' for the rest
+	Check the pictures of the tiles → No tile is blank
+	Tap the 'Reel Creator' block → Enter Recent Task
+	Check the title → Show 'Reel Creator'
+	Tap 'View' on a finished task → Enter result page
+	Tap back button → Back to Recent Task
+	Tap back button → Back to 'My Artwork'
+Reel Creator Opus first entry
+	Launch AP → Enter launcher
+	Check shortcut 'Reel Creator' → Show 'Reel Creator'
+	Check shortcut 'Cinematic Reel Creator' → Old name is not shown
+	Check the badge of 'Reel Creator' → Show 'NEW' badge
+	Tap 'Reel Creator' → Demo page opens
+	Check the area above the Demo page → Dimmed area is shown above the panel
+	Check close button → Close button is shown
+	Check the title → Show 'What is Reel Creator?'
+	Check the text → Show 'Pick a template, add your media, and AI turns it into a reel.'
+	Check the demo video → Video starts by itself
+	Check 'Don't show again' → Not shown
+	Check 'Each template tells you what to add' → Not shown
+	Wait for the demo video to end → Video plays again without a tap
+	Tap close button → Enter Reel Creator Home
+	Open the first template of 'Trending' → Enter template preview
+	Check the swipe hint → Show 'Swipe up and down to switch templates'
+	Check the hint after 3 seconds → Hint is gone by itself
+	Check the example video → Video started to play
+	Check the example video after the hint → Video kept playing

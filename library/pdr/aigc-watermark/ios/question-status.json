@@ -1,9 +1,9 @@
 {
   "Q-1": {
     "state": "not-reached",
-    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
-    "at": "2026-12-10",
-    "note": "The fresh-install value cannot be observed: PowerDirector cannot be reinstalled on the QA iPhone (TC-008 Blocked test-data). Restart persistence holds (TC-007 Pass). Android filed its answer as DRA262611P0227 (other OS, not this table's)."
+    "by": "R3 (2026-12-17-r3-full, 16.9.0.190163)",
+    "at": "2026-12-18",
+    "note": "Not reachable on 16.9.0: the switch is not in the build (C2PA metadata only, REQ-024 / REQ-034), so TC-007 and TC-008 were Blocked at init. R2 (16.8.6): restart persistence held (TC-007 Pass); the fresh-install value was not observed. Android filed its answer as DRA262611P0227 (other OS). Stays open for the build that ships the switch."
   },
   "Q-2": {
     "state": "determined",
@@ -67,15 +67,15 @@
   },
   "Q-14": {
     "state": "not-reached",
-    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
-    "at": "2026-12-10",
-    "note": "The PM 「AIGC Watermark Spec.pptx」 has still not been supplied; the device rows follow the Figma rules (TC-009 – TC-013 Pass)."
+    "by": "R3 (2026-12-17-r3-full, 16.9.0.190163)",
+    "at": "2026-12-18",
+    "note": "The PM 「AIGC Watermark Spec.pptx」 has still not been supplied; its rows (visible label) are not in 16.9.0 and were Blocked at init in R3."
   },
   "Q-16": {
     "state": "not-reached",
-    "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
-    "at": "2026-12-10",
-    "note": "No result under 2 s on 16.8.6: the shortest saved video was about 4 s (Vidu Q3 / Veo 3.1 4 s). Needs a tool or model that returns a result under 2 s."
+    "by": "R3 (2026-12-17-r3-full, 16.9.0.190163)",
+    "at": "2026-12-18",
+    "note": "Not reachable on 16.9.0: no visible label in the build, and no result under 2 s was seen (shortest about 4 s, Veo 3.1). Needs the visible watermark and a result under 2 s."
   },
   "Q-17": {
     "state": "determined",
@@ -99,12 +99,12 @@
     "state": "determined",
     "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
     "at": "2026-12-10",
-    "note": "Every place the sheet lists exists on 16.8.6 except: Video Edit by Chat is not under the Video / PIP Video toolbars' Effects (first-layer button, TC-167, TC-172; TC-168 – 171, 173 – 176 Blocked), Cinematic Reel Creator is on the Photo / PIP Photo toolbars' first layer (TC-192, TC-197), 「AI Remove」 is labelled 「Object Removal」, the PIP Tools item reads 「Text to Image」, the editor completion banner shows only for AI Anime Video (TC-331, O-25), and the Launcher has more entries than requirements.md lists (TC-156). Per the user (R2-h brief) these are table questions: the rows follow the app at the next draft, not eBugs."
+    "note": "Every place the sheet lists exists on 16.8.6 except: Video Edit by Chat is not under the Video / PIP Video toolbars' Effects (first-layer button, TC-167, TC-172; TC-168 – 171, 173 – 176 Blocked), Cinematic Reel Creator is on the Photo / PIP Photo toolbars' first layer (TC-192, TC-197), 「AI Remove」 is labelled 「Object Removal」, the PIP Tools item reads 「Text to Image」, the editor completion banner shows only for AI Anime Video (TC-331, O-25), and the Launcher has more entries than requirements.md lists (TC-156). Per the user (R2-h brief) these are table questions: the rows follow the app at the next draft, not eBugs. R3 (16.9.0.190163, 2026-12-18) saw the same: TC-167 / TC-172 and TC-192 / TC-197 Fail (question) again, TC-168 – 171, 173 – 176 Blocked."
   },
   "Q-24": {
     "state": "determined",
     "by": "R2 (2026-12-09-r2-full, 16.8.6.190051)",
     "at": "2026-12-10",
-    "note": "A project with no AI content (clip + text + sticker) exports with no C2PA manifest (TC-334, 「No claim found」), which matches the assumption that nothing is required of it and the TR's RD note (signing on eligible saves). TC-334's 「Fail (question) for PM」 wording changes to a Pass on 「no manifest」 at the next draft."
+    "note": "A project with no AI content (clip + text + sticker) exports with no C2PA manifest (TC-334, 「No claim found」), which matches the assumption that nothing is required of it and the TR's RD note (signing on eligible saves). TC-334's 「Fail (question) for PM」 wording changes to a Pass on 「no manifest」 at the next draft. R3 (16.9.0.190163, 2026-12-18): TC-334 again 「No claim found」 for a clip + text + sticker export."
   }
 }

@@ -1,0 +1,129 @@
+[
+  {
+    "bug": "DRA262611P0076",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612151"
+    ],
+    "resolve": {
+      "RootCause": "Cannot reproduce on the current build: Pixel 9a prices the attached clips correctly, so I'm suspecting the Galaxy A53's longer video track. I'm adding PiP 1 to the -0201 Pixel run next, and please retest on a different device, ideally also on that Galaxy A53.",
+      "Solution": "N/A",
+      "Function": "AI Video Enhance only.",
+      "Changeset": "N/A"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "SAM_CHANG",
+        "time": "2026-11-11T11:52",
+        "text": "Action ID\nhttps://ecl.cyberlink.com/IF3/eclcom/BPM/FormView/22061491221"
+      },
+      {
+        "by": "YUTUNG_LEE",
+        "time": "2026-11-26T19:38",
+        "text": "The price is (selected seconds, rounded up) × rate, based on the file's container duration. Please attach the 1.000 s, 3.000 s, 30.000 s and 3:00 source videos to this ticket; without them RD cannot verify whether the files are exactly whole seconds or slightly longer (e.g. the audio track runs past the video)."
+      },
+      {
+        "by": "SAM_CHANG",
+        "time": "2026-12-01T10:46",
+        "text": "Hi Ethan\nPlease provide the source clip."
+      },
+      {
+        "by": "SAM_CHANG",
+        "time": "2026-12-01T10:53",
+        "text": "Source clip\n2026-12-01_P0076_source-clips.zip"
+      },
+      {
+        "by": "YUTUNG_LEE",
+        "time": "2026-12-01T15:36",
+        "text": "Pixel 9a 用附檔影片無法重現（1 秒收 1 點、3 秒 3 點、30 秒 30 點、3 分鐘 180 點）。這些影片檔頭長度是整秒，但影像軌比檔頭多一格（約 0.033 秒），懷疑 A53 回報的是較長的影像軌長度，進位後多算  1 秒。\n請用同一台 A53、最新 16.9.0 版本，分別開啟 source_1s 與 control_1s_no-padding，記錄 Selected Length 與按鈕價格；若方便，也請用非 Samsung 手機再測一次。"
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:30",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262612P0145",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612151"
+    ],
+    "resolve": {
+      "RootCause": "The fixed-photo Add Media title used a newly added English-only resource, so it fell back to English when the app language was German. The other reported Reel Creator strings already had translations on the current development branch.",
+      "Solution": "Compose the fixed-photo title from the existing translated photo prompt and selection counter, and remove the unused English-only resource.",
+      "Function": "Reel Creator fixed-photo Add Media panel title when selecting photos in a non-English app language.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4417"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0148",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612151"
+    ],
+    "resolve": {
+      "RootCause": "[Why ] Different terms used for \"you\" in Chs",
+      "Solution": "[How ]Updated Chs\n\n    <string name=\"feedback_wrong_account_desc\">您已登录到错误帐户。需要帮助找回包含您点数/文件的原始帐户吗？</string>\n    <string name=\"feedback_ai_issue_hint\">请描述您的问题，然后逐步向我们说明您所做的操作。\\n例如：1. 我做了 [A] &#8230;&#8230; 2. 我点击了 [B] &#8230;&#8230; 3. 在 [C] 处失败&#8230;&#8230;</string>\n    <string name=\"feedback_ai_prompt_label\">3. 您使用了什么叙述文字？</string>\n    <string name=\"feedback_ai_prompt_hint\">例如：在此粘贴您使用的确切提示文字或文本&#8230;&#8230;</string>\n    <string name=\"feedback_order_manage_desc\">您可以通过 <b>Google Play 商店</b>管理订阅并申请退款。</string>\n    <string name=\"feedback_cancel_faq_title\">如果您想取消订阅，请点击下方的订阅管理常见问题 （FAQ）链接以快速自助。</string>\n    <string name=\"feedback_cancel_description_hint\">在取消过程中，请告诉我们如何为您提供帮助。</string>\n    <string name=\"feedback_refund_faq_title\">如果您的扣费发生在 48 小时内，请点击下方的退款常见问题解答链接，快速自助处理。</string>\n    <string name=\"feedback_refund_order_number_help\">不知道您的订单号？您可以在</string>\n    <string name=\"feedback_refund_description_hint\">请在此提供有关您的问题或建议的详细信息&#8230;</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): chs",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0155",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612151"
+    ],
+    "resolve": {
+      "RootCause": "[Why ]String updates and translation maintenance.",
+      "Solution": "[How ]Updated NLD\n\n    <string name=\"send_feedback\">Feedback verzenden</string>\n    <string name=\"ai_video_anime_retry_failed_task_content\"><![CDATA[Maak een <font color=\"#77D3FF\">schermafbeelding</font> van deze pagina en neem contact op met de klantenservice via de onderstaande link:<br/>Launcher Menu > Feedback verzenden<br/><br/>]]></string>\n    <string name=\"error_dialog_title_try_different_content\">Probeer andere inhoud</string>\n    <string name=\"btn_view_details\">Details bekijken</string>",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nld",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0164",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612151"
+    ],
+    "resolve": {
+      "RootCause": "[What]DRA262612P0178, DRA262612P0164\n[Why ]String updates and translation maintenance.",
+      "Solution": "[How ]Updated DAN\n\n    <string name=\"video_enhance\">Videoforbedring</string>\n    <string name=\"menu_video_enhancer\">Videoforbedring</string>\n    <string name=\"premiumIAPDlg_iap_item_removeWaterMark\">Ingen\\nvandmærke</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kreditter om måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kreditter om måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoforbedring</string>\n    <string name=\"error_dialog_title_try_different_content\">Prøv andet indhold</string>\n\nNote: 'Selfie Rystelse' and 'Gående Forskydning' aren't in the Android string file. They're template names that probably come from CMS server. Please separate and new create to PM.",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): DAN",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0165",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612151"
+    ],
+    "resolve": {
+      "RootCause": "[What]DRA262612P0179, DRA262612P0165\n[Why ]String updates and translation maintenance.",
+      "Solution": "[How ]Fixed NOR:\n\n    <string name=\"video_enhance\">Videoforbedring</string>\n    <string name=\"menu_video_enhancer\">Videoforbedring</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kreditter i måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kreditter i måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoforbedring</string>\n    <string name=\"error_dialog_title_try_different_content\">Prøv annet innhold</string>\n\nNote: the two template names come probably from CMS server, so they're not in our files. Please separate and new create to PM.",
+      "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nor",
+      "Changeset": ""
+    },
+    "resolveCount": 1,
+    "comments": []
+  }
+]

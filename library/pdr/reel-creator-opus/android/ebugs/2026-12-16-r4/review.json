@@ -1,0 +1,14 @@
+{
+ "tr": "TR261215-0049",
+ "build": "2612151",
+ "trNote": "TR whose build this run tested (17.0.0 build 2612151); confirm its header before filing.",
+ "lede": "Fourth full run (R4) of Reel Creator (Opus5.5 templates), the first with Photos & Videos templates generating, on 17.0.0.2612151, Samsung SM-A5360, Stage, Free account. Three cards. Six other failed rows and the broken emoji on the Home repeat same-OS tickets (P0081, P0088, P0098, P0188 to P0190, P0232) and TC-077 / TC-081 (no TikTok while it is not installed) stay a question: dedupe.txt and Not raised.",
+ "why": {
+  "ISS-RCO-37": "RD, Functional: the dimming and the tap use two different lengths for the same clip, so they disagree at the limit.",
+  "ISS-RCO-38": "RD, Functional, S2: the chosen Language is not followed in the reel's titles and labels, 2 of 2; may belong to the AI server.",
+  "ISS-RCO-39": "RD, Functional: no 「Downloading...」 state, then 36 to 54 s of spinner after 「View」."
+ },
+ "related": {
+  "ISS-RCO-39": "DRA262612P0217 / P0218 (fixed in 2612151: the result page now waits for the download), DRA262612P0189 (time left, proposed Wont Fix)."
+ }
+}

@@ -1,0 +1,241 @@
+[
+  {
+    "bug": "DRA262610P0388",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "16.8.0.2611041",
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "The storyboard used one failure message for all image failures. When the network dropped after an image was charged, the app could not get the result, but the scene image still said \"Your credits have been refunded\". The server had delivered the image, so no refund was made.",
+      "Solution": "A failed image promises a refund only when the server ends the task with an error code (4xxx/5xxx/6xxx). Any other failure, such as losing the connection, shows \"Couldn't create image / Something went wrong. Give it another try.\" with no refund promise.",
+      "Function": "AI Mini Drama storyboard image failure messages only. Generation and credit transactions are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/3144"
+    },
+    "resolveCount": 2,
+    "comments": [
+      {
+        "by": "NIKI_WEI",
+        "time": "2026-10-30T15:01",
+        "text": "兩張主圖已經扣款，但因斷網導致狀態輪詢失敗（query_status_failed），app 誤判為生成失敗，實際上 engine 有回報兩個 beat 失敗。"
+      },
+      {
+        "by": "REMUS_CHIANG",
+        "time": "2026-11-04T15:09",
+        "text": "地點圖實際是有更新生出來的，所以兩張場景主圖在wifi turn on 之後要更新"
+      },
+      {
+        "by": "YUTUNG_LEE",
+        "time": "2026-11-05T17:40",
+        "text": "Hi PM, \nWhen the network drops while a storyboard image is being ordered, the app can't tell whether the order went through. Sometimes the server has already charged the credits (QA saw 3 credits charged and no refund after 31 minutes); sometimes nothing was charged. The failed image currently says \"Your credits have been refunded\", which isn't true in the first case.\nPlease provide a message for this case that doesn't promise a refund and tells the user what to do next. Other failures keep the current message."
+      },
+      {
+        "by": "REMUS_CHIANG",
+        "time": "2026-11-06T14:47",
+        "text": "ProposePostpone.\n===\nAccording to QA\n這是請AI一直去嘗試, 因為fail要大量嘗試"
+      },
+      {
+        "by": "REMUS_CHIANG",
+        "time": "2026-11-06T14:47",
+        "text": "Propose to move this bug to: PowerDirector Mobile for Android - (23176)Generic v16.9"
+      },
+      {
+        "by": "SAM_CHANG",
+        "time": "2026-11-09T16:45",
+        "text": "Postpone to v16.9"
+      },
+      {
+        "by": "GARY_HSIEH",
+        "time": "2026-11-23T14:55",
+        "text": "Resume to RD."
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-01T17:38",
+        "text": "Moved from - Generic v16.8"
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:23",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262610P0415",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "16.8.0.2611041",
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "When the app lost the connection after a storyboard image was charged, the failed image still said \"Your credits have been refunded\". The server treated the image as delivered, so no refund was made.",
+      "Solution": "Same fix as DRA262610P0388 (PR #3144, merged 2026-11-05, after the tested build 16.8.0.2611041). A failed image now promises a refund only when the server reports an error code. A lost connection shows \"Something went wrong. Give it another try.\" Verified on Pixel 9a, 2026-12-12.",
+      "Function": "AI Mini Drama storyboard image failure messages only. Generation and credit transactions are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/3144"
+    },
+    "resolveCount": 2,
+    "comments": [
+      {
+        "by": "YUTUNG_LEE",
+        "time": "2026-11-04T13:50",
+        "text": "Hi PM,\nWhen a storyboard image fails because the app lost its connection after the order was paid, the user is not refunded. The server finished the image and treats it as delivered.\nPlease provide a message for this case that doesn't say the credits were refunded, and tells the user what to do next."
+      },
+      {
+        "by": "REMUS_CHIANG",
+        "time": "2026-11-06T14:47",
+        "text": "ProposePostpone.\n===\nAccording to QA\n這是請AI一直去嘗試, 因為fail要大量嘗試"
+      },
+      {
+        "by": "REMUS_CHIANG",
+        "time": "2026-11-06T14:47",
+        "text": "Propose to move this bug to: PowerDirector Mobile for Android - (23176)Generic v16.9"
+      },
+      {
+        "by": "SAM_CHANG",
+        "time": "2026-11-09T16:45",
+        "text": "Postpone to v16.9"
+      },
+      {
+        "by": "GARY_HSIEH",
+        "time": "2026-11-23T14:55",
+        "text": "Resume to RD."
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-01T17:38",
+        "text": "Moved from - Generic v16.8"
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:23",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262611P0080",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "Cannot reproduce on the current build. QA's case was on 16.9.0 (2611091) with the stage server.",
+      "Solution": "No code change.",
+      "Function": "AI Video Enhance: opening the Result page from the completion banner and from Recent task.",
+      "Changeset": "N/A"
+    },
+    "resolveCount": 1,
+    "comments": [
+      {
+        "by": "YUTUNG_LEE",
+        "time": "2026-11-27T15:14",
+        "text": "RD cannot reproduce on the latest develop build (stage, Pixel 9a)."
+      },
+      {
+        "by": "ECYBERLINK",
+        "time": "2026-12-04T18:23",
+        "text": "Moved from - Generic v16.9"
+      }
+    ]
+  },
+  {
+    "bug": "DRA262612P0090",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "For Photos templates the picker put the \"Select … photos\" title in the top bar, so the bottom panel had no Reel Creator text and fell back to \"N clips selected\"; the fixed-count title also had no counter.",
+      "Solution": "The bottom panel of Photos templates now reads \"Select … photos (n/max)\" with a live count and the top bar reads \"Add Media\"; Photos & Videos, 1 Photo and other picker modes are unchanged.",
+      "Function": "Reel Creator Add Media picker (Photos templates), bottom panel text and top bar title.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4328"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0092",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "The Template Preview page was drawn at once while its cover picture was still loading, so the first frames showed an empty dark page.",
+      "Solution": "The preview page stays hidden, with touches ignored, until the opening page's cover has loaded or failed; playback and the swipe tutorial start after it appears.",
+      "Function": "Reel Creator Template Preview opening from a Home template card, its playback start and swipe tutorial.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4317"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0093",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "A new Reel Creator task is saved as created right after the session starts, and Recent Task opens at once; the task card showed every created task as Retry and did not know which task was still being generated, so Retry showed until the apply step started.",
+      "Solution": "Recent Task now receives the task that was just generated, and its card shows Processing while that task is uploading and applying; an older task stuck in the created state still shows Retry.",
+      "Function": "Reel Creator Recent Task card states right after Generate (AI Transition, Cinematic Shorts and AgentArk tasks); failed tasks keep Retry and other features' Recent Task pages are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4301"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0094",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "The task card showed the server's progress value as-is whenever it was above zero and used the elapsed-time estimate only when the server sent zero, so while the server kept repeating the same value the progress bar and time left stayed frozen until the task finished.",
+      "Solution": "The card now shows the larger of the server progress and the elapsed-time estimate, capped at 95% until the task is done, and the time left follows the shown progress, so both keep moving while the server stalls.",
+      "Function": "Recent Task cards that use the shared task polling (Reel Creator, Image to Video, Text to Video and Motion Swap), including their progress bar and time-left text; Edit by Chat and AgentArk task cards are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4340"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0097",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "The Reel Creator result page built its Share to row without an IG Reels item. Instagram was missing on the QA device only because the Instagram app was not installed there, which is the intended install check.",
+      "Solution": "An IG Reels item now appears right before Instagram in the Share to row when the Instagram app is installed, and it shares through the Instagram app the same way as the Instagram item.",
+      "Function": "Reel Creator result page Share to row (after generation and from History, View); other result pages' share rows are unchanged.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4333"
+    },
+    "resolveCount": 1,
+    "comments": []
+  },
+  {
+    "bug": "DRA262612P0099",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [
+      "17.0.0.2612111"
+    ],
+    "resolve": {
+      "RootCause": "The feedback button on the Reel Creator result page opened Send Feedback without passing any attached image, so no result screenshot was included.",
+      "Solution": "Tapping feedback now saves the result preview still as an image and opens Send Feedback with it already attached; if the image cannot be made, feedback opens without it as before.",
+      "Function": "Reel Creator result page (from History View and after generation), Send Feedback / AI Issues.",
+      "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4327"
+    },
+    "resolveCount": 1,
+    "comments": []
+  }
+]

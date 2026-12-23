@@ -1,0 +1,66 @@
+# Replay flow R8-d-01: TC-085, the commands that passed it in 2026-12-16-r7-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-085
+page action_bar_root,chevron_up_icon,content,creditAmount,creditContent,creditExpandableTitle,creditExpiryDate,creditNoContentTitle,creditTitle,credit_from_what,credit_recyclerview_area,credit_user_area,info_separate_line,iv_back,recycler_view_credit_detail,top_bar_area,user_name
+back
+wait 1
+page action_bar_root,btn_back,btn_buy_more_credit,btn_detail,claim_daily_bonus_button,content,credit_icon,credit_info_icon,credit_info_title,credit_point_textview,daily_bonus,daily_bonus_description,daily_bonus_title,expiring_credit_in_7_days,fl_paid_thumbnail_container,fragment_container,info_separate_line,iv_paid_thumbnail,subscribed_user_bg,top_bar_area,txtSubscriberBenefitDetail,txtSubscriberBenefitTitle
+back
+wait 1
+page account_entry_switcher,action_bar_root,banner_view,content,credit_point_textview,credit_remain_area,credit_remain_click_area,credit_special_offer_badge,crown_icon,full_layout_container,image_view,iv_ai_magic,iv_credit_special_offer_gift,iv_home,iv_notification,iv_premium,layout_ai_magic,layout_container,layout_home,layout_premium,layout_project,layout_template,mine_action_rows,row_account_info,row_demo_videos,row_my_artwork,rv_explore_vip_features,scroll_view,text_view,top_bar,tv_account_email,tv_account_name,tv_ai_magic,tv_banner_description,tv_banner_title,tv_explore_vip_features,tv_home,tv_premium,tv_try_now,view_bottom_bg,view_bottom_divider
+id iv_ai_magic
+wait 1
+page action_bar_root,ai_magic_recycler_view,ai_magic_title_view,card_view,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_ai_tools,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_title_view,tv_ai_magic,tv_ai_magic_title,tv_home,tv_my_artwork_title,tv_premium,tv_subtitle,tv_title,view_bottom_bg,view_bottom_divider
+lbl My Artwork
+waitfor Reel Creator --timeout 8
+wait 2
+shot TC-085-replay-1 --settle
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider,view_mask
+tap 540 1000 --on selection_view
+wait 2
+shot TC-085-replay-2 --settle
+page action_bar_root,action_container,action_pill,btnBack,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+tap 916 669 --on View
+waitfor Quick actions --timeout 30
+shot TC-085-replay-3 --settle
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+id iv_back
+waitfor Select
+wait 1
+shot TC-085-replay-4 --settle
+page action_bar_root,action_container,action_pill,btnBack,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+id btnBack
+wait 2
+shot TC-085-replay-5 --settle
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider,view_mask
+id layout_premium
+wait 1
+page account_entry_switcher,action_bar_root,banner_view,content,credit_point_textview,credit_remain_area,credit_remain_click_area,credit_special_offer_badge,crown_icon,full_layout_container,image_view,iv_ai_magic,iv_credit_special_offer_gift,iv_home,iv_notification,iv_premium,layout_ai_magic,layout_container,layout_home,layout_premium,layout_project,layout_template,mine_action_rows,row_account_info,row_demo_videos,row_my_artwork,rv_explore_vip_features,scroll_view,text_view,top_bar,tv_account_email,tv_account_name,tv_ai_magic,tv_banner_description,tv_banner_title,tv_explore_vip_features,tv_home,tv_premium,tv_try_now,view_bottom_bg,view_bottom_divider
+id credit_point_textview
+waitfor Buy More --timeout 8
+page action_bar_root,btn_back,btn_buy_more_credit,btn_detail,claim_daily_bonus_button,content,credit_icon,credit_info_icon,credit_info_title,credit_point_textview,daily_bonus,daily_bonus_description,daily_bonus_title,expiring_credit_in_7_days,fl_paid_thumbnail_container,fragment_container,info_separate_line,iv_paid_thumbnail,subscribed_user_bg,top_bar_area,txtSubscriberBenefitDetail,txtSubscriberBenefitTitle
+lbl Buy More
+wait 3
+shot TC-085-replay-6 --settle
+page action_bar_root,background_view,bottom_bar_area,bottom_bar_line,btn_back,btn_privacy_policy,btn_purchase_credits,btn_terms_of_service,cl_credit_amount,cl_credit_count_plan,cl_credit_count_plan_label,cl_pro_price,content,content_layout,content_layout_container,credit_area,credit_count_number,credit_count_plan_label,credit_count_plan_original_price,credit_count_plan_price,credit_count_plan_radioBtn,credit_icon,credit_info_area,credit_plan_area,credit_plan_area_container,credit_plus_number,discount_message,discount_message_area,expiring_credit_in_7_days,higher_price_area,iap_credit_1000_layout,iap_credit_100_layout,iap_credit_2000_layout,iap_credit_200_layout,iap_credit_500_layout,iap_credit_50_layout,iap_credit_special_layout,info_credit_expire,info_per_credit_price,iv_banner,left_ghost,lower_price_area,remain_credit,right_ghost,tv_xmas_banner_title,vertical_splitter
+tap 213 1300 --on "$2350"
+wait 4
+shot TC-085-replay-7 --settle
+page action_bar_root,background_view,bottom_bar_area,bottom_bar_line,btn_back,btn_privacy_policy,btn_purchase_credits,btn_terms_of_service,cl_credit_amount,cl_credit_count_plan,cl_credit_count_plan_label,cl_pro_price,content,content_layout,content_layout_container,credit_area,credit_count_number,credit_count_plan_label,credit_count_plan_original_price,credit_count_plan_price,credit_count_plan_radioBtn,credit_icon,credit_info_area,credit_plan_area,credit_plan_area_container,credit_plus_number,discount_message,discount_message_area,expiring_credit_in_7_days,higher_price_area,iap_credit_1000_layout,iap_credit_100_layout,iap_credit_2000_layout,iap_credit_200_layout,iap_credit_500_layout,iap_credit_50_layout,iap_credit_special_layout,info_credit_expire,info_per_credit_price,iv_banner,left_ghost,lower_price_area,remain_credit,right_ghost,tv_xmas_banner_title,vertical_splitter
+lbl Get 500 Credits
+wait 5
+shot TC-085-replay-8 --settle
+expect 這是測試訂單
+expect 測試卡片，一律核准
+page 0_resource_name_obfuscated,button_group,content
+tap 540 2114 --on 一鍵購買
+waitfor 暫時不要|639 --timeout 30
+shot TC-085-replay-9 --settle
+page 0_resource_name_obfuscated,button_group,content
+?tapif 暫時不要
+waitfor 639 --timeout 25
+shot TC-085-replay-10 --settle
+shot TC-085-replay-11 --settle

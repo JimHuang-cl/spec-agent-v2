@@ -1,0 +1,9 @@
+# iOS pool (PowerDirector Mobile for iOS), 2026-12-18: 117 open 16.9.0 tickets read against both entries; searches on Storytelling (10), Text to Speech (17), Text to Image (25), Character Motion Swap (10), Video Object Removal (2), Text to Video (25), AI Music Generator (25), written / Saved to Photos (4), AIGC (1). Same-OS tickets covering this run's rows:
+DRI261900P0004	AI Music Generator songs carry Google's C2PA manifest (NAB 2026-12-11: songs are not signed by the app by design; only a Timeline export is)	TC-117, TC-118, TC-310, TC-316, TC-322
+DRI261900P0007	AI Anime Video: Generate for charges 40 at the tap; leaving trim leaves an Error task (Assigned); refund ~3.5 h later (O-16)	TC-219
+# DRI261901P0002	Text to Image counts the word "a" as forbidden (Assigned, filed 2026-12-18): covers O-1; Text to Image only, so ISS-AWA-40 (Storytelling, Text to Speech) names it as related	O-1
+# DRI261901P0005	AI Music Generator failed song's error blames a photo (Assigned): covers O-10	O-10
+# DRI261889-0064	Text to Video auto-saves to Photos, Save duplicates (NewCreated): covers O-8's Text to Video part; ISS-AWA-41 left Text to Video out	O-8
+# DRI261900P0005	Image to Video results written to Photos (Close, fixed 190146; RD suggested a separate ticket for the other tools): named on ISS-AWA-41	O-8
+# DRI261889-0016	Video Object Removal Save Result duplicates (QANeedRework): about Save Result feedback, not the automatic copy	O-8
+# DRI261901P0004	AI Storytelling celebrity alert never says which photo: another refusal, not the word "a"	O-7

@@ -1,0 +1,29 @@
+# R4-c settings-card survey (TC-052), tools/survey-settings.py, 2026-12-15, Stage, 2612101, ten photos each
+## Trending
+ 1. Paper Play | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 2. Year in Pages | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 1. Retro Poster | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 2. Fashion Edit | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 3. Color Rush | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 4. Flashback | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+stop: Flashback again
+## Year-End Recap
+ 1. Cover Story | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 2. Golden Year | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 3. Memory Quest | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 4. Tape Memories | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+stop: Tape Memories again
+## Daily
+ 1. Memory Map | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 2. Photo Diary | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 3. Crayon Days | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 4. Comic | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 5. Retro Mode | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 6. Pixel Play | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 7. Show Time | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+stop: Show Time again
+## Sport
+ 1. Motion Scan | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 2. Full Motion | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+ 3. Neon Drive | Photos & Videos 1:00 | card: Language = English (United States) | Generate 70
+stop: Neon Drive again

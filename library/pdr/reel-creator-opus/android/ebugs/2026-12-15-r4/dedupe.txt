@@ -1,0 +1,16 @@
+# Dedupe — Reel Creator Opus Android R4 (17.0.0.2612101), 2026-12-15. Read only; no ticket commented on.
+# Same-OS tickets that R4 failed again (status read 2026-12-15 with ecl_query.py bug / bugs).
+DRA262612P0216	Every photos & videos task with photos fails, View Details only offers support (NewCreated, TR261210-0057; R4: clips-only works, O-6)	TC-055, TC-057, TC-059, TC-062, TC-058, TC-060, TC-063, TC-084
+DRA262612P0092	Template preview flashes a black page before the cover (Close, fixed in 2612111: recheck there)	TC-013
+DRA262612P0083	Add Media panel at 0 picks: counter fixed in 2612101, 「Select photos & videos」 line still missing (Close; rest tracked nowhere, reviewer)	TC-024
+DRA262612P0093	New task card shows 「Retry」 before 「Processing…」, ~16 s on the Sony (Close, fixed in 2612111: recheck there)	TC-067
+DRA262612P0097	Result page 「Share to」 lacks 「IG Reels」 (Shorts, Instagram added; Close, fixed in 2612111: recheck there)	TC-077, TC-081
+DRA262612P0098	Back from 「Add Text」 / 「Edit Music」 goes to Recent Task, not the result page (NewCreated)	TC-080
+DRA262612P0099	Send Feedback attaches no result screenshot (attach section added; Close, fixed in 2612111: recheck there)	TC-083
+DRA262612P0081	AI Magic card still 「Cinematic Reel Creator」, Launcher tile renamed (BuildResolved, CMS)	TC-086
+DRA262612P0088	Q-21 Reel Creator is a first-layer toolbar button, not under Effects (NewCreated)	TC-093, TC-096
+DRA262612P0189	Photos & videos task card shows no time left and an empty bar (Propose Won't Fix)	TC-061
+# Fixed and holding on 2612101 (not raised): DRA262612P0080 (Generate opens a task), P0082 (「More」), P0086 (faded ＋), P0091 (drag follows), P0096 (offline Retry).
+# Related, not a duplicate: DRA262612P0190 (photos & videos performance 12 min 51 s average, Assigned) for TC-084.
+# R2 drafts: ISS-RCO-15 superseded by ISS-RCO-18 (TC-064); ISS-RCO-16 obsolete (templates back on Stage).
+# Searched 221 candidates (dedupe-query.txt), 95 open on 17.0.0 read against ISS-RCO-18: none covers the too-few-credits page or a free trial. # DRA262612P0127 (My Credits font weight) shares the phrase only: not a duplicate.

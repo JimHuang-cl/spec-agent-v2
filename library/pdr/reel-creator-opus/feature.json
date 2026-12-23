@@ -5,5 +5,11 @@
     "toast": "Toast|toast for",
     "credit": "CreditSystemManager|credit=|refund|returned",
     "timing": "(reel|cinestory|creativereel|applyEffect|upload)"
+  },
+  "owners": {
+    "android": [
+      "Ethan",
+      "Allen"
+    ]
   }
 }

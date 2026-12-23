@@ -1,10 +1,12 @@
 # Relaunch PowerDirector in English and get to the Launcher Home past the launch pop-ups a Free account sees
 # (a feature intro with cancel_button, e.g. 「AI Mini Drama」, then the Pro paywall, KP-074).
-# Starts: anywhere. Ends: Launcher Home with the 「Cinematic Reel Creator」 shortcut visible.
+# Starts: anywhere. Ends: Launcher Home with the 「Reel Creator」 shortcut visible (「Cinematic Reel Creator」 until the CMS renamed it, seen 2026-12-16 R5-f; the match takes both).
 # Written 2026-12-09 (R2-a TC-012) on 17.0.0 (2612041), Samsung SM-A5560, Free Play account.
 launch --lang en-US
-?waitfor "cancel_button|IAP_Back|Cinematic Reel Creator" --timeout 25
+?waitfor "cancel_button|IAP_Back|btn_close|Reel Creator" --timeout 25
 ?tap 135 135 --on cancel_button
-?waitfor "IAP_Back|Cinematic Reel Creator" --timeout 15
+?waitfor "IAP_Back|btn_close|Reel Creator" --timeout 15
 ?tapif [AID]IAP_Back
-waitfor "Cinematic Reel Creator" --timeout 15
+# 2026-12-14 (R4-a): the Christmas Special paywall closes by its ✕, id btn_close only (no content-desc)
+?id btn_close
+waitfor "Reel Creator" --timeout 15

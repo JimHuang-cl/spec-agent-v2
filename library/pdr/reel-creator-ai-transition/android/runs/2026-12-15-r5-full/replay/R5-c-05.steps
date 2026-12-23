@@ -1,0 +1,38 @@
+# Replay flow R5-c-05: TC-054, the commands that passed it in 2026-12-14-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-054
+lbl English (United States)
+shot TC-054-replay-1 --settle
+lbl 中文 (台灣)
+shot TC-054-replay-2 --settle
+lbl Generate
+waitfor Processing --timeout 18
+wait 7
+shot TC-054-replay-3 --settle
+tap 540 830 --on iv_play
+wait 3
+shot TC-054-replay-4 --settle
+shot TC-054-replay-5 --settle
+shot TC-054-replay-6 --settle
+tap 540 910 --on boundary_container
+shot TC-054-replay-7 --settle
+back
+waitfor Save --timeout 5
+lbl Save
+shot TC-054-replay-8 --settle
+wait 2
+id iv_home
+wait 2
+shot TC-054-replay-9 --settle
+tap 962 2080 --on Pro
+wait 2
+shot TC-054-replay-10 --settle
+tap 925 681 --on 115
+waitfor Details --timeout 6
+id btn_detail
+wait 1
+shot TC-054-replay-11 --settle
+shot TC-054-replay-12 --settle

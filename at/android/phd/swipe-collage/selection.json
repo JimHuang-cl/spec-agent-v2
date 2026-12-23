@@ -1,0 +1,680 @@
+{
+  "feature": "phd/swipe-collage",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 6,
+  "order_from": "2026-12-02-r2-pixel8a",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Entry",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-003",
+      "priority": "P1",
+      "section": "Entry",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-020",
+      "priority": "P1",
+      "section": "Template Page",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-024",
+      "priority": "P1",
+      "section": "Template Preview",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-040",
+      "priority": "P1",
+      "section": "Photos",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": [
+        "PHA262026P0071"
+      ]
+    },
+    {
+      "id": "TC-042",
+      "priority": "P1",
+      "section": "Photos",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-043",
+      "priority": "P1",
+      "section": "Photos",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-026",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0075"
+      ]
+    },
+    {
+      "id": "TC-027",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-029",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0078"
+      ]
+    },
+    {
+      "id": "TC-030",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-031",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-032",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-033",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-034",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0076"
+      ]
+    },
+    {
+      "id": "TC-158",
+      "priority": "P1",
+      "section": "Android Back",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-048",
+      "priority": "P1",
+      "section": "Frame focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0079"
+      ]
+    },
+    {
+      "id": "TC-049",
+      "priority": "P1",
+      "section": "Frame focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0080"
+      ]
+    },
+    {
+      "id": "TC-051",
+      "priority": "P1",
+      "section": "Frame focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-056",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0081"
+      ]
+    },
+    {
+      "id": "TC-057",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-060",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-069",
+      "priority": "P1",
+      "section": "Swap and drag",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-b",
+      "ebugs": [
+        "PHA262026P0082"
+      ]
+    },
+    {
+      "id": "TC-073",
+      "priority": "P1",
+      "section": "Frame styles",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": [
+        "PHA262026P0083"
+      ]
+    },
+    {
+      "id": "TC-074",
+      "priority": "P1",
+      "section": "Frame styles",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-075",
+      "priority": "P1",
+      "section": "Frame styles",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-079",
+      "priority": "P1",
+      "section": "Locks",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-080",
+      "priority": "P1",
+      "section": "Locks",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-085",
+      "priority": "P1",
+      "section": "Locks",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": [
+        "PHA262026P0084"
+      ]
+    },
+    {
+      "id": "TC-086",
+      "priority": "P1",
+      "section": "Locks",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-089",
+      "priority": "P1",
+      "section": "Locks",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-064",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": [
+        "PHA262026P0085"
+      ]
+    },
+    {
+      "id": "TC-065",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-090",
+      "priority": "P1",
+      "section": "Background",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": [
+        "PHA262026P0087"
+      ]
+    },
+    {
+      "id": "TC-091",
+      "priority": "P1",
+      "section": "Background",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-092",
+      "priority": "P1",
+      "section": "Background",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-097",
+      "priority": "P1",
+      "section": "Background",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-099",
+      "priority": "P1",
+      "section": "Add Layer",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": [
+        "PHA262026P0071"
+      ]
+    },
+    {
+      "id": "TC-100",
+      "priority": "P1",
+      "section": "Add Layer",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-101",
+      "priority": "P1",
+      "section": "Add Layer",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": [
+        "PHA262026P0078"
+      ]
+    },
+    {
+      "id": "TC-103",
+      "priority": "P1",
+      "section": "Add Layer",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-104",
+      "priority": "P1",
+      "section": "Add Layer",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": [
+        "PHA262026P0083"
+      ]
+    },
+    {
+      "id": "TC-106",
+      "priority": "P1",
+      "section": "Add Layer",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-d",
+      "ebugs": [
+        "PHA262026P0091"
+      ]
+    },
+    {
+      "id": "TC-114",
+      "priority": "P1",
+      "section": "Ratio",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0092"
+      ]
+    },
+    {
+      "id": "TC-115",
+      "priority": "P1",
+      "section": "Ratio",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0093"
+      ]
+    },
+    {
+      "id": "TC-118",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0094"
+      ]
+    },
+    {
+      "id": "TC-121",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0097"
+      ]
+    },
+    {
+      "id": "TC-122",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-123",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-124",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-126",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0098"
+      ]
+    },
+    {
+      "id": "TC-127",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-129",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0095"
+      ]
+    },
+    {
+      "id": "TC-131",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0095"
+      ]
+    },
+    {
+      "id": "TC-133",
+      "priority": "P1",
+      "section": "Pages",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-165",
+      "priority": "P1",
+      "section": "Android Back",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-e",
+      "ebugs": [
+        "PHA262026P0095"
+      ]
+    },
+    {
+      "id": "TC-136",
+      "priority": "P1",
+      "section": "Export",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-f",
+      "ebugs": [
+        "PHA262026P0100"
+      ]
+    },
+    {
+      "id": "TC-137",
+      "priority": "P1",
+      "section": "Export",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-178",
+      "priority": "P1",
+      "section": "Export",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-138",
+      "priority": "P1",
+      "section": "Export",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-153",
+      "priority": "P1",
+      "section": "Monetization",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-025",
+      "priority": "P1",
+      "section": "Template Preview",
+      "result": "Fail",
+      "run": "2026-12-03-recheck-tr261202-0071",
+      "segment": "R2-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-061",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-062",
+      "priority": "P1",
+      "section": "Image focus",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-149",
+      "priority": "P1",
+      "section": "Monetization",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-145",
+      "priority": "P1",
+      "section": "Monetization",
+      "result": "Pass",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-036",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-h",
+      "ebugs": [
+        "PHA262026P0106"
+      ]
+    },
+    {
+      "id": "TC-037",
+      "priority": "P1",
+      "section": "Canvas",
+      "result": "Fail",
+      "run": "2026-12-02-r2-pixel8a",
+      "segment": "R2-h",
+      "ebugs": [
+        "PHA262026P0106"
+      ]
+    }
+  ],
+  "not_ready": []
+}

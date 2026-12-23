@@ -1,0 +1,57 @@
+{
+ "qr": "QR261217-0016",
+ "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261217-0016",
+ "tr": "TR261216-0056",
+ "tester": "ETHAN_HSU",
+ "created": "2026-12-17 (IF3 Standard Report, template 14564)",
+ "build": "17.0.0.2612161",
+ "testResult": "PDR-A - Bug verification [OK=5, Fail=1]",
+ "readBack": "form hashes equal to qr-text.txt before Create; saved page read back, no mismatch seen",
+ "trAfter": "10 of 10 verified: OK rows Close, Fail rows Fail",
+ "osLanguage": "none ticked",
+ "rows": {
+  "DRA262611P0076": "Fail",
+  "DRA262612P0145": "OK",
+  "DRA262612P0148": "OK",
+  "DRA262612P0155": "OK",
+  "DRA262612P0164": "OK",
+  "DRA262612P0165": "OK"
+ },
+ "files": {
+  "DRA262611P0076": [
+   "17.0.0.2612161_DRA262611P0076_01_source_1s.png",
+   "17.0.0.2612161_DRA262611P0076_03_source_30s.png",
+   "17.0.0.2612161_DRA262611P0076_05_control_1s.png",
+   "17.0.0.2612161_DRA262611P0076_06_ledger.png",
+   "17.0.0.2612161_DRA262611P0076_log.txt"
+  ],
+  "DRA262612P0145": [
+   "17.0.0.2612161_DRA262612P0145_01_deu-use-6-fotos.png",
+   "17.0.0.2612161_DRA262612P0145_02_deu-add-media-min-toast.png",
+   "17.0.0.2612161_DRA262612P0145_03_deu-max-toast.png",
+   "17.0.0.2612161_DRA262612P0145_04_deu-your-media.png"
+  ],
+  "DRA262612P0148": [
+   "17.0.0.2612161_DRA262612P0148_01_chs-ai-tab.png",
+   "17.0.0.2612161_DRA262612P0148_02_chs-order-refund.png",
+   "17.0.0.2612161_DRA262612P0148_03_chs-order-cancel.png",
+   "17.0.0.2612161_DRA262612P0148_04_chs-leave-dialog.png"
+  ],
+  "DRA262612P0155": [
+   "17.0.0.2612161_DRA262612P0155_01_nld-feedback-title.png",
+   "17.0.0.2612161_DRA262612P0155_03_details_pill.png",
+   "17.0.0.2612161_DRA262612P0155_04_dialog_title.png"
+  ],
+  "DRA262612P0164": [
+   "17.0.0.2612161_DRA262612P0164_01_dan-selfie-rystelse.png",
+   "17.0.0.2612161_DRA262612P0164_02_dan-gaaende-forskydning.png",
+   "17.0.0.2612161_DRA262612P0164_04_dialog_title.png"
+  ],
+  "DRA262612P0165": [
+   "17.0.0.2612161_DRA262612P0165_01_nor-selfie-rystelse.png",
+   "17.0.0.2612161_DRA262612P0165_02_nor-gaaende-forskyvning.png",
+   "17.0.0.2612161_DRA262612P0165_04_dialog_title.png"
+  ]
+ },
+ "corrected": "2026-12-17 14:08 by Edit › Save once, user's request: P0164 / P0165 Fail → OK; read back, both Close, the other four bugs' status logs unchanged"
+}

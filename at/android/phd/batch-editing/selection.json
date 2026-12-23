@@ -1,0 +1,773 @@
+{
+  "feature": "phd/batch-editing",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 15,
+  "order_from": "2026-11-20-r4",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-003",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-005",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-006",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-007",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-008",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-011",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-012",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Fail",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": [
+        "PHA262026P0061"
+      ]
+    },
+    {
+      "id": "TC-014",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-018",
+      "priority": "P1",
+      "section": "Entry",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-019",
+      "priority": "P1",
+      "section": "Entry",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-020",
+      "priority": "P1",
+      "section": "Entry",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-023",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-027",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-029",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-030",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-031",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-032",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-040",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-043",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-044",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-045",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-046",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-062",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Fail",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-063",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-064",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-067",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-068",
+      "priority": "P1",
+      "section": "Crop & Rotate",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-050",
+      "priority": "P1",
+      "section": "Crop rules (Section 3)",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-052",
+      "priority": "P1",
+      "section": "Crop rules (Section 3)",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-053",
+      "priority": "P1",
+      "section": "Crop rules (Section 3)",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-055",
+      "priority": "P1",
+      "section": "Crop rules (Section 3)",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-056",
+      "priority": "P1",
+      "section": "Crop rules (Section 3)",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-059",
+      "priority": "P1",
+      "section": "Crop rules (Section 3)",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-069",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-071",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-072",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-073",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-158",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-076",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Fail",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-077",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-080",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-081",
+      "priority": "P1",
+      "section": "Adjustment",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-083",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-084",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-086",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-087",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-089",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-090",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-143",
+      "priority": "P1",
+      "section": "Android Back",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-092",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-177",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-093",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-100",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-034",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-035",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-036",
+      "priority": "P1",
+      "section": "Batch Edit Room",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-097",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-157",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-106",
+      "priority": "P1",
+      "section": "AI Enhance failures",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-107",
+      "priority": "P1",
+      "section": "AI Enhance failures",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-108",
+      "priority": "P1",
+      "section": "AI Enhance failures",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-110",
+      "priority": "P1",
+      "section": "AI Enhance failures",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": [
+        "PHA262026P0057"
+      ]
+    },
+    {
+      "id": "TC-111",
+      "priority": "P1",
+      "section": "AI Enhance failures",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-113",
+      "priority": "P1",
+      "section": "Leaving Batch Edit",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-114",
+      "priority": "P1",
+      "section": "Leaving Batch Edit",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-138",
+      "priority": "P1",
+      "section": "Android Back",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-115",
+      "priority": "P1",
+      "section": "Leaving Batch Edit",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-116",
+      "priority": "P1",
+      "section": "Leaving Batch Edit",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-117",
+      "priority": "P1",
+      "section": "Leaving Batch Edit",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-118",
+      "priority": "P1",
+      "section": "Leaving Batch Edit",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-139",
+      "priority": "P1",
+      "section": "Android Back",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-122",
+      "priority": "P1",
+      "section": "Save",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-125",
+      "priority": "P1",
+      "section": "Save",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-126",
+      "priority": "P1",
+      "section": "Save",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-128",
+      "priority": "P1",
+      "section": "Batch Save page",
+      "result": "Fail",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-131",
+      "priority": "P1",
+      "section": "Batch Save page",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-132",
+      "priority": "P1",
+      "section": "Batch Save page",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-133",
+      "priority": "P1",
+      "section": "Batch Save page",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-134",
+      "priority": "P1",
+      "section": "Batch Save page",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-156",
+      "priority": "P1",
+      "section": "Photo Picker",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-098",
+      "priority": "P1",
+      "section": "AI Enhance",
+      "result": "Pass",
+      "run": "2026-11-20-r4",
+      "segment": "R4-g",
+      "ebugs": []
+    }
+  ],
+  "not_ready": [
+    {
+      "case": "TC-096",
+      "why": "Blocked in 2026-11-20-r4: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-101",
+      "why": "Blocked in 2026-11-20-r4: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-103",
+      "why": "Blocked in 2026-11-20-r4: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-105",
+      "why": "Blocked in 2026-11-20-r4: the run did not walk it, so nothing is recorded"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "feature": "phd/ai-replace-ref-image-ux",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 2,
+  "order_from": "2026-12-03-r2",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-002",
+      "priority": "P1",
+      "section": "Choosing how to replace",
+      "result": "Pass",
+      "run": "2026-12-03-r2",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-003",
+      "priority": "P1",
+      "section": "Reference image page",
+      "result": "Pass",
+      "run": "2026-12-03-r2",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-006",
+      "priority": "P1",
+      "section": "Back to the photo picker",
+      "result": "Pass",
+      "run": "2026-12-03-r2",
+      "segment": "R2-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-004",
+      "priority": "P1",
+      "section": "Reference image page",
+      "result": "Pass",
+      "run": "2026-12-03-r2",
+      "segment": "R2-a",
+      "ebugs": []
+    }
+  ],
+  "not_ready": []
+}

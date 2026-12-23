@@ -1,0 +1,33 @@
+# Replay flow R8-c-06: TC-063, the commands that passed it in 2026-12-16-r7-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-063
+page action_bar_root,action_container,action_pill,btnBack,btnHome,btnMultiselect,card_background,content,create_time,hint,output_length,processing_mask,progress_bar,recent_task_title,remaining_time,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+id btnHome
+page action_bar_root,appbar,card_container,content,content_view,first_section_layout,full_layout_container,image_style,iv_ai_magic,iv_banner_tagline_chevron,iv_home,iv_hot,iv_icon,iv_menu,iv_new,iv_notification,iv_premium,iv_thumb_frame,iv_trending_icon,iv_trending_view_more_arrow,layout_ai_magic,layout_banner_overlay,layout_container,layout_edit_entry,layout_home,layout_instant_edits_indicator,layout_premium,layout_project,layout_template,layout_trending_view_more,nested_scroll_view,project_main,rv_instant_edits,rv_trending,shortcut_entry_item,tl_instant_edits,toolbar,trending_section,tv_ai_magic,tv_banner_tagline,tv_home,tv_name,tv_premium,tv_stage_server_badge,tv_title,tv_trending,tv_trending_view_more,view_bottom_bg,view_bottom_divider,vp_instant_edits
+lbl "Image to Video"
+shot TC-063-replay-1 --settle
+wait 60
+page action_bar_root,btn_try_it_now,button_area,content,cv_background,dont_show_again_checkbox,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,full_screen_container,iv_back,playerView,title_area,tv_sub_title,tv_title,tv_try_it_now,vp_preview
+back
+page action_bar_root,appbar,card_container,content,content_view,first_section_layout,full_layout_container,image_style,iv_ai_magic,iv_banner_tagline_chevron,iv_home,iv_hot,iv_icon,iv_menu,iv_new,iv_notification,iv_premium,iv_thumb_frame,iv_trending_icon,iv_trending_view_more_arrow,layout_ai_magic,layout_banner_overlay,layout_container,layout_edit_entry,layout_home,layout_instant_edits_indicator,layout_premium,layout_project,layout_template,layout_trending_view_more,nested_scroll_view,project_main,rv_instant_edits,rv_trending,shortcut_entry_item,tl_instant_edits,toolbar,trending_section,tv_ai_magic,tv_banner_tagline,tv_home,tv_name,tv_premium,tv_stage_server_badge,tv_title,tv_trending,tv_trending_view_more,view_bottom_bg,view_bottom_divider,vp_instant_edits
+lbl AI Magic
+wait 1
+page action_bar_root,ai_magic_recycler_view,ai_magic_title_view,card_view,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_ai_tools,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_title_view,tv_ai_magic,tv_ai_magic_title,tv_home,tv_my_artwork_title,tv_premium,tv_subtitle,tv_title,view_bottom_bg,view_bottom_divider
+lbl My Artwork
+wait 2
+shot TC-063-replay-2 --settle
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_processing_text,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider,view_mask
+tap 168 1040 --on Processing...
+waitfor Select
+wait 1
+shot TC-063-replay-3 --settle
+page action_bar_root,action_container,action_pill,btnBack,btnMultiselect,card_background,content,create_time,hint,output_length,processing_mask,progress_bar,recent_task_title,remaining_time,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+back
+wait 1
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_processing_text,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider,view_mask
+lbl Home
+wait 1
+shot TC-063-replay-4 --settle

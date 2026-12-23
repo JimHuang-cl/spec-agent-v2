@@ -1,0 +1,63 @@
+# A53 Micro Cinema preview, inspect both ends of Cinematic (TC-015).
+case TC-015
+shot 015-first
+drag 540 1760 540 440 400
+wait 0.8
+expect Handheld Camera
+texts
+shot 015-1
+drag 540 1760 540 440 400
+wait 0.8
+expect Fast Cut
+texts
+shot 015-2
+drag 540 1760 540 440 400
+wait 0.8
+expect One-Take Shot
+texts
+shot 015-3
+drag 540 1760 540 440 400
+wait 0.8
+expect Horror Movie
+texts
+shot 015-4
+drag 540 1760 540 440 400
+wait 0.8
+expect Time Lapse
+texts
+shot 015-5
+drag 540 1760 540 440 400
+wait 0.8
+expect Time Lapse
+texts
+shot 015-6
+drag 540 440 540 1760 400
+wait 0.8
+expect Horror Movie
+texts
+shot 015-7
+drag 540 440 540 1760 400
+wait 0.8
+expect One-Take Shot
+texts
+shot 015-8
+drag 540 440 540 1760 400
+wait 0.8
+expect Fast Cut
+texts
+shot 015-9
+drag 540 440 540 1760 400
+wait 0.8
+expect Handheld Camera
+texts
+shot 015-10
+drag 540 440 540 1760 400
+wait 0.8
+expect Micro Cinema
+texts
+shot 015-11
+drag 540 440 540 1760 400
+wait 0.8
+expect Micro Cinema
+texts
+shot 015-12

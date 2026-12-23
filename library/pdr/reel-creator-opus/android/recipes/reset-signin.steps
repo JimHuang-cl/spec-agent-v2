@@ -20,6 +20,9 @@ lbl Get Started
 ?tapif [AID]IAP_Back
 ?tapif Create with AI
 ?tapif Close
+# 2026-12-14 (R4-a): the Christmas Special paywall's ✕ has only the id btn_close (no content-desc)
+?id btn_close
+?tapif Create with AI
 waitfor "Home" --timeout 10
 id tv_premium
 waitfor "User Sign in" --timeout 10

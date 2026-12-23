@@ -1,0 +1,5 @@
+Character Motion Swap and Video Object Removal, 16.9.0 (190163), 2026-12-17 (cl_myedit, session tokens removed). Save was not tapped before the Photos copy appeared.
+2026-12-17 18:43:45:120 [MyEditServerAPI] [#2216] 28732015 downloadFile, category: vgen
+2026-12-17 18:56:31:379 [MyEditServerAPI] [#2216] 28732146 downloadFile, category: vgen
+2026-12-17 19:12:28:933 [MyEditServerAPI] [#2216] 28732246 downloadFile, category: vor
+Photos: IMG_4614 written 18:43:47 (Wan 2.2 Animate), IMG_4616 18:56:34 (Kling Motion Control), IMG_4618 19:12:29 (Video Object Removal); each with one CyberLink manifest, compositeWithTrainedAlgorithmicMedia. The Save-tap copies (IMG_4615, IMG_4617, IMG_4619) came later.

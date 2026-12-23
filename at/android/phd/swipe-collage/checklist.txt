@@ -1,0 +1,383 @@
+Swipe Collage from Collage
+	Launch AP → Enter launcher
+	Tap 'Collage' → Enter Collage room
+	Check the banner title → Show 'Try Swipe Collage!'
+	Check the banner description → Show 'Create the perfect year-end recap post.'
+	Check the banner position → Between the layout tabs and the first category
+	Tap the Swipe Collage banner → Title is 'Swipe Collage'
+	Check the category tabs → Show 'Year-end Recap' and 'Minimalist Aesthetic'
+	Tap the '3 photos · 1 page' template → Enter Template Preview
+	Check the previewed template → Show '3 photos · 1 page'
+	Tap 'Use Template' → Enter Canvas
+	Tap '+' in an empty frame → Enter photo picker
+	Check 'Photo' and 'Stock' tabs → Tabs are not shown
+	Check the tray → Show 'Select 1 to 3 photos to continue.'
+	Check the tray count → Show '(0/3)'
+	Check the albums → Show 'Recents' and 'Favorites'
+	Check the other albums → Show 'Sample Photos' and 'Instagram'
+	Select 3 photos → Tray count is '(3/3)'
+	Tap a 4th photo → Tray count stays '(3/3)'
+	Tap 'x' of the 3rd photo in the tray → Tray count is '(2/3)'
+	Tap 'Next' → Return to Canvas
+	Tap '+' in the last empty frame → Tray count is '(0/1)'
+Swipe Collage Canvas view
+	Launch AP → Enter launcher
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '20 photos · 6 pages' template
+	Tap 'Use Template' → Enter Canvas
+	Check the top left → Show '<' button
+	Check the rest of the top bar → No other control is shown
+	Check the left of the tool bar → Show 'Background' and 'Layers'
+	Check the right of the tool bar → Show 'Ratio' and 'Pages'
+	Check the '+' button → '+' is in the middle of the tool bar
+	Check the bottom row → Show 'x', undo, redo and 'v' in this order
+	Pinch out on the canvas → View zooms in
+	Pinch in on the canvas → View zooms out
+	Swipe left on the canvas → View scrolls to the next pages
+	Swipe right on the canvas → View scrolls back
+Swipe Collage Canvas editing
+	Launch AP → Enter launcher
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '3 photos · 1 page' template
+	Tap 'Use Template' → Enter Canvas
+	Tap '+' in an empty frame → Enter photo picker
+	Select 3 photos
+	Tap 'Next' → Image tool bar shows
+	Check the image tool bar → Show 'Replace', 'Horizontal Flip' and 'Vertical Flip'
+	Check the next image tools → Show 'Adjustments', 'Filter' and 'Removal'
+	Scroll the image tool bar to its end → Show 'AI Enhance', 'Lock' and 'Delete'
+	Drag the photo inside its frame → Photo moves inside its frame
+	Check the photo after leaving the focus → Photo stays where it was left
+	Tap a filled frame → Show 'Frame Selected'
+	Check the floating icons → 3 icons show, 'Lock' is the last
+	Check the frame tool bar → Show 'Duplicate', 'Opacity' and 'Shadow'
+	Check the flip tools → Show 'Horizontal Flip' and 'Vertical Flip'
+	Scroll the frame tool bar to its end → Show 'Lock' and 'Delete'
+	Tap the frame again → Show 'Image Selected'
+	Tap the frame once more → Frame tool bar shows again
+	Tap the photo to focus it
+	Tap 'Replace' → Enter photo picker
+	Select another photo
+	Tap 'Next' → Chosen photo replaces the image in the frame
+	Tap the photo to focus it
+	Tap 'Delete' → Photo is removed
+	Tap '+' in the emptied frame → Tray count is '(0/1)'
+	Select a photo
+	Tap 'Next' → Frame is filled again
+	Tap the frame to focus it
+	Tap the floating 'Delete' icon → Whole frame is removed
+	Tap undo → Frame is back
+	Tap the 3-photo frame to focus it
+	Tap 'Replace'
+	Tap the first 1-photo frame style → Frame sheet closes with the style applied
+	Check the frame → The 3-photo frame is replaced
+	Tap undo → 3-photo frame is back
+	Move a photo in its frame → Photo moves
+	Tap a frame
+	Tap 'Horizontal Flip' → Frame is flipped
+	Tap 'Background'
+	Tap a color swatch
+	Tap the collapse button → Background changes
+	Tap '+'
+	Tap 'Sticker'
+	Tap a sticker
+	Tap 'v' → Sticker is added
+	Tap undo 4 times → Each tap undoes the last edit
+	Tap redo 4 times → Each tap redoes the edit
+	Press system Back → 'Discard changes?' dialog pops up
+	Tap 'Keep' → Dialog closes
+	Check the Canvas → Every edit is kept
+	Tap 'x' → 'Discard changes?' dialog pops up
+	Check the dialog buttons → Show 'Keep' and 'Discard'
+	Tap 'Discard' → Return to Template Preview
+	Tap 'Use Template' → Canvas shows the untouched template
+Swipe Collage frames and locks as a subscriber
+	Launch AP → Enter launcher
+	Turn on 'Set to subscriber' in the debug settings → Mine shows 'Hello VIP!'
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '20 photos · 6 pages' template
+	Tap 'Use Template' → Enter Canvas
+	Tap '+' in a frame
+	Select 5 photos
+	Tap 'Next' → Image tool bar shows
+	Check 'Removal' and 'AI Enhance' → No 'PRO' tag is shown
+	Long-press a photo and drag it over another frame → Show 'Long press & drag to swap'
+	Release the photo → The two photos swap frames
+	Tap a 1-photo frame
+	Tap 'Replace' → Frame sheet opens
+	Check the thumbnails → Thumbnails are square
+	Check the labels of the thumbnails → Show '1 photo' and '3 photos'
+	Tap a '3 photos' frame → Frame becomes the 3-photo frame
+	Close the Frame sheet → Return to Canvas
+	Tap the floating 'Lock' icon → Show 'Frame locked'
+	Check the floating 'Delete' icon → 'Delete' is disabled
+	Check the floating 'Duplicate' icon → 'Duplicate' is enabled
+	Check the last floating icon → 'Unlock' shows
+	Drag the locked frame → Frame does not move
+	Tap the floating 'Unlock' icon → 'Lock' shows again
+	Check 'Delete' of the unlocked frame → 'Delete' is enabled
+	Drag the unlocked frame → Frame moves
+	Lock the frame again
+	Tap 'Unlock' on the tool bar → 'Lock' shows again
+	Tap a photo to focus it
+	Tap 'Lock' on the image tool bar → Show 'Image locked'
+	Check the floating 'Delete' icon of the photo → 'Delete' is disabled
+	Check the floating 'Duplicate' icon of the photo → 'Duplicate' is enabled
+	Check the last floating icon of the photo → 'Unlock' shows
+	Drag the locked photo → Photo does not move
+	Long-press the locked photo and drag it to another frame → Photos do not swap
+	Tap the floating 'Unlock' icon of the photo → 'Lock' shows again
+	Drag the unlocked photo → Photo moves in its frame
+	Lock the photo again
+	Tap 'Unlock' on the image tool bar → 'Lock' shows again
+	Tap 'Removal' → Object Removal room opens with 'Generate'
+	Check the IAP page → No IAP page shows
+	Tap 'x' of the Removal room → Return to Canvas
+	Tap 'AI Enhance' → AI Enhance panel opens with 'Enhance'
+	Check the IAP page of AI Enhance → No IAP page shows
+	Tap 'Enhance' → Processing starts
+	Wait for the enhance to finish → 'Enhance' button is disabled
+	Tap 'v' → Return to Canvas with no IAP page
+	Check the photo of the frame → Enhanced photo replaces it
+	Turn off 'Set to subscriber' in the debug settings → Mine shows 'Upgrade to Premium!'
+Swipe Collage background and layers
+	Launch AP → Enter launcher
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '20 photos · 6 pages' template
+	Tap 'Use Template' → Enter Canvas
+	Tap 'Background' → Background sheet opens with 'SOLID' and 'TEXTURE'
+	Check the collapse button → Collapse button shows
+	Check the bottom of the sheet → No 'x' and 'v' of the sheet
+	Check the color swatches → Show 32 color swatches
+	Check the 'Custom color' swatch → 'Custom color' comes first
+	Tap a color swatch → Swatch is selected
+	Tap another color swatch → Swatch is selected
+	Tap the collapse button → Background sheet closes
+	Check page 1 with its background slot → Page 1 keeps showing the slot
+	Tap an empty spot of page 1 → Tool bar shows 'Unlock'
+	Tap 'Unlock'
+	Tap 'Delete' → Background slot is deleted
+	Check the color of page 1 → Page 1 shows the last swatch
+	Tap 'Background'
+	Tap 'TEXTURE' → Textures are listed
+	Tap a texture
+	Tap the collapse button → Texture becomes the background
+	Tap 'Background'
+	Tap 'SOLID'
+	Tap 'Custom color' → Custom color picker opens
+	Tap a color
+	Tap 'Done' → Custom color picker closes
+	Tap the collapse button of the sheet → Page 1 shows the chosen color
+	Tap '+' → Add Layer card opens with 5 items
+	Check the items → Show only Image, Text, Sticker, Frame, Text Bubble
+	Tap 'Image' → Enter photo picker
+	Select a photo
+	Tap 'Next' → Photo is added and selected
+	Tap '+'
+	Tap 'Text' → Text style sheet opens
+	Check the text style sheet → 'v' of the sheet shows
+	Check the page → 'Add text' box is added
+	Tap the 'Add text' box → Text editor opens
+	Check the keyboard → Keyboard shows
+	Input 'Hello 2026' → Field reads 'Hello 2026'
+	Clear the field
+	Input 'Hello 2026' again → Field reads 'Hello 2026'
+	Tap 'v' of the editor → Keyboard closes
+	Tap the text on the Canvas → Text editor opens with the keyboard
+	Check the text of the element → Field reads 'Hello 2026'
+	Change the words to 'Happy'
+	Tap 'v' of the editor → Canvas text shows the new words
+	Tap 'v' of the style sheet
+	Tap 'Text' on the tool bar → Text style sheet opens
+	Tap 'STYLE'
+	Tap a color → Canvas text shows the new color
+	Tap 'FONT'
+	Tap a font → Canvas text shows the new font
+	Tap 'v' of the sheet → Style sheet closes
+	Tap '+'
+	Tap 'Sticker' → Show 'Favorites' and 'Trending' tabs
+	Check the Sticker sheet → 'v' of the sheet shows
+	Check the store entries → No 'AI Sticker' tab and no 'More' tile
+	Tap another category tab → Stickers of the category are listed
+	Tap a sticker
+	Tap 'v' of the Sticker sheet → Sticker stays on the Canvas
+	Tap '+'
+	Tap 'Text Bubble' → Bubble styles are listed
+	Check the Text Bubble sheet → 'v' of the sheet shows
+	Tap a bubble style
+	Tap 'v' of the Text Bubble sheet → Bubble is added to the Canvas
+	Tap '+'
+	Tap 'Frame' → Frame sheet opens
+	Check the Frame sheet → 'v' of the sheet shows
+	Check the labels of the frames → Show '1 photo' and '3 photos'
+	Tap a frame thumbnail → Frame is added to the Canvas
+Swipe Collage ratio
+	Launch AP → Enter launcher
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '3 photos · 1 page' template
+	Tap 'Use Template' → Enter Canvas
+	Fill the 3 frames with photos → Image tool bar shows
+	Tap 'Ratio' → Ratio bar opens
+	Check the named ratios → Show 'Custom', 'Original' and 'Square'
+	Check the number ratios → Show '2:3', '3:2' and '3:4'
+	Check the AI Expand promotion → No 'AI Expand' is shown
+	Tap '1:1' → Page ratio is 1:1
+	Tap '4:5' → Page ratio is 4:5
+	Tap '5:4' → Page ratio is 5:4
+	Tap '3:4' → Page ratio is 3:4
+	Tap '4:3' → Page ratio is 4:3
+	Tap '16:9' → Page ratio is 16:9
+	Tap '9:16' → Page ratio is 9:16
+	Tap '1:1'
+	Tap 'x' → Ratio bar closes
+	Tap 'Ratio'
+	Tap '4:5'
+	Tap 'v' → Ratio bar closes
+Swipe Collage pages
+	Launch AP → Enter launcher
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '20 photos · 6 pages' template
+	Tap 'Use Template' → Enter Canvas
+	Tap 'Pages'
+	Tap '-' 3 times
+	Tap 'v' → Return to Canvas
+	Swipe to page 2 on the Canvas
+	Tap 'Pages' → Pages opens with the '-' and '+' stepper
+	Check the selection → No page is selected
+	Tap the thumbnail of page 2 → Show 'Page 2 / 3'
+	Hold the move button under page 1
+	Drag it after page 3 → 'drag to reorder' hint shows
+	Release page 1 → Page 1 is last
+	Tap '...' under page 2
+	Tap 'Duplicate page' → Show 'Page 3 / 4'
+	Tap 'x' → 'Discard changes?' dialog pops up
+	Check the dialog buttons → Show 'Keep' and 'Discard'
+	Tap 'Keep'
+	Press system Back → 'Discard changes?' dialog pops up
+	Tap 'Discard' → Return to Canvas
+	Tap 'Pages'
+	Tap the thumbnail of page 2 → Show 'Page 2 / 3'
+	Tap '...' under page 2
+	Tap 'Delete page' → Show 'Page 2 / 2'
+	Check the confirmation → No dialog popped up
+	Tap '-' → Show 'Page 1 / 1'
+	Check the '-' button → '-' is disabled
+	Tap '-' again → Show 'Page 1 / 1'
+	Tap '...' under page 1
+	Tap 'Delete page' → Show 'Page 1 / 1'
+	Tap 'x'
+	Tap 'Discard'
+	Tap 'Pages'
+	Tap the thumbnail of page 1 → Show 'Page 1 / 3'
+	Tap '+' at the end of the strip → Show 'Page 4 / 4'
+	Tap '+' of the stepper 5 times → Show 'Page 9 / 9'
+	Tap '+' of the stepper → Show 'Page 10 / 10'
+	Check the '+' of the stepper → '+' is disabled
+	Tap '+' of the stepper again → Show 'Page 10 / 10'
+	Tap the end of the strip → Still 10 pages
+	Tap '...' under page 2
+	Tap 'Duplicate page' → Show 'Page 2 / 10'
+	Tap 'x'
+	Tap 'Discard'
+	Tap 'Pages'
+	Tap the thumbnail of page 3 → Show 'Page 3 / 3'
+	Tap 'v' → Return to Canvas
+Swipe Collage export as a subscriber
+	Launch AP → Enter launcher
+	Turn on 'Set to subscriber' in the debug settings → Mine shows 'Hello VIP!'
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '20 photos · 6 pages' template
+	Tap 'Use Template' → Enter Canvas
+	Tap 'Pages'
+	Tap '-'
+	Tap 'v' → Return to Canvas with 5 pages
+	Tap 'v' of the Canvas → Enter 'Save & Share' page
+	Check the image count → Show '5 images in this set'
+	Check the swipe hint → Show 'Swipe to view'
+	Check the page number → Show '1/5'
+	Check the page indicator → Page indicator shows
+	Check the buttons → Show 'Save' and 'Save this image only'
+	Check the share area → Show 'Share to'
+	Check the saved images → Nothing is saved yet
+	Tap 'Save' → 5 new images are saved
+	Check the names of the new images → One image per page, numbered 1 to 5
+	Swipe to image 3 → Show '3/5'
+	Tap 'Save this image only' → One new image is saved
+	Check the name of the new image → It is page 3
+	Tap back button
+	Tap 'x'
+	Tap 'Discard'
+	Tap back button of the preview → Return to Template Page
+	Tap the '10 photos · 1 page' template
+	Tap 'Use Template' → Enter Canvas
+	Tap '+'
+	Tap 'Frame'
+	Tap a frame thumbnail → Frame sheet closes
+	Tap 'Background'
+	Tap 'TEXTURE'
+	Tap a texture
+	Tap the collapse button → Background sheet closes
+	Tap 'v' of the Canvas → Enter 'Save & Share' page with no IAP page
+	Tap 'Save' → Image is saved
+	Check the IAP page after 'Save' → No IAP page shows
+	Turn off 'Set to subscriber' in the debug settings → Mine shows 'Upgrade to Premium!'
+Swipe Collage as a Free user
+	Launch AP → Enter launcher
+	Turn off 'Set to subscriber' in the debug settings → Mine shows 'Upgrade to Premium!'
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '10 photos · 1 page' template → Template Preview shows a 'PRO' icon
+	Tap 'Use Template' → Enter Canvas
+	Check the IAP page → No IAP page shows
+	Tap 'v' → IAP page 'PhotoDirector Premium' shows
+	Check the saved images → No new image is saved
+	Relaunch AP
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '3 photos · 1 page' template
+	Tap 'Use Template' → Enter Canvas
+	Fill the 3 frames with photos → Image tool bar shows
+	Tap 'Removal' → Object Removal room opens with 'Remove'
+	Check the removal modes → Show 'Smart Select', 'Manual' and 'One-Tap'
+	Tap 'x' of the Removal room → Return to Canvas
+	Tap 'AI Enhance' → Show 'Standard' and 'Advanced'
+	Check the 'Enhance' button → 'Enhance' is enabled
+	Tap 'Advanced' → Show 'General', 'Portrait' and 'Anime'
+	Check 'Product' and 'Scenery' → Both types are listed
+	Check 'Pets' and 'Concert' → Both types are listed
+	Tap 'x' of the AI Enhance room → Return to Canvas
+Swipe Collage restore after force stop
+	Launch AP → Enter launcher
+	Tap 'Collage'
+	Tap the Swipe Collage banner → Enter Template Page
+	Tap the '3 photos · 1 page' template
+	Tap 'Use Template' → Enter Canvas
+	Fill the 3 frames with photos → Image tool bar shows
+	Tap 'Horizontal Flip'
+	Tap 'Background'
+	Tap a color swatch
+	Tap the collapse button → Canvas shows the edits
+	Press Home
+	Force-stop AP
+	Launch AP → No dialog pops up at launch
+	Tap 'Collage'
+	Tap the Swipe Collage banner → 'Do you want to continue editing?' dialog pops up
+	Check the dialog message → Show 'You have an unsaved image from a previous edit.'
+	Check the dialog buttons → Show 'Cancel' and 'Continue'
+	Tap 'Continue' → Canvas shows the edits made before Home
+	Tap a frame
+	Tap 'Vertical Flip' → Frame is flipped
+	Force-stop AP
+	Launch AP
+	Tap 'Collage'
+	Tap the Swipe Collage banner
+	Tap 'Continue' → Canvas shows only the edits made before Home
+	Tap 'x'
+	Tap 'Discard' → Leave the Canvas

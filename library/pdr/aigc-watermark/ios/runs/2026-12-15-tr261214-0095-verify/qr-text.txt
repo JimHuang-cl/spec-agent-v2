@@ -1,0 +1,49 @@
+=== Template
+Standard Report
+
+=== Short Description
+16.9.0.190130 - Bug verify report (ETHAN_HSU)
+
+=== Test Result
+PDR-i - Bug verification [OK=1, Fail=0]
+
+=== Testing Date
+2026/12/15
+
+=== Product Version
+16.9.0
+
+=== Build Day
+1214
+
+=== Build No.
+190130
+
+=== Operation System
+iOS 26.2.1
+
+=== Test Result Details
+a. Device: iPhone Air (QADM_iPhone_17_Air) / iOS 26.2.1
+
+b. Build: 16.9.0.190130 (TR261214-0095), TestFlight, installed over 16.9.0 (190090) without an uninstall
+
+c. Server: Developer Server
+
+d. Account: Not signed in (Pro+)
+
+e. Tested by: AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU
+
+f. Scope: the 1 eBug created by ETHAN_HSU attached to this TR
+
+g. OK (1)
+g1. DRI261900P0008 - Menu › Settings no longer shows 「Remove AIGC Watermark」 (only Preferences and User Sign in); with the switch left Off by an earlier build, saved images carry no AI label
+
+h. FAIL (0)
+
+i. Evidence: screenshots and logs are attached to each eBug and named in its Reason.
+
+=== DRI261900P0008  [OK]
+Verified OK with build (v16.9.0.190130) on iPhone Air (QADM_iPhone_17_Air) / iOS 26.2.1
+Note: The switch was set Off on 16.9.0 (190090), where a saved image has the AI label; after updating to 190130 the same image saves without it, and the C2PA metadata is still there.
+Evidence: {16.9.0.190130_DRI261900P0008_menu_settings.png} {16.9.0.190130_DRI261900P0008_topleft_190090_vs_190130.png} {16.9.0.190130_DRI261900P0008_saved_image.jpg}
+

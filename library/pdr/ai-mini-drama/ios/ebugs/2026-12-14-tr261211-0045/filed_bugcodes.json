@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "creator": "ETHAN_HSU",
+    "creators_read_back": [
+      "ETHAN_HSU"
+    ],
+    "token_owner": "",
+    "method": "api",
+    "tr": "TR261211-0045",
+    "server": "",
+    "version": "16.9.0",
+    "build": "190090",
+    "filed_on": "2026-12-14"
+  },
+  "bugs": [
+    {
+      "bugcode": "DRI261900P0015",
+      "short": "PDR-I 16.9.0 - [AIAgent] AI Mini Drama: The AI Magic entry does nothing when tapped and the Home shortcut is missing",
+      "status": "BugNeedReview",
+      "severity": 1,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-14T09:36:31",
+      "build": "190090",
+      "tr": "TR261211-0045",
+      "product": "PowerDirector Mobile for iOS",
+      "template": "PowerDirector iOS 16.9",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "16.9.0",
+      "bug_source": "QA",
+      "reproduce": "4/4",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Tap AI Magic\n3. Tap AI Mini Drama\n4. Check the result\n\nResult:\nTapping AI Mini Drama in AI Magic does nothing and Home has no AI Mini Drama shortcut, so the feature cannot be opened.\n摘要：AI Magic 的 AI Mini Drama 點了沒反應，首頁也沒有捷徑，無法進入。\n{16.9.0_amd76_ai_magic_tile.jpg} {16.9.0_amd76_home_shortcuts.jpg} {16.9.0_amd76_log.txt}\n\nExpect Result:\nTapping AI Mini Drama opens its landing page, and Home shows the AI Mini Drama shortcut.\n摘要：點 AI Mini Drama 應開啟其首頁，且首頁應顯示 AI Mini Drama 捷徑。\n\nNote:\nDevice: iPhone 17 Air / iOS 26.2.1\nSpec Link: AI Mini Drama PM spec, Main flow board (the Launcher's AI Mini Drama shortcut opens AI Mini Drama) -\nhttps://www.figma.com/design/44RyrcOcWi2MvhGci9bO5F/AI-Mini-Drama?node-id=2016-2\nRelated: DRI261897P0024 (cannot be verified on this build: the feature cannot be opened)\n<Claude Reviewed>",
+      "attachments": [
+        "16.9.0_amd76_ai_magic_tile.jpg",
+        "16.9.0_amd76_home_shortcuts.jpg",
+        "16.9.0_amd76_log.txt"
+      ],
+      "key": "AI-Mini-Drama-Entry-01",
+      "iss": "ISS-AMD-76",
+      "feature": "AI-Mini-Drama-Entry",
+      "problem_type": "Functional"
+    }
+  ],
+  "dispositions": {}
+}

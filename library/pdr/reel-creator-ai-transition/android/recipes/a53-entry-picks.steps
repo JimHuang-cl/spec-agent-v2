@@ -1,0 +1,50 @@
+# A53 Cover Story Photo tab QA album. $1 evidence prefix.
+expect 00PDRa
+tap 880 758
+tap 190 1098
+expect 2/40 files
+id mediaPickerStoryboardOK
+shot $1two
+tap 880 1098
+tap 190 1438
+tap 540 1438
+tap 880 1438
+tap 190 1778
+tap 540 1778
+tap 880 1778
+tap 540 758
+expect 10/40 files
+id mediaPickerStoryboardOK
+waitfor Generate
+shot $1ten
+tap 129 913
+wait 2
+expect 10/40 files
+shot $1plus
+id photo_switch
+wait 1
+tap 126 514
+lbl 00PDRa_Testing_Material
+wait 1
+expect 00PDRa
+tap 185 756
+expect 11/40 files
+id mediaPickerStoryboardOK
+waitfor Generate
+expect 11/40
+shot $1eleven
+tap 395 842
+wait 1
+expect 10/40
+id reelCreatorDropdownSelectBox
+wait 1
+lbl 日本語 (日本)
+wait 1
+expect 日本語 (日本)
+shot $1ja
+id reelCreatorDropdownSelectBox
+wait 1
+lbl English (United States)
+wait 1
+expect English (United States)
+shot $1end

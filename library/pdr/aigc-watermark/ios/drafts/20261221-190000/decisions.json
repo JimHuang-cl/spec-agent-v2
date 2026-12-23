@@ -1,0 +1,183 @@
+{
+  "saved_at": "2026-12-21T09:59:13.870Z",
+  "version": 10,
+  "decisions": [
+    {
+      "type": "delete",
+      "id": "TC-001",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-002",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-003",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-004",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-005",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-006",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-007",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-008",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-019",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-022",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-025",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-028",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-031",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-034",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-037",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-040",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-043",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-045",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-048",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-051",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-053",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-061",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-062",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-065",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-068",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-071",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-074",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-077",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-079",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-155",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-085",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-086",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-087",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-119",
+      "was_change": "removed"
+    },
+    {
+      "type": "delete",
+      "id": "TC-120",
+      "was_change": "removed"
+    }
+  ],
+  "summary": "Review: pdr/aigc-watermark / ios · draft 20261221-190000\nFinal table: 297 cases · kept 297 · edited 0 · added 0 · deleted 35\n\nDELETE TC-001\nDELETE TC-002\nDELETE TC-003\nDELETE TC-004\nDELETE TC-005\nDELETE TC-006\nDELETE TC-007\nDELETE TC-008\nDELETE TC-019\nDELETE TC-022\nDELETE TC-025\nDELETE TC-028\nDELETE TC-031\nDELETE TC-034\nDELETE TC-037\nDELETE TC-040\nDELETE TC-043\nDELETE TC-045\nDELETE TC-048\nDELETE TC-051\nDELETE TC-053\nDELETE TC-061\nDELETE TC-062\nDELETE TC-065\nDELETE TC-068\nDELETE TC-071\nDELETE TC-074\nDELETE TC-077\nDELETE TC-079\nDELETE TC-155\nDELETE TC-085\nDELETE TC-086\nDELETE TC-087\nDELETE TC-119\nDELETE TC-120",
+  "notes": []
+}

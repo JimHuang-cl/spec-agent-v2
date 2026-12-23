@@ -1,0 +1,1425 @@
+{
+  "feature": "creative_reel",
+  "title": "Creative Reel",
+  "scenario": {
+    "id": "G00_01_09",
+    "suite": "gai",
+    "sibling": "test_aPHD_SFT_Scenario_G00_01_08_cinematic_reel_creator.py"
+  },
+  "classes": [
+    {
+      "title": "Reel Creator from launcher",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\"",
+          "expect": "Enter the intro page",
+          "title": "Intro Page",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the demo video",
+          "expect": "Is playing",
+          "title": "Intro Demo Video",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the title",
+          "expect": "Title is \"Reel Creator\"",
+          "title": "Intro Title",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the description",
+          "expect": "Show \"Turn photos into post-worthy videos with trendy transitions, cinematic styles, and creative effects!\"",
+          "title": "Intro Description",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the button",
+          "expect": "Show \"Try Now\" button",
+          "title": "Try Now Button",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check \"Don't show again\"",
+          "expect": "Is not ticked",
+          "title": "Dont Show Again Unticked",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Check the back button of the intro page",
+          "expect": "Is at the top left",
+          "title": "Intro Back Button",
+          "cases": [
+            "TC-128"
+          ]
+        },
+        {
+          "action": "Tap \"Try Now\"",
+          "expect": "Enter the Reel Creator room",
+          "title": "Try Now",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the back button of the room",
+          "expect": "Is shown",
+          "title": "Room Back Button",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the credit button",
+          "expect": "Show the credit balance",
+          "title": "Room Credit Button",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the history button",
+          "expect": "Is shown",
+          "title": "Room History Button",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the \"Cinematic Styles\" section",
+          "expect": "Section title is shown",
+          "title": "Cinematic Styles Section",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the \"Year-End Recap\" section",
+          "expect": "Section title is shown",
+          "title": "Year End Recap Section",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the \"Cool Transition\" section",
+          "expect": "Section title is shown",
+          "title": "Cool Transition Section",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the \"Top 5 of My Year\" card",
+          "expect": "Card is shown",
+          "title": "Top 5 Card",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card",
+          "expect": "Enter the template Preview",
+          "title": "Enter Preview",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check the demo of the Preview",
+          "expect": "Plays without a tap",
+          "title": "Preview Demo Plays",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check the demo area",
+          "expect": "Fills the screen",
+          "title": "Preview Demo Full Screen",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Check the demo after its end",
+          "expect": "Plays again",
+          "title": "Preview Demo Loops",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap the info icon at the top left",
+          "expect": "\"Photo tips\" sheet opens",
+          "title": "Photo Tips Sheet",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the recommended part",
+          "expect": "Show \"Recommended\"",
+          "title": "Photo Tips Recommended",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the recommended list",
+          "expect": "Show \"Portrait (vertical) photos work best\"",
+          "title": "Photo Tips Portrait Bullet",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the part to avoid",
+          "expect": "Show \"Avoid\"",
+          "title": "Photo Tips Avoid",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the button of the sheet",
+          "expect": "Show \"Got it\" button",
+          "title": "Photo Tips Got It",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Tap \"Got it\"",
+          "expect": "Back to the Preview",
+          "title": "Close Photo Tips"
+        },
+        {
+          "action": "Swipe up",
+          "expect": "Show the next template \"cinematic-grade\"",
+          "title": "Next Template",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Check the photo count of the next template",
+          "expect": "Show \"15 - 40 Photos\"",
+          "title": "Next Template Count",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Swipe down",
+          "expect": "Show \"single-color-fastcut\" again",
+          "title": "Previous Template",
+          "cases": [
+            "TC-026"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator from edit room",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "Enter media picker",
+          "title": "Enter Media Picker"
+        },
+        {
+          "action": "Select a photo of \"Sample Photos\"",
+          "expect": "Enter Edit Room",
+          "title": "Enter Edit Room"
+        },
+        {
+          "action": "Tap \"Effects\""
+        },
+        {
+          "action": "Apply \"Vignette\""
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Pop up the jump dialog",
+          "title": "Jump Dialog",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check the message of the dialog",
+          "expect": "Ask to continue using the Reel Creator feature",
+          "title": "Jump Dialog Message",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Tap \"Continue\"",
+          "expect": "Enter the Reel Creator room",
+          "title": "Jump To Room",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the \"PhotoDirector\" folder of the Gallery",
+          "expect": "One new photo is saved",
+          "title": "Photo Saved",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Tap the \"Horror Movie\" card"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter the picker with no photo picked",
+          "title": "Cinematic Not Preselected",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows",
+          "expect": "Back to the Reel Creator room",
+          "title": "Back To Room"
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter the picker with no photo picked",
+          "title": "Creative Not Preselected",
+          "cases": [
+            "TC-013"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator photo picker",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\" (and \"Try Now\" on the intro page)",
+          "expect": "Enter the Reel Creator room",
+          "title": "Enter Room"
+        },
+        {
+          "action": "Tap the \"cinematic-grade\" card"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter the photo picker",
+          "title": "Enter Picker",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the title",
+          "expect": "Title is \"Add photos\"",
+          "title": "Picker Title",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the back button of the picker",
+          "expect": "Is shown",
+          "title": "Picker Back Button",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the album button",
+          "expect": "Is shown",
+          "title": "Album Button",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the tray",
+          "expect": "Show \"Select 15 to 40 photos to continue.\"",
+          "title": "Tray Text",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the photo count",
+          "expect": "\"0/40\" is not shown",
+          "title": "No Zero Count",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check \"Next\" with no photo picked",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Next Disabled (None)",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Select 3 photos",
+          "expect": "Photos are numbered 1, 2, 3 in pick order",
+          "title": "Pick 3 Photos",
+          "cases": [
+            "TC-038"
+          ]
+        },
+        {
+          "action": "Check the tray thumbnails",
+          "expect": "3 thumbnails with a remove button",
+          "title": "Tray Thumbnails",
+          "cases": [
+            "TC-038"
+          ]
+        },
+        {
+          "action": "Check the tray text below the minimum",
+          "expect": "Show \"Select at least 15 photos (12 more)\" in red",
+          "title": "Red Minimum Text",
+          "cases": [
+            "TC-038"
+          ]
+        },
+        {
+          "action": "Check \"Next\" with 3 photos picked",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Next Disabled (3 Photos)",
+          "cases": [
+            "TC-038"
+          ]
+        },
+        {
+          "action": "Select photos up to 15",
+          "expect": "\"Select at least\" text is gone",
+          "title": "Pick 15 Photos",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page with 15 photos",
+          "title": "Next Enabled (15 Photos)",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Tap the remove button of photo 1",
+          "expect": "Photo count is \"14/40\"",
+          "title": "Remove Below Minimum",
+          "cases": [
+            "TC-066"
+          ]
+        },
+        {
+          "action": "Check the photo count below the minimum",
+          "expect": "\"14/40\" is in red",
+          "title": "Red Count",
+          "cases": [
+            "TC-066"
+          ]
+        },
+        {
+          "action": "Check \"Generate\" below the minimum",
+          "expect": "Is disabled",
+          "title": "Generate Disabled",
+          "cases": [
+            "TC-066"
+          ]
+        },
+        {
+          "action": "Tap the disabled \"Generate\"",
+          "expect": "Show \"Please upload at least 15 photos\"",
+          "title": "Upload Hint",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the page after the tap",
+          "expect": "Stay on the confirm page",
+          "title": "Stay On Confirm Page",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the credit balance after the tap",
+          "expect": "Is not changed",
+          "title": "Balance Not Changed",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Tap the \"+\" tile",
+          "expect": "14 photos are picked and numbered 1 to 14",
+          "title": "Add Tile Keeps Picks",
+          "cases": [
+            "TC-068"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator import and confirm page",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\" (and \"Try Now\" on the intro page)",
+          "expect": "Enter the Reel Creator room",
+          "title": "Enter Room"
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card"
+        },
+        {
+          "action": "Tap \"Use Template\""
+        },
+        {
+          "action": "Select 7 photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page with 7 photos",
+          "title": "Confirm Page (7 Photos)",
+          "cases": [
+            "TC-053"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows",
+          "expect": "Back to the Reel Creator room",
+          "title": "Back To Room (After 7 Photos)"
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Show \"Use the 7 photos you picked last time?\"",
+          "title": "Import Prompt",
+          "cases": [
+            "TC-054"
+          ]
+        },
+        {
+          "action": "Check the third thumbnail of the prompt",
+          "expect": "Show \"+4\"",
+          "title": "Import Prompt More Count",
+          "cases": [
+            "TC-054"
+          ]
+        },
+        {
+          "action": "Check the \"Import\" button",
+          "expect": "Is shown",
+          "title": "Import Button",
+          "cases": [
+            "TC-054"
+          ]
+        },
+        {
+          "action": "Check the close button of the prompt",
+          "expect": "Is shown",
+          "title": "Import Close Button",
+          "cases": [
+            "TC-054"
+          ]
+        },
+        {
+          "action": "Check the photo grid",
+          "expect": "No photo is picked",
+          "title": "Nothing Picked",
+          "cases": [
+            "TC-054"
+          ]
+        },
+        {
+          "action": "Check \"Next\" before the import",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Next Disabled (Before Import)",
+          "cases": [
+            "TC-054"
+          ]
+        },
+        {
+          "action": "Tap \"Import\"",
+          "expect": "7 photos are picked and numbered 1 to 7",
+          "title": "Import 7 Photos",
+          "cases": [
+            "TC-055"
+          ]
+        },
+        {
+          "action": "Check the page after the import",
+          "expect": "Stay in the photo picker",
+          "title": "Stay In Picker",
+          "cases": [
+            "TC-055"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page",
+          "title": "Confirm Page (Imported)"
+        },
+        {
+          "action": "Check the template name",
+          "expect": "Show \"single-color-fastcut\"",
+          "title": "Confirm Template Name",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the template photo count",
+          "expect": "Show \"1 - 30 Photos\"",
+          "title": "Confirm Template Count",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the ratio",
+          "expect": "Show \"9:16\"",
+          "title": "Confirm Ratio",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the back button of the confirm page",
+          "expect": "Is shown",
+          "title": "Confirm Back Button",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the credit button of the confirm page",
+          "expect": "Show the credit balance",
+          "title": "Confirm Credit Button",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the photo title",
+          "expect": "Show \"Your photos (7/30)\"",
+          "title": "Confirm Photo Title",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the hint",
+          "expect": "Show \"Long-press to reorder\" and \"to remove\"",
+          "title": "Confirm Reorder Hint",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the photos",
+          "expect": "Are numbered 1 to 7",
+          "title": "Confirm Photo Numbers",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the \"+\" tile",
+          "expect": "Is before photo 1",
+          "title": "Add Tile First",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Check the \"Text Language\" bar",
+          "expect": "Show \"English\"",
+          "title": "Text Language Bar",
+          "cases": [
+            "TC-063",
+            "TC-075"
+          ]
+        },
+        {
+          "action": "Check the price",
+          "expect": "\"Generate\" shows \"60\"",
+          "title": "Creative Price",
+          "cases": [
+            "TC-063"
+          ]
+        },
+        {
+          "action": "Tap the \"Text Language\" bar",
+          "expect": "Language sheet opens",
+          "title": "Language Sheet",
+          "cases": [
+            "TC-075"
+          ]
+        },
+        {
+          "action": "Check the first language",
+          "expect": "Is \"English\" with \"Device Language\"",
+          "title": "First Language",
+          "cases": [
+            "TC-075"
+          ]
+        },
+        {
+          "action": "Check the language list",
+          "expect": "The 7 languages of the spec follow in order",
+          "title": "Language List",
+          "cases": [
+            "TC-075"
+          ]
+        },
+        {
+          "action": "Scroll the language list",
+          "expect": "Show \"Italiano\"",
+          "title": "More Languages",
+          "cases": [
+            "TC-075"
+          ]
+        },
+        {
+          "action": "Tap back button to close the sheet",
+          "expect": "Back to the confirm page",
+          "title": "Close Language Sheet"
+        },
+        {
+          "action": "Long-press photo 3 and drag it to position 1",
+          "expect": "The photos change places",
+          "title": "Reorder Photo",
+          "cases": [
+            "TC-064"
+          ]
+        },
+        {
+          "action": "Tap the \"+\" tile",
+          "expect": "The moved photo is number 1 and the others follow",
+          "title": "Reorder Numbers",
+          "cases": [
+            "TC-064"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page",
+          "title": "Confirm Page (Reordered)"
+        },
+        {
+          "action": "Tap the remove button of photo 7",
+          "expect": "Photo count is \"6/30\"",
+          "title": "Remove Photo",
+          "cases": [
+            "TC-065"
+          ]
+        },
+        {
+          "action": "Tap back button until the room is left",
+          "expect": "Back to launcher",
+          "title": "Leave Room",
+          "cases": [
+            "TC-134"
+          ]
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\""
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "No import prompt is shown",
+          "title": "Memory Cleared",
+          "cases": [
+            "TC-134"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows",
+          "expect": "Back to the Reel Creator room",
+          "title": "Back To Room (Memory Cleared)"
+        },
+        {
+          "action": "Tap the \"Selfie Shake\" card",
+          "expect": "Show \"4 Photos\"",
+          "title": "Transition Count",
+          "cases": [
+            "TC-098"
+          ]
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Show \"Select 4 photos\"",
+          "title": "Transition Tray Text",
+          "cases": [
+            "TC-098"
+          ]
+        },
+        {
+          "action": "Check \"Next\" of the empty tray",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Transition Next Disabled (None)",
+          "cases": [
+            "TC-098"
+          ]
+        },
+        {
+          "action": "Select 3 photos",
+          "expect": "Photos are numbered 1 to 3",
+          "title": "Transition 3 Photos"
+        },
+        {
+          "action": "Check \"Next\" with 3 of 4 photos",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Transition Next Disabled (3 Photos)",
+          "cases": [
+            "TC-099"
+          ]
+        },
+        {
+          "action": "Select the 4th photo",
+          "expect": "Photos are numbered 1 to 4",
+          "title": "Transition 4 Photos",
+          "cases": [
+            "TC-099"
+          ]
+        },
+        {
+          "action": "Select a 5th photo",
+          "expect": "Is not picked",
+          "title": "Transition 5th Photo Refused",
+          "cases": [
+            "TC-099"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page",
+          "title": "Transition Next Enabled",
+          "cases": [
+            "TC-099"
+          ]
+        },
+        {
+          "action": "Check the photo title of the 4 photos",
+          "expect": "Show \"Your photos (4/4)\"",
+          "title": "Transition Photo Title",
+          "cases": [
+            "TC-100"
+          ]
+        },
+        {
+          "action": "Check the hint of the 4 photos",
+          "expect": "Show \"Long-press to reorder\"",
+          "title": "Transition Reorder Hint",
+          "cases": [
+            "TC-100"
+          ]
+        },
+        {
+          "action": "Check the price of the AI Transition template",
+          "expect": "\"Generate\" shows a price",
+          "title": "Transition Price",
+          "cases": [
+            "TC-100"
+          ]
+        },
+        {
+          "action": "Check for a \"Text Language\" bar (AI Transition)",
+          "expect": "Is not shown",
+          "title": "Transition No Text Language",
+          "cases": [
+            "TC-100"
+          ]
+        },
+        {
+          "action": "Long-press and drag the photos to the order 4, 3, 2, 1",
+          "expect": "The photos change places",
+          "title": "Transition Reorder",
+          "cases": [
+            "TC-101"
+          ]
+        },
+        {
+          "action": "Check \"Generate\" of the AI Transition template",
+          "expect": "Is enabled",
+          "title": "Transition Generate Enabled",
+          "cases": [
+            "TC-101"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows",
+          "expect": "Back to the Reel Creator room",
+          "title": "Back To Room (After 4 Photos)"
+        },
+        {
+          "action": "Tap the \"cinematic-grade\" card"
+        },
+        {
+          "action": "Tap \"Use Template\""
+        },
+        {
+          "action": "Tap \"Import\"",
+          "expect": "4 photos are picked and numbered 1 to 4",
+          "title": "Import 4 Photos",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check the tray text after importing 4",
+          "expect": "Show \"Select at least 15 photos (11 more)\" in red",
+          "title": "Import Below Minimum Text",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check \"Next\" after importing 4",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Next Disabled (4 Imported)",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows"
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card"
+        },
+        {
+          "action": "Tap \"Use Template\""
+        },
+        {
+          "action": "Select 10 photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page with 10 photos",
+          "title": "Confirm Page (10 Photos)"
+        },
+        {
+          "action": "Tap back button until the room shows"
+        },
+        {
+          "action": "Tap the \"Selfie Shake\" card"
+        },
+        {
+          "action": "Tap \"Use Template\""
+        },
+        {
+          "action": "Tap \"Import\"",
+          "expect": "10 photos are picked and numbered 1 to 10",
+          "title": "Import 10 Photos",
+          "cases": [
+            "TC-058"
+          ]
+        },
+        {
+          "action": "Check the tray text after importing 10",
+          "expect": "Is in red",
+          "title": "Import Above Maximum Text",
+          "cases": [
+            "TC-058"
+          ]
+        },
+        {
+          "action": "Check \"Next\" after importing 10",
+          "expect": "Nothing happens when it is tapped",
+          "title": "Next Disabled (10 Imported)",
+          "cases": [
+            "TC-058"
+          ]
+        },
+        {
+          "action": "Tap the picked photos until 4 are left"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page with 4 photos",
+          "title": "Next Enabled (4 Left)",
+          "cases": [
+            "TC-058"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows",
+          "expect": "Back to the Reel Creator room",
+          "title": "Back To Room (After Import)"
+        },
+        {
+          "action": "Tap the \"Micro Cinema\" card",
+          "expect": "Show \"1 Photo\"",
+          "title": "Cinematic Count",
+          "cases": [
+            "TC-092"
+          ]
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Show \"Select 1 photo\"",
+          "title": "Cinematic Tray Text",
+          "cases": [
+            "TC-092"
+          ]
+        },
+        {
+          "action": "Select a photo"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page",
+          "title": "Cinematic Confirm Page",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check the Cinematic template name",
+          "expect": "Show \"Micro Cinema\"",
+          "title": "Cinematic Template Name",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check the Cinematic template count",
+          "expect": "Show \"1 Photo\"",
+          "title": "Cinematic Template Count",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check the Cinematic ratio",
+          "expect": "Show \"9:16\"",
+          "title": "Cinematic Ratio",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check the Cinematic photo title",
+          "expect": "Show \"Your photos (1/1)\"",
+          "title": "Cinematic Photo Title",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check the Cinematic hint",
+          "expect": "Show \"Tap the photo to replace\"",
+          "title": "Cinematic Replace Hint",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check the Cinematic price",
+          "expect": "\"Generate\" shows \"40\"",
+          "title": "Cinematic Price",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check for a \"Text Language\" bar (Cinematic)",
+          "expect": "Is not shown",
+          "title": "Cinematic No Text Language",
+          "cases": [
+            "TC-094"
+          ]
+        },
+        {
+          "action": "Check \"Generate\" of the Cinematic template",
+          "expect": "Is enabled",
+          "title": "Cinematic Generate Enabled",
+          "cases": [
+            "TC-096"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator generation",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\" (and \"Try Now\" on the intro page)",
+          "expect": "Enter the Reel Creator room",
+          "title": "Enter Room"
+        },
+        {
+          "action": "Tap the \"single-color-fastcut\" card"
+        },
+        {
+          "action": "Tap \"Use Template\""
+        },
+        {
+          "action": "Select 7 photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter the confirm page with 7 photos",
+          "title": "Confirm Page"
+        },
+        {
+          "action": "Tap \"Generate\" 3 times quickly",
+          "expect": "Enter My AI Artwork",
+          "title": "Generate",
+          "cases": [
+            "TC-085",
+            "TC-117"
+          ]
+        },
+        {
+          "action": "Check the selected tab",
+          "expect": "\"Reel Creator\" is selected",
+          "title": "Artwork Tab",
+          "cases": [
+            "TC-085"
+          ]
+        },
+        {
+          "action": "Check the new card",
+          "expect": "Show \"Processing...\"",
+          "title": "Card Processing",
+          "cases": [
+            "TC-085"
+          ]
+        },
+        {
+          "action": "Check the number of processing cards",
+          "expect": "Is 1",
+          "title": "One Job",
+          "cases": [
+            "TC-117"
+          ]
+        },
+        {
+          "action": "Check the name of the new card",
+          "expect": "Show \"single-color-fastcut\"",
+          "title": "Card Name",
+          "cases": [
+            "TC-085"
+          ]
+        },
+        {
+          "action": "Check the date of the new card",
+          "expect": "Is today",
+          "title": "Card Date",
+          "cases": [
+            "TC-085"
+          ]
+        },
+        {
+          "action": "Check the time estimate",
+          "expect": "Show \"minutes remaining\"",
+          "title": "Card Time Estimate",
+          "cases": [
+            "TC-085"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows",
+          "expect": "Back to the Reel Creator room",
+          "title": "Back To Room"
+        },
+        {
+          "action": "Check the credit balance",
+          "expect": "Drops once by the price on the button",
+          "title": "Charged Once",
+          "cases": [
+            "TC-117"
+          ]
+        },
+        {
+          "action": "Check the credits spent",
+          "expect": "Is 60",
+          "title": "Amount Charged",
+          "cases": [
+            "TC-074"
+          ]
+        },
+        {
+          "action": "Tap the history button"
+        },
+        {
+          "action": "Wait for the generation to finish",
+          "expect": "\"Processing...\" is gone from the card",
+          "title": "Wait For Generation Finish",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Check the name of the finished card",
+          "expect": "Show \"single-color-fastcut\"",
+          "title": "Finished Card Name",
+          "cases": [
+            "TC-086",
+            "TC-090"
+          ]
+        },
+        {
+          "action": "Check the date of the finished card",
+          "expect": "Is today",
+          "title": "Finished Card Date",
+          "cases": [
+            "TC-086",
+            "TC-090"
+          ]
+        },
+        {
+          "action": "Tap the finished card",
+          "expect": "Enter the page with \"Save\"",
+          "title": "Open Finished Reel",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Tap the play button",
+          "expect": "The reel plays",
+          "title": "Reel Plays",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Tap \"Save\"",
+          "expect": "Saved video file is 9:16",
+          "title": "Saved Video Ratio",
+          "cases": [
+            "TC-086"
+          ]
+        },
+        {
+          "action": "Tap back button until the room shows"
+        },
+        {
+          "action": "Tap credit button",
+          "expect": "Enter Buy Credit page",
+          "title": "Buy Credit Page",
+          "cases": [
+            "TC-118"
+          ]
+        },
+        {
+          "action": "Tap \"Detail\"",
+          "expect": "Newest entry is \"Reel Creator\"",
+          "title": "Newest Credit Entry",
+          "cases": [
+            "TC-118"
+          ]
+        },
+        {
+          "action": "Check the amount of the newest entry",
+          "expect": "Show \"-60\"",
+          "title": "Newest Credit Amount",
+          "cases": [
+            "TC-118"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator intro turned off",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\"",
+          "expect": "Enter the intro page",
+          "title": "Intro Page"
+        },
+        {
+          "action": "Tap \"Don't show again\"",
+          "expect": "Is ticked",
+          "title": "Dont Show Again Ticked",
+          "cases": [
+            "TC-130"
+          ]
+        },
+        {
+          "action": "Tap \"Try Now\"",
+          "expect": "Enter the Reel Creator room",
+          "title": "Try Now",
+          "cases": [
+            "TC-130"
+          ]
+        },
+        {
+          "action": "Tap back button"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\"",
+          "expect": "Enter the room without the intro page",
+          "title": "No Intro (Re-entry)",
+          "cases": [
+            "TC-130"
+          ]
+        },
+        {
+          "action": "Force-stop and launch AP"
+        },
+        {
+          "action": "Tap shortcut \"Reel Creator\"",
+          "expect": "Enter the room without the intro page",
+          "title": "No Intro (Relaunch)",
+          "cases": [
+            "TC-130"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-005",
+      "why": "The room title \"Reel Creator\" is not checked: the user ruled on 2026-11-19 that the room needs no title (REQ-014)."
+    },
+    {
+      "case": "TC-006",
+      "why": "\"No tabs\" is not checked: there is no element to look for. The emoji after each section title is not compared: the PM and the Design draw different ones and the CMS sends them."
+    },
+    {
+      "case": "TC-023",
+      "why": "The demo plays on the stand-in \"single-color-fastcut\", as \"Top 5 of My Year\" is not on the server yet. The exact 9:16 of the demo is not checked: its box follows the phone screen."
+    },
+    {
+      "case": "TC-026",
+      "why": "That the next template has its own demo is not checked: two captures of moving videos differ whether or not the demo is the same one."
+    },
+    {
+      "case": "TC-033",
+      "why": "The example images of the \"Photo tips\" sheet are not checked: pictures with no recorded element."
+    },
+    {
+      "case": "TC-012",
+      "why": "That the saved photo carries the Vignette edit is not checked: a judgement of the picture. That one new photo is saved is checked."
+    },
+    {
+      "case": "TC-038",
+      "why": "The orange frame of a picked photo is not checked: a look, not a value."
+    },
+    {
+      "case": "TC-054",
+      "why": "The three thumbnail pictures of the prompt are not compared with the photos: no recorded element. The \"+4\" on the third is checked."
+    },
+    {
+      "case": "TC-063",
+      "why": "The template thumbnail, the count and ratio icons and the remove button on each photo are not checked: no element was recorded for them."
+    },
+    {
+      "case": "TC-068",
+      "why": "The 14 thumbnails in the tray are not counted: the tray scrolls and shows only some of them. The numbers 1 to 14 on the grid are checked."
+    },
+    {
+      "case": "TC-075",
+      "why": "The tick and highlight on \"English\" and the handle of the sheet are not checked: the sheet never opened in a run, so no element is known."
+    },
+    {
+      "case": "TC-085",
+      "why": "The progress bar is not checked: no element was recorded for it. \"Processing...\", date, name and time estimate are."
+    },
+    {
+      "case": "TC-090",
+      "why": "One generation only: the list is checked with the Creative reel. The AI Transition and Cinematic reels beside it, newest first, need a generation each."
+    },
+    {
+      "case": "TC-096",
+      "why": "Not generated (the one generation is the Creative reel): the \"Micro Cinema\" card and the debit of 40 are not checked. The price 40 and the enabled \"Generate\" are."
+    },
+    {
+      "case": "TC-101",
+      "why": "Not generated (the one generation is the Creative reel): the photo order in the finished video, its 9:16 size and its own debit are not checked. The reorder and the enabled \"Generate\" are."
+    },
+    {
+      "case": "TC-065",
+      "why": "Not checked yet: no source shows the confirm page's photo remove button, so its one check is unwritten (TODO in the code)."
+    },
+    {
+      "case": "TC-066",
+      "why": "The removal below the minimum is not checked yet: no source shows the photo remove button (TODO in the code)."
+    },
+    {
+      "case": "TC-086",
+      "why": "That the finished reel plays is not checked yet: no source shows its play button (TODO in the code)."
+    }
+  ],
+  "left_out": [
+    {
+      "case": "TC-042",
+      "why": "Needs 41 accepted photos on the phone (the only Creative template with a usable maximum takes 40, the other 30); the AT albums hold 24 at most. That a photo above the maximum is refused is checked on the 4-photo template (TC-099)."
+    },
+    {
+      "case": "TC-072",
+      "why": "Needs a Free account with fewer credits than the price; no script can set the balance of the AT account, and the generation section needs the opposite."
+    },
+    {
+      "case": "TC-073",
+      "why": "Needs a Premium account with fewer credits than the price; the subscriber switch can be set by a script, the balance cannot."
+    }
+  ]
+}

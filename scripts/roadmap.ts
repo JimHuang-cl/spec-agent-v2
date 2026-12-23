@@ -13,7 +13,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { LIBRARY } from './lib/library.ts';
 import { markChecked, roadmapConfig, updateRoadmap } from './lib/roadmap.ts';
-import { linkLine, linkProblems } from './lib/roadmap-links.ts';
+import { autoLinkAll, linkLine, linkProblems } from './lib/roadmap-links.ts';
 
 const [who, verb = 'fetch', plat] = process.argv.slice(2).filter(a => !a.startsWith('--'));
 const dry = process.argv.includes('--dry-run');
@@ -52,6 +52,7 @@ for (const product of products) {
       for (const [a, b] of f.renamed) console.log(`  ${f.feature} ${f.platform}: item renamed 「${a}」 → 「${b}」`);
       for (const m of f.missing) console.log(`  ${f.feature} ${f.platform}: item not on the roadmap: 「${m}」 (left as it is)`);
     }
+    if (!dry) for (const l of autoLinkAll(product)) console.log(`  ${l.feature} ${l.platform}: linked to ${l.version} 「${l.items.join('」, 「')}」`);
     const links = dry ? [] : linkProblems(product);
     if (links.length) { console.log(`  link problems (roadmap.ts ${product} links):`); for (const p of links) console.log(linkLine(p)); }
   } catch (e) { failed = true; if (!dry) markChecked(product, String((e as Error).message)); console.error(`${product}: ${(e as Error).message}`); }

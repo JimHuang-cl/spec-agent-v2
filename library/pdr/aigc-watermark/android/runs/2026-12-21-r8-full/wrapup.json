@@ -1,0 +1,64 @@
+{
+ "steps": {
+  "logs": {
+   "state": "done",
+   "note": "every case's window sliced: 333/333 under logs/*/by-case (14 segment pulls + R8-h-preclear); last pull R8-h-20261222-035756 with --end, live capture stopped (no adb logcat process on the host)",
+   "at": "2026-12-21T20:08:33.862Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "ebugs/2026-12-21-r8: 9 entries (new: ISS-AWA-50 O-8 Reel Creator cover tap, ISS-AWA-51 O-13/14/15 empty AI Music Generator page; seen again: ISS-AWA-32, -45, -31 Q-22, -17; redrafted from R8: ISS-AWA-42; kept, not seen on R8: ISS-AWA-46, -44); replaces the unreviewed R6/R7 batches; every Fail, Blocked and O-1..O-16 mapped; boxes.json applied to the 7 new frames; nothing filed",
+   "at": "2026-12-21T20:08:34.011Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "ecl_query.py dedupe (Android pool, 9 entries, 0 open on 17.0.0 of 394) + bugs --text Reel Creator, Cinematic Reel, AI Music Generator, Talking Avatar, Text to Image; 16 cited tickets re-read 2026-12-22 (unchanged since R7); dedupe.txt written; nothing commented on",
+   "at": "2026-12-21T20:08:34.156Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "ebug-review.ts → ebugs/2026-12-21-r8/20261222_eBug_review_AIGC-Watermark-R8_17.0.0.html (9 cards, format 0 errors, TR261216-0056); looked at 600 px with all 12 details open: scrollWidth 600, nothing past the edge, all 17 frames load (browser pane, static server 127.0.0.1:4399, stopped at the end of the wrap-up)",
+   "at": "2026-12-21T20:08:34.303Z"
+  },
+  "questions": {
+   "state": "done",
+   "note": "question-status.json: 18 settled on R8 — 12 determined, 4 filed (Q-1 P0227, Q-10 P0224, Q-13 P0322, Q-22 P0088 + draft ISS-AWA-31), 2 not-reached (Q-14 pptx not supplied, Q-16 no result under 2 s); filed and not-reached re-read on R8, tickets unchanged",
+   "at": "2026-12-21T20:08:58.857Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "coverage-page.ts pdr/aigc-watermark android --draft 20261201-130000 --runs 2026-12-21-r8-full → android/coverage.html: controls 8 pressed (row) / 32 n/a / 1 blocked of 41, arrows 9 walked / 1 blocked of 10, PM notes 32/32 (18 ran, 14 n/a); 0 tap-log proofs (Android writes no taps.jsonl; actions.jsonl 4,932 commands)",
+   "at": "2026-12-21T20:09:05.716Z"
+  },
+  "recipes": {
+   "state": "done",
+   "note": "recipes.ts listed 12 stretches (+40 smaller): #1 Reel templates walk, #2 music controls, #3 Video Edit by Chat controls are recipes already (reel-templates-walk, music-controls, vec-controls; vec-controls fixed in R8-i, O-7); #11 written as recipes/aigc-switch-toggle.steps (draft, start/end stated); the rest left: one-row navigations to different entries (#4–#10, #12) whose taps differ per entry or are a generation step a row must watch",
+   "at": "2026-12-21T20:09:26.812Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "report.md › AI usage: wall/test 10h17m (no idle gap); 3,254 AI steps, 87.5 M weighted (Claude Opus 5.5, wrap-up 86 steps so far); account weekly 14 % → 32 % (6.25× seat, shared) from runs/usage.jsonl, end reading logged 20:09Z",
+   "at": "2026-12-21T20:09:26.956Z"
+  },
+  "storage": {
+   "state": "done",
+   "note": "runs-storage.ts logs/dedupe pdr/aigc-watermark android --apply (scoped to android: the iOS R5 run of the feature is unfinished, BLOCKER at R5-g): 0 MB unzipped log copies, up to 718 MB identical files cloned; newest-run media rule: R7's 6,320 media files / logs zips (2,324 MB: screenshots 1,230, files 706, logs 246, .thumbs 73, recordings 68) moved to ~/.Trash/run-media-prune-20261222/pdr-spec-agent-v2/ keeping layout; R1–R6 had none left; R8 keeps its media",
+   "at": "2026-12-21T20:10:47.655Z"
+  },
+  "hub": {
+   "state": "done",
+   "note": "Hub: sent 48 files (8 MB) to the hub",
+   "at": "2026-12-21T20:11:21.927Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "I-386–I-390 and O-1–O-16 processed: new KP-304 supersedes KP-083; KP-175/174/296/134/068/264 updated; KF-028, KP-093 verified; check 332 OK",
+   "at": "2026-12-21T20:12:30.604Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "Saved library/pdr/summary.android.json: 1 version (3 steps), 9 AT steps; pdr ios also refreshed",
+   "at": "2026-12-21T20:13:39.912Z"
+  }
+ }
+}

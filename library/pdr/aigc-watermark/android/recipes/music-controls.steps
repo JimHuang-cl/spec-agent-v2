@@ -1,0 +1,61 @@
+# DRAFT, not yet played on a phone: 58 commands that 3 rows of 2026-12-18-r7-full sent in this order
+# (TC-342, TC-350, TC-358), as TC-342 sent them. Written by scripts/recipes.ts.
+# Before its first use: say here where it starts and ends, and put $1… where a row's own value stands.
+tap 899 411 --on World
+tap 890 520 --on "West Coast"
+drag 1000 466 300 466 700
+drag 1000 466 300 466 700
+drag 1000 466 300 466 700
+tap 140 742 --on Angry
+tap 343 742 --on Dark
+tap 560 742 --on Elegant
+tap 812 742 --on Euphoric
+tap 213 851 --on "Busy & Frantic"
+tap 515 851 --on Dreamy
+tap 730 851 --on Epic
+tap 917 851 --on Fear
+drag 1000 797 300 797 700
+tap 263 742 --on "Funny & Weird"
+tap 555 742 --on Happy
+tap 792 742 --on Hopeful
+tap 302 851 --on Glamorous
+tap 679 851 --on "Heavy & Ponderous"
+drag 1000 797 300 797 700
+tap 197 742 --on Mysterious
+tap 452 742 --on Relax
+tap 685 742 --on Restless
+tap 942 742 --on Running
+tap 173 851 --on "Laid Back"
+tap 445 851 --on Peaceful
+tap 716 851 --on Romantic
+tap 944 851 --on Sad
+drag 1000 797 300 797 700
+tap 559 742 --on Sentimental
+tap 842 742 --on Smooth
+tap 466 851 --on Scary
+tap 666 851 --on Sexy
+tap 904 851 --on Suspense
+drag 1000 797 300 797 700
+drag 1000 797 300 797 700
+drag 1000 797 300 797 700
+drag 540 1000 540 400 600
+tap 209 1012 --on "Ads & Trailers"
+tap 511 1012 --on Comedy
+tap 765 1012 --on Cooking
+tap 204 1121 --on Broadcasting
+tap 518 1121 --on Cinematic
+tap 803 1121 --on Corporate
+drag 1000 1060 300 1060 700
+tap 203 1012 --on Documentary
+tap 499 1012 --on Gaming
+tap 813 1012 --on "Holiday Season"
+tap 197 1121 --on Drama
+tap 517 1121 --on "Fashion & Beauty"
+tap 915 1121 --on "Horror & Thriller"
+drag 1000 1060 300 1060 700
+tap 236 1012 --on Kids
+tap 590 1012 --on "Motivational & Inspiring"
+tap 397 1121 --on Meditation
+tap 661 1121 --on Nature
+tap 941 1121 --on Photography
+drag 1000 1060 300 1060 700

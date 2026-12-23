@@ -1,0 +1,662 @@
+{
+  "feature": "xmas_ny_sale",
+  "title": "Xmas NY Sale",
+  "scenario": {
+    "id": "07_02",
+    "suite": "sft",
+    "sibling": "test_aPHD_SFT_Scenario_07_01.py"
+  },
+  "classes": [
+    {
+      "title": "Before the Sale (until Dec 10)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Check the launch",
+          "expect": "No sale interstitial popped up",
+          "title": "No Interstitial",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "The regular IAP icon shows",
+          "title": "Regular IAP Icon",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Countdown Bubble",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Tap the IAP icon",
+          "expect": "Enter IAP page",
+          "title": "Open IAP Page",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the Monthly plan",
+          "expect": "Show only the regular price \"NT$199/month\"",
+          "title": "Regular Monthly Price",
+          "cases": [
+            "TC-001"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xmas Sale (Dec 11 to 24)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "The sale IAP icon replaces the regular one",
+          "title": "Sale IAP Icon",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Countdown Bubble",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Tap the IAP icon",
+          "expect": "Enter IAP page",
+          "title": "Open IAP Page",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the Monthly plan",
+          "expect": "Show the regular price above the sale price",
+          "title": "Sale Monthly Price",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the sale price",
+          "expect": "15% below the regular price",
+          "title": "Monthly 15 Percent Off",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the Yearly plan",
+          "expect": "Show the regular price \"NT$650/year\"",
+          "title": "Regular Yearly Price",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check the tag of the Yearly plan",
+          "expect": "Show \"SAVE …%\"",
+          "title": "Yearly Save Tag",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Tap the Monthly plan",
+          "expect": "The button reads \"Continue\" with the sale price",
+          "title": "Select Monthly Plan",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Tap \"Continue\"",
+          "expect": "Pop up Google Play sheet of a monthly subscription",
+          "title": "Monthly Checkout Sheet",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Check the price on Google Play sheet",
+          "expect": "Same as the sale price",
+          "title": "Monthly Checkout Price",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Check the log of the purchase",
+          "expect": "Name SKU \"monthly_subscription_2026_xmas_newyear\"",
+          "title": "Monthly SKU",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Tap Back to close Google Play sheet without buying",
+          "expect": "Back to IAP page",
+          "title": "Close Monthly Checkout",
+          "cases": [
+            "TC-018"
+          ]
+        },
+        {
+          "action": "Tap close button of IAP page",
+          "expect": "Back to launcher",
+          "title": "Close IAP Page"
+        },
+        {
+          "action": "Tap \"Mine\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Buy Now\" of \"My Credits\"",
+          "expect": "Enter Credit IAP page",
+          "title": "Open Credit IAP Page",
+          "cases": [
+            "TC-060"
+          ]
+        },
+        {
+          "action": "Check the offer card",
+          "expect": "Show the Santa bonus tag",
+          "title": "Santa Bonus Pack",
+          "cases": [
+            "TC-060"
+          ]
+        },
+        {
+          "action": "Tap the regular 500-credit pack",
+          "expect": "The button reads \"Get 500 Credits for …\"",
+          "title": "Regular 500 Pack"
+        },
+        {
+          "action": "Tap the offer card",
+          "expect": "The button names 500 credits and the price of the card",
+          "title": "Select Santa Pack",
+          "cases": [
+            "TC-060"
+          ]
+        },
+        {
+          "action": "Check the price of the offer",
+          "expect": "20% below the regular 500-credit pack",
+          "title": "Santa Pack 20 Percent Off",
+          "cases": [
+            "TC-060"
+          ]
+        },
+        {
+          "action": "Tap the purchase button",
+          "expect": "Pop up Google Play sheet with the price of the card",
+          "title": "Credit Checkout Sheet",
+          "cases": [
+            "TC-060"
+          ]
+        },
+        {
+          "action": "Check the log of the credit purchase",
+          "expect": "Name SKU \"phd_500_credit_freeuser_summer_sale\"",
+          "title": "Credit SKU",
+          "cases": [
+            "TC-060"
+          ]
+        },
+        {
+          "action": "Tap Back to close Google Play sheet without buying (credits)",
+          "expect": "Back to Credit IAP page",
+          "title": "Close Credit Checkout",
+          "cases": [
+            "TC-060"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xmas Sale Last 72 Hours (Dec 24 midnight)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Bubble Before Midnight",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Stay on launcher until 2026-12-25 00:00:00",
+          "expect": "A countdown bubble shows",
+          "title": "Bubble at Midnight",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the countdown",
+          "expect": "\"72:00:00\" or just under it",
+          "title": "Countdown Value",
+          "cases": [
+            "TC-033"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Xmas Sale as a Paid User (Dec 25 to 27)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": ""
+        },
+        {
+          "action": "Set \"Set to subscriber\" on in the debug dialog of \"About\"",
+          "expect": ""
+        },
+        {
+          "action": "Launch AP again",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher as Paid User"
+        },
+        {
+          "action": "Check the launch",
+          "expect": "No sale interstitial popped up",
+          "title": "No Interstitial",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "No sale IAP icon",
+          "title": "No Sale IAP Icon",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Countdown Bubble",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Tap \"Mine\"",
+          "expect": "Show \"Hello VIP!\"",
+          "title": "Paid State in Mine",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Set \"Set to subscriber\" off in the debug dialog of \"About\"",
+          "expect": ""
+        },
+        {
+          "action": "Launch AP again",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Mine\" after the switch is off",
+          "expect": "\"Hello VIP!\" is gone",
+          "title": "Restore Free User"
+        }
+      ]
+    },
+    {
+      "title": "NY Sale (Dec 28 to Jan 2)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "The sale IAP icon replaces the regular one",
+          "title": "Sale IAP Icon",
+          "cases": [
+            "TC-004",
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Countdown Bubble",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap the IAP icon",
+          "expect": "Enter IAP page",
+          "title": "Open IAP Page",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Check the Monthly plan",
+          "expect": "Show the regular price above the sale price",
+          "title": "Sale Monthly Price",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Tap close button of IAP page",
+          "expect": "Back to launcher",
+          "title": "Close IAP Page"
+        },
+        {
+          "action": "Tap \"Mine\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Buy Now\" of \"My Credits\"",
+          "expect": "Enter Credit IAP page",
+          "title": "Open Credit IAP Page",
+          "cases": [
+            "TC-061"
+          ]
+        },
+        {
+          "action": "Check the offer card",
+          "expect": "Show \"Year End Sale\"",
+          "title": "Year End Sale Pack",
+          "cases": [
+            "TC-061"
+          ]
+        },
+        {
+          "action": "Check the tag of the Xmas Sale",
+          "expect": "No Santa bonus tag",
+          "title": "No Santa Pack",
+          "cases": [
+            "TC-061"
+          ]
+        },
+        {
+          "action": "Tap the offer card",
+          "expect": "The button reads \"Get 500 Credits for NT$2090\", the price of the Xmas Sale",
+          "title": "Select Year End Pack",
+          "cases": [
+            "TC-061"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NY Sale Last 72 Hours (Jan 2 midnight)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "The sale IAP icon shows",
+          "title": "Sale IAP Icon",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Bubble Before Midnight",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Stay on launcher until 2027-01-03 00:00:00",
+          "expect": "A countdown bubble shows",
+          "title": "Bubble at Midnight",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Check the countdown",
+          "expect": "\"72:00:00\" or just under it",
+          "title": "Countdown Value",
+          "cases": [
+            "TC-035"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "NY Sale as a Paid User (Jan 3 to 5)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": ""
+        },
+        {
+          "action": "Set \"Set to subscriber\" on in the debug dialog of \"About\"",
+          "expect": ""
+        },
+        {
+          "action": "Launch AP again",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher as Paid User"
+        },
+        {
+          "action": "Check the launch",
+          "expect": "No sale interstitial popped up",
+          "title": "No Interstitial",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "No sale IAP icon",
+          "title": "No Sale IAP Icon",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Countdown Bubble",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Tap \"Mine\"",
+          "expect": "Show \"Hello VIP!\"",
+          "title": "Paid State in Mine",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Set \"Set to subscriber\" off in the debug dialog of \"About\"",
+          "expect": ""
+        },
+        {
+          "action": "Launch AP again",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Mine\" after the switch is off",
+          "expect": "\"Hello VIP!\" is gone",
+          "title": "Restore Free User"
+        }
+      ]
+    },
+    {
+      "title": "After the Sale (from Jan 6)",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Check the launch",
+          "expect": "No sale interstitial popped up",
+          "title": "No Interstitial",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the IAP icon",
+          "expect": "The regular IAP icon shows",
+          "title": "Regular IAP Icon",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the countdown bubble",
+          "expect": "No countdown bubble shows",
+          "title": "No Countdown Bubble",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Tap the IAP icon",
+          "expect": "Enter IAP page",
+          "title": "Open IAP Page",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the Monthly plan",
+          "expect": "Show only the regular price \"NT$199/month\"",
+          "title": "Regular Monthly Price",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Tap close button of IAP page",
+          "expect": "Back to launcher",
+          "title": "Close IAP Page"
+        },
+        {
+          "action": "Tap \"Mine\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Buy Now\" of \"My Credits\"",
+          "expect": "Enter Credit IAP page",
+          "title": "Open Credit IAP Page",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the packs",
+          "expect": "The regular packs are listed",
+          "title": "Regular Credit Packs",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the sale packs",
+          "expect": "No discount pack of the sale",
+          "title": "No Sale Credit Pack",
+          "cases": [
+            "TC-005"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-001",
+      "why": "the regular banner thumbnail and the colour of the button are a picture or colour with no element or value behind it"
+    },
+    {
+      "case": "TC-030",
+      "why": "that the sale icon is a gold crown with a Santa hat is a picture or colour with no element or value behind it; that the sale icon replaces the regular one is checked"
+    },
+    {
+      "case": "TC-012",
+      "why": "the line struck through the regular price is drawn, not in the text; the two prices and their order are checked"
+    },
+    {
+      "case": "TC-060",
+      "why": "the style of the card and its Christmas decoration are a picture or colour with no element or value behind it"
+    },
+    {
+      "case": "TC-004",
+      "why": "the \"Happy new year\" interstitial never appeared in the run, so no element of it is known; the gold NY banner and the champagne glasses are a picture or colour with no element or value behind it. The phone is not run in the Xmas Sale the day before"
+    },
+    {
+      "case": "TC-031",
+      "why": "that the sale icon is two champagne glasses is a picture or colour with no element or value behind it; that the sale icon replaces the regular one is checked"
+    },
+    {
+      "case": "TC-035",
+      "why": "that the sale icon is the champagne glasses is a picture or colour with no element or value behind it"
+    },
+    {
+      "case": "TC-061",
+      "why": "the missing Christmas decoration is a picture or colour with no element or value behind it"
+    },
+    {
+      "case": "TC-036",
+      "why": "\"the regular paid-user IAP icon\": the paid launcher of 20.19.0 has no IAP icon, so only the absence of the sale icon and the bubble is checked"
+    },
+    {
+      "case": "TC-037",
+      "why": "\"the regular paid-user IAP icon\": the paid launcher of 20.19.0 has no IAP icon, so only the absence of the sale icon and the bubble is checked"
+    },
+    {
+      "case": "TC-005",
+      "why": "the regular thumbnail, the colour of the button and the missing festive banner are a picture or colour with no element or value behind it"
+    }
+  ],
+  "left_out": [
+    {
+      "case": "TC-023",
+      "why": "buys the monthly subscription on Google Play; a test never buys anything (the steps up to the sheet are walked for TC-018)"
+    },
+    {
+      "case": "TC-066",
+      "why": "buys the 500-credit pack on Google Play; a test never buys anything (the steps up to the sheet are walked for TC-060)"
+    }
+  ]
+}

@@ -243,9 +243,29 @@ export function closeInbox(id: string, item: string, result: string): boolean {
   const p = inboxPath(id), it = readInbox(id).find(i => i.id === item && !i.done);
   if (!it) return false;
   const lines = readFileSync(p, 'utf8').split(/\r?\n/);
-  lines[it.line] = `${lines[it.line].replace('- [ ]', '- [x]')} → ${result}`;
+  lines[it.line] = compactDone(`${lines[it.line].replace('- [ ]', '- [x]')} → ${result}`);
   writeFileSync(p, lines.join('\n'));
   return true;
+}
+
+// A processed item keeps its ID, date, source, scope and result, and only the start of its text (2026-12-21): the
+// fact now lives in the entries it names and the full wording in git history, and the whole text of 340 processed
+// items had taken the pdr inbox over the 200 KB a committed knowledge file may hold (`--check`).
+export const DONE_TEXT_MAX = 120;
+export function compactDone(line: string): string {
+  const m = line.match(/^(- \[x\] I-\d{3,} \S+ · .*? · \S+ · (?:now · )?)(.*?)( → .*)$/);
+  if (!m || m[2].length <= DONE_TEXT_MAX + 1) return line;
+  return `${m[1]}${m[2].slice(0, DONE_TEXT_MAX).replace(/\s+\S*$/, '')}…${m[3]}`;
+}
+// Shortens every processed item of a product's inbox; returns how many lines changed.
+export function compactInbox(id: string): number {
+  const p = inboxPath(id);
+  if (!existsSync(p)) return 0;
+  const lines = readFileSync(p, 'utf8').split(/\r?\n/);
+  let n = 0;
+  const out = lines.map(l => { const c = l.startsWith('- [x] ') ? compactDone(l) : l; if (c !== l) n++; return c; });
+  if (n) writeFileSync(p, out.join('\n'));
+  return n;
 }
 
 // Open items parked with --now that concern this id (its feature or the whole product).

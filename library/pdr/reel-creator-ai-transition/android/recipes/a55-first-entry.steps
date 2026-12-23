@@ -1,0 +1,28 @@
+# A55 Stage after pm clear, en-US, Free. $1 evidence prefix. Ends on first-entry Demo.
+launch --lang en-US
+waitfor Get Started --timeout 30
+lbl Get Started
+waitfor 傳送通知 --timeout 30
+tap 540 1886 --on permission_allow_button
+wait 3
+?id btn_close
+waitfor Mine --timeout 10
+id layout_premium
+waitfor User Sign in --timeout 15
+lbl User Sign in
+# The sign-in page loads late at times: a tap on the Google button before it shows does nothing (R7-a, TC-122).
+waitfor Forgot Password --timeout 30
+wait 2
+tap 413 1375
+wait 8
+activate
+waitfor You're signed in --timeout 30
+lbl Continue
+waitfor qaapp.pdra@gmail.com --timeout 20
+shot mine$1
+lbl Home
+waitfor Reel Creator --timeout 20
+shot tile$1
+lbl Reel Creator
+wait 1
+shot demo$1

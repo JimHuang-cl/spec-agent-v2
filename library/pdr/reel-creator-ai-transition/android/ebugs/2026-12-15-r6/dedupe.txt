@@ -1,0 +1,17 @@
+# 2026-12-15. PowerDirector Mobile for Android. Reel Creator title search 217. Each draft searched all 217, including 91 open on 17.0.0.
+# ISS-RCAT6-01: DRA262612P0212 concerns omitted media in a successful output. DRA262607-0076 concerns the shape of a View Details button on 16.5.5. DRA262612P0080 refuses before a task starts. DRA262612P0100 shows Try Different Content. DRA262612P0193 concerns Fast Cut.
+# ISS-RCAT6-02: no equivalent notification or loading failure. DRA262612P0119 covers banner layout.
+DRA262612P0092	Initial black template frame, ETHAN_HSU verified later 2612111 on 2026-12-14	TC-013
+DRA262612P0091	Q-7 timeline lag. ETHAN_HSU verified 2612111 on 2026-12-14. Here frames catch up during drag, no tolerance specified.	TC-017
+DRA262612P0089	Q-11 server file limits	TC-034
+DRA262612P0111	No unsupported format mask	TC-034
+DRA262612P0189	Photos & Videos empty progress and missing ETA	TC-062
+DRA262612P0097	Share shortcuts. ETHAN_HSU verified the later 2612111 on 2026-12-14.	TC-072, TC-076
+DRA262612P0099	No automatic screenshot. ETHAN_HSU verified the later 2612111 on 2026-12-14.	TC-079
+DRA262612P0190	Photos & Videos average over five minutes	TC-080
+DRA262612P0081	AI Magic card still Cinematic Reel Creator	TC-082
+DRA262612P0093	Initial Retry during upload. ETHAN_HSU verified 2612111 on 2026-12-14.	TC-084, TC-088, TC-091, TC-094
+DRA262612P0088	Q-21 first layer instead of Effects	TC-089, TC-092
+DRA262612P0191	Editor time past project end after Travel Recap	TC-088, TC-091, TC-094
+# ISS-RCAT6-03: DRA262612P0133 covers blank thumbnails on first viewing a template list, unrelated to a completed task closing.
+# Updated pool at 15:22. DRA262612P0214 covers the delay before Recent Task opens. DRA262612P0215 covers manual Back after the completion notice. Neither explains auto-close during download.

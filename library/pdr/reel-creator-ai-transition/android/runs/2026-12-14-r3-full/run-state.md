@@ -1,0 +1,30 @@
+# Run state — R3 Round 3: third full run of Android v1 on 17.0.0 (2612101, TR261210-0057), Samsung SM-A5560 (A55), new run format
+
+Table: library/pdr/reel-creator-ai-transition/android/cases.csv
+Phases: library/pdr/reel-creator-ai-transition/android/drafts/20261204-153133/phases.json R3
+Started: 2026-12-14T01:44:35.696Z
+
+## Environment
+(build, server, device, tier, credit balance, Pink toggles, Log stage timings, Write Log)
+
+## Checkpoints
+
+### 2026-12-14T02:28:03.864Z · next TC-025 (R3-b)
+{"Fail":5,"Pass":26,"Not run":76,"Blocked":1}
+
+R3-a done (02:28 UTC). Build 17.0.0 (2612101), Stage (yellow STAGE badge), A55 R5CXA1FBTFJ, en-US. Account PDRA qaapp.pdra@gmail.com, tier FREE (Pro test subscription lapsed; not bought, R3-a needs no Pro; R3-c Pro rows must buy it on a Play test sheet first). Credits 626 (read 02:27 UTC, Home pill; purchase bucket, 0 expiring). App data was reset 6 times by pm clear (TC-002, TC-003, TC-122, TC-011 x3): Demo and first-time hint consumed again; daily credits not claimed; all runtime permissions granted (phone-settings grant-all); Recent Task empty; no editor projects. Wi-Fi on (CL-WiFi). Media volume back to 1. No debug toggles (no Pink on Android). Last log pull R3-a at 02:27 UTC (logs/R3-a-20261214-102715); logcat capture restarted and running for R3-b. device-android.ts fixed: waitForIdleTimeout 0 per session (needs a restart to apply; R3-b's restart does it). App left on the Reel Creator Home.
+
+### 2026-12-14T02:47:43.484Z · next TC-052 (R3-c)
+{"Fail":14,"Pass":46,"Blocked":3,"Not run":45}
+
+R3-b done (02:47 UTC): 31 rows, 20 Pass, 9 Fail (TC-027/028/029/033 defect as R2; TC-034/038/043/045/047 question), 2 Blocked test-data (TC-048, TC-131: no Aspect Ratio template). Build 17.0.0 (2612101), Stage (STAGE badge), A55 R5CXA1FBTFJ, app en-US (per-app; system locale zh-Hant-TW, the phone's own). Account PDRA, tier FREE (Pro not bought; R3-c Pro rows must buy it on a Play test sheet first). Credits 626 (read 02:46 UTC, pill; nothing charged in R3-b). Media permissions granted by the TC-025 / TC-035 prompts (READ_MEDIA_* granted, USER_SET). rc-unusual-* fixtures hidden again in /sdcard/.casebook-hidden. Memory Quest Language set back to English (United States). Wi-Fi on. Media volume 0. No debug toggles. Last log pull R3-b at 02:47 UTC (logs/R3-b-20261214-104709; slice: no failure or credit lines; Fails are UI / spec questions); logcat capture restarted and running for R3-c. Recent Task empty, no task in progress. App left on the Launcher (en-US). Replay lists of R3-b mostly not usable as is: they replay R2's sequence (R2's two-row Home, other prior picks), so rows were run by hand; TC-026 replayed ✓.
+
+### 2026-12-14T04:24:41.529Z · next TC-083 (R3-d)
+{"Fail":22,"Pass":68,"Blocked":6,"Not run":12}
+
+R3-c done (04:25 UTC): 35 rows, 22 Pass, 9 Fail (defect TC-052/056 Retry flash DRA262612P0093, TC-062 no progress, TC-072/076 no IG targets P0097, TC-079 no screenshot P0099, TC-080 avg 13:29 > 5 min; question TC-081; TC-075 carried), 4 Blocked test-data (TC-053/055/057 no Aspect Ratio; TC-066 moderation). Build 17.0.0 (2612101), Stage (STAGE badge), A55 R5CXA1FBTFJ, app en-US (per-app; system locale zh-Hant-TW). Account PDRA, tier PRO: the Pro test subscription was bought at the segment start on the Play test sheet (Launcher Pro button › Continue › 訂閱, 測試卡片), +100 monthly bonus; Launcher last tab now 「Pro」. A 50-credit test pack bought for TC-060. Credits 63 (pill, read 04:24 UTC; Memory Quest ×6 tries 5 generated + Micro Cinema 48 + Travel Recap ×3 drained it; shared account: another device charged and refunded 48/72 around 02:48–03:02 UTC). Generations all finished: Memory Quest ×5 (oids 28671561, 28671813, 28672015, run4, run5), Micro Cinema 01, Travel Recap 01–03 (pushes 04:22 UTC, not opened). Saved to the gallery this segment: two Memory Quest reels and Micro Cinema (Movies/cyberlink/PowerDirector/Video Enhance). Recent Task holds 9 tasks, none in progress. Memory Quest's Language left on 中文 (台灣) on the open preview page (default resets on a new open). TikTok holds an unposted draft from TC-076 (nothing posted). Wi-Fi on (CL-WiFi). Media volume 0. Notifications on. No debug toggles. Last log pull R3-c at 04:24 UTC (logs/R3-c-20261214-122414; slice: no failure lines besides the account's credit-history listing, toasts only the daily-credit and Saved toasts; Fails are UI / timing / spec); logcat capture restarted and running for R3-d. App left on the Memory Quest preview page (10/40, 中文). O-8 added (credit page ‹ once opened VIP Benefits + a stacked Launcher).
+
+### 2026-12-14T05:08:08.418Z · all recorded
+{"Fail":24,"Pass":78,"Blocked":6}
+
+R3-d done (05:08 UTC): 13 rows, 10 Pass, 3 Fail (TC-082 carried P0081; TC-089 / TC-092 question Q-21, DRA262612P0088), 0 Blocked; phase R3 complete (78 Pass, 24 Fail, 6 Blocked, 0 Not run). Build 17.0.0 (2612101), Stage (STAGE badge), A55 R5CXA1FBTFJ, app en-US (per-app; system locale zh-Hant-TW unchanged, locale status: no change by the run). Account PDRA, tier Pro. Credit Pack 500 bought at 04:39 UTC on the Play test sheet (測試卡片，一律核准; add-on declined). Credits 203 (pill, 05:06 UTC). Generations, all finished, all charged once (ledger AI Transition -90 at 12:41, 12:48, 12:55, 13:00 UTC+8): Travel Recap 04 (TC-084, 4:53), 05 (TC-088, 5:00), 06 (TC-091, 3:45), 07 (TC-094, 4:55). Editor project 「Project 12-14(1)」 made for the editor rows (main photo + overlay photo), left with the overlay photo selected. Recent Task holds 13 tasks, none in progress. Wi-Fi on, media volume 0, notifications on, no debug toggles. Last log pull: pull-logs R3-d --end at 05:07 UTC (logs/R3-d-20261214-130736; slice: no failure lines besides the purchase verify and credit-history listings, checkFeatureCredit Exception at each Generate as KP-189); logcat status not running on the A55 (a capture of the A53 R5CTB22S05Y started 04:59 UTC by another session is left alone). App on the Launcher Home. O-9 (editor time 00:05/00:05, contradicts KP-245), O-10 (replay screenshots mid-transition) added; inbox I-223, I-224.

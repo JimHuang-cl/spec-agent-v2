@@ -1,0 +1,75 @@
+{
+  "qr": "QR261214-0030",
+  "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261214-0030",
+  "tr": "TR261211-0046",
+  "filed": "2026-12-14",
+  "template": "Standard Report (QRTemplateID=14564)",
+  "counts": {
+    "OK": 7,
+    "Fail": 1
+  },
+  "readback": "fields, 8 rows, States and Reasons identical to qr-text.txt; no other rows set",
+  "ticketStatus": {
+    "Close": [
+      "DRA262610P0388",
+      "DRA262610P0415",
+      "DRA262611P0080",
+      "DRA262612P0090",
+      "DRA262612P0092",
+      "DRA262612P0093",
+      "DRA262612P0099"
+    ],
+    "Fail": [
+      "DRA262612P0094"
+    ],
+    "left alone (Hold)": [
+      "DRA262612P0097"
+    ]
+  },
+  "files": {
+    "DRA262610P0388": [
+      "17.0.0.2612111_DRA262610P0388_chat_card_failed_scenes.png",
+      "17.0.0.2612111_DRA262610P0388_scene1_message.png",
+      "17.0.0.2612111_DRA262610P0388_details.png",
+      "17.0.0.2612111_DRA262610P0388_log.txt"
+    ],
+    "DRA262610P0415": [
+      "17.0.0.2612111_DRA262610P0415_storyboard_failed_bottom.png",
+      "17.0.0.2612111_DRA262610P0415_scene1_message.png",
+      "17.0.0.2612111_DRA262610P0415_details.png",
+      "17.0.0.2612111_DRA262610P0415_log.txt"
+    ],
+    "DRA262611P0080": [
+      "17.0.0.2612111_DRA262611P0080_banner.png",
+      "17.0.0.2612111_DRA262611P0080_result_playing.png",
+      "17.0.0.2612111_DRA262611P0080_original_playing.png",
+      "17.0.0.2612111_DRA262611P0080_log.txt"
+    ],
+    "DRA262612P0090": [
+      "17.0.0.2612111_DRA262612P0090_zero_picked.png",
+      "17.0.0.2612111_DRA262612P0090_one_of_six.png",
+      "17.0.0.2612111_DRA262612P0090_six_of_six.png",
+      "17.0.0.2612111_DRA262612P0090_limit_toast.png"
+    ],
+    "DRA262612P0092": [
+      "17.0.0.2612111_DRA262612P0092_open_frames.jpg"
+    ],
+    "DRA262612P0093": [
+      "17.0.0.2612111_DRA262612P0093_first_frames.jpg",
+      "17.0.0.2612111_DRA262612P0093_processing_at_once.png"
+    ],
+    "DRA262612P0094": [
+      "17.0.0.2612111_DRA262612P0094_1308_7min_half.png",
+      "17.0.0.2612111_DRA262612P0094_1311_7min_half.png",
+      "17.0.0.2612111_DRA262612P0094_1312_done.png",
+      "17.0.0.2612111_DRA262612P0094_log.txt"
+    ],
+    "DRA262612P0099": [
+      "17.0.0.2612111_DRA262612P0099_result_page.png",
+      "17.0.0.2612111_DRA262612P0099_microcinema_attached.png",
+      "17.0.0.2612111_DRA262612P0099_paperplay_attached_0.3MB.png"
+    ]
+  },
+  "filesCheck": "every named file listed on its eBug page (files-readback.txt)",
+  "mismatch": null
+}

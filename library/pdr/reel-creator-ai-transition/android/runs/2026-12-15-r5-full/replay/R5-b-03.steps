@@ -1,0 +1,51 @@
+# Replay flow R5-b-03: TC-044 … TC-040 (2 rows: TC-044, TC-040), the commands that passed them in 2026-12-14-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-044
+tap 407 828 --on reelCreatorPreviewMediaGrid
+tap 407 828 --on reelCreatorPreviewMediaGrid
+shot TC-044-replay-1 --settle
+id reelCreatorPreviewAddCell
+wait 1
+tap 539 758 --on "Cinematic &#128253;️"
+tap 198 758 --on "Your media"
+shot TC-044-replay-2 --settle
+id reelCreatorPreviewMediaDelete
+id reelCreatorPreviewMediaDelete
+shot TC-044-replay-3 --settle
+id reelCreatorPreviewAddCell
+wait 1
+shot TC-044-replay-4 --settle
+tap 880 758 --on album_area
+tap 539 758 --on album_area
+id mediaPickerStoryboardOK
+wait 1
+shot TC-044-replay-5 --settle
+id reelCreatorPreviewAddCell
+wait 1
+shot TC-044-replay-6 --settle
+id reelCreatorPreviewMediaDelete
+shot TC-044-replay-7 --settle
+id reelCreatorPreviewAddCell
+wait 1
+shot TC-044-replay-8 --settle
+shot TC-044-replay-9 --settle
+case TC-040
+tap 198 1100 --on album_area
+id mediaPickerStoryboardOK
+wait 1
+id reelCreatorPreviewMediaDelete
+id reelCreatorPreviewMediaDelete
+shot TC-040-replay-1 --settle
+id reelCreatorPreviewAddCell
+wait 1
+shot TC-040-replay-2 --settle
+tap 539 1100 --on album_area
+tap 539 1440 --on album_area
+shot TC-040-replay-3 --settle
+id mediaPickerStoryboardOK
+shot TC-040-replay-4 --settle
+shot TC-040-replay-5 --settle
+shot TC-040-replay-6 --settle

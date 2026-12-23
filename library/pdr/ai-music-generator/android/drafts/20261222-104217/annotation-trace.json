@@ -1,0 +1,645 @@
+{
+  "spec_folder": "specs/2026-12-22",
+  "skip": [
+    "pm-draft"
+  ],
+  "skip_reason": "superseded by pm-form and the Design",
+  "grouping": {
+    "x_tolerance": 120,
+    "y_gap": 140
+  },
+  "blocks": [
+    {
+      "id": "ds-error@171,312",
+      "board": "ds-error",
+      "x": 171,
+      "y": 312,
+      "low": false,
+      "text": "生成狀態",
+      "trace": "label: heading 「生成狀態」"
+    },
+    {
+      "id": "ds-generator@1109,287",
+      "board": "ds-generator",
+      "x": 1109,
+      "y": 287,
+      "low": false,
+      "text": "Style 展開 / Fix 高度, 顯示4.5 行, 紅框範圍上下滑動",
+      "trace": "R-021"
+    },
+    {
+      "id": "ds-generator@635,321",
+      "board": "ds-generator",
+      "x": 635,
+      "y": 321,
+      "low": false,
+      "text": "有文字的狀態 _ 超過顯示展開 icon",
+      "trace": "R-019"
+    },
+    {
+      "id": "ds-generator@1584,321",
+      "board": "ds-generator",
+      "x": 1584,
+      "y": 321,
+      "low": false,
+      "text": "有圖片的狀態",
+      "trace": "R-031"
+    },
+    {
+      "id": "ds-generator@3008,321",
+      "board": "ds-generator",
+      "x": 3008,
+      "y": 321,
+      "low": false,
+      "text": "Fix 高度, 顯示6.5 行, 上下滑動",
+      "trace": "R-038"
+    },
+    {
+      "id": "ds-land-generator@1925,303",
+      "board": "ds-land-generator",
+      "x": 1925,
+      "y": 303,
+      "low": false,
+      "text": "有文字狀態  &  style  &  ref image  &  vocal on",
+      "trace": "R-090, R-091, R-092"
+    },
+    {
+      "id": "ds-land-recent-task@1943,298",
+      "board": "ds-land-recent-task",
+      "x": 1943,
+      "y": 298,
+      "low": false,
+      "text": "生成狀態  &  play 狀態  &  error 狀態",
+      "trace": "R-095"
+    },
+    {
+      "id": "ds-main-flow@150,102",
+      "board": "ds-main-flow",
+      "x": 150,
+      "y": 102,
+      "low": false,
+      "text": "main flow",
+      "trace": "label: board title"
+    },
+    {
+      "id": "ds-main-flow@161,301",
+      "board": "ds-main-flow",
+      "x": 161,
+      "y": 301,
+      "low": false,
+      "text": "Entry / [phone] AI Creation / [phone] AI Magic / [phone] My Artwork",
+      "trace": "R-001"
+    },
+    {
+      "id": "ds-main-flow@638,301",
+      "board": "ds-main-flow",
+      "x": 638,
+      "y": 301,
+      "low": false,
+      "text": "demo page",
+      "trace": "R-007"
+    },
+    {
+      "id": "ds-main-flow@1109,301",
+      "board": "ds-main-flow",
+      "x": 1109,
+      "y": 301,
+      "low": false,
+      "text": "Default",
+      "trace": "R-012"
+    },
+    {
+      "id": "ds-main-flow@1586,301",
+      "board": "ds-main-flow",
+      "x": 1586,
+      "y": 301,
+      "low": false,
+      "text": "with prompt",
+      "trace": "R-016"
+    },
+    {
+      "id": "ds-main-flow@2533,301",
+      "board": "ds-main-flow",
+      "x": 2533,
+      "y": 301,
+      "low": false,
+      "text": "Generating / [phone] My AI Music / [phone] Tasks are stored on the cloud for 1 Year. Please download any you want to keep in local storage. / [phone] Favorite / [phone] Generated / [phone] Aug 18 / [phone] - Generating... / [phone] Blend musical element... / [phone] 01:30 / [phone] Blend musical element... / [phone] 01:30",
+      "trace": "R-051, R-064"
+    },
+    {
+      "id": "ds-main-flow@3013,301",
+      "board": "ds-main-flow",
+      "x": 3013,
+      "y": 301,
+      "low": false,
+      "text": "Result / [phone] My AI Music / [phone] Tasks are stored on the cloud for 1 Year. Please download any you want to keep in local storage. / [phone] Favorite / [phone] Generated / [phone] Aug 18 / [phone] Copy & Generate / [phone] Blend musical element... / [phone] 01:30 / [phone] Blend musical element... / [phone] 01:30",
+      "trace": "R-052, R-064"
+    },
+    {
+      "id": "ds-main-flow@470,421",
+      "board": "ds-main-flow",
+      "x": 470,
+      "y": 421,
+      "low": false,
+      "text": "[phone] 182",
+      "trace": "ui: credit balance of the Launcher"
+    },
+    {
+      "id": "ds-main-flow@1384,421",
+      "board": "ds-main-flow",
+      "x": 1384,
+      "y": 421,
+      "low": false,
+      "text": "[phone] 182",
+      "trace": "R-013"
+    },
+    {
+      "id": "ds-main-flow@1859,421",
+      "board": "ds-main-flow",
+      "x": 1859,
+      "y": 421,
+      "low": false,
+      "text": "[phone] 182",
+      "trace": "R-013"
+    },
+    {
+      "id": "ds-main-flow@2334,421",
+      "board": "ds-main-flow",
+      "x": 2334,
+      "y": 421,
+      "low": false,
+      "text": "[phone] 182",
+      "trace": "R-013"
+    },
+    {
+      "id": "ds-main-flow@2830,454",
+      "board": "ds-main-flow",
+      "x": 2830,
+      "y": 454,
+      "low": false,
+      "text": "[phone] Manage",
+      "trace": "R-060"
+    },
+    {
+      "id": "ds-main-flow@3305,458",
+      "board": "ds-main-flow",
+      "x": 3305,
+      "y": 458,
+      "low": false,
+      "text": "[phone] Manage",
+      "trace": "R-060"
+    },
+    {
+      "id": "ds-main-flow@1115,466",
+      "board": "ds-main-flow",
+      "x": 1115,
+      "y": 466,
+      "low": false,
+      "text": "[phone] Describe your idea / [phone] Describe the music, Instrumentation, mood, BPM, structure, and lyrics direction / [phone] Vocal / [phone] Genre / [phone] Mood / [phone] Import Reference Image(0/10) / [phone] Add images to shape your music’s style and mood. / [phone] Settings / [phone] Estimated song length / [phone] Number of song / [phone] Generate Song / [phone] Charge 5 credits per song",
+      "trace": "R-012"
+    },
+    {
+      "id": "ds-main-flow@1590,466",
+      "board": "ds-main-flow",
+      "x": 1590,
+      "y": 466,
+      "low": false,
+      "text": "[phone] Describe your idea / [phone] Blend musical elements from different cultures to create a unique fusion. / [phone] Vocal / [phone] Genre / [phone] Mood / [phone] Import Reference Image(0/10) / [phone] Add images to shape your music’s style and mood. / [phone] Settings / [phone] Estimated song length / [phone] Number of song / [phone] Generate Song / [phone] Charge 5 credits per song",
+      "trace": "R-012, R-016"
+    },
+    {
+      "id": "ds-main-flow@2065,466",
+      "board": "ds-main-flow",
+      "x": 2065,
+      "y": 466,
+      "low": false,
+      "text": "[phone] Describe your idea / [phone] Blend musical elements from different cultures to create a unique fusion. / [phone] Vocal / [phone] Genre / [phone] Mood / [phone] Generating...25% / [phone] Visit My AI Music to see the progress of your generation. In the meantime, you may also check other features or generate more music. / [phone] Import Reference Image(0/10) / [phone] Add images to shape your music’s style and mood. / [phone] Settings / [phone] Go to My AI Music / [phone] Estimated song length / [phone] Cancel / [phone] Number of song / [phone] Generate Song / [phone] Charge 5 credits per song",
+      "trace": "R-012, R-048"
+    },
+    {
+      "id": "ds-main-flow@681,499",
+      "board": "ds-main-flow",
+      "x": 681,
+      "y": 499,
+      "low": false,
+      "text": "[phone] AI Music Generator",
+      "trace": "R-007"
+    },
+    {
+      "id": "ds-main-flow@165,578",
+      "board": "ds-main-flow",
+      "x": 165,
+      "y": 578,
+      "low": false,
+      "text": "[phone] Image to Video",
+      "trace": "ui: other cards of AI Creation"
+    },
+    {
+      "id": "ds-main-flow@342,578",
+      "board": "ds-main-flow",
+      "x": 342,
+      "y": 578,
+      "low": false,
+      "text": "[phone] Character Motion Swap",
+      "trace": "ui: other cards of AI Creation"
+    },
+    {
+      "id": "ds-main-flow@1372,641",
+      "board": "ds-main-flow",
+      "x": 1372,
+      "y": 641,
+      "low": false,
+      "text": "[phone] 0/5000 / [phone] Theme / [phone] (Optional)",
+      "trace": "R-017, R-012"
+    },
+    {
+      "id": "ds-main-flow@1841,641",
+      "board": "ds-main-flow",
+      "x": 1841,
+      "y": 641,
+      "low": false,
+      "text": "[phone] 73/5000 / [phone] Theme / [phone] (Optional)",
+      "trace": "R-017"
+    },
+    {
+      "id": "ds-main-flow@2316,641",
+      "board": "ds-main-flow",
+      "x": 2316,
+      "y": 641,
+      "low": false,
+      "text": "[phone] 73/5000 / [phone] 25% / [phone] Theme / [phone] (Optional)",
+      "trace": "R-048"
+    },
+    {
+      "id": "ds-main-flow@165,781",
+      "board": "ds-main-flow",
+      "x": 165,
+      "y": 781,
+      "low": false,
+      "text": "[phone] AI Storytelling",
+      "trace": "ui: other cards of AI Creation"
+    },
+    {
+      "id": "ds-main-flow@342,781",
+      "board": "ds-main-flow",
+      "x": 342,
+      "y": 781,
+      "low": false,
+      "text": "[phone] Video Edit by Chat",
+      "trace": "ui: other cards of AI Creation"
+    },
+    {
+      "id": "ds-main-flow@1411,888",
+      "board": "ds-main-flow",
+      "x": 1411,
+      "y": 888,
+      "low": false,
+      "text": "[phone] 01:30 / [phone] 2 / [phone] 10",
+      "trace": "R-043, R-044, R-045"
+    },
+    {
+      "id": "ds-main-flow@1886,888",
+      "board": "ds-main-flow",
+      "x": 1886,
+      "y": 888,
+      "low": false,
+      "text": "[phone] 01:30 / [phone] 2 / [phone] 10",
+      "trace": "R-043, R-044, R-045"
+    },
+    {
+      "id": "ds-main-flow@2361,888",
+      "board": "ds-main-flow",
+      "x": 2361,
+      "y": 888,
+      "low": false,
+      "text": "[phone] 01:30 / [phone] 2 / [phone] 10",
+      "trace": "R-043, R-044, R-045"
+    },
+    {
+      "id": "ds-main-flow@713,975",
+      "board": "ds-main-flow",
+      "x": 713,
+      "y": 975,
+      "low": false,
+      "text": "[phone] Don’t show again / [phone] Try It Now",
+      "trace": "R-011, R-010"
+    },
+    {
+      "id": "ds-main-flow@165,984",
+      "board": "ds-main-flow",
+      "x": 165,
+      "y": 984,
+      "low": false,
+      "text": "[phone] Text to Video / [phone] Home",
+      "trace": "ui: other cards and the Launcher tab bar"
+    },
+    {
+      "id": "ds-main-flow@342,984",
+      "board": "ds-main-flow",
+      "x": 342,
+      "y": 984,
+      "low": false,
+      "text": "[phone] AI Music Generator / [phone] AI Magic / [phone] Template / [phone] Project / [phone] Mine",
+      "trace": "R-001"
+    },
+    {
+      "id": "ds-other@150,85",
+      "board": "ds-other",
+      "x": 150,
+      "y": 85,
+      "low": false,
+      "text": "Other new entry",
+      "trace": "label: board title"
+    },
+    {
+      "id": "ds-other@161,307",
+      "board": "ds-other",
+      "x": 161,
+      "y": 307,
+      "low": false,
+      "text": "Music Library add bubble hint / [phone] Music / [phone] Search by keywords / [phone] Creator Music",
+      "trace": "R-005"
+    },
+    {
+      "id": "ds-other@639,307",
+      "board": "ds-other",
+      "x": 639,
+      "y": 307,
+      "low": false,
+      "text": "Search music add notify / [phone] Search Music / [phone] Search by keywords / [phone] Add Keywords (select multiple) / [phone] Theme / [phone] Travel",
+      "trace": "R-006"
+    },
+    {
+      "id": "ds-other@291,519",
+      "board": "ds-other",
+      "x": 291,
+      "y": 519,
+      "low": false,
+      "text": "[phone] Pro / [phone] By Theme / [phone] Travel / [phone] Daily Life / [phone] Party / [phone] Romance / [phone] By Mood / [phone] Happy / [phone] Sad / [phone] Energetic / [phone] Warm / [phone] Personal Library / [phone] Recently Played",
+      "trace": "ui: contents of the Music page"
+    },
+    {
+      "id": "ds-other@428,519",
+      "board": "ds-other",
+      "x": 428,
+      "y": 519,
+      "low": false,
+      "text": "[phone] AI Music Generator / [phone] AI / [phone] Start creating with Lyria 3 / [phone] See All / [phone] Sports / [phone] Family / [phone] See All / [phone] Chill / [phone] Intense",
+      "trace": "R-004, R-005"
+    },
+    {
+      "id": "ds-other@760,584",
+      "board": "ds-other",
+      "x": 760,
+      "y": 584,
+      "low": false,
+      "text": "[phone] Daily Life / [phone] Sports / [phone] Transition / [phone] Country Life / [phone] Mood / [phone] Happy / [phone] Sad / [phone] Chill / [phone] Inspirational / [phone] Suspense / [phone] Can't find the right music? / [phone] Generate one with Google Lyria 3. / [phone] AI / [phone] Close / [phone] the",
+      "trace": "ui: search keywords of the Music page"
+    },
+    {
+      "id": "ds-other@961,584",
+      "board": "ds-other",
+      "x": 961,
+      "y": 584,
+      "low": false,
+      "text": "[phone] Party / [phone] Fashion / [phone] Energetic / [phone] Nostalgic / [phone] Try it / [phone] to",
+      "trace": "R-006"
+    },
+    {
+      "id": "ds-other@624,842",
+      "board": "ds-other",
+      "x": 624,
+      "y": 842,
+      "low": false,
+      "text": "[phone] The",
+      "trace": "ui: phone keyboard"
+    },
+    {
+      "id": "ds-other@626,1051",
+      "board": "ds-other",
+      "x": 626,
+      "y": 1051,
+      "low": false,
+      "text": "[phone] ABC / [phone] space",
+      "trace": "ui: phone keyboard"
+    },
+    {
+      "id": "ds-other@907,1051",
+      "board": "ds-other",
+      "x": 907,
+      "y": 1051,
+      "low": false,
+      "text": "[phone] search",
+      "trace": "ui: phone keyboard"
+    },
+    {
+      "id": "ds-other@165,1076",
+      "board": "ds-other",
+      "x": 165,
+      "y": 1076,
+      "low": false,
+      "text": "[phone] My Audio Sources / [phone] Favorite",
+      "trace": "ui: other rows of the Music page"
+    },
+    {
+      "id": "ds-recent-task@635,369",
+      "board": "ds-recent-task",
+      "x": 635,
+      "y": 369,
+      "low": false,
+      "text": "生成狀態",
+      "trace": "R-051"
+    },
+    {
+      "id": "pm-draft@4854,2515",
+      "board": "pm-draft",
+      "x": 4854,
+      "y": 2515,
+      "low": false,
+      "text": "可以橫向 scroll 去做看其他的 ref. image",
+      "trace": "older: sketch, the Design draws the sideways scroll (R-031)"
+    },
+    {
+      "id": "pm-entry@0,180",
+      "board": "pm-entry",
+      "x": 0,
+      "y": 180,
+      "low": false,
+      "text": "CC, CT 各自有 POC / CC: 目前 POC 已經有提供將 style, vocal presets 等參數 convert 成 prompt 的機制 / 由 CC handle 這段邏輯 / 是否可以在 Result page show style tag → MyEdit / 需要請 QA 測試 / Moderation error → Ref. Image 要補測 / 是否 AP 支援的語言都可以支援，及 Quality → 需要補測 / PDRM: 支援 ENG, CHT, CHS, JPN, ESP, KOR, DEU, FRA, ITA, RUS, IDN, PTB, THA, HIN, MAY, UKR, NLD, VIE, ARA, POL, FAS, HEB / 官方說會根據 Prompt 的語言 / 但僅舉例: 英文、德文、西班牙文、法文、北印度文、日文、韓文和葡萄牙文 / 衝突的 case 需要補驗 → Scope ?",
+      "trace": "R-034"
+    },
+    {
+      "id": "pm-entry@106,337",
+      "board": "pm-entry",
+      "x": 106,
+      "y": 337,
+      "low": false,
+      "text": "Entry 共有三處：",
+      "trace": "R-001, R-002, R-004, R-006"
+    },
+    {
+      "id": "pm-entry@0,490",
+      "board": "pm-entry",
+      "x": 0,
+      "y": 490,
+      "low": false,
+      "text": "Prompt 與 Setting 衝突需要補驗的 case / Prompt 用英文寫，Vocal On, 但 Language Setting 選中文 / Prompt 用中文寫，Vocal On，但 Language Setting 選英文 / Prompt 有明確指示是歌詞 (貼英文歌詞)，Vocal On，但 Langauge Setting 選擇中文 / Prompt 有明確指示是歌詞 (貼中文歌詞)，Vocal On，但 Langauge Setting 選擇英文 / Prompt 用中文寫，但 Prompt 寫請 Lyria 3 gen 英文的歌，Vocal On，Langauge Setting 選中文 / Prompt 用中文寫，但 Prompt 寫請 Lyria 3 gen 英文的歌，Vocal On，Langauge Setting 選英文 / Prompt 用英文寫，但 Prompt 寫請 Lyria 3 gen 中文的歌，Vocal On，Langauge Setting 選英文 / Prompt 用英文寫，但 Prompt 寫請請 Lyria 3 gen 中文的歌，Vocal On，Langauge Setting 選中文 / Prompt 打要 Female，但 Vocal Gender Setting 選 Male / Prompt 打要 Male，但 Vocal Gender Setting 選 Female / Prompt 寫要人聲 ，但 Vocal Setting 選 Off / Prompt 寫不用人聲，但 Vocal Setting 選 On / Prompt 內貼歌詞，但 Vocal Setting 選 Off / Prompt 寫的生成長度與 Estimated song length 不同",
+      "trace": "R-057"
+    },
+    {
+      "id": "pm-form@2223,160",
+      "board": "pm-form",
+      "x": 2223,
+      "y": 160,
+      "low": false,
+      "text": "第一次做完回到這頁提醒user",
+      "trace": "R-056"
+    },
+    {
+      "id": "pm-form@989,230",
+      "board": "pm-form",
+      "x": 989,
+      "y": 230,
+      "low": false,
+      "text": "Tag Append 規 Rule: / 大小寫有分，要 whole match 才會 select, unselect, append, delete / user 選取 tag，會加在 user 的 prompt 後面，以 (, Tag) 表示 / user unselect tag，會清除 Text box 中所有 match tag 內容的 prompt / user 手打的字 match Tag，Tag 會同步選取 / 如果重複打，Tag 不會重複選取 / user 手動刪除 match tag 內容的 prompt，tag 也會同步 unselect / 如果重複打，match tag 內容的 prompt 要全刪 tag 才會 unselect",
+      "trace": "R-023, R-024, R-025, R-026, R-027"
+    },
+    {
+      "id": "pm-form@1927,1890",
+      "board": "pm-form",
+      "x": 1927,
+      "y": 1890,
+      "low": false,
+      "text": "可以留 index, lyria 3 會懂",
+      "trace": "R-031, Q-19"
+    },
+    {
+      "id": "pm-form@420,3274",
+      "board": "pm-form",
+      "x": 420,
+      "y": 3274,
+      "low": false,
+      "text": "User 還是可以按 re-gen button / 會帶過往的 Tag as prompt 到 text box 中並選取相對應的 tag / 其餘參數如下:",
+      "trace": "R-083, Q-6"
+    },
+    {
+      "id": "pm-form@438,4347",
+      "board": "pm-form",
+      "x": 438,
+      "y": 4347,
+      "low": false,
+      "text": "提供語言: / 按照 APP UI 語言, 顯示對應語言 / 因俄文&阿拉伯容易踩到敏感字詞, 故不提供 / 沒有提供的語言則顯示 English",
+      "trace": "R-039, R-040, Q-1"
+    },
+    {
+      "id": "pm-notes@19,180",
+      "board": "pm-notes",
+      "x": 19,
+      "y": 180,
+      "low": false,
+      "text": "預計的 Schedule，以 MyEdit 推算",
+      "trace": "label: schedule, not a rule of the app"
+    },
+    {
+      "id": "pm-notes@303,180",
+      "board": "pm-notes",
+      "x": 303,
+      "y": 180,
+      "low": false,
+      "text": "CC, CT 各自有 POC / CC: 目前 POC 已經有提供將 style, vocal presets 等參數 convert 成 prompt 的機制 / 由 CC handle 這段邏輯 / 是否可以在 Result page show style tag → MyEdit / 需要請 QA 測試 / Moderation error → Ref. Image 要補測 / 是否 AP 支援的語言都可以支援，及 Quality → 需要補測 / PDRM: 支援 ENG, CHT, CHS, JPN, ESP, KOR, DEU, FRA, ITA, RUS, IDN, PTB, THA, HIN, MAY, UKR, NLD, VIE, ARA, POL, FAS, HEB / 官方說會根據 Prompt 的語言 / 但僅舉例: 英文、德文、西班牙文、法文、北印度文、日文、韓文和葡萄牙文 / 衝突的 case 需要補驗 → Scope ?",
+      "trace": "R-034"
+    },
+    {
+      "id": "pm-notes@280,490",
+      "board": "pm-notes",
+      "x": 280,
+      "y": 490,
+      "low": false,
+      "text": "Prompt 與 Setting 衝突需要補驗的 case / Prompt 用英文寫，Vocal On, 但 Language Setting 選中文 / Prompt 用中文寫，Vocal On，但 Language Setting 選英文 / Prompt 有明確指示是歌詞 (貼英文歌詞)，Vocal On，但 Langauge Setting 選擇中文 / Prompt 有明確指示是歌詞 (貼中文歌詞)，Vocal On，但 Langauge Setting 選擇英文 / Prompt 用中文寫，但 Prompt 寫請 Lyria 3 gen 英文的歌，Vocal On，Langauge Setting 選中文 / Prompt 用中文寫，但 Prompt 寫請 Lyria 3 gen 英文的歌，Vocal On，Langauge Setting 選英文 / Prompt 用英文寫，但 Prompt 寫請 Lyria 3 gen 中文的歌，Vocal On，Langauge Setting 選英文 / Prompt 用英文寫，但 Prompt 寫請請 Lyria 3 gen 中文的歌，Vocal On，Langauge Setting 選中文 / Prompt 打要 Female，但 Vocal Gender Setting 選 Male / Prompt 打要 Male，但 Vocal Gender Setting 選 Female / Prompt 寫要人聲 ，但 Vocal Setting 選 Off / Prompt 寫不用人聲，但 Vocal Setting 選 On / Prompt 內貼歌詞，但 Vocal Setting 選 Off / Prompt 寫的生成長度與 Estimated song length 不同",
+      "trace": "R-057, Q-25"
+    },
+    {
+      "id": "pm-recent-task@0,160",
+      "board": "pm-recent-task",
+      "x": 0,
+      "y": 160,
+      "low": false,
+      "text": "第一次做完回到這頁提醒user",
+      "trace": "R-056"
+    },
+    {
+      "id": "pm-recent-task@819,1104",
+      "board": "pm-recent-task",
+      "x": 819,
+      "y": 1104,
+      "low": false,
+      "text": "也支援 long-press",
+      "trace": "R-081"
+    },
+    {
+      "id": "pm-recent-task@308,1154",
+      "board": "pm-recent-task",
+      "x": 308,
+      "y": 1154,
+      "low": false,
+      "text": "要帶參數回去(包含prompt/gender/language/時長/數量)",
+      "trace": "R-082, Q-21"
+    },
+    {
+      "id": "pm-recent-task@489,1278",
+      "board": "pm-recent-task",
+      "x": 489,
+      "y": 1278,
+      "low": false,
+      "text": "新 gen 的歌曲永遠排在最上面",
+      "trace": "R-063"
+    },
+    {
+      "id": "pm-recent-task@941,3149",
+      "board": "pm-recent-task",
+      "x": 941,
+      "y": 3149,
+      "low": false,
+      "text": "Tool bar 表單有更新",
+      "trace": "R-002, R-003"
+    },
+    {
+      "id": "pm-recent-task@1785,4030",
+      "board": "pm-recent-task",
+      "x": 1785,
+      "y": 4030,
+      "low": false,
+      "text": "Sort by Name 規則: / 若有前綴數字，就以數字 大 → 小, 小 → 大 排序 / 相同前綴組，按照字母 大 → 小，小 → 大 排序",
+      "trace": "R-077"
+    },
+    {
+      "id": "pm-recent-task@948,4704",
+      "board": "pm-recent-task",
+      "x": 948,
+      "y": 4704,
+      "low": false,
+      "text": "有版權的歌 / NSFW 的字串 / 有版權的圖片 or NSFW 圖片 / 一樣可以 Select then delete",
+      "trace": "R-088, R-089"
+    },
+    {
+      "id": "pm-recent-task@941,3237",
+      "board": "pm-recent-task",
+      "x": 941,
+      "y": 3237,
+      "low": false,
+      "text": "[link library/pdr/knowledge/sources/2026-11-26-toolbar-sheet (Google Sheet gid 1828286303, rows 67:75)] AI Music Generator is a tool of the Global Toolbar › Audio panel.",
+      "trace": "R-002",
+      "link": ""
+    },
+    {
+      "id": "pm-recent-task@941,3297",
+      "board": "pm-recent-task",
+      "x": 941,
+      "y": 3297,
+      "low": false,
+      "text": "[link library/pdr/knowledge/sources/2026-11-26-toolbar-sheet (Google Sheet gid 1828286303, rows 67:75)] AI Music Generator is a tool of the Global Toolbar › AI Magic panel.",
+      "trace": "R-003",
+      "link": ""
+    }
+  ]
+}

@@ -139,8 +139,9 @@ Reading only: nothing is written to a ticket, and no ticket is commented on, reo
 ## Released versions
 
 The tab right of this one (`lib/quality.ts`, `node scripts/quality.ts <product> <platform>`) reads every bug of the
-product from eCL with the Monday snapshot and shows, per version of the roadmap: found before GM, escaped after it,
-customer-service tickets, hotfixes, DRE, the shares of S1+S2 and of agent-found bugs, crash-free users over the first
+product from eCL with the Monday snapshot and shows, per version of the roadmap: found before GM, what escaped it
+(by where it came from: customer service, the forum, QA after the GM), the critical (S1+S2) ones from
+customers and whether a hotfix or a later version fixed them, hotfixes, DRE, the shares of S1+S2 and of agent-found bugs, crash-free users over the first
 7 and 30 days (from this skill's `releases`) and a light from the KPI thresholds (`product.json` › `<platform>` ›
 `kpi`; a team's thresholds are the team's to give, never guessed in).
 
@@ -149,3 +150,15 @@ lists them, and `… tag <BugCode> <case|agent|scope> [--table <product>/<featur
 one (case: no case covered it; agent: a case covered it and the run missed it; scope: outside what the table tests).
 Before tagging, read the table's cases and the run that should have reached the bug; tag only what that reading
 settles, and leave the rest untagged.
+
+Where a bug came from and where its fix went are read from eCL (its project and title tags; its 「Close to build」).
+What eCL does not show is a person's to say, on the tab or with `… mark <BugCode> [--source <cs|forum|qa|none>]
+[--fix <hotfix|later|open>] [--version <x.y.z>] --by "<who>"` (`--version` adds a bug the list lacks to the version
+it escaped; `auto` / `none` take a word back). Mark only what a person told you or a ticket states; never infer a
+forum report or a fix version.
+
+What customers reported after a release (the support team's weekly report: the tab's 「CS issues after release」 and
+「Top customer concerns」) is the `cs-report` skill's, not read here.
+
+**Hotfix versions.** A version that is not on the Kanban roadmap is a hotfix of the Kanban version before it; both
+tabs mark it (`hotfixBase` in `lib/quality.ts`). Nothing in a reading says so: save the versions as they are.

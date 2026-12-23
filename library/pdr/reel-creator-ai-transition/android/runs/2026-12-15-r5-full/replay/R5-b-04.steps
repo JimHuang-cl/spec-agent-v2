@@ -1,0 +1,32 @@
+# Replay flow R5-b-04: TC-046 … TC-030 (2 rows: TC-046, TC-030), the commands that passed them in 2026-12-14-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-046
+id reelCreatorPreviewAddCell
+wait 1
+tap 880 1100 --on album_area
+tap 198 758 --on source_image_view
+tap 539 758 --on album_area
+tap 880 758 --on album_area
+tap 198 1100 --on album_area
+tap 539 1100 --on album_area
+id mediaPickerStoryboardOK
+wait 1
+shot TC-046-replay-1 --settle
+id iv_back
+wait 1
+shot TC-046-replay-2 --settle
+shot TC-046-replay-3 --settle
+case TC-030
+tap 198 758 --on source_image_view
+tap 880 758 --on album_area
+tap 539 758 --on album_area
+shot TC-030-replay-1 --settle
+tap 539 758 --on album_area
+shot TC-030-replay-2 --settle
+tap 227 1990 --on pickerStoryboardItemDelete
+shot TC-030-replay-3 --settle
+shot TC-030-replay-4 --settle
+shot TC-030-replay-5 --settle

@@ -1,6 +1,7 @@
 {
   "name": "PhotoDirector",
   "ios": {
+    "kc_project": "photodirector_mobile",
     "bundle_id": "com.cyberlink.photodirector",
     "testflight_name": "PhotoDirector: AI Photo Editor",
     "ecl_product": "PhotoDirector Mobile for iOS",
@@ -78,6 +79,7 @@
     }
   },
   "android": {
+    "kc_project": "photodirector_mobile",
     "package": "com.cyberlink.photodirector",
     "ecl_product": "PhotoDirector Mobile for Android",
     "short_prefix": "PHD-A",
@@ -173,7 +175,8 @@
     }
   },
   "at": {
-    "_note": "The product's AT suites, per platform (user, 2026-12-08). iOS: the recorder suite, read from the repo the user passed on (DebbyChen-cl/iosRecorder_v2 at d63f1e8, cloned 2026-12-08): pytest + Appium XCUITest tests recorded on a live iPhone and exported one flat test function per file; the at-conversion skill writes PhotoDirector iOS tests in that shape (references/code-ios.md, library/phd/profile/at-conversion.ios.md). The digest of its tests and locators is library/phd/profile/at/ios/ (scripts/at-reference.ts). Android: no AT structure given yet.",
+    "results_owner": { "_note": "Who looks after the AT code's run results on each platform (user, 2026-12-17): on the Dashboard's To do tab an AT step about what the code's runs show (failed or skipped tests of a build) is theirs, not the table's owners' (lib/summary.ts atResultsOwner; whats-next/SKILL.md).", "android": "Willy", "ios": "Willy" },
+    "_note": "The product's AT suites, per platform (user, 2026-12-08). iOS: the recorder suite, read from the repo the user passed on (DebbyChen-cl/iosRecorder_v2 at d63f1e8, cloned 2026-12-08): pytest + Appium XCUITest tests recorded on a live iPhone and exported one flat test function per file; the at-conversion skill writes PhotoDirector iOS tests in that shape (references/code-ios.md, library/phd/profile/at-conversion.ios.md). The digest of its tests and locators is library/phd/profile/at/ios/ (scripts/at-reference.ts). Android (user, 2026-12-15): the scenario suites of CyberLink-Team/qadm-phd-android, read at c84404a (2026-12-03, cloned 2026-12-15): two ATFramework suites, phda_sft (the editor's SFT) and phda_sft_gai (the GenAI features), each one scenario file per feature with one test method per check; the at-conversion skill writes PhotoDirector Android tests in that shape (references/code-scenario-android.md, library/phd/profile/at-conversion.android.md).",
     "ios": [
       {
         "id": "recorder",
@@ -205,6 +208,104 @@
           "_note": "The suite installs the build under test from TestFlight (pytest/installbuild.py: version and build number from the Jenkins build string, app 「PhotoDirector: AI Photo Editor」)."
         }
       }
+    ],
+    "android": [
+      {
+        "id": "sft",
+        "name": "Android SFT suites (qadm-phd-android)",
+        "framework": "scenario",
+        "file": "test_aPHD_SFT_Scenario_{id}_{feature}.py",
+        "class": "Test_SFT_Scenario_{id}",
+        "repo": "https://github.com/CyberLink-Team/qadm-phd-android",
+        "jenkins": "http://192.168.17.37:8080/job/PHD_Android_SFT",
+        "source": "allure",
+        "read": {
+          "commit": "c84404a",
+          "committed": "2026-12-03",
+          "on": "2026-12-15"
+        },
+        "suites": [
+          {
+            "id": "gai",
+            "name": "GenAI SFT suite",
+            "folder": "phda_sft_gai/ATFramework_aPHD",
+            "tests": "phda_sft_gai/ATFramework_aPHD/SFT",
+            "allure_suite": "SFT Scenario GAI",
+            "files": 27,
+            "_note": "The GenAI features (AI photos / AI videos entries, credits, My AI Artwork): test_aPHD_SFT_Scenario_G<NN>_<NN>_<NN>_<feature>.py. The newer files are written from [Action] / [Verify] step lists, without UUIDs."
+          },
+          {
+            "id": "sft",
+            "name": "Editor SFT suite",
+            "folder": "phda_sft/ATFramework_aPHD",
+            "tests": "phda_sft/ATFramework_aPHD/SFT",
+            "allure_suite": "SFT Scenario",
+            "files": 38,
+            "_note": "The editor: test_aPHD_SFT_Scenario_<NN>_<NN>[_<NN>].py, several features per file (@allure.feature per method), most cases numbered with a UUID (the owner's report ids)."
+          }
+        ],
+        "phone": {
+          "serial": "R5CX30YHZHV",
+          "_note": "The Jenkins agent PHDA-agent (Windows) drives one phone, the default --udid in SFT/conftest.py; Appium 1.x at localhost:4723/wd/hub, UiAutomator2, the app started in en-US."
+        },
+        "run": "python -m pytest \"phda_sft_gai/ATFramework_aPHD/SFT/<file>.py\" -k \"<section slug>\" -s",
+        "results": {
+          "_note": "Each suite's main.py takes the TR's build and runs every scenario file; Allure per TR under <suite>/ATFramework_aPHD/SFT/report/<serial>_<TR>_allure, merged by the Jenkins pipeline (pipeline.txt), and an HTML report per TR in SFT/check_list/. Read by the Dashboard (user, 2026-12-18: the job's address is \"jenkins\" above): the job PHD_Android_SFT runs both suites in one build per TR (its \"data\" parameter names the TR and the build, e.g. 20.19.5.v202612081552) and publishes the merged Allure report at <build>/allure/, read without a sign-in; no ReportPortal, no JUnit report, and the build lists no Allure action, so the source is named. Each suite is its Allure suite (suites[].allure_suite), a line of its own on Regression (AT); a scenario file is one sub-suite (its id), a converted table the sub-suite its file names, counted by its own stories where it shares the file with the team's tests (lib/at-results.ts)."
+        },
+        "material": {
+          "album": "00PHDa_Testing_Material",
+          "read": "2026-12-15",
+          "_note": "The phone's material albums, kept in the repo under <suite>/ATFramework_aPHD/SFT/test_material/ and on /sdcard/DCIM/. Photos are picked by album and position (main_page.select_an_album(name), select_a_photo_of_album(n, mode)), not by file name. 「Sample Photos」 is the app's own album, a different thing. 01PHDa_Testing_Material holds the ground-truth pictures the older cases compare with, not source photos.",
+          "albums": [
+            {
+              "name": "00PHDa_Testing_Material",
+              "files": [
+                "2023-09-22-18-09-31-043.jpg",
+                "bmp.bmp",
+                "gif.gif",
+                "jpg.jpg",
+                "png.png",
+                "red-eye.jpg"
+              ]
+            },
+            {
+              "name": "00PHDa_Testing_Material_Avatar",
+              "files": [
+                "1.jpg … 10.jpg"
+              ]
+            },
+            {
+              "name": "Sample Photos",
+              "files": [
+                "the app's built-in samples"
+              ]
+            }
+          ],
+          "files": [
+            {
+              "name": "2023-09-22-18-09-31-043.jpg"
+            },
+            {
+              "name": "bmp.bmp"
+            },
+            {
+              "name": "gif.gif"
+            },
+            {
+              "name": "jpg.jpg"
+            },
+            {
+              "name": "png.png"
+            },
+            {
+              "name": "red-eye.jpg"
+            }
+          ]
+        },
+        "build": {
+          "_note": "The suite installs the TR's APK itself (tools/prepare_build.py, scenario 01_01); a conversion installs nothing."
+        }
+      }
     ]
   },
   "roadmap": {
@@ -215,5 +316,46 @@
     "stop": [
       "TBD"
     ]
+  },
+  "cs": {
+    "_note": "Customer support on the Dashboard's Released versions tab (user, 2026-12-21). reports: the weekly reports the customer-support team mails, found by subject and read by an agent (cs-report skill, scripts/cs.ts); unit is what the report counts. suggestions: the team's suggestion sheet, shared by link and read by scripts/cs.ts <product> sheet.",
+    "reports": [
+      {
+        "id": "mobile-weekly",
+        "subject": "[PHDM] Weekly Store Review Report",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "unit": "cases"
+      },
+      {
+        "id": "desktop-weekly",
+        "subject": "PDR365, PHD365 & MyEdit Product Summary",
+        "platforms": [
+          "pc",
+          "mac"
+        ],
+        "unit": "inquiries"
+      }
+    ],
+    "suggestions": {
+      "sheet_id": "1isB7e19sWB3rjwi3cdm3S5KaXG2eRCRmddRo53IG5xA",
+      "gid": "0",
+      "platforms": [
+        "pc",
+        "mac"
+      ],
+      "url": "https://docs.google.com/spreadsheets/d/1isB7e19sWB3rjwi3cdm3S5KaXG2eRCRmddRo53IG5xA/edit?gid=0"
+    }
+  },
+  "qa_owner": {
+    "_note": "Who takes the To do steps for QA that no table's owner covers, per platform (user, 2026-12-22; lib/summary.ts qaOwner).",
+    "android": "Willy",
+    "ios": "Willy"
+  },
+  "jira": {
+    "_note": "Jira project per platform, read for who holds a roadmap item when a To do step needs a PM or RD name (whats-next/SKILL.md, Names from Jira). No Android project was found on 2026-12-22.",
+    "ios": "PHDI"
   }
 }

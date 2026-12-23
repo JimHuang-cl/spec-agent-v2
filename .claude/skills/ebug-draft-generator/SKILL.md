@@ -45,8 +45,8 @@ If the user has not named the feature or run, ask in one line: **which feature /
   says the batch is not closed until it is answered.
 - **Withdrawn:** an entry drafted earlier that QA has since overturned keeps its full text, moved to the
   **⛔ Withdrawn by QA** section at the end (`references/batch.md`).
-- **Open questions** the run cannot settle are entries for PM, one per question (spec-agent-v2 `references/ebugs.md`
-  step 1).
+- **PM clarifications** go to Knowledge Center under spec-agent-v2 `references/pm-questions.md`. Only an
+  independently demonstrable issue belongs in an eBug batch (`references/ebugs.md` step 1 of spec-agent-v2).
 
 ## The draft file
 

@@ -4,6 +4,9 @@
 //              methods chained with pytest.mark.dependency, a page object per feature
 //   recorder   the iOS recorder suite: one flat test function per section in its own file, `with step("[Action] …")` /
 //              `with step("[Verify] …")` blocks calling the suite's DriverActions helpers, no page object
+// Two more shapes are written in lib/at-shapes.ts (codeShape names all four): pom-chain on iOS (one test file per
+// feature, locators as predicates at its top) and scenario on Android (one method per check, locators in the repo's
+// locator classes). The flow, the selection and the checklist are the same for every shape.
 // The flow, the checklist and the selection are the same for both; the skeleton, the locators and the checks differ.
 // Everything here is pure text work so it can be tested without a phone or the AT repo:
 // - the flow (at/flow.json, written by the agent): classes of steps in the order one continuous walk does them, each
@@ -28,16 +31,29 @@ export type Selection = { feature: string; platform: string; priorities: string[
   cases: Picked[]; not_ready: { case: string; why: string }[] };
 export type Action = { at?: string; case?: string; cmd: string; args: string[]; el?: any; note?: string };
 
-export type Framework = 'pom-chain' | 'recorder';
+export type Framework = 'pom-chain' | 'recorder' | 'scenario';
 /** The AT framework a product's tests on a platform are written in: product.json › at.<platform>[0].framework, else the
- *  platform's usual one (ios: the recorder suite; every other platform: Page Object + chained classes). */
+ *  platform's usual one (ios: the recorder suite; every other platform: Page Object + chained classes).
+ *  scenario: one scenario file per feature, one method per check, locators in the repo's locator classes (user,
+ *  2026-12-15: at-conversion references/code-scenario-android.md). */
 export function frameworkOf(product: any, platform: string): Framework {
   const suites = product?.at?.[platform], f = (Array.isArray(suites) ? suites[0] : suites)?.framework;
-  return f === 'recorder' || f === 'pom-chain' ? f : platform === 'ios' ? 'recorder' : 'pom-chain';
+  return f === 'recorder' || f === 'pom-chain' || f === 'scenario' ? f : platform === 'ios' ? 'recorder' : 'pom-chain';
+}
+/** The shape a platform and framework's code is written in, its code reference (under
+ *  .claude/skills/at-conversion/references/), and whether at.ts writes and checks it. pom-android and recorder are in
+ *  this file; pom-ios and scenario in lib/at-shapes.ts (user, 2026-12-15). A framework on a platform it was never read
+ *  on (a recorder suite on Android) has no shape: at.ts refuses rather than write another suite's. */
+export type Shape = 'pom-android' | 'pom-ios' | 'recorder' | 'scenario';
+export function codeShape(framework: Framework, platform: string): { shape: Shape; reference: string; written: boolean } {
+  if (framework === 'recorder') return { shape: 'recorder', reference: 'code-ios.md', written: platform === 'ios' };
+  if (framework === 'scenario') return { shape: 'scenario', reference: 'code-scenario-android.md', written: platform === 'android' };
+  return platform === 'ios' ? { shape: 'pom-ios', reference: 'code-pom-chain-ios.md', written: true } : { shape: 'pom-android', reference: 'code-android.md', written: platform === 'android' };
 }
 
 export const snake = (t: string) => t.trim().toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
 export const className = (title: string) => `Test_${snake(title)}`;
+const classNameOf = className;
 export const camel = (name: string) => name.split('_').filter(Boolean).map(w => w[0].toUpperCase() + w.slice(1)).join('');
 /** A step as the outline and the test's docstring hold it: the sheet's double quotes become single quotes (a docstring ends at three double quotes). */
 export const stepLine = (s: Step) => (s.expect ? `${s.action.trim()} → ${s.expect.trim()}` : s.action.trim()).replace(/"/g, "'");
@@ -199,7 +215,7 @@ export function parseTests(py: string): { name: string; tests: ParsedTest[] }[] 
 }
 
 /** Whether a test file still is the flow: same classes, numbering, dependency chain and docstrings. Also counts empty bodies. */
-export function checkTests(py: string, flow: Flow): { errors: string[]; warnings: string[]; empty: number; steps: number } {
+export function checkTests(py: string, flow: Flow, className: (title: string) => string = classNameOf): { errors: string[]; warnings: string[]; empty: number; steps: number } {
   const errors: string[] = [], warnings: string[] = []; const got = parseTests(py).filter(c => c.name.startsWith('Test_')); let empty = 0, steps = 0;
   for (const c of flow.classes) {
     const cls = className(c.title), g = got.find(x => x.name === cls);

@@ -1,16 +1,9 @@
-// The passcode that guards `pages.ts --lan` (user, 2026-11-06): made at each start and printed for copying, or set with
-// --passcode. Other computers enter it once; a cookie then keeps them in, so a set passcode survives a restart and a
-// made one does not. This computer never needs it. The pages travel over plain http: it keeps people on the network
+// The passcode that can guard `pages.ts --lan` (user, 2026-11-06; optional 2026-12-22: none unless --passcode sets
+// one, or the hub's setting holds one). Other computers enter it once; a cookie then keeps them in across restarts. This computer never needs it. The pages travel over plain http: it keeps people on the network
 // out, it is not encryption.
-import { createHmac, randomInt, timingSafeEqual } from 'node:crypto';
+import { createHmac, timingSafeEqual } from 'node:crypto';
 
-const LETTERS = 'abcdefghjkmnpqrstuvwxyz23456789';   // none that read alike (l, 1, o, 0, i)
 export const COOKIE = 'spec_agent_v2_session';
-
-export function makePasscode(): string {
-  const part = () => Array.from({ length: 4 }, () => LETTERS[randomInt(LETTERS.length)]).join('');
-  return `${part()}-${part()}`;
-}
 
 const same = (a: string, b: string) => { const x = Buffer.from(a), y = Buffer.from(b); return x.length === y.length && timingSafeEqual(x, y); };
 export const passcodeMatches = (given: string, passcode: string) => same(given.trim().toLowerCase(), passcode.trim().toLowerCase());

@@ -1,0 +1,3 @@
+# c2patool 0.29.0, PowerDirector 17.0.0 (2612161), Samsung SM-A5560 (R7, 2026-12-19)
+$ c2patool U_20250224163404216_voice_changer_preset_ENU_adult_female21_VoCh_1797609719132.m4a
+Error: No claim found

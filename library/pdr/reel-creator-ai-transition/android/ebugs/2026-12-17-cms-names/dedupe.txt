@@ -1,0 +1,3 @@
+# 2026-12-17 ecl_query.py bugs, PowerDirector Mobile for Android, 「Reel Creator」 since 2026-12-04: 118 tickets read by title against ISS-RCMS-01. No duplicate.
+# DRA262612P0195 – P0203 (Close, PM): CMS names of other templates, or English titles in DEU / IND / MAY.
+# DRA262612P0164, P0165, P0154 (Close, PC-Doc): the tickets this one is split from at RD's request.

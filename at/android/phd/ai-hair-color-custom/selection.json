@@ -1,0 +1,263 @@
+{
+  "feature": "phd/ai-hair-color-custom",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 5,
+  "order_from": "2026-11-20-r3",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-017",
+      "priority": "P1",
+      "section": "Custom cell",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-019",
+      "priority": "P1",
+      "section": "Custom panel",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-021",
+      "priority": "P1",
+      "section": "Style",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": [
+        "PHA262026P0112"
+      ]
+    },
+    {
+      "id": "TC-023",
+      "priority": "P1",
+      "section": "Style",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-024",
+      "priority": "P1",
+      "section": "Style",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-025",
+      "priority": "P1",
+      "section": "Style",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-026",
+      "priority": "P1",
+      "section": "Style",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-028",
+      "priority": "P1",
+      "section": "Style",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-031",
+      "priority": "P1",
+      "section": "Colour palette",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-032",
+      "priority": "P1",
+      "section": "Colour palette",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-033",
+      "priority": "P1",
+      "section": "Colour palette",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-038",
+      "priority": "P1",
+      "section": "Collapse = apply",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": [
+        "PHA262026P0115"
+      ]
+    },
+    {
+      "id": "TC-039",
+      "priority": "P1",
+      "section": "Collapse = apply",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-041",
+      "priority": "P1",
+      "section": "Collapse = apply",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-045",
+      "priority": "P1",
+      "section": "Generate and wait",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": [
+        "PHA262026P0116"
+      ]
+    },
+    {
+      "id": "TC-047",
+      "priority": "P1",
+      "section": "Generate and wait",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-040",
+      "priority": "P1",
+      "section": "Collapse = apply",
+      "result": "Fail",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-048",
+      "priority": "P1",
+      "section": "Result",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-049",
+      "priority": "P1",
+      "section": "Result",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-054",
+      "priority": "P1",
+      "section": "Result",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-055",
+      "priority": "P1",
+      "section": "Result",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-056",
+      "priority": "P1",
+      "section": "Result",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-079",
+      "priority": "P1",
+      "section": "Leaving the room",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-062",
+      "priority": "P1",
+      "section": "Styles generated",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-063",
+      "priority": "P1",
+      "section": "Styles generated",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-069",
+      "priority": "P1",
+      "section": "Credits and failures",
+      "result": "Pass",
+      "run": "2026-11-20-r3",
+      "segment": "R3-f",
+      "ebugs": []
+    }
+  ],
+  "not_ready": [
+    {
+      "case": "TC-070",
+      "why": "Blocked in 2026-11-20-r3: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-071",
+      "why": "Blocked in 2026-11-20-r3: the run did not walk it, so nothing is recorded"
+    }
+  ]
+}

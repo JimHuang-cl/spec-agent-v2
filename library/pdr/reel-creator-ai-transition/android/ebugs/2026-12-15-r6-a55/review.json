@@ -1,0 +1,7 @@
+{
+  "tr": "TR261210-0057",
+  "build": "2612101",
+  "lede": "A55 R6 · Review only. Android calibration since Dec 1 found 173 S3, 57 S2 and 1 S1. The 90 My Artwork and My Credits candidates included two open 17.0.0 titles, covering typography and analytics. Reviewed the Reel Creator pool separately.",
+  "why": {"ISS-RCAT6A-01": "Two tappable gaps persist after returning. Confirm with the original photos still on the device.", "ISS-RCAT6A-02": "My Credits uses a placeholder on first visit. Confirm the fallback wording."},
+  "related": {"ISS-RCAT6A-01": "DRA262607-0080 concerned missing projects on 16.5.5. Here the projects are present.", "ISS-RCAT6A-02": "DRA252512-0238 and -0239 concern orientation. Check closed DRA262608-0114 before filing. The old ASP detail request returned HTTP 500."}
+}

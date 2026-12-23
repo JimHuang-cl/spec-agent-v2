@@ -1,0 +1,13 @@
+# Replay flow R5-c-03: TC-128, the commands that passed it in 2026-12-16-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-128
+page action_bar_root,content,fragment_container,image_template_card,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,recycler_template_cards,recycler_theme_shelves,text_theme_name,tv_credit
+tap 585 1890 --on image_template_card
+shot TC-128-replay-1 --settle
+page action_bar_root,content,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_back,iv_credit,iv_duration,iv_history,iv_input_type,iv_tutorial,iv_volume,layout_credit,layout_info,layout_page,pager_templates,player_view,seek_bar_timeline,tv_credit,tv_description,tv_duration,tv_input_type,tv_name,tv_use
+back
+shot TC-128-replay-2 --settle
+shot TC-128-replay-3 --settle

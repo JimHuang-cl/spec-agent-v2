@@ -1,0 +1,84 @@
+# DRA262612P0217 — 17.0.0.2612151, Sony XQ-BT52, Stage. Micro Cinema 01 generated 13:18:50; FCM completion 13:22:51; system notification tapped 13:27:20 (app in background on the Launcher).
+2026-12-16 13:18:50.492  4424  4558 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=287, data=[BonusItem(remainCredit=37, category=give_away, eventId=giveaway_monthly, sid=d1e166f
+2026-12-16 13:18:51.077  4424  4558 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=287, data=[BonusItem(remainCredit=37, category=give_away, eventId=giveaway_monthly, sid=d1e166f
+2026-12-16 13:18:51.313  4424  4558 D CreditSystemManager: creditSystemFeatureList: [FeatureCreditInfo(featureID=AIAnchor, actionID=gen_video-audio_60_sec, credit=10, minUnit=1), FeatureCreditInfo(featureID=AIAnime, actionID=gen_1_img, cred
+2026-12-16 13:18:52.094  4424  4757 D ImageToVideo:  query task response code->200
+2026-12-16 13:18:52.748  4424  4757 D ImageToVideo:  create session response code->200
+2026-12-16 13:18:53.152  4424  4757 D ImageToVideo:  get s3 link response code->200
+2026-12-16 13:18:53.823  4424  4757 D ImageToVideo:  upload response code->200
+2026-12-16 13:18:53.944  4424  4757 D ImageToVideo:  get s3 link response code->200
+2026-12-16 13:18:54.193  4424  4757 D ImageToVideo:  upload response code->200
+2026-12-16 13:18:54.496  4424  4757 D ImageToVideo:  apply effect response code->200
+2026-12-16 13:18:54.553  4424  4424 D ImageToVideoRepository: applyEffect: delay start 10000
+2026-12-16 13:22:30.627  4424  5102 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=239, data=[BonusItem(remainCredit=39, category=purchase, eventId=purchase_cp50, sid=faa558e2, a
+2026-12-16 13:22:51.665  4424  7551 D FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed. Tap here to view your results.
+2026-12-16 13:22:51.666  4424  7551 D FcmInstanceIDService: key = Nid, value = 112
+2026-12-16 13:22:51.666  4424  7551 D FcmInstanceIDService: key = IsSilent, value = false
+2026-12-16 13:22:51.666  4424  7551 D FcmInstanceIDService: key = Title, value = PowerDirector
+2026-12-16 13:22:51.666  4424  7551 D FcmInstanceIDService: key = Link, value = pdr://click_cinematic_reel_creator?oid=credit_create_cinestory_1797398331573
+2026-12-16 13:27:20.835  4424  8351 V c1f     : PiP video was enabled before.
+2026-12-16 13:27:20.890  4424  4424 V NotificationCheck: needNavigateToTargetPageWhenAppAlive() = true
+2026-12-16 13:27:20.893  4424  4424 V NotificationCheck: needStartActivityWhenResumed = true
+2026-12-16 13:27:21.451  4424  4424 V NotificationCheck: mNavigateTargetPageType = NOTIFICATION
+2026-12-16 13:27:21.451  4424  4424 V NotificationCheck: mNavigateTargetNotificationDeepLink = pdr://click_cinematic_reel_creator?oid=credit_create_cinestory_1797398331573
+2026-12-16 13:27:21.677  4424  4757 D ImageToVideo:  query session response code->200
+2026-12-16 13:27:21.677  4424  4757 D ImageToVideo: run: {"status":"Done","files":[{"mediaId":3,"name":"general_llm_1_1.json","size":0,"url":"<url>
+2026-12-16 13:27:22.238  4424  4424 V CineStoryProduceActivity: GDPRHandler.checkGDPRPrivacyPolicy: None
+2026-12-16 13:27:22.463  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:27:22.463  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:27:22.467  4424  8543 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-16 13:27:22.909  4424  8474 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=239, data=[BonusItem(remainCredit=39, category=purchase, eventId=purchase_cp50, sid=faa558e2, a
+2026-12-16 13:27:23.134  4424  4757 D ImageToVideo:  get file list response code->200
+2026-12-16 13:27:23.377  4424  4757 D ImageToVideo:  get file list response code->200
+2026-12-16 13:27:23.719  4424  4757 D ImageToVideo:  download file response code->200
+2026-12-16 13:27:23.774  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:27:24.018  4424  4757 D ImageToVideo:  download file response code->200
+2026-12-16 13:27:26.908  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:27:26.908  4424  8543 D DownloadUriTask: call mCallback.complete()
+
+## Race: Micro Cinema 02 generated 13:38:19 from the preview page, Recent Task left open; tools/on-done.sh tapped the system heads-up notification (burst 400 240) at 13:46:09.5, 1.2 s after 'applyEffect status: Done' while the background download (13:46:09.87-17.08) ran. Activity per screencap:
+# a1 13:46:10.639 SplashActivity 
+# a2 13:46:11.974 CineStoryProduceActivity 
+# a3 13:46:13.214 CineStoryProduceActivity 
+# a4 13:46:14.471 CineStoryProduceActivity 
+# a5 13:46:16.056 CineStoryProduceActivity 
+# a6 13:46:17.349 CineStoryProduceActivity 
+# a7 13:46:18.626 CineStoryProduceActivity 
+# a8 13:46:20.600 CineStoryProduceActivity 
+# a9 13:46:22.540 CineStoryProduceActivity 
+# a10 13:46:24.440 CineStoryProduceActivity 
+2026-12-16 13:46:02.746  4424  4424 D ImageToVideoRepository: applyEffect: delay end
+2026-12-16 13:46:02.747  4424  4424 D ImageToVideoRepository: applyEffect: query, freq: 5000
+2026-12-16 13:46:03.064  4424  4757 D ImageToVideo:  query status response code->200
+2026-12-16 13:46:03.085  4424  4424 D ImageToVideoRepository: applyEffect status: Applying 50
+2026-12-16 13:46:03.085  4424  4424 D ImageToVideoRepository: applyEffect: delay start 5000
+2026-12-16 13:46:04.868  4424 11587 D FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed. Tap here to view your results.
+2026-12-16 13:46:08.086  4424  4424 D ImageToVideoRepository: applyEffect: delay end
+2026-12-16 13:46:08.086  4424  4424 D ImageToVideoRepository: applyEffect: query, freq: 5000
+2026-12-16 13:46:08.296  4424  4757 D ImageToVideo:  query status response code->200
+2026-12-16 13:46:08.323  4424  4424 D ImageToVideoRepository: applyEffect status: Done null
+2026-12-16 13:46:08.747  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:46:08.747  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:46:08.753  4424  8543 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-16 13:46:08.809  4424  4424 V SplashActivity: GDPRHandler.getShowingPageType: None
+2026-12-16 13:46:08.825  4424 11617 V c1f     : PiP video was enabled before.
+2026-12-16 13:46:08.826  4424 11618 D SplashActivity: InitGiphyTask task complete!
+2026-12-16 13:46:08.866  4424  4424 V NotificationCheck: needNavigateToTargetPageWhenAppAlive() = true
+2026-12-16 13:46:08.866  4424  4424 D SplashActivity: Activity was inactive, wait for onResume.
+2026-12-16 13:46:08.869  4424  4424 V SplashActivity: GDPRHandler.checkGDPRPrivacyPolicy: None
+2026-12-16 13:46:08.869  4424  4424 V NotificationCheck: needStartActivityWhenResumed = true
+2026-12-16 13:46:08.869  4424  4424 D SplashActivity: Wait handling task.
+2026-12-16 13:46:08.955  4424  4424 V SplashActivity: Preload project list native ad -->
+2026-12-16 13:46:09.000  4424  4424 D SplashActivity: AdMob load already triggered, skip warm-up.
+2026-12-16 13:46:09.000  4424  4424 D SplashActivity: Wait preloading project list Ad event.
+2026-12-16 13:46:09.108  4424  4757 D ImageToVideo:  get file list response code->200
+2026-12-16 13:46:09.820  4424  4757 D ImageToVideo:  download file response code->200
+2026-12-16 13:46:09.866  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:46:10.552  4424  4424 V SplashActivity: Preload project list native ad Failed, cost: 1597 ms.
+2026-12-16 13:46:10.553  4424  4424 V NotificationCheck: mNavigateTargetPageType = NOTIFICATION
+2026-12-16 13:46:10.553  4424  4424 V NotificationCheck: mNavigateTargetNotificationDeepLink = pdr://click_cinematic_reel_creator?oid=credit_create_cinestory_1797399511203
+2026-12-16 13:46:11.185  4424  4424 V CineStoryProduceActivity: GDPRHandler.checkGDPRPrivacyPolicy: None
+2026-12-16 13:46:12.250  4424  8474 W CreditSystemRepository: getSubscriptionPlans, response was not modified, used cache solution.
+2026-12-16 13:46:17.081  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:46:17.082  4424  8543 D DownloadUriTask: call mCallback.complete()
+2026-12-16 13:46:17.631  4424  4424 D VideoCrypto: Decryption completed

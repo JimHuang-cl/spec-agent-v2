@@ -7,3 +7,4 @@
 *.md text eol=lf
 *.tpl text eol=lf
 *.json text eol=lf
+hub-key/* -text

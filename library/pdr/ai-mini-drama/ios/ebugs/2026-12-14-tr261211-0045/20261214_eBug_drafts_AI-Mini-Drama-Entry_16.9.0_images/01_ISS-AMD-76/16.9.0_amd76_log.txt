@@ -1,0 +1,11 @@
+PowerDirector iOS 16.9.0 (190090), app log 2026-12-14. AI Magic opened at 09:13:09; the AI Mini Drama tile was tapped about 09:14-09:15 (cell, thumbnail); no line follows any tap until Home was tapped at 09:16:03.
+2026-12-14 09:13:09:943 [LaunchpadTabBarVC] [#211] TouchUp on Launchpad item: aiMagic
+2026-12-14 09:13:09:943 [PageVC] [#38] selectPage start, index: 1, pages.count: 5
+2026-12-14 09:13:09:947 [PageVC] [#53] selectPage end
+2026-12-14 09:15:27:827 [PageVC] [#38] selectPage start, index: 1, pages.count: 5
+2026-12-14 09:15:27:828 [PageVC] [#53] selectPage end
+2026-12-14 09:16:03:846 [LaunchpadTabBarVC] [#211] TouchUp on Launchpad item: home
+2026-12-14 09:16:03:846 [PageVC] [#38] selectPage start, index: 0, pages.count: 5
+2026-12-14 09:16:03:846 [LaunchpadHomeBaseVC] [#354] User subscribe status: Pro+
+2026-12-14 09:16:03:864 [PageVC] [#53] selectPage end
+2026-12-14 09:16:03:898 [LaunchpadHomeBaseVC] [#391] Project counts 46

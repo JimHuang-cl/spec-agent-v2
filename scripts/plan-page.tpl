@@ -206,14 +206,30 @@ let focusCase = '';
 // The run shown at the top: ?run=<phase id> (the run switcher, or Results' 「progress of this run」 link), else the
 // current run (phases.json "current", or the last round). The other phases are the earlier runs below it.
 let pick = '';
-const picked = () => DATA.phases.some(p => p.id === pick) ? DATA.phases.filter(p => p.id === pick) : DATA.phases.filter(p => p.current);
-const isDefault = () => !DATA.phases.some(p => p.id === pick && !(p.current && DATA.phases.filter(x => x.current).length === 1));
+// The phases of one run under way share the top of the page (P1 + P2). Rounds are whole runs: when two or more are
+// under way at once (two phones, R5 and R6), each is shown on its own and the page opens on the first (user, 2026-12-15).
+const curAll = () => DATA.phases.filter(p => p.current);
+const splitCur = () => curAll().filter(p => p.round).length > 1;
+const lead = () => splitCur() ? [curAll().find(p => p.round)] : curAll();
+const picked = () => DATA.phases.some(p => p.id === pick) ? DATA.phases.filter(p => p.id === pick) : lead();
+const isDefault = () => { const p = DATA.phases.find(x => x.id === pick), l = lead(); return !p || (l.length === 1 && l[0].id === pick); };
 const resultsLink = p => PAGES.results && p.runDir ? `<a href="${esc(PAGES.results)}?run=${encodeURIComponent(p.runDir.replace(/^runs\/|\/$/g, ''))}">${tx('Results of this run', '這次執行的結果')} →</a>` : '';
 const tally = cs => { const t = Object.fromEntries(RES.map(r => [r, 0])); cs.forEach(c => t[c.result in t ? c.result : 'Not run']++); return t; };
 const bar = t => { const n = Object.values(t).reduce((a, b) => a + b, 0) || 1; return RES.map(r => t[r] ? `<span style="width:${t[r] / n * 100}%;background:${COLOR[r]}" title="${resName(r)} ${t[r]}"></span>` : '').join(''); };
 const hm = ms => `${Math.floor(ms / 3600000)}h ${String(Math.round(ms / 60000) % 60).padStart(2, '0')}m`;
 const tok = n => n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : String(n);
 const tokAll = u => u.input + u.cacheWrite + u.cacheRead + u.output;
+// Codex's usage of a run made with it (tokens-codex.jsonl), shown beside Claude's and never in the seat estimate.
+const cdx = s => s && s.codex && s.codex.messages ? s.codex : null;
+// A run made with Codex (most of its weighted tokens are Codex's) shows its share of the Codex plan where a Claude run
+// shows its share of the Claude seat (user, 2026-12-15): the estimate from the run's own limit window, and the account's
+// readings at its first and last response (usage.codexPlan, lib/codex-usage.ts). Never divided by CB_SEAT.
+const isCodex = s => !!cdx(s) && (s.codexWt || 0) > (s.wt || 0);
+const codexAcct = ids => { const out = { h5: null, week: null, note: [], plan: '' };
+  for (const id of ids) for (const w of (DATA.usage.codexPlan || {})[id]?.windows || []) { const k = w.minutes <= 360 ? 'h5' : 'week'; out[k] = (out[k] ?? 0) + (w.run.pctTo - w.run.pctFrom); out.note.push(`${w.run.pctFrom}% → ${w.run.pctTo}%`); out.plan = w.plan; }
+  return out; };
+const tokBoth = s => tokAll(s.tokens) + (cdx(s) ? tokAll(s.codex) : 0);
+const bothTitle = s => cdx(s) ? `Claude: ${tokTitle(s.tokens)}\nCodex: ${tokTitle(s.codex)}` : tokTitle(s.tokens);
 const num = n => n.toLocaleString('en-US');
 const tokTitle = u => tx(`${u.messages} msgs · input ${num(u.input)} · cache write ${num(u.cacheWrite)} · cache read ${num(u.cacheRead)} · output ${num(u.output)}`,
   `${u.messages} 則訊息 · 輸入 ${num(u.input)} · 快取寫入 ${num(u.cacheWrite)} · 快取讀取 ${num(u.cacheRead)} · 輸出 ${num(u.output)}`);
@@ -224,7 +240,7 @@ const fmtP = v => v < 9.95 ? `${v.toFixed(1)}%` : `${Math.round(v)}%`;
 // Every usage figure is a share of a 6.25× seat and nothing else (page-shared.js.tpl CB_SEAT; user 2026-12-10): the
 // stored values (plan-% × the reading's proMultiplier) are divided by CB_SEAT wherever one is shown, notes included.
 const seat5 = v => fmtP(v / CB_SEAT);
-const statLine = s => s ? `<span class="stats num">${s.wall > s.test + 60000 ? `${tx('wall', '總時長')} ${hm(s.wall)} · ` : ''}${tx('test', '測試')} ${hm(s.test)}${s.idle ? ` · ${tx('idle', '閒置')} ${hm(s.idle)}` : ''} · <span title="${esc(tokTitle(s.tokens))}">${tok(tokAll(s.tokens))} tokens</span>${s.est5 != null ? ` · ${tx('est. 5-hour', '估計 5 小時')} ${fmtP(s.est5 / CB_SEAT)}${s.estW != null ? ` · ${tx('weekly', '每週')} ~${fmtP(s.estW / CB_SEAT)}` : ''}` : ''}${s.fiveHour != null ? ` · ${tx('account total (shared)', '帳號合計（共用）')} ${pct(s.fiveHour / CB_SEAT, s.approx)} / ${pct(s.weekly == null ? s.weekly : s.weekly / CB_SEAT, s.approx)}` : ''}${s.est5 != null || s.fiveHour != null ? ` ${tx(`of a ${CB_SEAT}× seat`, `（${CB_SEAT}× 席位）`)}` : ''}</span>` : '';
+const statLine = s => s ? `<span class="stats num">${s.wall > s.test + 60000 ? `${tx('wall', '總時長')} ${hm(s.wall)} · ` : ''}${tx('test', '測試')} ${hm(s.test)}${s.idle ? ` · ${tx('idle', '閒置')} ${hm(s.idle)}` : ''} · <span title="${esc(bothTitle(s))}">${tok(tokBoth(s))} tokens${cdx(s) ? ` (Codex ${tok(tokAll(s.codex))})` : ''}</span>${s.est5 != null ? ` · ${tx('est. 5-hour', '估計 5 小時')} ${fmtP(s.est5 / CB_SEAT)}${s.estW != null ? ` · ${tx('weekly', '每週')} ~${fmtP(s.estW / CB_SEAT)}` : ''}` : ''}${s.fiveHour != null ? ` · ${tx('account total (shared)', '帳號合計（共用）')} ${pct(s.fiveHour / CB_SEAT, s.approx)} / ${pct(s.weekly == null ? s.weekly : s.weekly / CB_SEAT, s.approx)}` : ''}${s.est5 != null || s.fiveHour != null ? ` ${tx(`of a ${CB_SEAT}× seat`, `（${CB_SEAT}× 席位）`)}` : ''}</span>` : '';
 const segBtnText = btn => { const shown = !btn.closest('.usage').classList.contains('nosegs'); btn.textContent = shown ? tx('Hide segments', '隱藏區段') : tx('Show segments', '顯示區段'); };
 function toggleSegs(btn) { const u = btn.closest('.usage'); u.classList.toggle('nosegs'); btn.setAttribute('aria-pressed', String(!u.classList.contains('nosegs'))); segBtnText(btn); }
 const utc = s => esc(cbWhen(s));
@@ -232,20 +248,28 @@ const utc = s => esc(cbWhen(s));
 function renderUsage(tableId, subset, totalLabel, emptyText) {
   const U = DATA.usage, C = U.calibration, ps = subset.filter(p => p.stats);
   if (!ps.length) { document.getElementById(tableId).innerHTML = `<tbody><tr><td class="none">${esc(emptyText)}</td></tr></tbody>`; }
-  const z = { wall: 0, test: 0, idle: 0, gaps: 0, tokens: { input: 0, cacheWrite: 0, cacheRead: 0, output: 0, messages: 0 } };
-  for (const p of ps) { for (const k of ['wall', 'test', 'idle', 'gaps']) z[k] += p.stats[k]; for (const k in z.tokens) z.tokens[k] += p.stats.tokens[k]; }
-  const estCells = s => `<td class="n est">${s.est5 == null ? `<span class="none">${s.noTokens ? `<span title="${esc(tx('No messages in this run folder\'s tokens.jsonl yet: the computer that ran it has to build this page and commit the file', '此執行資料夾的 tokens.jsonl 尚無訊息：需由執行它的電腦建置此頁並 commit 該檔'))}">${tx('no token data yet', '尚無 token 資料')}</span>` : tx('no calibration', '未校準')}</span>` : fmtP(s.est5 / CB_SEAT)}</td><td class="n est">${s.estW == null ? '<span class="none">—</span>' : '~' + fmtP(s.estW / CB_SEAT)}</td>`;
+  const z = { wall: 0, test: 0, idle: 0, gaps: 0, tokens: { input: 0, cacheWrite: 0, cacheRead: 0, output: 0, messages: 0 }, codex: { input: 0, cacheWrite: 0, cacheRead: 0, output: 0, messages: 0 }, codexWt: 0 };
+  for (const p of ps) { for (const k of ['wall', 'test', 'idle', 'gaps']) z[k] += p.stats[k]; for (const k in z.tokens) { z.tokens[k] += p.stats.tokens[k]; z.codex[k] += p.stats.codex?.[k] ?? 0; } z.codexWt += p.stats.codexWt ?? 0; }
+  // what the Codex estimates rest on: each model's intervals and weighted tokens per point (codex-limits.json)
+  const codexBasis = () => { const seen = new Map(); for (const l of Object.values(U.codexPlan || {})) for (const w of l.windows || []) if (w.basis?.kind === 'model') seen.set(w.basis.model, w.basis);
+    return seen.size ? ` (${[...seen].map(([m, b]) => tx(`${esc(m)}: ${b.ticks} intervals, ${tok(b.perPoint)} weighted tokens per point`, `${esc(m)}：${b.ticks} 個區間，每個百分點 ${tok(b.perPoint)} 加權 token`)).join('; ')})` : ''; };
+  const codexTag = `<span class="eq">${tx('Codex plan', 'Codex 方案')}</span>`, noLimit = k => `<span class="none" title="${esc(tx(`The Codex logs show no ${k} limit for this run`, `Codex 紀錄中此執行沒有${k === '5-hour' ? ' 5 小時' : '每週'}上限`))}">—</span>`;
+  const codexEst = s => `<td class="n est">${s.codexH5 == null ? noLimit('5-hour') : fmtP(s.codexH5) + codexTag}</td><td class="n est">${s.codexWeek == null ? noLimit('weekly') : '~' + fmtP(s.codexWeek) + codexTag}</td>`;
+  const codexAcctCells = id => { const a = id ? codexAcct([id]) : null, c = v => v == null ? '<span class="none">—</span>' : `+${fmtP(v)}${codexTag}`; return `<td class="n acct">${a ? c(a.h5) : '<span class="none">—</span>'}</td><td class="n acct" title="${a ? esc(a.note.join(', ')) : ''}">${a ? c(a.week) : '<span class="none">—</span>'}</td>`; };
+  const estCellsClaude = s => `<td class="n est">${s.est5 == null ? `<span class="none">${s.noTokens && cdx(s) ? `<span title="${esc(tx('Made with Codex: no part of the Claude seat', '以 Codex 執行：不計入 Claude 席位'))}">—</span>` : s.noTokens ? `<span title="${esc(tx('No messages in this run folder\'s tokens.jsonl yet: the computer that ran it has to build this page and commit the file', '此執行資料夾的 tokens.jsonl 尚無訊息：需由執行它的電腦建置此頁並 commit 該檔'))}">${tx('no token data yet', '尚無 token 資料')}</span>` : tx('no calibration', '未校準')}</span>` : fmtP(s.est5 / CB_SEAT)}</td><td class="n est">${s.estW == null ? '<span class="none">—</span>' : '~' + fmtP(s.estW / CB_SEAT)}</td>`;
+  const estCells = s => isCodex(s) ? codexEst(s) : estCellsClaude(s);
   const acctCells = (h5, wk, approx) => `<td class="n acct">${pct(h5 == null ? h5 : h5 / CB_SEAT, approx, '—')}</td><td class="n acct">${pct(wk == null ? wk : wk / CB_SEAT, approx, '—')}</td>`;
   const gaps = n => tx(`${n} gap${n > 1 ? 's' : ''}`, `${n} 段閒置`);
-  const row = (label, note, s, cls = '') => `<tr class="${cls}"><td>${label}${note}</td><td class="n">${hm(s.wall)}</td><td class="n">${hm(s.test)}</td><td class="n">${hm(s.idle)}${s.gaps ? `<span class="eq">${gaps(s.gaps)}</span>` : ''}</td><td class="n" title="${esc(tokTitle(s.tokens))}">${tok(tokAll(s.tokens))}${s.wt != null ? `<span class="eq">${tx('wtd', '加權')} ${tok(s.wt)}</span>` : ''}</td>`;
-  const sub = (label, s) => s ? row(label, '', s, 'sub') + estCells(s) + acctCells(s.fiveHour, s.weekly, s.approx) + '</tr>' : '';
+  const row = (label, note, s, cls = '') => `<tr class="${cls}"><td>${label}${note}</td><td class="n">${hm(s.wall)}</td><td class="n">${hm(s.test)}</td><td class="n">${hm(s.idle)}${s.gaps ? `<span class="eq">${gaps(s.gaps)}</span>` : ''}</td><td class="n" title="${esc(bothTitle(s))}">${tok(tokBoth(s))}${cdx(s) ? `<span class="eq">Codex ${tok(tokAll(s.codex))} · ${tx('wtd', '加權')} ${tok(s.codexWt)}</span><span class="eq">Claude ${tok(tokAll(s.tokens))} · ${tx('wtd', '加權')} ${tok(s.wt ?? 0)}</span>` : s.wt != null ? `<span class="eq">${tx('wtd', '加權')} ${tok(s.wt)}</span>` : ''}</td>`;
+  const acctFor = (s, id) => isCodex(s) ? codexAcctCells(id) : acctCells(s.fiveHour, s.weekly, s.approx);
+  const sub = (label, s) => s ? row(label, '', s, 'sub') + estCells(s) + acctFor(s) + '</tr>' : '';
   const span = s => `<span class="eq">${esc(cbSpan(s.from, s.to, LANG))}</span>`;
   const ids = new Set(ps.map(p => p.id));
   const rounds = (U.rounds || []).map(r => ({ ...r, phases: r.phases.filter(id => ids.has(id)) })).filter(r => r.phases.length);
   const allRounds = U.rounds || [];
   const sum = k => ps.some(p => p.stats[k] != null) ? ps.reduce((a, p) => a + (p.stats[k] ?? 0), 0) : null;
   const body = rounds.map(r => r.phases.map(id => { const p = ps.find(x => x.id === id);
-      return row(`<b>${esc(p.id)}</b> ${span(p.stats)}`, noRead(p.stats), p.stats) + estCells(p.stats) + acctCells(p.stats.fiveHour, p.stats.weekly, p.stats.approx) + '</tr>'
+      return row(`<b>${esc(p.id)}</b> ${span(p.stats)}`, isCodex(p.stats) ? '' : noRead(p.stats), p.stats) + estCells(p.stats) + acctFor(p.stats, p.id) + '</tr>'
         + p.segments.map(s => sub(`<span title="${esc(s.name)}">${esc(s.id)}</span>`, s.stats)).join('') + sub(tx('wrap-up', '收尾'), p.wrapUp); }).join('')
     + (r.phases.length > 1 ? row(`${tx(`Round ${r.n} total`, `第 ${r.n} 輪合計`)} <span class="eq">${esc(r.phases.join(' + '))}</span>`, noRead(r), r, 'tot round') + estCells(r) + acctCells(r.readings ? r.fiveHour : null, r.readings ? r.weekly : null, r.approx) + '</tr>' : '')).join('');
   const outside = U.outside5 || U.outsideW ? `<tr><td>${tx('Outside any run', '執行以外')}</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n">—</td><td class="n est">—</td><td class="n est">—</td>${acctCells(U.outside5, U.outsideW, U.approx)}</tr>` : '';
@@ -258,7 +282,7 @@ function renderUsage(tableId, subset, totalLabel, emptyText) {
   box.classList.toggle('single', ps.length <= 1);
   document.getElementById('usage-when').textContent = ps.length ? `${ps.map(p => p.id).join(' + ')} · ${cbSpan(ps[0].stats.from, ps.at(-1).stats.to, LANG)}` : '';
   const anyAcct = k => ps.some(p => p.stats[k] != null) ? sum(k) : null;
-  document.getElementById('usage-strip').innerHTML = ps.length ? cbUsageTiles({ ...z, tokens: tokAll(z.tokens), tokensTitle: tokTitle(z.tokens), wt: sum('wt'), est5: sum('est5'), estW: sum('estW'), noTokens: ps.every(p => p.stats.noTokens),
+  document.getElementById('usage-strip').innerHTML = ps.length ? cbUsageTiles({ ...z, tokens: tokAll(z.tokens), tokensTitle: bothTitle(z), codex: cdx(z) ? { tokens: tokAll(z.codex), wt: z.codexWt, plan: isCodex({ ...z, wt: sum('wt') }) ? { h5: sum('codexH5'), week: sum('codexWeek'), acct: codexAcct(ps.map(p => p.id)) } : null } : null, wt: sum('wt'), est5: sum('est5'), estW: sum('estW'), noTokens: ps.every(p => p.stats.noTokens),
     acct5: anyAcct('fiveHour'), acctW: anyAcct('weekly'), approx: ps.some(p => p.stats.approx), out5: U.outside5, outW: U.outsideW, outLabel: tx('outside any run', '執行以外') }, LANG) : `<span class="unone">${esc(emptyText)}</span>`;
   const L = U.latest, w = U.weights;
   const opm = t => t.messages ? t.output / t.messages : 0;
@@ -291,8 +315,8 @@ function renderUsage(tableId, subset, totalLabel, emptyText) {
       `<span><b>所有數字都是 ${CB_SEAT}× 席位的比例。</b>100% = ${CB_SEAT}× Team 席位（團隊使用的席位）的一整個 5 小時額度（或一週）。每筆用量快照都記錄讀取時的帳號大小（<code>proMultiplier</code>，新讀數一律為 ${CB_SEAT}）；在其他大小的帳號上取得的舊讀數會換算成 ${CB_SEAT}× 席位。帳號大小改變代表換了帳號，並開始新的一輪；額度不會跨過它。${U.seatAssumed ? '沒有記錄大小的列沿用前一列。' : ''}方案 % 來自 ${U.snapshots} 筆用量讀數${U.markers ? `與 ${U.markers} 個帳號標記` : ''}（<code>runs/usage.jsonl</code>）。</span>`),
     L ? tx(`<span>Latest reading ${esc(cbWhenZ(L.at, LANG))} (${L.seat === CB_SEAT ? `${CB_SEAT}× seat` : 'an older reading on another account size, that account\'s own %'}): 5-hour ${L.fiveHourPct ?? '?'}%${L.fiveHourResetsAt ? ` (resets ${utc(L.fiveHourResetsAt)})` : ''} · weekly ${L.weeklyPct ?? '?'}%${L.weeklyResetsAt ? ` (resets ${utc(L.weeklyResetsAt)})` : ''} of the plan.</span>`,
       `<span>最新讀數 ${esc(cbWhenZ(L.at, LANG))}（${L.seat === CB_SEAT ? `${CB_SEAT}× 席位` : '在其他大小帳號上取得的舊讀數，為該帳號自己的 %'}）：5 小時 ${L.fiveHourPct ?? '?'}%${L.fiveHourResetsAt ? `（${utc(L.fiveHourResetsAt)} 重設）` : ''} · 每週 ${L.weeklyPct ?? '?'}%${L.weeklyResetsAt ? `（${utc(L.weeklyResetsAt)} 重設）` : ''}（方案用量）。</span>`) : '',
-    tx(`<span>Time as <code>run-log.ts time</code> (activity points per run folder; test = gaps up to 15 min). Claude tokens = input + cache write + cache read + output of the ${U.ledgerMessages ?? 0} messages in the run folders' <code>tokens.jsonl</code>, which every computer that builds this page tops up from its own transcripts (sessions and subagents that name the run folder, inside its active spans) and which is committed with the run, so every computer shows the same figures once it has pulled; "wtd" = weighted. A phase row includes its wrap-up.</span>`,
-      `<span>時間同 <code>run-log.ts time</code>（各執行資料夾的活動時間點；測試 = 15 分鐘以內的間隔）。Claude token = 輸入 + 快取寫入 + 快取讀取 + 輸出，取自各執行資料夾 <code>tokens.jsonl</code> 的 ${U.ledgerMessages ?? 0} 則訊息；每台建置此頁的電腦都會從自己的對話紀錄補進去（提到該執行資料夾的工作階段與子代理，在它的活動期間內），並隨執行一起 commit，所以 pull 之後每台電腦顯示的數字相同；「加權」= 加權後。階段列包含它的收尾。</span>`)
+    tx(`<span>Time as <code>run-log.ts time</code> (activity points per run folder; test = gaps up to 15 min). Claude tokens = input + cache write + cache read + output of the ${U.ledgerMessages ?? 0} messages in the run folders' <code>tokens.jsonl</code>, which every computer that builds this page tops up from its own transcripts (sessions and subagents that name the run folder, inside its active spans) and which is committed with the run, so every computer shows the same figures once it has pulled; "wtd" = weighted. A phase row includes its wrap-up.${U.codexMessages ? ` <b>Codex:</b> a run made with Codex keeps its ${U.codexMessages} responses in the run folder's <code>tokens-codex.jsonl</code> (<code>run-log.ts &lt;run dir&gt; usage --write</code>; this page tops up a run active in the last 36 hours); its tokens are weighted by Codex's own price ratios (cached input 0.1, output 8, assumed) and are no part of the Claude seat. <b>A run made with Codex shows its share of the Codex plan instead:</b> Codex logs the account's limit reading with every response, so the account figure is the reading at the run's last response minus the one at its first (whole percents, anyone else on the account included), and the estimate is each response's weighted tokens × its model's rate (<code>codex-limits.json</code> in the run folder). The reading is a whole percent, so between two rises in a row the account used exactly one point: a model's rate is 1 ÷ the upper quartile of the weighted tokens this computer used in each such interval, over every Codex session on the computer that ran the run${codexBasis()}. The approval reviewer's responses are no part of the plan's reading and count for nothing here. Others' use of the account shortens an interval, which is why the longer ones are taken.` : ''}</span>`,
+      `<span>時間同 <code>run-log.ts time</code>（各執行資料夾的活動時間點；測試 = 15 分鐘以內的間隔）。Claude token = 輸入 + 快取寫入 + 快取讀取 + 輸出，取自各執行資料夾 <code>tokens.jsonl</code> 的 ${U.ledgerMessages ?? 0} 則訊息；每台建置此頁的電腦都會從自己的對話紀錄補進去（提到該執行資料夾的工作階段與子代理，在它的活動期間內），並隨執行一起 commit，所以 pull 之後每台電腦顯示的數字相同；「加權」= 加權後。階段列包含它的收尾。${U.codexMessages ? `<b>Codex：</b>以 Codex 執行的測試，其 ${U.codexMessages} 則回應記錄在執行資料夾的 <code>tokens-codex.jsonl</code>（<code>run-log.ts &lt;run dir&gt; usage --write</code>；最近 36 小時內有活動的執行會由此頁補上）；它的 token 依 Codex 自己的價格比加權（快取輸入 0.1、輸出 8，為假設值），不計入 Claude 席位。<b>以 Codex 執行的測試改顯示它占 Codex 方案的比例：</b>Codex 在每則回應都記錄帳號的上限讀數，所以帳號數字 = 執行最後一則回應時的讀數 − 第一則時的讀數（整數百分比，包含帳號上的其他人）；估計 = 每則回應的加權 token × 它的模型的比率（執行資料夾的 <code>codex-limits.json</code>）。讀數是整數百分比，所以連續兩次上升之間帳號剛好用了 1 個百分點：模型的比率 = 1 ÷ 這台電腦在每個這樣的區間內使用的加權 token 的上四分位數，取自執行此測試的電腦上所有 Codex 工作階段${codexBasis()}。核准審查者的回應不計入方案讀數，在此也不計。帳號上其他人的用量會讓區間變短，所以取較長的區間。` : ''}</span>`)
   ].join('');
 }
 // Blocked reasons. Group keys come from plan-page.ts: need:<n> (Blocked up front: the run can't provide <n>),
@@ -390,15 +414,17 @@ function render() {
 openSegs = new Set([...document.querySelectorAll('details.seg[open], details.hist[open], details.whyd[open]')].map(d => d.id));
 // Both parts keep the order the phases ran in; only the current run and the earlier runs are separated.
 const cur = picked(), hist = DATA.phases.filter(p => !cur.includes(p));
-const dflt = isDefault();
+const dflt = isDefault() || (splitCur() && cur.every(p => p.current));   // a round under way is a current run, whichever is shown
 document.getElementById('usage-h').textContent = tx('Time and plan usage · this run', `時間與方案用量 · ${dflt ? '本次執行' : '這次執行'}`);
 document.getElementById('eyebrow').textContent = tx(`Spec Agent v2 progress · ${dflt ? 'current run' : 'earlier run'}`, `測試表進度 · ${dflt ? '本次執行' : '先前的執行'}`);
 // one button per run, newest first (as on Results); the current run's phases share a button
-const choices = [...DATA.phases.filter(p => !p.current && (p.runDir || p.stats)), ...(DATA.phases.some(p => p.current) ? [null] : [])].reverse();
+const split = splitCur();
+const choices = split ? [...DATA.phases.filter(p => !p.current && (p.runDir || p.stats)), ...curAll()].reverse()
+  : [...DATA.phases.filter(p => !p.current && (p.runDir || p.stats)), ...(DATA.phases.some(p => p.current) ? [null] : [])].reverse();
 // one compact picker at the start of the run name line (no extra height): "R2 · 11-18", the current run marked
-const opt = p => { const ps = p ? [p] : DATA.phases.filter(x => x.current), on = p ? !dflt && p.id === pick : dflt;
+const opt = p => { const ps = p ? [p] : DATA.phases.filter(x => x.current), on = split ? cur[0]?.id === p.id : p ? !dflt && p.id === pick : dflt;
   const from = ps.map(x => x.stats?.from).filter(Boolean).sort()[0];
-  return `<option value="${p ? esc(p.id) : ''}"${on ? ' selected' : ''}>${esc(ps.map(x => x.id).join(' + '))}${from ? ` · ${esc(cbWhen(from).slice(0, 5))}` : ''}${p ? '' : ` · ${tx('current', '目前')}`}</option>`; };
+  return `<option value="${p ? esc(p.id) : ''}"${on ? ' selected' : ''}>${esc(ps.map(x => x.id).join(' + '))}${from ? ` · ${esc(cbWhen(from).slice(0, 5))}` : ''}${p && !(split && p.current) ? '' : ` · ${tx('current', '目前')}`}</option>`; };
 const picker = choices.length > 1 ? `<select class="runpick" id="runpick" aria-label="${tx('Run', '執行')}">${choices.map(opt).join('')}</select>` : '';
 renderUsage('usage', cur, dflt ? tx('This run', '本次執行') : tx('This run', '這次執行'), tx('No time recorded yet: the figures start with the first segment of this run.', '尚未記錄時間：數字從本次執行的第一個區段開始。'));
 renderUsage('usage-hist', hist, tx('Other runs total', '其他執行合計'), tx('No other runs.', '沒有其他執行。'));

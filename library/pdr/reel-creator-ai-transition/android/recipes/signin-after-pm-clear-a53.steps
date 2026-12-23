@@ -1,0 +1,24 @@
+# A53 2612101 Stage Free after pm clear to signed-in Launcher. $1 = evidence prefix.
+launch --lang en-US
+waitfor Get Started --timeout 30
+lbl Get Started
+waitfor Allow --timeout 20
+tapif Allow
+waitfor Get 7-Day Free Trial|More subscription plan --timeout 20
+id btn_close
+waitfor Reel Creator --timeout 30
+shot $1-stage
+id layout_premium
+waitfor User Sign in --timeout 15
+lbl User Sign in
+waitfor Forgot Password --timeout 50
+tap 413 1360
+wait 10
+activate
+waitfor You're signed in --timeout 20
+lbl Continue
+waitfor qau2 CLT --timeout 15
+shot $1-mine
+lbl Home
+waitfor Reel Creator --timeout 15
+shot $1-base

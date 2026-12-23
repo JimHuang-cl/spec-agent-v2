@@ -1,19 +1,20 @@
 # PowerDirector: tables to AT
 
-Read with `at-conversion` (`node scripts/profile.ts pdr at-conversion`). Android only: the AT structure the team
-gave is the Android repo (framework `pom-chain`). No iOS AT repo was given for PowerDirector: an iOS table is not
-converted until one is (ask the user; do not write it in the Android shape or in another product's).
+Read with `at-conversion` (`node scripts/profile.ts pdr at-conversion --platform <android|ios>`). This file is what
+both platforms share; each platform's suite, phone, album and rules are in its own file. The two suites are separate
+repos with separate owners and share no code: a table is converted with its own platform's file only.
 
-- **AT repo:** `rdqe-android-autotest-pdrm` (Appium + pytest, Page Object + Flow); the snapshot of how its tests are
-  written is `at-conversion/references/code-android.md`; the checklist format is `references/checklist-android.md`.
+| Platform | AT repo | Framework | Code reference | Profile |
+|---|---|---|---|---|
+| Android | `rdqe-android-autotest-pdrm` | `pom-chain` | `at-conversion/references/code-android.md` | `at-conversion.android.md` |
+| iOS | `AT_PDRi` (given 2026-12-15) | `pom-chain` | `at-conversion/references/code-pom-chain-ios.md` | `at-conversion.ios.md` |
+
 - **The team's workbook (user, 2026-12-01):** the checklist is a sheet in 「PDR-A SFT.xlsx」 (AllenCW Chen's
   OneDrive; the user gave the link on 2026-12-01, read in the browser pane): one sheet per feature, named after it
-  (「Image to Video」, 「AI Art」, 「AI Video Upscaler」…).
-- **Test material (user, 2026-12-04):** the AT phones' album 「00PDRa_Testing_Material」 (AllenCW Chen's OneDrive,
-  link and file list in `product.json` › `at.material`, read 2026-12-04, 48 files) is the source every AT test uses;
-  converted tests pick their videos, photos and audio from it only (`at.ts check` refuses other names).
-- **Title row** of a sheet: `PowerDirector Android <Feature> Standard Functional Test` (across B–D).
-- **Look-alike folders:** `ai_video_upscaler` is AI Video Upscaler, not Video Enhance (KP-138). A converted
-  feature's `feature` is the AT repo's own folder name when it has one.
-- **Suite and results:** `product.json` › `at` (Jenkins `PDR_Android_SFT`, ReportPortal project pdra); reading
-  them is the Dashboard's job, not this skill's.
+  (「Image to Video」, 「AI Art」, 「AI Video Upscaler」…). **The iOS suite is written from the same workbook**: its
+  repo keeps a copy and a CSV per sheet (`Checklist/`), and each iOS SFT test follows a sheet row for row, adapted
+  where iOS differs. So both platforms' checklists use that sheet's layout.
+- **Look-alike names:** AI Video Upscaler (`ai_video_upscaler`, iOS `test_10_ai_video_upscaler_ios.py`) is not
+  Video Enhance (KP-138). Replace Background and 「Replace BG - Change Background Favorites」 are two iOS files.
+- **Suite and results:** `product.json` › `at`; reading them is the Dashboard's job, not this skill's. Both suites
+  report to ReportPortal project pdra under the launch name SFT.

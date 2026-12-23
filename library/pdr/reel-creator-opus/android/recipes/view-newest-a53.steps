@@ -1,0 +1,10 @@
+# Samsung SM-A5360 (A53): on Recent Task (opened by 「Generate」) with the newest task just finished: close the 「Good news!」
+# notice if it is up, tap 「View」 on the first card and wait until the reel is there (the page spins while the app still
+# downloads it, KF-021). $1 = case ID (screenshot prefix). Ends on the result page with ▶.
+# Written 2026-12-16 (R5-e, TC-092) on 17.0.0 (2612151).
+?tapif tv_close
+wait 1
+shot $1-2v
+tap 916 668 --on action_pill
+waitfor iv_play --timeout 300
+shot $1-2a

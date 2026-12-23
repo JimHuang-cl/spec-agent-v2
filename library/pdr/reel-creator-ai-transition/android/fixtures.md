@@ -28,7 +28,10 @@ None of this can be committed. Check it before the first segment; a new row that
 
 ## Media
 - Gallery: about 355 photos. Rows need at least 12 photos of different subjects in Recents and one video (to see that
-  videos are hidden on a photo template).
+  videos are hidden on a photo template). On 2026-12-14 the newest photos on the A55 (All, by date) were synthetic
+  colour-bar images, so grid picks get no 「different subjects」: generation rows pick from an album such as Camera (R3 O-6).
+  **TC-058 (2026-12-15, RE1):** run it twice, once with ten ordinary photos (all ten are shown) and once with one colour-bar image
+  among the ten (`rc-photo-21.jpg`, album rc-opus: left out of the Memory Quest reel on 2612101, KP-267); note every pick.
 - TC-034: unusual photos (a very large one over 8000 px, a panorama, a tiny one, HEIC, a GIF): the run makes or pushes
   them into `/sdcard/Pictures/spec-agent-v2/` and rescans; note which were added in the checkpoint.
   Between runs the seven `rc-unusual-*` files are kept hidden on the A55 in

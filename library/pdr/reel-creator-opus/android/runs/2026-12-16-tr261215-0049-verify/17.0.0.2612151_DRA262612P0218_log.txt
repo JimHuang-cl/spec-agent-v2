@@ -1,0 +1,50 @@
+# DRA262612P0218 — 17.0.0.2612151, Sony XQ-BT52, Stage.
+## Travel Recap 01 (generated 13:29:53 from the preview page, Recent Task open): background download 13:34:04.7-08.8 after Done; card View tapped at 13:35:05 after the download: result page opened at once (already-downloaded branch).
+2026-12-16 13:34:02.694  4424  9955 D FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed. Tap here to view your results.
+2026-12-16 13:34:04.356  4424  4424 D ImageToVideoRepository: applyEffect: delay end
+2026-12-16 13:34:04.357  4424  4424 D ImageToVideoRepository: applyEffect: query, freq: 5000
+2026-12-16 13:34:04.516  4424  4424 D ImageToVideoRepository: applyEffect status: Done null
+2026-12-16 13:34:04.721  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:34:04.722  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:34:04.725  4424  8543 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-16 13:34:04.988  4424  4757 D ImageToVideo:  get file list response code->200
+2026-12-16 13:34:05.160  4424  4757 D ImageToVideo:  download file response code->200
+2026-12-16 13:34:05.209  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:34:08.788  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:34:08.788  4424  8543 D DownloadUriTask: call mCallback.complete()
+2026-12-16 13:34:09.393  4424  4424 D VideoCrypto: Decryption completed
+2026-12-16 13:35:05.456  4424  4424 V CineStoryProduceActivity: GDPRHandler.checkGDPRPrivacyPolicy: None
+
+## Race: Travel Recap 02 generated 13:50:47 from the editor's Reel Creator entry (Recent Task left open); tools/on-done.sh tapped the first card's 「View」 (burst 910 592) at ~13:54:54.6, 1 s after Done, while the background download (13:54:54.38-58.33) ran. Activity per screencap:
+# b1 13:54:56.147 CineStoryProduceActivity 
+# b2 13:54:57.505 CineStoryProduceActivity 
+# b3 13:54:58.768 CineStoryProduceActivity 
+# b4 13:55:00.043 CineStoryProduceActivity 
+# b5 13:55:02.033 CineStoryProduceActivity 
+# b6 13:55:04.053 CineStoryProduceActivity 
+# b7 13:55:06.033 CineStoryProduceActivity 
+# b8 13:55:07.981 CineStoryProduceActivity 
+# b9 13:55:09.997 CineStoryProduceActivity 
+# b10 13:55:11.992 CineStoryProduceActivity 
+2026-12-16 13:54:43.068  4424  4424 D ImageToVideoRepository: applyEffect: delay end
+2026-12-16 13:54:43.068  4424  4424 D ImageToVideoRepository: applyEffect: query, freq: 5000
+2026-12-16 13:54:43.261  4424  4424 D ImageToVideoRepository: applyEffect status: Applying 0
+2026-12-16 13:54:43.261  4424  4424 D ImageToVideoRepository: applyEffect: delay start 5000
+2026-12-16 13:54:48.261  4424  4424 D ImageToVideoRepository: applyEffect: delay end
+2026-12-16 13:54:48.261  4424  4424 D ImageToVideoRepository: applyEffect: query, freq: 5000
+2026-12-16 13:54:48.456  4424  4424 D ImageToVideoRepository: applyEffect status: Applying 0
+2026-12-16 13:54:48.456  4424  4424 D ImageToVideoRepository: applyEffect: delay start 5000
+2026-12-16 13:54:51.757  4424 13400 D FcmInstanceIDService: key = Msg, value = Good news! Your Reel Creator task has been completed. Tap here to view your results.
+2026-12-16 13:54:53.455  4424  4424 D ImageToVideoRepository: applyEffect: delay end
+2026-12-16 13:54:53.456  4424  4424 D ImageToVideoRepository: applyEffect: query, freq: 5000
+2026-12-16 13:54:53.661  4424  4424 D ImageToVideoRepository: applyEffect status: Done null
+2026-12-16 13:54:53.877  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:54:53.878  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:54:53.884  4424  8543 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-16 13:54:54.098  4424  4757 D ImageToVideo:  get file list response code->200
+2026-12-16 13:54:54.284  4424  4757 D ImageToVideo:  download file response code->200
+2026-12-16 13:54:54.376  4424  8543 D DownloadUriTask: doInBackground
+2026-12-16 13:54:54.489  4424  4424 V CineStoryProduceActivity: GDPRHandler.checkGDPRPrivacyPolicy: None
+2026-12-16 13:54:58.332  4424  8543 D DownloadUriTask: finally
+2026-12-16 13:54:58.332  4424  8543 D DownloadUriTask: call mCallback.complete()
+2026-12-16 13:54:58.916  4424  4424 D VideoCrypto: Decryption completed

@@ -1,0 +1,635 @@
+{
+  "draft": "20261221-200000",
+  "current": [
+    "R5"
+  ],
+  "needs": {
+    "TC-014": [
+      "credits",
+      "app-language"
+    ],
+    "TC-020": [
+      "credits"
+    ],
+    "TC-044": [
+      "credits",
+      "share-app"
+    ],
+    "TC-052": [
+      "credits",
+      "share-app"
+    ],
+    "TC-056": [
+      "credits"
+    ],
+    "TC-057": [
+      "credits"
+    ],
+    "TC-058": [
+      "credits"
+    ],
+    "TC-059": [
+      "credits"
+    ],
+    "TC-060": [
+      "credits"
+    ],
+    "TC-064": [
+      "credits"
+    ],
+    "TC-067": [
+      "credits"
+    ],
+    "TC-070": [
+      "credits"
+    ],
+    "TC-073": [
+      "credits"
+    ],
+    "TC-076": [
+      "credits"
+    ],
+    "TC-078": [
+      "credits",
+      "share-app"
+    ],
+    "TC-088": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-089": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-090": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-091": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-092": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-093": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-094": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-095": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-096": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-097": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-098": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-099": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-100": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-101": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-102": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-103": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-104": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-105": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-106": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-107": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-108": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-109": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-110": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-111": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-112": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-113": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-114": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-115": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-116": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-117": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-118": [
+      "credits",
+      "c2pa-tool"
+    ],
+    "TC-121": [
+      "credits",
+      "c2pa-tool",
+      "observability-asset"
+    ],
+    "TC-122": [
+      "credits",
+      "c2pa-tool",
+      "observability-asset"
+    ],
+    "TC-123": [
+      "credits",
+      "c2pa-tool",
+      "observability-asset"
+    ],
+    "TC-124": [
+      "credits",
+      "c2pa-tool",
+      "observability-asset"
+    ],
+    "TC-125": [
+      "credits",
+      "c2pa-tool",
+      "observability-asset"
+    ],
+    "TC-160": [
+      "credits"
+    ],
+    "TC-165": [
+      "credits"
+    ],
+    "TC-170": [
+      "credits"
+    ],
+    "TC-175": [
+      "credits"
+    ],
+    "TC-180": [
+      "credits"
+    ],
+    "TC-185": [
+      "credits"
+    ],
+    "TC-190": [
+      "credits"
+    ],
+    "TC-195": [
+      "credits"
+    ],
+    "TC-200": [
+      "credits"
+    ],
+    "TC-205": [
+      "credits"
+    ],
+    "TC-210": [
+      "credits"
+    ],
+    "TC-215": [
+      "credits"
+    ],
+    "TC-220": [
+      "credits"
+    ],
+    "TC-225": [
+      "credits"
+    ],
+    "TC-230": [
+      "credits"
+    ],
+    "TC-235": [
+      "credits"
+    ],
+    "TC-240": [
+      "credits"
+    ],
+    "TC-245": [
+      "credits"
+    ],
+    "TC-250": [
+      "credits"
+    ],
+    "TC-255": [
+      "credits"
+    ],
+    "TC-260": [
+      "credits"
+    ],
+    "TC-265": [
+      "credits"
+    ],
+    "TC-270": [
+      "credits"
+    ],
+    "TC-275": [
+      "credits"
+    ],
+    "TC-280": [
+      "credits"
+    ],
+    "TC-285": [
+      "credits"
+    ],
+    "TC-290": [
+      "credits"
+    ],
+    "TC-295": [
+      "credits"
+    ],
+    "TC-300": [
+      "credits"
+    ],
+    "TC-305": [
+      "credits"
+    ],
+    "TC-310": [
+      "credits"
+    ],
+    "TC-316": [
+      "credits"
+    ],
+    "TC-322": [
+      "credits"
+    ],
+    "TC-327": [
+      "credits"
+    ],
+    "TC-330": [
+      "credits"
+    ],
+    "TC-332": [
+      "credits"
+    ],
+    "TC-334": [
+      "c2pa-tool"
+    ]
+  },
+  "unavailable": {
+    "observability-asset": "observability: a timeline tool's generated asset stays inside the project; no file to read its C2PA manifest from (Q-13)"
+  },
+  "phases": [
+    {
+      "id": "R5",
+      "name": "iOS 16.9.0 (190163), TR261217-0035: C2PA metadata only, full run in the old run format (ios v11)",
+      "round": true,
+      "note": "Build 16.9.0.190163 (TR261217-0035), table v11 (REQ-060: no switch, AI label or AIGC dialog rows; 228 rows). 16.9.0 ships the C2PA metadata only (DRI261900P0008). Every row runs on its C2PA / Content Credentials checks and, in an Entry section, on the entry UI; a step that answers an AIGC dialog 「if one shows」 is met when none shows. TC-121 – TC-125 stay Blocked (observability-asset, Q-13). Old run format (REQ-061, as R3 / REQ-034): no segment briefs, no carried failures, no replay or last routes, no rows during a wait and no wait plan (while_waiting is ignored). Segments are R4's, limited to v11's rows; no MUI (v11 has none).",
+      "segments": [
+        {
+          "id": "R5-b",
+          "name": "Image results: Text to Image, AI Art, image C2PA",
+          "note": "One generation per result a row needs; save with the switch state each row names and keep every file for c2patool and for the label check (ffmpeg frame or the photo itself).",
+          "cases": [
+            "TC-052",
+            "TC-115",
+            "TC-116"
+          ]
+        },
+        {
+          "id": "R5-c",
+          "name": "Image to Video",
+          "note": "One generation per model the C2PA rows name (n/a for a model the build lacks). Save each result once; keep the files.",
+          "cases": [
+            "TC-020",
+            "TC-044",
+            "TC-088",
+            "TC-089",
+            "TC-090",
+            "TC-091",
+            "TC-092",
+            "TC-093",
+            "TC-094",
+            "TC-095"
+          ]
+        },
+        {
+          "id": "R5-d",
+          "name": "Other video results (Video Edit by Chat, Cinematic Reel Creator, Character Motion Swap, Video Object Removal, AI Storytelling, AI Anime Video, Talking Avatar)",
+          "note": "One generation per feature (per model where a C2PA row names one).",
+          "cases": [
+            "TC-105",
+            "TC-106",
+            "TC-107",
+            "TC-108",
+            "TC-109",
+            "TC-110",
+            "TC-111",
+            "TC-112",
+            "TC-113",
+            "TC-114"
+          ]
+        },
+        {
+          "id": "R5-e",
+          "name": "Text to Video",
+          "note": "One generation per model the C2PA rows name.",
+          "cases": [
+            "TC-097",
+            "TC-098",
+            "TC-099",
+            "TC-100",
+            "TC-101",
+            "TC-102",
+            "TC-103",
+            "TC-104"
+          ]
+        },
+        {
+          "id": "R5-f",
+          "name": "Music Generator",
+          "note": "One prompt-only song and one with lyrics where the rows name them; Download or Save each and read it.",
+          "cases": [
+            "TC-014",
+            "TC-056",
+            "TC-057",
+            "TC-058",
+            "TC-059",
+            "TC-060",
+            "TC-096",
+            "TC-117",
+            "TC-118"
+          ]
+        },
+        {
+          "id": "R5-g",
+          "name": "Editor: timeline tools' assets and editor exports",
+          "note": "TC-154 reads the exports of an AI Text to Speech project and an AI Anime project (TC-064, TC-065, TC-070): keep those files. TC-121 – TC-125 stay parked unless the asset can be read as a file.",
+          "cases": [
+            "TC-064",
+            "TC-067",
+            "TC-070",
+            "TC-073",
+            "TC-076",
+            "TC-078",
+            "TC-121",
+            "TC-122",
+            "TC-123",
+            "TC-124",
+            "TC-125",
+            "TC-154",
+            "TC-334"
+          ]
+        },
+        {
+          "id": "R5-i",
+          "name": "Entry › Launcher, AI Magic tab and other entries · Launcher › Video Edit by Chat big shortcut · Editor › Global toolbar › AI Magic › Video Edit by Chat · Editor › Video toolbar › Effects › Video Edit by Chat · Editor › PIP Video toolbar › Effects › Video Edit by Chat · Editor › Global toolbar › AI Magic › Image to Video · AI Art result › Turn the image into a video · Editor › Global toolbar › AI Magic › Cinematic Reel Creator",
+          "note": "Every control once, the main action once: its saved or exported file goes to the computer for c2patool (one CyberLink manifest). The AI label and switch steps are judged as written.",
+          "cases": [
+            "TC-156",
+            "TC-157",
+            "TC-158",
+            "TC-159",
+            "TC-160",
+            "TC-161",
+            "TC-162",
+            "TC-163",
+            "TC-164",
+            "TC-165",
+            "TC-166",
+            "TC-167",
+            "TC-168",
+            "TC-169",
+            "TC-170",
+            "TC-171",
+            "TC-172",
+            "TC-173",
+            "TC-174",
+            "TC-175",
+            "TC-176",
+            "TC-177",
+            "TC-178",
+            "TC-179",
+            "TC-180",
+            "TC-181",
+            "TC-182",
+            "TC-183",
+            "TC-184",
+            "TC-185",
+            "TC-186",
+            "TC-187",
+            "TC-188",
+            "TC-189",
+            "TC-190",
+            "TC-191"
+          ]
+        },
+        {
+          "id": "R5-j",
+          "name": "Entry › Editor › Photo toolbar › Effects › Cinematic Reel Creator · Editor › PIP Photo toolbar › Effects › Cinematic Reel Creator · Editor › Video toolbar › AI Remove · Editor › PIP Video toolbar › AI Remove · Editor › Global toolbar › AI Magic › Text to Video · Editor › Video toolbar › Effects › AI Anime Video · Editor › PIP Video toolbar › Effects › AI Anime Video · Editor › Global toolbar › AI Magic › Talking Avatar",
+          "note": "Every control once, the main action once: its saved or exported file goes to the computer for c2patool (one CyberLink manifest). The AI label and switch steps are judged as written.",
+          "cases": [
+            "TC-192",
+            "TC-193",
+            "TC-194",
+            "TC-195",
+            "TC-196",
+            "TC-197",
+            "TC-198",
+            "TC-199",
+            "TC-200",
+            "TC-201",
+            "TC-202",
+            "TC-203",
+            "TC-204",
+            "TC-205",
+            "TC-206",
+            "TC-207",
+            "TC-208",
+            "TC-209",
+            "TC-210",
+            "TC-211",
+            "TC-212",
+            "TC-213",
+            "TC-214",
+            "TC-215",
+            "TC-216",
+            "TC-217",
+            "TC-218",
+            "TC-219",
+            "TC-220",
+            "TC-221",
+            "TC-222",
+            "TC-223",
+            "TC-224",
+            "TC-225",
+            "TC-226",
+            "TC-227",
+            "TC-228",
+            "TC-229",
+            "TC-230",
+            "TC-231"
+          ]
+        },
+        {
+          "id": "R5-k",
+          "name": "Entry › Editor › Audio toolbar › Talking Avatar · Editor › Global toolbar › AI Magic › AI Art · Editor › Global toolbar › AI Magic › Text to Image · Editor › Photo toolbar › Tools › Text to Image · Editor › PIP Photo toolbar › Tools › AI Text to Image · Launcher › AI Magic tab › AI Cartoon · Launcher › AI Magic tab › AI Sketch · Editor › Global toolbar › Text › Text to Speech",
+          "note": "Every control once, the main action once: its saved or exported file goes to the computer for c2patool (one CyberLink manifest). The AI label and switch steps are judged as written.",
+          "cases": [
+            "TC-232",
+            "TC-233",
+            "TC-234",
+            "TC-235",
+            "TC-236",
+            "TC-237",
+            "TC-238",
+            "TC-239",
+            "TC-240",
+            "TC-241",
+            "TC-242",
+            "TC-243",
+            "TC-244",
+            "TC-245",
+            "TC-246",
+            "TC-247",
+            "TC-248",
+            "TC-249",
+            "TC-250",
+            "TC-251",
+            "TC-252",
+            "TC-253",
+            "TC-254",
+            "TC-255",
+            "TC-256",
+            "TC-257",
+            "TC-258",
+            "TC-259",
+            "TC-260",
+            "TC-261",
+            "TC-262",
+            "TC-263",
+            "TC-264",
+            "TC-265",
+            "TC-266",
+            "TC-267",
+            "TC-268",
+            "TC-269",
+            "TC-270",
+            "TC-271"
+          ]
+        },
+        {
+          "id": "R5-l",
+          "name": "Entry › Editor › Global toolbar › AI Magic › Text to Speech · Editor › Text toolbar › Text to Speech · Editor › Global toolbar › Audio › AI Voice Changer · Editor › PIP Video toolbar › Audio Tools › AI Voice Changer · Editor › Audio toolbar › Audio Tools › AI Voice Changer · Editor › PIP Photo toolbar › Portrait › AI Style Transfer › AI Cartoon · Editor › PIP Photo toolbar › Portrait › AI Style Transfer › AI Sketch",
+          "note": "Every control once, the main action once: its saved or exported file goes to the computer for c2patool (one CyberLink manifest). The AI label and switch steps are judged as written.",
+          "cases": [
+            "TC-272",
+            "TC-273",
+            "TC-274",
+            "TC-275",
+            "TC-276",
+            "TC-277",
+            "TC-278",
+            "TC-279",
+            "TC-280",
+            "TC-281",
+            "TC-282",
+            "TC-283",
+            "TC-284",
+            "TC-285",
+            "TC-286",
+            "TC-287",
+            "TC-288",
+            "TC-289",
+            "TC-290",
+            "TC-291",
+            "TC-292",
+            "TC-293",
+            "TC-294",
+            "TC-295",
+            "TC-296",
+            "TC-297",
+            "TC-298",
+            "TC-299",
+            "TC-300",
+            "TC-301",
+            "TC-302",
+            "TC-303",
+            "TC-304",
+            "TC-305",
+            "TC-306"
+          ]
+        },
+        {
+          "id": "R5-m",
+          "name": "Entry › Editor › Global toolbar › Audio › AI Music Generator · Editor › Global toolbar › AI Magic › AI Music Generator · Editor › Global toolbar › Audio › Music › AI Music Generator · ☰ Menu › My Artwork · Mine › My Artwork · Editor completion banner › View",
+          "note": "Every control once, the main action once: its saved or exported file goes to the computer for c2patool (one CyberLink manifest). The AI label and switch steps are judged as written.",
+          "cases": [
+            "TC-307",
+            "TC-308",
+            "TC-309",
+            "TC-310",
+            "TC-312",
+            "TC-313",
+            "TC-314",
+            "TC-315",
+            "TC-316",
+            "TC-318",
+            "TC-319",
+            "TC-320",
+            "TC-321",
+            "TC-322",
+            "TC-324",
+            "TC-325",
+            "TC-326",
+            "TC-327",
+            "TC-328",
+            "TC-329",
+            "TC-330",
+            "TC-331",
+            "TC-332",
+            "TC-333"
+          ]
+        }
+      ]
+    }
+  ]
+}

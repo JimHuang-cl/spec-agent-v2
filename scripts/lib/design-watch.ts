@@ -219,6 +219,18 @@ export async function settledCapture(source: () => Promise<string>, shot: () => 
   return { png, xml: a, unsettled: true };
 }
 
+/** Wait until the screen holds still (2026-12-14, replay O-10: a list's screenshots were taken mid-transition): a
+ *  short pause for the last press to take effect, then page sources 0.8 s apart until two in a row show the same texts
+ *  in the same boxes, at most `tries` reads. Returns false when it never held still. A playing video does not count as
+ *  moving (its frames are not in the source). */
+export async function waitStill(source: () => Promise<string>, tries = 6): Promise<boolean> {
+  const pause = (ms: number) => new Promise(r => setTimeout(r, ms));
+  await pause(600);
+  let a = sig(await source());
+  for (let i = 1; i < tries; i++) { await pause(800); const b = sig(await source()); if (a === b) return true; a = b; }
+  return false;
+}
+
 /** A page source the device script just read: capture a watched screen it shows. Returns a line to print, if any.
  * `again` reads the source once more (without watching it): a screen that moved while its screenshot was taken is not
  * saved, and a later source of it, once still, is. */

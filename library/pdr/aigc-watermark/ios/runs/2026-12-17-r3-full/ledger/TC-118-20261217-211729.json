@@ -1,0 +1,38 @@
+[
+ {
+  "time": "2026-12-17 21:14",
+  "credits": "+5",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-17 21:14",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-17 21:14",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-17 21:11",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-17 21:11",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-17 21:07",
+  "credits": "-32",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ }
+]

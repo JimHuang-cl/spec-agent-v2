@@ -3,5 +3,11 @@
     "pdr/reel-creator-opus": "Photos & Videos",
     "pdr/reel-creator-ai-transition": "\\b1 Photo\\b|2-10 Photos"
   },
-  "design_for_note": "Design home (lib/design-home.ts, user 2026-12-08): the Reel Creator Design guideline (w2cTi3WTU9vGDE3laY1H1t) is the Design of both Reel Creator features; this folder holds its one design check. Opus5.5 templates take Photos & Videos, AI Transition templates take 1 Photo / 2-10 Photos (their tables' rows); every other screen (Launcher, Home, Template Preview, credits, Recent Task, Result, Feedback) is shared by both."
+  "design_for_note": "Design home (lib/design-home.ts, user 2026-12-08): the Reel Creator Design guideline (w2cTi3WTU9vGDE3laY1H1t) is the Design of both Reel Creator features; this folder holds its one design check. Opus5.5 templates take Photos & Videos, AI Transition templates take 1 Photo / 2-10 Photos (their tables' rows); every other screen (Launcher, Home, Template Preview, credits, Recent Task, Result, Feedback) is shared by both.",
+  "owners": {
+    "android": [
+      "Ethan",
+      "Allen"
+    ]
+  }
 }

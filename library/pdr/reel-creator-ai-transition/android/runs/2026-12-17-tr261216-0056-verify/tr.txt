@@ -1,0 +1,22 @@
+TR261216-0056  —  17.0.0.2612161 (Deluxe) for CyberLink 6 Languages (R6)
+  Status   Assigned / None
+  Product  PowerDirector Mobile for Android  ·  Generic v17.0
+  Build    PowerDirector Mobile for Android: 17.0.0.2612161
+  Owner    SR_AUTO   Tester ALLENCW_CHEN,ANGOL_HUANG,SAM_CHANG,ETHAN_HSU
+  Due      2026-12-17
+
+  2 eBug(s) found on this TR:
+    DRA262612P0234   Assigned         PDR-A 17.0.0 - [AIFound][Prod] Reel Creator (CreativeReel): fails to g
+    DRA262612P0235   NeedCodeReview   PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: The Add Media counter sits 
+
+  10 eBug(s) attached for verify:
+    DRA262611P0076   TRCreated        PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Videos of exactly 1 s, 3 s,  NOT verified
+    DRA262612P0102   Close            PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media title reads the p  verified
+    DRA262612P0112   Close            PDR-A 17.0.0 - [AIAgent][UX] Reel Creator: Preview media ✕ has a 10 ×   verified
+    DRA262612P0136   Close            PDR-A 17.0.0 - [AIAgent] Reel Creator: example video keeps playing wit  verified
+    DRA262612P0145   TRCreated        PDR-A 17.0.0 - [AIAgent][MUI] Reel Creator: 「Use」, 「Your media」, Add M  NOT verified
+    DRA262612P0148   TRCreated        PDR-A 17.0.0 - [AIAgent][CHS] Reel Creator: Send Feedback mixes 「你」 an  NOT verified
+    DRA262612P0155   TRCreated        PDR-A 17.0.0 - [AIAgent][NLD] Reel Creator: English title case in thre  NOT verified
+    DRA262612P0164   TRCreated        PDR-A 17.0.0 - [AIAgent][DAN] Reel Creator: English title case on the   NOT verified
+    DRA262612P0165   TRCreated        PDR-A 17.0.0 - [AIAgent][NOR] Reel Creator: English title case on the   NOT verified
+    DRA262612P0213   Close            PDR-A 17.0.0 - [AIFound] MixPanel(Reel Creator): Generate click sends   verified

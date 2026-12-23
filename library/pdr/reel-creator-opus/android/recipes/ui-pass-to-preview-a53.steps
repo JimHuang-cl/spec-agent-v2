@@ -1,0 +1,103 @@
+# As ui-pass-to-preview.steps, for the Samsung SM-A5360 (A53, 1080 × 2400). Starts on the Reel Creator Home reached from
+# the entry under test (Demo and hint seen), album 「rc-opus」 selected, sort Date / Descending. $1 = case ID (prefix).
+# ? › Demo › ✕; Paper Play: tap (pause), tap (play), timeline drag, volume twice; Use; Video and Photo tabs; two photos + one
+# 5-s clip › Next (toast: at least 10 files); seven photos › Next; ＋ › one clip › Next (11/40); ✕ on a photo (10/40);
+# Language › 日本語 › back to English. Ends on the preview page, 8 photos + 2 clips, nothing generated.
+# No template offers Aspect Ratio. For the drag, run `record start` before and `record stop <ID>-3` after.
+# Written 2026-12-16 (R4-e, TC-087) on 17.0.0 (2612151).
+id iv_tutorial
+wait 3
+expect What is Reel Creator?
+shot $1-1-demo
+id iv_close
+wait 2
+expect Trending
+shot $1-1-home
+tap 214 650 --on image_template_card
+waitfor tv_use --timeout 15
+wait 2
+expect Paper Play
+shot $1-2
+tap 540 1000
+wait 1
+shot $1-3-pause
+wait 1
+shot $1-3-pause2
+tap 540 1000
+wait 1
+shot $1-3-play
+fingerdrag 200 2164 700 2164 10
+wait 1
+shot $1-3-seek
+tap 961 1844 --on iv_volume
+wait 1
+shot $1-3-vol1
+tap 961 1844 --on iv_volume
+wait 1
+shot $1-3-vol2
+tap 916 2064 --on tv_use
+waitfor album_area --timeout 15
+wait 1
+id video_switch
+wait 2
+shot $1-4-video
+id photo_switch
+wait 2
+shot $1-4-photo
+tap 200 800
+tap 540 800
+id video_switch
+wait 2
+fingerdrag 540 1500 540 800
+wait 2
+tap 540 1140
+wait 1
+expect 3/40 files · Video 00:05
+lbl Next
+shot $1-4-next3
+id photo_switch
+wait 2
+tap 880 800
+tap 200 1140
+tap 540 1140
+tap 880 1140
+tap 200 1480
+tap 540 1480
+tap 880 1480
+wait 1
+expect 10/40 files
+lbl Next
+waitfor reelCreatorPreviewGenerateLabel --timeout 15
+wait 3
+shot $1-5a
+id reelCreatorPreviewAddCell
+waitfor album_area --timeout 10
+wait 2
+id video_switch
+wait 2
+fingerdrag 540 1500 540 800
+wait 2
+tap 880 1480
+wait 1
+expect 11/40 files
+lbl Next
+waitfor reelCreatorPreviewGenerateLabel --timeout 15
+wait 2
+expect 11/40
+shot $1-5c
+tap 395 838
+wait 1
+expect 10/40
+shot $1-5d
+id reelCreatorDropdownSelectBox
+wait 2
+shot $1-6a
+lbl 日本語
+wait 2
+expect 日本語 (日本)
+shot $1-6b
+id reelCreatorDropdownSelectBox
+wait 2
+lbl English (United States)
+wait 2
+expect English (United States)

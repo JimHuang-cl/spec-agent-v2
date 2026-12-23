@@ -1,0 +1,17 @@
+[
+  {
+    "bug": "DRI261897P0024",
+    "status": "TRCreated",
+    "creator": "ETHAN_HSU",
+    "resolvedIn": [],
+    "resolve": null,
+    "resolveCount": 0,
+    "comments": [
+      {
+        "by": "JASMINE_HUANG",
+        "time": "2026-10-28T16:45",
+        "text": "Update UI Name : Proposal Across Lifetimes"
+      }
+    ]
+  }
+]

@@ -12,13 +12,14 @@ groups to need few switches.
 
 ## KP-005 Stage or Production on Android
 - kind: howto · platform: android · use: run · tags: server
-- source: run-android.md › Server (user, 2026-10-28); AIGC Watermark Android run 2026-11-17-r1-full (Stage, yellow bar) · verified: 16.9.0 build 2611201 (2026-11-23)
+- source: run-android.md › Server (user, 2026-10-28); AIGC Watermark Android run 2026-11-17-r1-full (Stage, yellow bar); AIGC Watermark Android run 2026-12-18-r6-full O-1, TC-001 (inbox I-326, I-341) · verified: 17.0.0 build 2612161 (2026-12-18)
 
 An empty `testserver.config` in `/sdcard/cyberlink/PDR/` means Stage at the next launch; absent means Production
 (`/sdcard/cyberlink/tester.config` holds the SR code and is not the switch). Put it in place before the first launch
 of a fresh install: a first launch on Production creates the credit ID there and Stage then rejects signed-out turns
 (`403 "Fail to verify uuid"`); `adb shell pm clear <package>` makes a new ID. On Stage the Launcher's top bar is
-yellow, on Production dark.
+yellow, on Production dark (16.9.0); on 17.0.0 (2612161) Stage is a 「STAGE」 pill at the top right of the Home banner,
+beside the bell (`[AID]Stage_Server`), not a yellow bar.
 
 ## KP-006 Android tiers and chat limits
 - kind: fact · platform: android · use: analysis, run · tags: tier, quota, billing
@@ -29,7 +30,7 @@ are server-configured: Free 10, Pro 100.
 
 ## KP-068 A Play test subscription ends within hours
 - kind: quirk · platform: android · use: run · tags: tier, billing, subscription
-- source: Video Enhance Android run 2026-11-10-r1-full O-30; Video Enhance Android run 2026-11-18-r2-full O-17, O-23, O-26, O-28; AIGC Watermark Android run 2026-11-23-r2-changed (Pro from 14:22, still Pro at 15:14); AIGC Watermark Android run 2026-11-23-r3-full O-7 (bought 14:22, lapsed 17:58; no bonus clawback in the credits by 18:12); Christmas & New Year Sales Android run 2026-11-23-r1r-recheck O-11 (annualsubscription_christmas_2611 renewing every 30 min, 2611201); Video Enhance Android run 2026-11-24-r3-full O-3, O-12, O-17; AIGC Watermark Android run 2026-11-26-e1-entries O-13 (inbox I-010, I-017); Video Enhance Android run 2026-11-26-r4-full O-7, O-17, O-19, O-25; contradicted by Christmas & New Year Sales Android run 2026-11-26-r3-lowbalance O-2 (inbox I-031); AIGC Watermark Android run 2026-12-01-r5-full O-11, O-20, O-23, O-33 (bought 00:38, lapsed by 04:16; 04:19, lapsed by 08:30; FCM 「VIP benefits have ended」 at 04:10 while the Pro tab still read Pro; inbox I-048, I-049); Reel Creator AI Transition Android run 2026-12-04-r1-full O-7, O-9 (PDRA on the Samsung A55: `monthly_sub_usd6.99_202209` bought 09:43, lapsed again by R1-d; inbox I-066); Reel Creator Opus Android run 2026-12-07-recheck-questions O-1 (PDRA read 「Free」 on Mine at 16:09, Pro in R1 on 2026-12-04; inbox I-067); Reel Creator AI Transition Android run 2026-12-11-r2-full O-7 (PDRA Pro at 13:59, Free at 14:01 on 2026-12-11; inbox I-194) · verified: 17.0.0 build 2612041 (2026-12-07)
+- source: Video Enhance Android run 2026-11-10-r1-full O-30; Video Enhance Android run 2026-11-18-r2-full O-17, O-23, O-26, O-28; AIGC Watermark Android run 2026-11-23-r2-changed (Pro from 14:22, still Pro at 15:14); AIGC Watermark Android run 2026-11-23-r3-full O-7 (bought 14:22, lapsed 17:58; no bonus clawback in the credits by 18:12); Christmas & New Year Sales Android run 2026-11-23-r1r-recheck O-11 (annualsubscription_christmas_2611 renewing every 30 min, 2611201); Video Enhance Android run 2026-11-24-r3-full O-3, O-12, O-17; AIGC Watermark Android run 2026-11-26-e1-entries O-13 (inbox I-010, I-017); Video Enhance Android run 2026-11-26-r4-full O-7, O-17, O-19, O-25; contradicted by Christmas & New Year Sales Android run 2026-11-26-r3-lowbalance O-2 (inbox I-031); AIGC Watermark Android run 2026-12-01-r5-full O-11, O-20, O-23, O-33 (bought 00:38, lapsed by 04:16; 04:19, lapsed by 08:30; FCM 「VIP benefits have ended」 at 04:10 while the Pro tab still read Pro; inbox I-048, I-049); Reel Creator AI Transition Android run 2026-12-04-r1-full O-7, O-9 (PDRA on the Samsung A55: `monthly_sub_usd6.99_202209` bought 09:43, lapsed again by R1-d; inbox I-066); Reel Creator Opus Android run 2026-12-07-recheck-questions O-1 (PDRA read 「Free」 on Mine at 16:09, Pro in R1 on 2026-12-04; inbox I-067); Reel Creator AI Transition Android run 2026-12-11-r2-full O-7 (PDRA Pro at 13:59, Free at 14:01 on 2026-12-11; inbox I-194); Reel Creator AI Transition Android run 2026-12-14-r3-full O-2 (PDRA Free at the R3-a start, 626 credits); Reel Creator AI Transition Android run 2026-12-15-recheck-tc058 (PDRA on the A55 Free on Mine at 09:44 on 2026-12-15, Pro at the end of R4 the evening before; inbox I-243); AIGC Watermark Android run 2026-12-18-r6-full O-17 (after the lapse, re-signing in took the 23 left of the Pro monthly bonus: 277 → 254; inbox I-368); AIGC Watermark Android run 2026-12-18-r7-full O-15, O-20 (SM-A5560: bought 21:03, lapsed by 02:51; re-bought 02:52, lapsed ~06:23; inbox I-377); AIGC Watermark Android run 2026-12-21-r8-full O-5, O-10 (SM-A5560: bought 17:48, lapsed by 21:20; re-bought 21:21, lapsed ~00:52) · verified: 17.0.0 build 2612161 (2026-12-22)
 - status: disputed: annualsubscription_newyear_2611 bought 2026-11-25 13:02 (phone time) on acda.test9 was still Pro ~25 h later (Mine 「Pro」 after relaunch, `updateSubscribingStatus: true` every launch, build 2611251); the phone date had been moved forward meanwhile, so either this SKU keeps renewing or the date shift keeps it alive. Until settled, check the tier at each segment start rather than assume a lapse
 
 A Play test subscription renews every 30 minutes (the test sheet reads 「NT$1,190.00/30 min」 and 「This is a test
@@ -50,10 +51,13 @@ On 2611251 Mine › 「Claim offer」 › 「Get 7-Day Free Trial」 opened a te
 On 2611301 (real date) `annualsubscription_bf_2610` purchases lapsed (`updateSubscribingStatus: false`) 3 h 31 min
 (20:07 → 23:38) and 3 h 39 min (23:48 → 03:27) after purchase; at a lapse the 100-credit Pro bucket left the balance with no ledger-visible charge, and
 one re-buy added +150 before the +100 bonus; the app then opened on the BLACK FRIDAY page, Free.
+On 2612161 (SM-A5560) the yearly test plan lapsed twice in one overnight run (~6 h and ~3.5 h), with the push 「Oh no ..
+Your VIP benefits have ended」; until a relaunch Mine still read Pro while tool content (AI Style Transfer styles) already
+showed Pro badges. Re-bought from Mine › 「Claim Holiday Deal」 › /Year › Continue on the test sheet (+100 monthly each time).
 
 ## KP-093 Sign-in after `pm clear` on Stage
 - kind: quirk · platform: android · use: run, ebug · tags: server, sign-in, credits, reset
-- source: AIGC Watermark Android run 2026-11-17-r1-full O-27, O-29; Christmas & New Year Sales Android run 2026-11-23-r1-christmas O-9; corrected by AIGC Watermark Android run 2026-11-23-r3-full O-11; inbox I-004 (Video Enhance Android Q1 run 2026-11-26-q1-questions O-1); Video Enhance Android run 2026-11-26-r4-full O-27 · verified: 16.9.0 build 2611251 (2026-11-27)
+- source: AIGC Watermark Android run 2026-11-17-r1-full O-27, O-29; Christmas & New Year Sales Android run 2026-11-23-r1-christmas O-9; corrected by AIGC Watermark Android run 2026-11-23-r3-full O-11; inbox I-004 (Video Enhance Android Q1 run 2026-11-26-q1-questions O-1); Video Enhance Android run 2026-11-26-r4-full O-27; Reel Creator AI Transition Android run 2026-12-16-r8-full O-2; AIGC Watermark Android run 2026-12-21-r8-full O-16 (signed in with no password, bindMemberSuccess 0, +30; inbox I-389) · verified: 17.0.0 build 2612161 (2026-12-22)
 
 On 2611161 (R1), after `adb shell pm clear` on Stage (testserver.config kept), the app showed 「Account Not Found」
 (only 「Switch Account」) and stayed signed out; logcat: `bindMember … 403 {"detail":"invalid device identity"}`.
@@ -62,11 +66,12 @@ On 2611193 (SM-A5360, R3) the same reset signed in: Google via Chrome (no passwo
 「No Internet Connection / Tap to Retry」 after Chrome's 「You Are All Set!」 while online: Tap to Retry, then Google again,
 signed in. On 2611201 (Christmas & New Year Sales R1 O-9) it stayed signed
 out again, this time with no message at all (Mine still 「User Sign in」). Still run signed-in rows before a `pm clear` and check the log.
+On 2612101, 「Account Not Found」 cleared after 「Switch Account」 and selecting the same Google account again.
 
 
 ## KP-137 Screens after `pm clear` on a Play account holding Pro
 - kind: fact · platform: android · use: run · tags: reset, first-launch, sign-in, tier
-- source: inbox I-004 (Video Enhance Android Q1 run 2026-11-26-q1-questions O-1, 2611231); Video Enhance Android run 2026-11-26-r4-full O-5, O-27; AIGC Watermark Android run 2026-12-01-r5-full O-34 (inbox I-053); Reel Creator Opus Android run 2026-12-09-r2-full R2-a, R2-b TC-040 (inbox I-120); Reel Creator Opus Android run 2026-12-10-r3-full R3-a, R3-b TC-040; Reel Creator AI Transition Android run 2026-12-11-r2-full R2-a resets, TC-126 · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: inbox I-004 (Video Enhance Android Q1 run 2026-11-26-q1-questions O-1, 2611231); Video Enhance Android run 2026-11-26-r4-full O-5, O-27; AIGC Watermark Android run 2026-12-01-r5-full O-34 (inbox I-053); Reel Creator Opus Android run 2026-12-09-r2-full R2-a, R2-b TC-040 (inbox I-120); Reel Creator Opus Android run 2026-12-10-r3-full R3-a, R3-b TC-040; Reel Creator AI Transition Android run 2026-12-11-r2-full R2-a resets, TC-126; AIGC Watermark Android run 2026-12-18-r6-full O-17, TC-008 (inbox I-368) · verified: 17.0.0 build 2612161 (2026-12-18)
 
 After `pm clear` (testserver.config kept) the app shows 「Welcome to PowerDirector」 (Terms / Privacy, box pre-ticked,
 「Get Started」), the notification permission, then the Pro offer (the paywall, 「Close」, or the 「Use credits to enjoy
@@ -76,6 +81,9 @@ On 2612041 a `pm clear` leaves every media permission denied: the first 「Use�
 permission is required」, which system Back does not close, then the system prompts (music and audio, then photos and
 videos). Grant them (that flow, or `phone-settings.ts permissions grant-all`) before other Add Media rows. Editor
 projects are gone too (KP-198).
+On 2612161 (Free, Play Pro lapsed, Christmas window) the first screen after 「Get Started」 was the 「Christmas Special」
+subscription offer (close X); the next launch showed 「New AI Models for Image to Video」 (`cancel_button`), then the offer
+again.
 
 ## KP-158 Changing the Play store country with Play Billing Lab
 - kind: howto · platform: android · use: run · tags: billing, country, pricing, play-billing-lab

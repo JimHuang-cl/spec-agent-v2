@@ -1,6 +1,6 @@
 ---
 name: at-conversion
-description: Convert a finished agentic spec agent v2 run into automated tests (AT) for the product's AT repo on that platform (Appium + pytest) — the table's cases of the priorities the user picks (P1, P2, P3 or a combination) become a checklist in the team's sheet format (one action and one check per row), wired into continuous flows along the last completed run with repeated checks merged and a generation tapped only once, and the checklist becomes pytest code in that repo's own shape, whose locators come from what the run recorded on the phone and from the product's existing AT tests of the same feature. Android (Page Object + chained test classes) and iOS (the recorder suite, one flat test per section) each have their own references; each feature has its own slice of the product's AT reference. Use when the user asks to convert a table, test cases or a run plan to AT, to make an AT checklist, to write the AT code or script for a feature, to "automate" a spec agent v2 table, or to read an AT repo into the product's AT reference. Not for running the AT suite or reading its Jenkins results (Dashboard, regression.ts).
+description: Convert a finished agentic spec agent v2 run into automated tests (AT) for the product's AT repo on that platform (Appium + pytest) — the table's cases of the priorities the user picks (P1, P2, P3 or a combination) become a checklist in the team's sheet format (one action and one check per row), wired into continuous flows along the last completed run with repeated checks merged and a generation tapped only once, and the checklist becomes pytest code in that repo's own shape, whose locators come from what the run recorded on the phone and from the product's existing AT tests of the same feature. Each platform and AT framework has its own references (Page Object + chained test classes on Android and iOS, the scenario suite on Android, the recorder suite on iOS); each feature has its own slice of the product's AT reference. Use when the user asks to convert a table, test cases or a run plan to AT, to make an AT checklist, to write the AT code or script for a feature, to "automate" a spec agent v2 table, or to read an AT repo into the product's AT reference. Not for running the AT suite or reading its Jenkins results (Dashboard, regression.ts).
 ---
 
 # Spec Agent v2 table → AT checklist → AT code
@@ -23,29 +23,39 @@ in their repo's shape. Three things make it more than a rewrite:
   from those, never from a guess (the platform's code reference).
 
 All commands are `node scripts/at.ts <product>/<feature> <command> [--platform android|ios]` (Android when not
-said); files live in `at/<platform>/<feature>/` at the repo root, apart from the library (header of `scripts/at.ts`;
+said); files live in `at/<platform>/<product>/<feature>/` at the repo root, apart from the library (header of `scripts/at.ts`;
 user, 2026-12-04); the `at/…` names below are inside that folder.
 
-## Platforms: which references to read
+## Platforms and frameworks: which references to read
 
-**Each platform is converted on its own, with its own references (user, 2026-12-08).** A platform's table, runs,
-AT repo and code shape share nothing with the other platform's; only the flow rules are common. Read the files of
-the table's platform, not the other's:
+**Each platform is converted on its own, with its own references (user, 2026-12-08), and inside a platform each
+product's suite has its own shape (user, 2026-12-15).** A platform's table, runs, AT repo and code shape share
+nothing with the other platform's; only the flow rules are common. The product names its suite's framework in
+`product.json` › `at.<platform>[].framework`; `at.ts status` prints it. Read the files of the table's platform and
+that framework, no other:
 
-| | Android | iOS |
-|---|---|---|
-| AT framework (`product.json` › `at.<platform>[].framework`) | `pom-chain`: Page Object + chained test classes | `recorder`: the recorder suite, one flat test function per section |
-| Flow rules (both) | `references/checklist.md` | `references/checklist.md` |
-| Checklist format and wording | `references/checklist-android.md` | `references/checklist-ios.md` |
-| Code | `references/code-android.md` | `references/code-ios.md` |
-| A section becomes | a `Test_<title>` class of `test_NNN` methods chained by dependency, plus the feature's page object | `pytest/tests/test_<feature>_<NN>_<section>.py`: one function of `[Action]` / `[Verify]` step blocks, no page object |
-| What a run recorded | `actions.jsonl` (`device-android.ts`) | `taps.jsonl` + `activity.log` (`device.ts`) |
-| The product's own part | `profile/at-conversion.md`, `profile/at-conversion.android.md` | `profile/at-conversion.md`, `profile/at-conversion.ios.md` |
+| Platform | Framework | A section becomes | Checklist format | Code |
+|---|---|---|---|---|
+| Android | `pom-chain`: Page Object + chained test classes | a `Test_<title>` class of `test_NNN` methods chained by dependency, plus the feature's page object | `references/checklist-android.md` | `references/code-android.md` |
+| Android | `scenario`: one scenario file per feature, one method per check | a scenario block in the feature's scenario file: methods of `[Action]` lines and one `[Verify]`, under a head copied from a sibling file; new locators in a file of their own | `references/checklist-android.md` › *A scenario suite* | `references/code-scenario-android.md` |
+| iOS | `recorder`: the recorder suite | `pytest/tests/test_<feature>_<NN>_<section>.py`: one function of `[Action]` / `[Verify]` step blocks, no page object | `references/checklist-ios.md` | `references/code-ios.md` |
+| iOS | `pom-chain`: Page Object + chained test classes | a `Test_<section>_sft_ios` class of `test_NNN` methods in the feature's one test file, locators at the top of the file | `references/checklist-ios.md` › *A Page Object suite* | `references/code-pom-chain-ios.md` |
+
+On every platform: the flow rules are `references/checklist.md`; what a run recorded is `actions.jsonl`
+(`device-android.ts`) on Android and `taps.jsonl` + `activity.log` (`device.ts`) on iOS; the product's own part is
+`profile/at-conversion.md` and `profile/at-conversion.<platform>.md`.
+
+`at.ts` writes and checks all four shapes (`code`, `check`, `export`); each code reference starts with what the
+script does for its shape and what it needs (a scenario suite's first `code` needs the AT checkout, and its
+`flow.json` names the scenario).
 
 A platform is ready for a conversion when the product names its AT suite there (`product.json` › `at.<platform>`,
 with its rules in the profile). For a product and platform with none, `at.ts` refuses everything but `status`: say
 so and ask the user for the AT repo or a sample test and checklist first; do not write one platform's tests in the
-other's shape, or one product's in another's. PC and Mac have
+other's shape, or one product's in another's. A suite of a shape none of the four rows covers is a new framework
+(and a known framework on a platform it was never read on has no shape either: `at.ts` refuses its `code`):
+read the repo, write its code reference (`references/code-<framework>-<platform>.md`), its checklist section and
+its generator (`scripts/lib/at-shapes.ts`) first. PC and Mac have
 no AT framework here yet.
 
 **Product profile.** This skill is product-neutral; a product's own rules for it are in
@@ -76,8 +86,11 @@ the AT phone. They are kept as the product's AT reference, `library/<product>/pr
 - **A new or changed AT repo** is read with `node scripts/at-reference.ts <product> <platform> harvest <AT
   checkout>` (ask for the checkout's folder; never clone or pull it without the user's word). It copies no test
   file, test data or credential, only step labels and locators. Harvest again when the team adds tests.
-- The reference is read today for the `recorder` framework. A `pom-chain` repo's reference is its own `src/pages/`
-  and `src/flows/`, read in the checkout (`references/code-android.md`).
+- The reference is harvested today for the `recorder` framework only. For a `pom-chain` or `scenario` suite the
+  reference is the repo itself, read in the checkout: the product's profile for the platform lists which test file
+  walks which feature (keep that table current when a repo is read again), and the code reference says which of the
+  repo's files hold its helpers and locators. With no checkout on this computer, ask for its folder; the snapshot
+  in the code reference covers the helpers, not a feature's locators.
 
 ## What is never converted
 
@@ -159,7 +172,9 @@ to the code in the same turn unless they asked for the checklist only.
 
 ## 3. The code
 
-Follow the platform's code reference from here on: `references/code-android.md` or `references/code-ios.md`.
+Follow the code reference of the platform and framework from here on (*Platforms and frameworks*, above). The
+three steps are the same for every shape; what `code` writes and `check` holds for the iOS Page Object suite and
+the scenario suite is at the top of their code references.
 
 1. `at.ts <feature> code` writes, under `at/code/` laid out as in the AT repo:
    - **Android**: the test file as an empty skeleton (`tests/<feature>/test_<feature>.py`) and the start of the page

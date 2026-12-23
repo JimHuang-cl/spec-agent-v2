@@ -1,0 +1,5 @@
+# A55 with PowerDirector centered in Recents. $1 case prefix. Ends at Android Home.
+drag 540 1460 540 190 350
+wait 1
+shot $1-closed
+home

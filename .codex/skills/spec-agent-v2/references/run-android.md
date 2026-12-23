@@ -21,6 +21,9 @@ settings, app language, Back / Home) · Logs · *Debug controls* and build downl
   stamps, and exit 75 with `BLOCKER (device): …` when the phone is unplugged, unauthorized or PIN-locked. Coordinates
   are **pixels** (the screenshot frame), not points. `els` prints `class | resource-id | text | content-desc | x,y,w,h |
   flags`; `id` takes a resource-id (short or `<pkg>:id/…`), `lbl` / `tapif` / `waitfor` match text or content-desc.
+  **Replay flows (2026-12-15).** Every press, typing and Back also records the page it was done on (the resource ids
+  on screen) in actions.jsonl; `page <ids>` in a flow checks it, and `do <flow> --from N` carries a stopped flow on
+  (`run.md` step 3, *Replay*).
   An app's accessibility ids may be content-descs with a prefix of their own (the product profile gives the form).
   Recipes go in `library/<product>/<feature>/android/recipes/`.
 - **Every action is recorded for the AT conversion (user, 2026-12-01).** Each press, gesture, text entry, wait and
@@ -43,7 +46,7 @@ settings, app language, Back / Home) · Logs · *Debug controls* and build downl
   (`ffmpeg -i recordings/<ID>-drag.mp4 -vf fps=4 recordings/<ID>-drag-%03d.png`) and compare, frame by frame, the
   time burned into the source video (the fixtures carry one) with the handle's or bubble's time. Record the largest
   gap and how long it lasted in Actual. Pass or Fail against the delay the row names; while the spec states none
-  (an Open question), a visible lag is recorded with the numbers and filed to PM for a decision.
+  record any visible lag with the measurements and queue the threshold as a `[PM]` question.
 - **New messages below the screen (user, 2026-11-06).** A chat that pins the sent message to the
   top and lets the reply and its cards grow below it without following leaves a new card
   or its lower lines off screen and missing from the page source. Every wait or check for something new in such a
@@ -51,6 +54,8 @@ settings, app language, Back / Home) · Logs · *Debug controls* and build downl
   own. Leave `--bottom` off only in the rows
   that test the scrolling itself, where tapping ↓ is a step of the case. The product profile names the features this
   applies to, the ↓ button's id and those rows' requirements.
+- **Volume at 0 (user, 2026-12-14; `run.md` step 1).** `adb -s <serial> shell cmd media_session volume --stream 3
+  --set 0` before the first test action; a row that must hear sound sets the lowest audible level (`--set 1`), then 0.
 - **One Appium server (user, 2026-11-12).** `start` / `restart` start the shared Android server (port 4724) only when
   no server exists on that port, detached so it outlives the segment, on macOS and Windows (`lib/appium-server.ts`:
   a busy server is waited for, a held port is never given a second server, a lock stops two segments starting it at
@@ -116,3 +121,10 @@ settings, app language, Back / Home) · Logs · *Debug controls* and build downl
   config file on shared storage, a switch), what happens when it is missing and how each server looks on screen is
   in the product profile. Whatever the switch: put it in place **before the first launch** of a fresh install,
   and confirm the server on screen at every segment start and after every (re)install.
+
+## Credits before a run on Android
+
+`node scripts/credits.ts <run dir>` prints what the open rows need (`run.md` › *Before a run* › *Credits*). Read the
+balance in the app; when it is lower, buy packs on the Google Play test sheet with the table's purchase recipe (or by
+hand once, then keep it as a recipe) under the product's purchase rule, and read the balance again. Then
+`node scripts/credits.ts <run dir> --balance <N>` records the check; it exits 1 while the balance is short.

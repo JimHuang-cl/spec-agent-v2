@@ -1,0 +1,6 @@
+{
+  "_note": "The name the team uses for an eCL login, where it is not the login's first part (ETHAN_HSU reads as Ethan by itself). Used for a table's owners on the Dashboard's To do tab, taken from who filed its eBugs (lib/summary.ts).",
+  "names": {
+    "ALLENCW_CHEN": "Allen"
+  }
+}

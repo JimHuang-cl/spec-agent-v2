@@ -1,0 +1,8 @@
+# Opens the AI Magic tab and scrolls to the AI Music Generator card without using any label, for app languages other than English.
+# Starts: right after `launch --lang <xx>` (Launcher Home). Ends: AI Magic tab with the card in view and a screenshot $1.
+# Look at the screenshot, then tap the card's picture (seen at 290 1570 on the A53).
+id layout_ai_magic
+wait 6
+fingerdrag 540 1900 540 500 12
+wait 3
+shot $1

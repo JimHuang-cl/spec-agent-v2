@@ -69,11 +69,12 @@ a reset, look for the Demo page rather than assume either; rows that need it run
 
 ## KF-020 The 「Turn on notifications」 dialog shows once per install, when shown
 - kind: fact · platform: android · use: run · tags: notification, dialog, reset
-- source: Video Enhance Android run 2026-11-26-r4-full O-14; refined by Video Enhance Android run 2026-12-01-r5-full O-9 (inbox I-041) · verified: 16.9.0 build 2611301 (2026-12-01)
+- source: Video Enhance Android run 2026-11-26-r4-full O-14; refined by Video Enhance Android run 2026-12-01-r5-full O-9 (inbox I-041); TR261208-0047 verify segments B, C, SM-A5360 (inbox I-112, I-116) · verified: 17.0.0 build 2612081 (2026-12-09)
 
 The 「Turn on notifications」 dialog shows once per install whatever the answer: after 「Turn On」 the next two tasks (one
 after a relaunch) had no prompt. Only showing it spends it: a task run with notifications already on does not (on
-2611301 the next task with notifications off still got it, no reset). Rows that need it again need a `pm clear`.
+2611301 the next task with notifications off still got it, no reset). 「Later」 spends it too, and a force-stop,
+notifications off and a relaunch do not bring it back (2612081). Rows that need it again need a `pm clear`.
 
 ## KF-021 Save Result while the result is still loading saves nothing
 - kind: quirk · platform: android · use: run, ebug · tags: result, save, loading

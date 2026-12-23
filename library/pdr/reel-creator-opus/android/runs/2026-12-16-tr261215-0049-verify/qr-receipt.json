@@ -1,0 +1,231 @@
+{
+ "qr": "QR261216-0056",
+ "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261216-0056",
+ "tr": "TR261215-0049",
+ "filed": "2026-12-16",
+ "readAt": "2026-12-16T17:41:36",
+ "counts": {
+  "OK": 34,
+  "Fail": 3
+ },
+ "hold": [
+  "DRA262611P0076",
+  "DRA262612P0145",
+  "DRA262612P0148",
+  "DRA262612P0155",
+  "DRA262612P0164",
+  "DRA262612P0165"
+ ],
+ "trStatusAtRead": {
+  "DRA262611P0403": "Close",
+  "DRA262612P0146": "Close",
+  "DRA262612P0147": "Close",
+  "DRA262612P0149": "Close",
+  "DRA262612P0150": "Close",
+  "DRA262612P0152": "Close",
+  "DRA262612P0153": "Close",
+  "DRA262612P0154": "Close",
+  "DRA262612P0156": "Close",
+  "DRA262612P0157": "Close",
+  "DRA262612P0159": "Close",
+  "DRA262612P0160": "Close",
+  "DRA262612P0161": "Close",
+  "DRA262612P0162": "Close",
+  "DRA262612P0163": "Close",
+  "DRA262612P0166": "Close",
+  "DRA262612P0167": "Close",
+  "DRA262612P0168": "Close",
+  "DRA262612P0169": "Close",
+  "DRA262612P0170": "Close",
+  "DRA262612P0171": "Close",
+  "DRA262612P0172": "Close",
+  "DRA262612P0173": "Fail",
+  "DRA262612P0174": "Close",
+  "DRA262612P0175": "Close",
+  "DRA262612P0176": "Fail",
+  "DRA262612P0177": "Close",
+  "DRA262612P0178": "Close",
+  "DRA262612P0179": "Fail",
+  "DRA262612P0180": "Close",
+  "DRA262612P0181": "Close",
+  "DRA262612P0182": "Close",
+  "DRA262612P0183": "Close",
+  "DRA262612P0185": "Close",
+  "DRA262612P0191": "Close",
+  "DRA262612P0217": "Close",
+  "DRA262612P0218": "Close"
+ },
+ "pendingAtRead": [],
+ "files": {
+  "DRA262611P0403": [
+   "17.0.0.2612151_DRA262611P0403_my_artwork.png",
+   "17.0.0.2612151_DRA262611P0403_recent_weight_compare.png"
+  ],
+  "DRA262612P0146": [
+   "17.0.0.2612151_DRA262612P0146_ARA_feedback.png",
+   "17.0.0.2612151_DRA262612P0146_TRK_feedback.png"
+  ],
+  "DRA262612P0147": [
+   "17.0.0.2612151_DRA262612P0147_PLK_SVE_DAN_NOR_feedback.png",
+   "17.0.0.2612151_DRA262612P0147_UKR_FAR_HEB_feedback.png"
+  ],
+  "DRA262612P0149": [
+   "17.0.0.2612151_DRA262612P0149_ESP_recenttask.png",
+   "17.0.0.2612151_DRA262612P0149_ESP_feedback.png",
+   "17.0.0.2612151_DRA262612P0149_ESP_leave.png"
+  ],
+  "DRA262612P0150": [
+   "17.0.0.2612151_DRA262612P0150_KOR_launcher.png",
+   "17.0.0.2612151_DRA262612P0150_KOR_aimagic.png",
+   "17.0.0.2612151_DRA262612P0150_KOR_sheet.png",
+   "17.0.0.2612151_DRA262612P0150_KOR_recenttask.png"
+  ],
+  "DRA262612P0152": [
+   "17.0.0.2612151_DRA262612P0152_FRA_sheet_crop.png",
+   "17.0.0.2612151_DRA262612P0152_FRA_buymore.png",
+   "17.0.0.2612151_DRA262612P0152_FRA_feedback.png"
+  ],
+  "DRA262612P0153": [
+   "17.0.0.2612151_DRA262612P0153_ITA_launcher.png",
+   "17.0.0.2612151_DRA262612P0153_ITA_sheet.png",
+   "17.0.0.2612151_DRA262612P0153_ITA_recenttask.png"
+  ],
+  "DRA262612P0154": [
+   "17.0.0.2612151_DRA262612P0154_RUS_recenttask.png",
+   "17.0.0.2612151_DRA262612P0154_RUS_feedback.png",
+   "17.0.0.2612151_DRA262612P0154_RUS_template1.png"
+  ],
+  "DRA262612P0156": [
+   "17.0.0.2612151_DRA262612P0156_IND_feedback.png"
+  ],
+  "DRA262612P0157": [
+   "17.0.0.2612151_DRA262612P0157_THA_feedback.png",
+   "17.0.0.2612151_DRA262612P0157_THA_order_tab.png"
+  ],
+  "DRA262612P0159": [
+   "17.0.0.2612151_DRA262612P0159_ESM_notice_feedback_leave.png",
+   "17.0.0.2612151_DRA262612P0159_ESM_feedback.png"
+  ],
+  "DRA262612P0160": [
+   "17.0.0.2612151_DRA262612P0160_ARA_leave.png",
+   "17.0.0.2612151_DRA262612P0160_ARA_leave_crop.png",
+   "17.0.0.2612151_DRA262612P0160_ARA_credits_crop.png"
+  ],
+  "DRA262612P0161": [
+   "17.0.0.2612151_DRA262612P0161_VIT_feedback.png",
+   "17.0.0.2612151_DRA262612P0161_VIT_leave_crop.png",
+   "17.0.0.2612151_DRA262612P0161_VIT_addmedia_crop.png"
+  ],
+  "DRA262612P0162": [
+   "17.0.0.2612151_DRA262612P0162_PLK_leave.png",
+   "17.0.0.2612151_DRA262612P0162_PLK_leave_crop.png"
+  ],
+  "DRA262612P0163": [
+   "17.0.0.2612151_DRA262612P0163_TRK_leave.png",
+   "17.0.0.2612151_DRA262612P0163_TRK_leave_crop.png"
+  ],
+  "DRA262612P0166": [
+   "17.0.0.2612151_DRA262612P0166_UKR_launcher.png",
+   "17.0.0.2612151_DRA262612P0166_UKR_sheet.png",
+   "17.0.0.2612151_DRA262612P0166_UKR_recenttask.png",
+   "17.0.0.2612151_DRA262612P0166_UKR_feedback.png"
+  ],
+  "DRA262612P0167": [
+   "17.0.0.2612151_DRA262612P0167_CHS_pro_page.png",
+   "17.0.0.2612151_DRA262612P0167_CHS_badge_crop.png"
+  ],
+  "DRA262612P0168": [
+   "17.0.0.2612151_DRA262612P0168_DEU_pro_page.png",
+   "17.0.0.2612151_DRA262612P0168_DEU_subtitle_crop.png"
+  ],
+  "DRA262612P0169": [
+   "17.0.0.2612151_DRA262612P0169_ITA_pro_page.png"
+  ],
+  "DRA262612P0170": [
+   "17.0.0.2612151_DRA262612P0170_NLD_pro_page.png",
+   "17.0.0.2612151_DRA262612P0170-christmas_NLD_pro_page.png"
+  ],
+  "DRA262612P0171": [
+   "17.0.0.2612151_DRA262612P0171_HIN_pro_page.png",
+   "17.0.0.2612151_DRA262612P0171-regular_HIN_subtitle_crop.png"
+  ],
+  "DRA262612P0172": [
+   "17.0.0.2612151_DRA262612P0172_ESM_pro_page_regular.png",
+   "17.0.0.2612151_DRA262612P0172_ESM_badge_and_legal_crop.png"
+  ],
+  "DRA262612P0173": [
+   "17.0.0.2612151_DRA262612P0173_ARA_pro_page.png",
+   "17.0.0.2612151_DRA262612P0173_ARA_badge_crop.png",
+   "17.0.0.2612151_DRA262612P0173-christmas_ARA_badge_crop.png"
+  ],
+  "DRA262612P0174": [
+   "17.0.0.2612151_DRA262612P0174_VIT_pro_page.png",
+   "17.0.0.2612151_DRA262612P0174_VIT_tiles_crop.png",
+   "17.0.0.2612151_DRA262612P0174_VIT_tiles4k_crop.png",
+   "17.0.0.2612151_DRA262612P0174-christmas_VIT_badge_crop.png"
+  ],
+  "DRA262612P0175": [
+   "17.0.0.2612151_DRA262612P0175_PLK_pro_page.png",
+   "17.0.0.2612151_DRA262612P0175_PLK_tiles_crop.png"
+  ],
+  "DRA262612P0176": [
+   "17.0.0.2612151_DRA262612P0176_TRK_pro_page.png",
+   "17.0.0.2612151_DRA262612P0176_TRK_badge_tiles_crop.png",
+   "17.0.0.2612151_DRA262612P0176-christmas_TRK_badge_crop.png"
+  ],
+  "DRA262612P0177": [
+   "17.0.0.2612151_DRA262612P0177_SVE_subtitle_tiles_crop.png",
+   "17.0.0.2612151_DRA262612P0177-christmas_SVE_pro_page.png"
+  ],
+  "DRA262612P0178": [
+   "17.0.0.2612151_DRA262612P0178_DAN_tiles_crop.png",
+   "17.0.0.2612151_DRA262612P0178-christmas_DAN_pro_page.png"
+  ],
+  "DRA262612P0179": [
+   "17.0.0.2612151_DRA262612P0179_NOR_pro_page.png",
+   "17.0.0.2612151_DRA262612P0179_NOR_badge_tiles_crop.png",
+   "17.0.0.2612151_DRA262612P0179-christmas_NOR_pro_page.png"
+  ],
+  "DRA262612P0180": [
+   "17.0.0.2612151_DRA262612P0180_UKR_pro_page.png",
+   "17.0.0.2612151_DRA262612P0180_UKR_tiles_crop.png"
+  ],
+  "DRA262612P0181": [
+   "17.0.0.2612151_DRA262612P0181_JPN_pro_page.png",
+   "17.0.0.2612151_DRA262612P0181_JPN_footer_crop.png",
+   "17.0.0.2612151_DRA262612P0181-regular_JPN_footer_crop.png"
+  ],
+  "DRA262612P0182": [
+   "17.0.0.2612151_DRA262612P0182_DEU_pro_page.png",
+   "17.0.0.2612151_DRA262612P0182_DEU_footer_crop.png"
+  ],
+  "DRA262612P0183": [
+   "17.0.0.2612151_DRA262612P0183_RUS_pro_page.png",
+   "17.0.0.2612151_DRA262612P0183_RUS_footer_crop.png"
+  ],
+  "DRA262612P0185": [
+   "17.0.0.2612151_DRA262612P0185_NOR_footer_crop.png",
+   "17.0.0.2612151_DRA262612P0185-christmas_NOR_footer_crop.png"
+  ],
+  "DRA262612P0191": [
+   "17.0.0.2612151_DRA262612P0191_editor_before.png",
+   "17.0.0.2612151_DRA262612P0191_editor_after.png",
+   "17.0.0.2612151_DRA262612P0191_play_to_end.png",
+   "17.0.0.2612151_DRA262612P0191_scrub.png"
+  ],
+  "DRA262612P0217": [
+   "17.0.0.2612151_DRA262612P0217_race_sequence.png",
+   "17.0.0.2612151_DRA262612P0217_notif_result.png",
+   "17.0.0.2612151_DRA262612P0217_offline_view_error_toast.png",
+   "17.0.0.2612151_DRA262612P0217_log.txt"
+  ],
+  "DRA262612P0218": [
+   "17.0.0.2612151_DRA262612P0218_race_sequence.png",
+   "17.0.0.2612151_DRA262612P0218_race_result_opened.png",
+   "17.0.0.2612151_DRA262612P0218_view_after_download.png",
+   "17.0.0.2612151_DRA262612P0218_log.txt"
+  ]
+ },
+ "mismatch": [],
+ "note": "OS Language left blank: the form does not offer 24 Languages"
+}

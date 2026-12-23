@@ -49,13 +49,16 @@ The spec agent v1's cases as an input (REQ-008, REQ-011) and the one Design sour
 
 ## Runs on the iPhone (`run.md`)
 
-- **No reinstall on the QA iPhone (since 2026-10-29).** PowerDirector cannot be installed again there, so never
-  uninstall it (AGENTS.md, `preferences.md`); record fresh-install cases Blocked `--as test-data` until the user
-  lifts that rule. A one-way-state reset (verdict rule 9) is Blocked as test-data there for the same reason.
+- **QA app resets.** Follow `preferences.md` › *QA app resets* for fresh installs and one-way-state resets.
 - **Setup tools.** `scripts/app-setup.ts` was adapted from the user's AT_PDRi suite at
   `~/Desktop/PDRA AT QE/AT_PDRi`; never run that suite itself, it can buy credits and consume generations.
   `fresh` restores Developer Server, signs in, sets the tier, turns Log stage timings and Write Log on and
   screenshots the Launcher; what it removed (local History, Pink toggles) goes in the checkpoint.
+- **No sign-in on iOS; buy sandbox credits as needed (user, 2026-12-16).** PowerDirector iOS runs, rechecks and
+  verifies work signed out (`Account: Not signed in (Free)`): a signed-out app is never a blocker and never a user
+  step. When a row needs credits the agent buys the sandbox packs itself (`app-setup.ts <run dir> topup --need auto
+  --confirm`, before the run's first segment; only when Apple's sheet says 「You will not be charged」; at
+  Apple's password prompt it waits for the user, then exit 3), with no separate go-ahead.
 - **Segment start.** `device.ts <run dir> restart` brings PowerDirector back in front, with a fresh WDA when the live one is over 3 h old or gone.
 - **Pink debug overlay (run steps 3 and 4).** Fault injection (PDR builds): on the Launcher scrolled to the top,
   `burst 267 95 10` reveals the Pink debug overlay; tap its bubble (37, 95) › ☰ tweaks › `[z] <feature>`. Record
@@ -70,6 +73,19 @@ The spec agent v1's cases as an input (REQ-008, REQ-011) and the one Design sour
   title) and its stage, credit balance and when it was read, last log pull, anything half-done.
 - **Debug page.** On the ⋯ page never tap Delete Database, Delete files in sandbox, Reset user default or Trigger
   Crash, and never capture the token rows.
+
+### AIGC Watermark runs on the iPhone
+
+- **Use the wait is on (user, 2026-12-18, REQ-037; run step 9).** A segment runs its `phases.json` ›
+  `while_waiting` rows (entry-opening and source rows of the next entries) during a generation, then goes back to
+  the result. Each AI tool keeps its tasks in its own task list (AI Magic › My Artwork › <tool>, or the tool's
+  history), where the result is found again. **Checked on iOS 16.9.0 (R4, 2026-12-21, KP-297)** for Image to
+  Video, Video Edit by Chat and Cinematic Reel Creator; for other tools the first generation a segment leaves is
+  checked to finish with one charge; if one is lost, failed or charged twice after its page was left, record it on
+  the row that started it (「left during the wait」) and wait in place for the rest of the segment.
+- **Waited for in place:** a generation whose row looks at where the result lands (the tool page, the editor
+  timeline) before it is ready, a generation started from the editor (its result goes into the project), and any
+  row with Wi-Fi off. A row that is left once the task shows in its list says where it landed in its result.
 
 ### AI Mini Drama runs
 
@@ -123,6 +139,64 @@ The spec agent v1's cases as an input (REQ-008, REQ-011) and the one Design sour
   signed-out turn (`403 "Fail to verify uuid"`); `adb shell pm clear <package>` makes a new ID on Stage. On Stage the
   Launcher's **top bar is yellow**, on Production dark: confirm it at every segment start and after every (re)install;
   don't rely on the `[AID]…_Server` content-desc.
+
+### AIGC Watermark runs on Android
+
+- **Known ways (2026-12-21, REQ-057).** R6 and R7 took about nine AI steps a case, three times the Reel Creator
+  tables. From the next run: `credits`, `c2pa-tool`, `share-app` and `observability-asset` rows are in the replay
+  flows like any other, the rows with no flow have their last route, and `recipes/reel-templates-walk.steps` and
+  `recipes/music-controls.steps` are drafts from R7 (read each and finish its comment before its first use). The
+  first run on them is the check: compare it with R7 (`run-compare.ts`).
+- **Use the wait is on (user, 2026-12-18, REQ-039; run step 9).** A segment runs its `phases.json` ›
+  `while_waiting` rows (entry-opening and source rows of the next entries) during a generation, then goes back to
+  the result. Each AI tool keeps its tasks in its own task list (☰ Menu or Mine › My Artwork › <tool>, or the tool's
+  own list), where the result is found again (R6 on 2612161: results land only there and in My Artwork, the timeline
+  is not touched). **Not yet checked on Android:** the first generation a segment leaves is checked to finish with
+  one charge (logcat `totalRemain`); if one is lost, failed or charged twice after its page was left, record it on
+  the row that started it (「left during the wait」) and wait in place for the rest of the segment.
+- **Editor-started generations are left too (user, 2026-12-21, REQ-046).** R6 and R7 on 2612161 both recorded that
+  a generation started from the editor with Reel Creator (Cinematic), AI Anime Video, Image to Video, Video Edit by
+  Chat or Talking Avatar lands only in the tool's task list and My Artwork, with a 「Good news!」 notice over the
+  editor, and adds nothing to the timeline. So these are left during the wait like the Launcher ones (R7 sat
+  through about 57 min of them: Micro Cinema ×3, AI Anime Video ×2). The row's 「where the result lands」 step is
+  answered on the way back: reopen the same project and read its tracks against what they held at Generate (note
+  them before leaving, and what the rows run meanwhile added). If a result is ever found on the timeline, record it
+  on the row and wait in place for that tool from then on.
+- **The wait plan (2026-12-21).** `phases.json` › `wait_plan` pairs each of those generations with the opening,
+  source and 「press every control」 rows of the next entry (run.md › *Rows for the wait*). Every AI tool here
+  charges at its Generate press (AI Anime Video at 「Generate for ~N」, before the trim page), so the controls row's
+  「no credits are taken」 holds beside it. **If the pill differs between that row's first and last reading (user,
+  2026-12-21, REQ-047):** open Mine › credit pill › 「Credit Details」 and account for every line since the first
+  reading (a failed generation reads 「Generation failed, credits returned +N」 against the tool's 「−N」 line), and
+  check logcat `totalRemain` agrees; the row passes that step only when no line is from its own presses.
+  The next entry's generation is not
+  started inside it when both are Reel Creator (one generation at a time, as *Reel Creator on Android*).
+- **Waited for in place:** a generation whose row looks at the progress page or at the tool page before the result
+  is ready, a generation that writes to the timeline (Text to Speech, AI Voice Changer, AI Cartoon, AI Sketch and
+  the other style effects, AI Anime on a clip: all under a minute), Text to Image and AI Art (under 90 s), timing
+  rows, and any row with Wi-Fi off. A row that is left once the task shows in its list says where it landed in its
+  result.
+
+### Reel Creator on Android
+
+- **Use the wait is on for Opus only (user, 2026-12-16; run step 9).** For Reel Creator Opus a segment runs its
+  `phases.json` › `while_waiting` rows during a generation. For **Reel Creator AI Transition it stays off**: wait for
+  every generation in place and run no other row meanwhile; its rows stay parked in `while_waiting_off`, and the
+  bullets below do not apply to it.
+- **A generation goes on after its page is left (user, 2026-12-16; run step 9, *Use the wait*).** Reel Creator (AI
+  Transition and Opus) generates on the server: the task finished after its page was left, and after the app was
+  closed from the app switcher, with one charge. So a segment runs its `while_waiting` rows during a wait, except in
+  a round whose note says 「no rows during the wait」. Not checked on iOS.
+- **Finding the result.** Recent Task (the history icon on the Reel Creator Home), or AI Magic › My Artwork › Reel
+  Creator: the new card shows 「View」 when it is done. The 「Good news!」 notice can come up over any page: note the
+  time, tap Close and finish the row in hand. Do not tap its View, which opens the result with a new back stack.
+- **One generation at a time.** Start the next one only when the last shows 「View」: two at once take longer.
+- **The five-generation timing rows may use the wait.** Their upload and processing times come from the app's task
+  cache and logcat, never from when the card was looked at, so this replaces 「timing rows wait in place」 for them.
+  Wait for the first of the five in place and say in the result which generations had rows running meanwhile. If
+  those are clearly slower than the first, say so and do not judge the average from them.
+- **Waited for in place:** rows that watch the card, the notice or the push; rows with Wi-Fi off or the app closed;
+  and generations started from the editor or the AI Magic tab, whose rows check the way back.
 
 ### AI Mini Drama on Android
 

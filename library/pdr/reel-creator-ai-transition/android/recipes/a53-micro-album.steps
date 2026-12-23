@@ -1,0 +1,16 @@
+# A53, English Credit Details to Micro Cinema single photo picker in QA album. $1 evidence prefix.
+back
+back
+lbl Home
+waitfor Reel Creator --timeout 10
+lbl Reel Creator
+waitfor Cinematic --timeout 10
+tap 212 2014
+waitfor Use --timeout 6
+expect Micro Cinema
+lbl Use
+wait 1
+id select_album_area
+lbl 00PDRa_Testing_Material
+wait 1
+shot $1-grid

@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { arg, assertIds, draftsDir, readManifest, stamp, writeJson } from './lib/library.ts';
 import { addSpecSet } from './lib/specs.ts';
 import { writeFeatureIndex } from './lib/feature-index.ts';
+import { autoLink } from './lib/roadmap-links.ts';
 
 const argv = process.argv.slice(2);
 const title = arg('title', process.argv) ?? '';
@@ -29,5 +30,7 @@ writeJson(join(dir, 'spec.json'), {
   spec_folder: `specs/${set.folder}`, spec_files: set.files, spec_set_sha256: set.spec_set_sha256,
 });
 writeFeatureIndex(feature);
-console.log(JSON.stringify({ draft: id, dir, spec_folder: `library/${feature}/specs/${set.folder}`, based_on_version: base?.version ?? null,
+let roadmap: unknown = null;   // the Dashboard's version for this table, written now when the roadmap surely has its items
+try { roadmap = autoLink(feature, platform); } catch (e) { console.error(`Roadmap link not written: ${(e as Error).message}`); }
+console.log(JSON.stringify({ draft: id, dir, spec_folder: `library/${feature}/specs/${set.folder}`, based_on_version: base?.version ?? null, ...(roadmap ? { roadmap } : {}),
   next: ['Write requirements.md in the draft folder', 'Write draft.csv in the draft folder', `node scripts/check.ts ${feature} ${platform} --draft ${id}`, `node scripts/review.ts ${feature} ${platform} --draft ${id}`] }, null, 2));

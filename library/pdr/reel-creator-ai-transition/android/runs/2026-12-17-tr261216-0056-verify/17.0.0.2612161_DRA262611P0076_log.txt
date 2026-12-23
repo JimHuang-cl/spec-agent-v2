@@ -1,0 +1,18 @@
+# SM-A5360 / Android 15 / PowerDirector 17.0.0 (2612161), Stage. Tokens and ids removed.
+# MediaStore on the phone (content query external/video/media): _data, duration in ms
+Row: 0 _data=/storage/emulated/0/Movies/p0076ctl/16.9.0_P0076_control_1s_no-padding.mp4, duration=1000
+Row: 1 _data=/storage/emulated/0/Movies/p0076/16.9.0_P0076_source_1s.mp4, duration=1033
+Row: 2 _data=/storage/emulated/0/Movies/p0076/16.9.0_P0076_source_30s.mp4, duration=30033
+Row: 3 _data=/storage/emulated/0/Movies/p0076/16.9.0_P0076_source_3min.mp4, duration=180033
+Row: 4 _data=/storage/emulated/0/Movies/p0076/16.9.0_P0076_source_3s.mp4, duration=3033
+# ffprobe on the same files: 1.000000 / 3.000000 / 30.000000 / 180.000000 s, video and audio track; control 1.000000 s, no audio
+# edit list start (elst media time): source files 1024/15360, control file 0
+# App: Enhance tapped 11:56:50 on source_30s (Selected Length 00:31, Enhance 31)
+2026-12-17 11:56:13.653 26216 26648 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=24483
+2026-12-17 11:56:47.804 26216 26648 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=24483
+2026-12-17 11:56:51.743 26216 26648 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=24483
+2026-12-17 11:56:52.082 26216 26648 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=24483
+2026-12-17 11:57:01.805 26216 26244 D CreditSystemManager: getMemberCreditRemain, gGetMemberRemainResponse: GGetMemberRemainResponse(totalRemain=24452
+2026-12-17 11:57:00.546 26216 27600 I MPEG4Writer: Duration for 1:Audio track is 30058666 us
+2026-12-17 11:57:00.547 26216 27600 I MPEG4Writer: Duration for 2:Video track is 29999999 us
+2026-12-17 11:57:00.547 26216 27600 I MPEG4Writer: Duration from tracks range is [29999999, 30058666] us

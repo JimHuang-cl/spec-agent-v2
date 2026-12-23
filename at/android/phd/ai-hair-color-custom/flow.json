@@ -1,0 +1,985 @@
+{
+ "feature": "ai_hair_color",
+ "title": "AI Hair Color",
+ "scenario": {
+  "id": "G02_02_16",
+  "suite": "gai",
+  "sibling": "test_aPHD_SFT_Scenario_G02_02_05_ai_hair_volume.py"
+ },
+ "classes": [
+  {
+   "title": "Custom panel from AI Photos",
+   "steps": [
+    {
+     "action": "Launch AP",
+     "expect": "Enter launcher",
+     "title": "Enter Launcher"
+    },
+    {
+     "action": "Tap \"AI Photos\""
+    },
+    {
+     "action": "Tap \"AI Hair Color\""
+    },
+    {
+     "action": "Tap \"Continue\" on the photo guide",
+     "expect": "Enter photo picker",
+     "title": "Enter Photo Picker"
+    },
+    {
+     "action": "Select a portrait photo",
+     "expect": "Enter color page",
+     "title": "Enter Color Page"
+    },
+    {
+     "action": "Check the swatch row",
+     "expect": "\"Custom\" is the first cell",
+     "title": "Custom First Cell",
+     "cases": [
+      "TC-017"
+     ]
+    },
+    {
+     "action": "Check the \"Custom\" cell",
+     "expect": "\"Custom\" is not selected",
+     "title": "Custom Not Selected",
+     "cases": [
+      "TC-017"
+     ]
+    },
+    {
+     "action": "Check the first template",
+     "expect": "The first template is selected",
+     "title": "First Template Selected",
+     "cases": [
+      "TC-017"
+     ]
+    },
+    {
+     "action": "Check the first template name",
+     "expect": "Show \"Platinum\"",
+     "title": "First Template Name",
+     "cases": [
+      "TC-017"
+     ]
+    },
+    {
+     "action": "Tap \"Custom\"",
+     "expect": "Custom panel opens",
+     "title": "Open Custom Panel",
+     "cases": [
+      "TC-019"
+     ]
+    },
+    {
+     "action": "Check the style list",
+     "expect": "\"Solid\" and \"Ombre\" are listed",
+     "title": "Styles Listed",
+     "cases": [
+      "TC-019"
+     ]
+    },
+    {
+     "action": "Check the color rows",
+     "expect": "Show \"Base Color\" and \"Highlight Color\"",
+     "title": "Color Rows",
+     "cases": [
+      "TC-019"
+     ]
+    },
+    {
+     "action": "Check the price on \"Generate\"",
+     "expect": "Show \"6\"",
+     "title": "Price On Panel",
+     "cases": [
+      "TC-019"
+     ]
+    },
+    {
+     "action": "Check the bottom toolbar",
+     "expect": "Close, undo, redo and apply buttons are hidden",
+     "title": "Toolbar Hidden",
+     "cases": [
+      "TC-019"
+     ]
+    },
+    {
+     "action": "Check the colors before a style is chosen",
+     "expect": "All colors are disabled",
+     "title": "Colors Disabled",
+     "cases": [
+      "TC-021"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" before a style is chosen",
+     "expect": "\"Generate\" is disabled",
+     "title": "Generate Disabled Without Style",
+     "cases": [
+      "TC-021"
+     ]
+    },
+    {
+     "action": "Tap a color in \"Base Color\"",
+     "expect": "No color is selected",
+     "title": "Tap Disabled Color",
+     "cases": [
+      "TC-021"
+     ]
+    },
+    {
+     "action": "Tap \"Generate\"",
+     "expect": "Custom panel stays open",
+     "title": "Tap Disabled Generate",
+     "cases": [
+      "TC-021"
+     ]
+    },
+    {
+     "action": "Check the credits",
+     "expect": "The credits are unchanged",
+     "title": "Credits Unchanged",
+     "cases": [
+      "TC-021"
+     ]
+    },
+    {
+     "action": "Tap \"Ombre\"",
+     "expect": "\"Ombre\" is selected",
+     "title": "Select Ombre",
+     "cases": [
+      "TC-023"
+     ]
+    },
+    {
+     "action": "Check the colors after a style is chosen",
+     "expect": "All colors are enabled",
+     "title": "Colors Enabled",
+     "cases": [
+      "TC-023"
+     ]
+    },
+    {
+     "action": "Tap the 1st color in \"Base Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Select Base Color",
+     "cases": [
+      "TC-026",
+      "TC-028"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" with only a base color",
+     "expect": "\"Generate\" is disabled",
+     "title": "Generate Disabled Base Only",
+     "cases": [
+      "TC-026"
+     ]
+    },
+    {
+     "action": "Tap the 4th color in \"Highlight Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Select Highlight Color",
+     "cases": [
+      "TC-028"
+     ]
+    },
+    {
+     "action": "Check the chosen base color",
+     "expect": "The color still shows the selection ring",
+     "title": "Base Color Kept",
+     "cases": [
+      "TC-028"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" with both colors",
+     "expect": "\"Generate\" is enabled",
+     "title": "Generate Enabled Both Colors",
+     "cases": [
+      "TC-028"
+     ]
+    },
+    {
+     "action": "Check the price with both colors",
+     "expect": "Show \"6\"",
+     "title": "Price Both Colors",
+     "cases": [
+      "TC-028"
+     ]
+    },
+    {
+     "action": "Tap \"Solid\"",
+     "expect": "\"Solid\" is selected",
+     "title": "Select Solid",
+     "cases": [
+      "TC-024",
+      "TC-025"
+     ]
+    },
+    {
+     "action": "Check the \"Base Color\" row",
+     "expect": "\"Base Color\" row shows and is enabled",
+     "title": "Solid Base Row",
+     "cases": [
+      "TC-024"
+     ]
+    },
+    {
+     "action": "Check the \"Highlight Color\" row",
+     "expect": "\"Highlight Color\" row is not shown",
+     "title": "Solid Highlight Row",
+     "cases": [
+      "TC-024"
+     ]
+    },
+    {
+     "action": "Tap the 4th color in \"Base Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Solid Base Color",
+     "cases": [
+      "TC-025"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" for \"Solid\"",
+     "expect": "\"Generate\" is enabled",
+     "title": "Generate Enabled Solid",
+     "cases": [
+      "TC-025"
+     ]
+    },
+    {
+     "action": "Check the price for \"Solid\"",
+     "expect": "Show \"6\" with no minus sign",
+     "title": "Price Solid",
+     "cases": [
+      "TC-025"
+     ]
+    },
+    {
+     "action": "Tap \"Ombre\"",
+     "expect": "\"Ombre\" is selected",
+     "title": "Back To Ombre"
+    },
+    {
+     "action": "Tap the color wheel of \"Base Color\"",
+     "expect": "Color palette opens",
+     "title": "Open Base Palette",
+     "cases": [
+      "TC-031"
+     ]
+    },
+    {
+     "action": "Check the top line of the palette",
+     "expect": "\"Cancel\" is at the left and \"Done\" at the right",
+     "title": "Palette Cancel Done",
+     "cases": [
+      "TC-031"
+     ]
+    },
+    {
+     "action": "Check the color square of the palette",
+     "expect": "Show the color cursor above the hue slider",
+     "title": "Palette Color Square",
+     "cases": [
+      "TC-031"
+     ]
+    },
+    {
+     "action": "Check the eyedropper",
+     "expect": "The eyedropper is right of the hue slider",
+     "title": "Palette Eyedropper",
+     "cases": [
+      "TC-031"
+     ]
+    },
+    {
+     "action": "Check the bottom toolbar of the palette",
+     "expect": "Close, undo, redo and apply buttons are hidden",
+     "title": "Palette Toolbar Hidden",
+     "cases": [
+      "TC-031"
+     ]
+    },
+    {
+     "action": "Drag the hue slider to blue",
+     "expect": "The hue slider is at blue",
+     "title": "Hue To Blue",
+     "cases": [
+      "TC-032"
+     ]
+    },
+    {
+     "action": "Drag the color cursor to the top right"
+    },
+    {
+     "action": "Tap \"Done\"",
+     "expect": "Color palette closes",
+     "title": "Close Base Palette",
+     "cases": [
+      "TC-032"
+     ]
+    },
+    {
+     "action": "Check the first color in \"Base Color\"",
+     "expect": "The picked blue is right after the color wheel",
+     "title": "Blue Added",
+     "cases": [
+      "TC-032"
+     ]
+    },
+    {
+     "action": "Check the ring in \"Base Color\"",
+     "expect": "The picked blue shows the selection ring",
+     "title": "Blue Ring",
+     "cases": [
+      "TC-032"
+     ]
+    },
+    {
+     "action": "Check the recommended colors",
+     "expect": "The recommended colors move one place right",
+     "title": "Colors Move Right",
+     "cases": [
+      "TC-032"
+     ]
+    },
+    {
+     "action": "Check \"Highlight Color\" after the pick",
+     "expect": "\"Highlight Color\" is unchanged",
+     "title": "Highlight Unchanged",
+     "cases": [
+      "TC-032"
+     ]
+    },
+    {
+     "action": "Tap the color wheel of \"Highlight Color\"",
+     "expect": "Color palette opens",
+     "title": "Open Highlight Palette",
+     "cases": [
+      "TC-033"
+     ]
+    },
+    {
+     "action": "Drag the hue slider to purple",
+     "expect": "The hue slider is at purple",
+     "title": "Hue To Purple",
+     "cases": [
+      "TC-033"
+     ]
+    },
+    {
+     "action": "Drag the color cursor to the top right"
+    },
+    {
+     "action": "Tap \"Done\"",
+     "expect": "The picked purple is added with the selection ring",
+     "title": "Purple Added",
+     "cases": [
+      "TC-033"
+     ]
+    },
+    {
+     "action": "Check \"Base Color\" after the pick",
+     "expect": "The blue still shows the selection ring",
+     "title": "Blue Kept",
+     "cases": [
+      "TC-033"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" with the picked colors",
+     "expect": "\"Generate\" is enabled",
+     "title": "Generate Enabled Picked Colors",
+     "cases": [
+      "TC-033"
+     ]
+    },
+    {
+     "action": "Drag the grab handle of the panel down",
+     "expect": "Custom panel closes",
+     "title": "Collapse Panel",
+     "cases": [
+      "TC-038"
+     ]
+    },
+    {
+     "action": "Check the \"Custom\" cell after closing",
+     "expect": "\"Custom\" is selected",
+     "title": "Custom Selected",
+     "cases": [
+      "TC-038"
+     ]
+    },
+    {
+     "action": "Check the colors of the \"Custom\" cell",
+     "expect": "Show the two chosen colors",
+     "title": "Custom Cell Colors",
+     "cases": [
+      "TC-038"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" on the color page",
+     "expect": "\"Generate\" is enabled",
+     "title": "Outer Generate Enabled",
+     "cases": [
+      "TC-038",
+      "TC-040",
+      "TC-048"
+     ]
+    },
+    {
+     "action": "Check the price on the color page",
+     "expect": "Show \"6\"",
+     "title": "Outer Price",
+     "cases": [
+      "TC-038",
+      "TC-040"
+     ]
+    },
+    {
+     "action": "Tap the first template",
+     "expect": "The first template is selected",
+     "title": "Select First Template",
+     "cases": [
+      "TC-041"
+     ]
+    },
+    {
+     "action": "Check the colors of the \"Custom\" cell again",
+     "expect": "Still show the two chosen colors",
+     "title": "Custom Cell Colors Kept",
+     "cases": [
+      "TC-041"
+     ]
+    },
+    {
+     "action": "Tap \"Custom\"",
+     "expect": "Custom panel opens with \"Ombre\" selected",
+     "title": "Reopen Custom Panel",
+     "cases": [
+      "TC-041"
+     ]
+    },
+    {
+     "action": "Check the chosen colors",
+     "expect": "The blue and the purple show the selection ring",
+     "title": "Chosen Colors Kept",
+     "cases": [
+      "TC-041"
+     ]
+    },
+    {
+     "action": "Tap \"Balayage\"",
+     "expect": "\"Balayage\" is selected",
+     "title": "Select Balayage",
+     "cases": [
+      "TC-039"
+     ]
+    },
+    {
+     "action": "Tap the photo above the panel",
+     "expect": "Custom panel stays open",
+     "title": "Tap Photo",
+     "cases": [
+      "TC-039"
+     ]
+    },
+    {
+     "action": "Check the style after tapping the photo",
+     "expect": "\"Balayage\" is still selected",
+     "title": "Balayage Kept",
+     "cases": [
+      "TC-039"
+     ]
+    },
+    {
+     "action": "Check the colors after tapping the photo",
+     "expect": "The blue and the purple show the selection ring",
+     "title": "Balayage Colors Kept",
+     "cases": [
+      "TC-039"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Custom result from AI Photos",
+   "steps": [
+    {
+     "action": "Launch AP",
+     "expect": "Enter launcher",
+     "title": "Enter Launcher"
+    },
+    {
+     "action": "Tap \"AI Photos\""
+    },
+    {
+     "action": "Tap \"AI Hair Color\""
+    },
+    {
+     "action": "Tap \"Continue\" on the photo guide",
+     "expect": "Enter photo picker",
+     "title": "Enter Photo Picker"
+    },
+    {
+     "action": "Select a portrait photo",
+     "expect": "Enter color page",
+     "title": "Enter Color Page"
+    },
+    {
+     "action": "Tap the Artwork button",
+     "expect": "\"My AI Artwork\" opens",
+     "title": "Artwork Before Generation"
+    },
+    {
+     "action": "Tap back button",
+     "expect": "Back to color page",
+     "title": "Back From Artwork"
+    },
+    {
+     "action": "Tap \"Custom\"",
+     "expect": "Custom panel opens",
+     "title": "Open Custom Panel"
+    },
+    {
+     "action": "Tap \"Solid\"",
+     "expect": "\"Solid\" is selected",
+     "title": "Select Solid",
+     "cases": [
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Tap the color wheel of \"Base Color\"",
+     "expect": "Color palette opens",
+     "title": "Open Base Palette",
+     "cases": [
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Drag the hue slider to red",
+     "expect": "The hue slider is at red",
+     "title": "Hue To Red",
+     "cases": [
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Drag the color cursor to the top right"
+    },
+    {
+     "action": "Tap \"Done\"",
+     "expect": "The picked red is added with the selection ring",
+     "title": "Red Added",
+     "cases": [
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" for \"Solid\"",
+     "expect": "\"Generate\" is enabled",
+     "title": "Generate Enabled Solid",
+     "cases": [
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Check the price for \"Solid\"",
+     "expect": "Show \"6\"",
+     "title": "Price Solid",
+     "cases": [
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Tap \"Ombre\"",
+     "expect": "\"Ombre\" is selected",
+     "title": "Select Ombre",
+     "cases": [
+      "TC-045",
+      "TC-062"
+     ]
+    },
+    {
+     "action": "Tap the dark brown in \"Base Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Select Dark Base Color",
+     "cases": [
+      "TC-045",
+      "TC-062"
+     ]
+    },
+    {
+     "action": "Swipe \"Highlight Color\" to its end"
+    },
+    {
+     "action": "Tap the last color in \"Highlight Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Select Vivid Highlight Color",
+     "cases": [
+      "TC-045",
+      "TC-062"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" for \"Ombre\"",
+     "expect": "\"Generate\" is enabled",
+     "title": "Generate Enabled Ombre",
+     "cases": [
+      "TC-045",
+      "TC-062"
+     ]
+    },
+    {
+     "action": "Tap \"Generate\"",
+     "expect": "Show \"Applying your new hair color...\"",
+     "title": "Generate",
+     "cases": [
+      "TC-045",
+      "TC-040"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" during the generation",
+     "expect": "\"Generate\" is disabled",
+     "title": "Generate Disabled While Waiting",
+     "cases": [
+      "TC-045"
+     ]
+    },
+    {
+     "action": "Check the credits after \"Generate\"",
+     "expect": "The credits drop by 6",
+     "title": "Credits Drop",
+     "cases": [
+      "TC-045",
+      "TC-040",
+      "TC-062",
+      "TC-063"
+     ]
+    },
+    {
+     "action": "Wait for the generation to finish",
+     "expect": "Button changes to \"Retry\"",
+     "title": "Wait for Generation Finish",
+     "cases": [
+      "TC-047",
+      "TC-048",
+      "TC-062"
+     ]
+    },
+    {
+     "action": "Check the Custom panel after the result",
+     "expect": "Custom panel stays open",
+     "title": "Panel Stays Open",
+     "cases": [
+      "TC-047"
+     ]
+    },
+    {
+     "action": "Check the Intensity value",
+     "expect": "Show \"100\"",
+     "title": "Intensity Full",
+     "cases": [
+      "TC-047",
+      "TC-048"
+     ]
+    },
+    {
+     "action": "Check the price on \"Retry\"",
+     "expect": "Show \"6\"",
+     "title": "Retry Price",
+     "cases": [
+      "TC-047",
+      "TC-048"
+     ]
+    },
+    {
+     "action": "Check the Intensity row",
+     "expect": "Intensity row is above the \"Multicolor\" tab",
+     "title": "Intensity Above Tabs",
+     "cases": [
+      "TC-048"
+     ]
+    },
+    {
+     "action": "Drag the Intensity slider to 50",
+     "expect": "Intensity is about 50",
+     "title": "Intensity Half",
+     "cases": [
+      "TC-049",
+      "TC-054"
+     ]
+    },
+    {
+     "action": "Check \"Retry\" before tapping it",
+     "expect": "\"Retry\" is enabled",
+     "title": "Retry Enabled",
+     "cases": [
+      "TC-049"
+     ]
+    },
+    {
+     "action": "Tap the first template",
+     "expect": "The photo changes from the result to the original",
+     "title": "Original Photo Back",
+     "cases": [
+      "TC-047",
+      "TC-048",
+      "TC-054"
+     ]
+    },
+    {
+     "action": "Tap \"Custom\""
+    },
+    {
+     "action": "Drag the grab handle of the panel down",
+     "expect": "The Custom result comes back",
+     "title": "Custom Result Back",
+     "cases": [
+      "TC-054"
+     ]
+    },
+    {
+     "action": "Check the Intensity value of the result",
+     "expect": "Intensity is the same as before",
+     "title": "Intensity Kept",
+     "cases": [
+      "TC-054"
+     ]
+    },
+    {
+     "action": "Check the credits after coming back",
+     "expect": "The credits are unchanged",
+     "title": "Credits Unchanged",
+     "cases": [
+      "TC-054"
+     ]
+    },
+    {
+     "action": "Check the button after coming back",
+     "expect": "Show \"Retry\"",
+     "title": "Retry Kept",
+     "cases": [
+      "TC-054"
+     ]
+    },
+    {
+     "action": "Drag the Intensity slider to 30",
+     "expect": "Intensity is about 30",
+     "title": "Intensity Low",
+     "cases": [
+      "TC-055"
+     ]
+    },
+    {
+     "action": "Tap the Artwork button",
+     "expect": "\"My AI Artwork\" opens",
+     "title": "Open Artwork",
+     "cases": [
+      "TC-055"
+     ]
+    },
+    {
+     "action": "Check the category tab",
+     "expect": "\"AI Hair\" is selected",
+     "title": "AI Hair Tab",
+     "cases": [
+      "TC-055"
+     ]
+    },
+    {
+     "action": "Check the sub-tab",
+     "expect": "\"Color\" is selected",
+     "title": "Color Sub Tab",
+     "cases": [
+      "TC-055"
+     ]
+    },
+    {
+     "action": "Check the first item",
+     "expect": "The new result is the first item",
+     "title": "New Result Listed",
+     "cases": [
+      "TC-055",
+      "TC-079"
+     ]
+    },
+    {
+     "action": "Tap back button",
+     "expect": "Back to the Custom result",
+     "title": "Back To Result"
+    },
+    {
+     "action": "Tap the close button",
+     "expect": "Pop up \"Discard changes?\" dialog",
+     "title": "Discard Dialog",
+     "cases": [
+      "TC-079"
+     ]
+    },
+    {
+     "action": "Tap \"Keep\"",
+     "expect": "The Custom result stays",
+     "title": "Keep Result"
+    },
+    {
+     "action": "Drag the Intensity slider to 60",
+     "expect": "Intensity is about 60",
+     "title": "Intensity Over Half",
+     "cases": [
+      "TC-056"
+     ]
+    },
+    {
+     "action": "Tap the apply button",
+     "expect": "Enter Edit Room",
+     "title": "Apply Result",
+     "cases": [
+      "TC-056"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Premium style as a Free user",
+   "steps": [
+    {
+     "action": "Launch AP",
+     "expect": "Enter launcher",
+     "title": "Enter Launcher"
+    },
+    {
+     "action": "Turn \"Set to subscriber\" off in the debug settings",
+     "expect": "Back to launcher",
+     "title": "Set Free User"
+    },
+    {
+     "action": "Tap \"AI Photos\""
+    },
+    {
+     "action": "Tap \"AI Hair Color\""
+    },
+    {
+     "action": "Tap \"Continue\" on the photo guide",
+     "expect": "Enter photo picker",
+     "title": "Enter Photo Picker"
+    },
+    {
+     "action": "Select a portrait photo",
+     "expect": "Enter color page",
+     "title": "Enter Color Page"
+    },
+    {
+     "action": "Tap \"Custom\"",
+     "expect": "Custom panel opens",
+     "title": "Open Custom Panel"
+    },
+    {
+     "action": "Check the \"Balayage\" style",
+     "expect": "Show the crown badge",
+     "title": "Crown Badge",
+     "cases": [
+      "TC-069"
+     ]
+    },
+    {
+     "action": "Tap \"Balayage\"",
+     "expect": "\"Balayage\" is selected",
+     "title": "Select Balayage",
+     "cases": [
+      "TC-069"
+     ]
+    },
+    {
+     "action": "Tap the 2nd color in \"Base Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Select Base Color",
+     "cases": [
+      "TC-069"
+     ]
+    },
+    {
+     "action": "Tap the 4th color in \"Highlight Color\"",
+     "expect": "The color shows the selection ring",
+     "title": "Select Highlight Color",
+     "cases": [
+      "TC-069"
+     ]
+    },
+    {
+     "action": "Check \"Generate\" for the premium style",
+     "expect": "\"Generate\" is enabled",
+     "title": "Generate Enabled Premium Style",
+     "cases": [
+      "TC-069"
+     ]
+    },
+    {
+     "action": "Tap \"Generate\"",
+     "expect": "\"PhotoDirector Premium\" paywall opens",
+     "title": "Paywall",
+     "cases": [
+      "TC-069"
+     ]
+    },
+    {
+     "action": "Tap the close button of the paywall",
+     "expect": "Back to the Custom panel",
+     "title": "Close Paywall"
+    },
+    {
+     "action": "Check the credits",
+     "expect": "The credits are unchanged",
+     "title": "Credits Unchanged",
+     "cases": [
+      "TC-069"
+     ]
+    }
+   ]
+  }
+ ],
+ "partial": [
+  {
+   "case": "TC-017",
+   "why": "the look of the Custom tile (orange gradient, magic-wand icon) is a design check, not converted"
+  },
+  {
+   "case": "TC-019",
+   "why": "the look of the grab handle and the orange Generate is a design check; the handle itself is used by the collapse step (TC-038)"
+  },
+  {
+   "case": "TC-028",
+   "why": "the ring is checked by its color; its 2 pt width is a design check"
+  },
+  {
+   "case": "TC-045",
+   "why": "that the swatch row is disabled during the wait is not checked: the run recorded no state for its cells (it only saw the rows go)"
+  },
+  {
+   "case": "TC-047",
+   "why": "the 44 pt height of the Intensity row is a design check"
+  },
+  {
+   "case": "TC-049",
+   "why": "stops before the tap on Retry (a second generation): not checked are the new result replacing the old one, the 6 credits for it and Intensity going from 50 back to 100"
+  },
+  {
+   "case": "TC-055",
+   "why": "that the listed picture is at full intensity (100%) although the slider was at 30 is a judgement of the picture"
+  },
+  {
+   "case": "TC-056",
+   "why": "that the Edit Room shows the photo at Intensity 60 is a judgement of the picture (and Edit Room captures are black for a Free user unless the debug screenshot switch is on)"
+  },
+  {
+   "case": "TC-079",
+   "why": "the dialog is answered with Keep so that the one result can still be applied (TC-056): not checked are the Edit Room with the original photo after Discard, and the result in My AI Artwork after leaving (it is checked there just before, TC-055)"
+  }
+ ],
+ "left_out": []
+}

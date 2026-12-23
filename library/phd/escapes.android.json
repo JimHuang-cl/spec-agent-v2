@@ -1,0 +1,80 @@
+{
+  "_note": "What was said about each bug that escaped a release: why it was missed (case: no case covered it; agent: a case covered it and the run missed it; scope: outside what the table tests) and the table that should have caught it; where it came from when eCL does not show it (source: cs, forum, qa = found by QA after the GM, or none = not an escape); where its fix went (fix: hotfix, later, open); and, for a bug added by hand, the version it escaped. summaries: what users reported on each version, written by an agent from the bugs in codes. Set on the Dashboard's Released versions tab or with scripts/quality.ts.",
+  "summaries": {
+    "20.18.0": {
+      "en": "One report: AI Edit Agent showed one credit cost on the rules page and another in the dialog.",
+      "zh": "一則回報：AI Edit Agent 規則頁與對話框顯示的點數不一致。",
+      "codes": [
+        "PHA262026P0056"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.17.0": {
+      "en": "Both are about Crop: the photo rotated by accident when the frame was moved, and on a tablet in landscape the preview did not show.",
+      "zh": "兩張都是 Crop：移動裁切框時照片容易意外旋轉；平板橫向進入 Crop 後沒有顯示預覽。",
+      "codes": [
+        "PHA262026P0004",
+        "PHA262026P0034"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.16.0": {
+      "en": "One report: in Collage, a photo that had been shrunk went back to its original size when saved.",
+      "zh": "一則回報：在 Collage 縮小的照片，儲存後恢復成原本大小。",
+      "codes": [
+        "PHA262026-0404"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.13.5": {
+      "en": "One report: AI Removal in Pro+ mode showed an error on a certain photo.",
+      "zh": "一則回報：AI Removal 以 Pro+ 模式處理特定照片時出現錯誤。",
+      "codes": [
+        "PHA262026-0296"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.12.2": {
+      "en": "One report: the AI Creative Studio prompt took only 600 characters instead of 5000.",
+      "zh": "一則回報：AI Creative Studio 的提示詞上限是 600 字，而不是 5000 字。",
+      "codes": [
+        "PHA262026-0257"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.11.0": {
+      "en": "One report, from two customers: on Pixel phones the text box did not stay above the keyboard the second time it was opened.",
+      "zh": "一則回報，來自兩位客戶：在 Pixel 手機上，第二次開啟文字輸入時，輸入框沒有顯示在鍵盤上方。",
+      "codes": [
+        "PHA262026-0160"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.10.0": {
+      "en": "Both come from one customer's photo: the app crashed on entering Adjustment, and the photo's colors were wrong in the edit room.",
+      "zh": "兩張都來自同一位客戶的照片：進入 Adjustment 時 app 當機，以及照片在編輯頁的顏色不正確。",
+      "codes": [
+        "PHA262026-0114",
+        "PHA262026-0115"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    },
+    "20.9.0": {
+      "en": "One report: AI Background left the subject in the background of the new image.",
+      "zh": "一則回報：AI Background 產生圖片後，主體仍留在背景中。",
+      "codes": [
+        "PHA262026-0077"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.752Z"
+    }
+  },
+  "tags": {}
+}

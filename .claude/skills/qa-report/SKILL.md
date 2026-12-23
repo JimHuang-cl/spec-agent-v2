@@ -16,8 +16,8 @@ each eBug's workflow, so it is filed only after the tester approves the exact te
 
 **No comments on existing tickets still holds** (`ebug-tr-filer/references/spec-agent-v2-overlay.md` rule 6): a QR is the
 one sanctioned way to report results on existing eBugs, and only when the user asks for it in chat. Never add eBug
-comments, reopen tickets or edit a QR to "fix" something after saving (every save can append to every linked bug); a
-correction is a new request.
+comments, reopen tickets or edit a QR to "fix" something after saving on your own; a correction is made only when the
+user asks for it (`references/form.md` › *Correcting a filed QR*).
 
 **After a verification on a device (2026-12-10).** Once the TR's bugs were verified on a phone (and again once the
 QA Report is filed), the last step is the `whats-next` refresh of that product and platform's 「To do」 summary (one
@@ -49,8 +49,14 @@ Standard Report template (`qr_template_id`) and a team template style the script
 | Result | When | Reason on the form |
 | --- | --- | --- |
 | OK | Every path the original eBug names is fixed on this build (it does what the bug's Expect Result says), **or the scenario can no longer be completed or triggered by any means** (flow or control removed, input capped so the state cannot be reached) | `Verified OK with build (v<version.build>) on <device> / <OS>`, plus one `Note:` line when it needs one: why the scenario cannot happen any more, or a fix that is the spec's fallback |
-| Fail | Any original symptom still happens | first line `Verify Fail with build (…) on …`, then `Result:` and `Expected Result:` (one or two plain sentences each), then the evidence |
+| Fail | Any original symptom still happens, **or the build does not do what the bug's Expect Result or a comment in the bug says** (*Not as expected = Fail*, below) | first line `Verify Fail with build (…) on …`, then `Result:` and `Expected Result:` (one or two plain sentences each), then the evidence |
 | Hold | Anything not fully verified: a path not checked, a fixture missing, a run stopped | **not on the QR at all** (not in the bug rows, not in Details); the bug is left alone and stays "Not yet verified" on the TR |
+
+**Not as expected = Fail (user, 2026-12-17).** A checked bug whose result does not follow its Expect Result, or what a
+comment in the bug says it should do, is not fixed: Fail, without asking, also when only part of it is left. **One
+exception (user, 2026-12-17):** RD's note in the bug asks for the part that is left to be filed separately, and everything
+else is fixed: OK with a `Note:`, and the separate ticket is drafted in the same job (`references/verify.md` › *Not as
+expected = Fail*).
 
 Never file NotVerified on a QR. Before calling something unreachable, try every way into it (the way RD's notes name, other entry
 points, real input by hand, other tiers); "the automation can't do it" is not unreachable. A row is never held to save

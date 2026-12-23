@@ -1,0 +1,49 @@
+{
+ "steps": {
+  "logs": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:14:43.021Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:14:43.163Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:14:43.304Z"
+  },
+  "questions": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:14:43.455Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:14:43.608Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:15:50.857Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:15:51.001Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T09:15:51.142Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "To do summary of pdr android rewritten and saved 2026-12-16 (library/pdr/summary.android.json)",
+   "at": "2026-12-16T09:18:52.947Z"
+  }
+ }
+}

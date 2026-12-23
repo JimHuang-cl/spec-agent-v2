@@ -110,7 +110,8 @@ test('checkMaterial: media names outside the AT album are refused, TODO lines an
 });
 
 // ---- the recorder framework (iOS) and per-platform frameworks (2026-12-08) ----
-import { checkRecorderCode, checkRecorderTests, frameworkOf, iosLocatorOf, parseRecorderTest, recorderFile, recorderLabels, renderRecorderTest } from '../lib/at-convert.ts';
+import { checkIosPomCode, checkIosPomTests, checkScenarioCode, checkScenarioTests, iosNamesIn, iosPredicateOf, locatorNamesIn, predicateLine, renderIosPomTest, renderScenarioLocators, renderScenarioTest, scenarioHead, scenarioMethods } from '../lib/at-shapes.ts';
+import { checkRecorderCode, checkRecorderTests, codeShape, frameworkOf, iosLocatorOf, parseRecorderTest, recorderFile, recorderLabels, renderRecorderTest } from '../lib/at-convert.ts';
 
 test('the AT framework comes from product.json, else from the platform', () => {
   assert.equal(frameworkOf(null, 'android'), 'pom-chain');
@@ -170,4 +171,84 @@ test('an iOS run: taps.jsonl gives each logged press its element, and page sourc
   assert.match(actionLine(list[0], true), /⇒ AppiumBy\.ACCESSIBILITY_ID, 'tryNowButton'  \[XCUIElementTypeButton label 'Try now'\]/);
   assert.match(actionLine(list[3], true), /coordinates only/);
   const ids = knownIds([dir]); for (const id of ['tryNowButton', 'PhDM_example_1', 'btnAlbum']) assert.ok(ids.has(id), id);
+});
+
+test('every framework has a shape and a code reference; one never read on a platform is not written', () => {
+  assert.equal(frameworkOf({ at: { android: [{ framework: 'scenario' }] } }, 'android'), 'scenario');
+  assert.deepEqual(codeShape('pom-chain', 'android'), { shape: 'pom-android', reference: 'code-android.md', written: true });
+  assert.deepEqual(codeShape('recorder', 'ios'), { shape: 'recorder', reference: 'code-ios.md', written: true });
+  assert.deepEqual(codeShape('pom-chain', 'ios'), { shape: 'pom-ios', reference: 'code-pom-chain-ios.md', written: true });
+  assert.deepEqual(codeShape('scenario', 'android'), { shape: 'scenario', reference: 'code-scenario-android.md', written: true });
+  assert.equal(codeShape('scenario', 'ios').written, false);
+  assert.equal(codeShape('recorder', 'android').written, false);
+});
+
+const SHAPES_FLOW = { feature: 'ai_demo', title: 'AI Demo', scenario: { id: 'G09_01_01' }, classes: [
+  { title: 'AI Demo from shortcut', steps: [
+    { action: 'Launch AP', expect: 'Enter launcher' },
+    { action: 'Tap "AI photos"' },
+    { action: 'Tap shortcut "AI Demo"', expect: 'Intro page displays', cases: ['TC-001'] },
+    { action: 'Check the price', expect: 'Show "5"', cases: ['TC-002'] },
+    { action: 'Tap home button', expect: 'Back to launcher' }] }] };
+
+test('the iOS Page Object skeleton is the flow: suffixed classes, a chain that skips Check steps, recorded names on top', () => {
+  const py = renderIosPomTest(SHAPES_FLOW, { suffix: '_sft_ios', product: 'Demo', table: 'v3', run: 'r1', locators: [{ name: 'shortcutDemo.UILabel.title', note: 'StaticText' }] });
+  assert.match(py, /^shortcut_demo_uilabel_title = ios_predicate_\('name == "shortcutDemo\.UILabel\.title"'\)  # StaticText$/m);
+  assert.match(py, /^class Test_ai_demo_from_shortcut_sft_ios\(_AiDemoBase\):$/m);
+  assert.match(py, /depends=\['Test_ai_demo_from_shortcut_sft_ios::test_003'\]\)\n    def test_005/);   // test_004 is a Check: no link
+  const r = checkIosPomTests(py, SHAPES_FLOW, '_sft_ios');
+  assert.deepEqual(r.errors, []); assert.equal(r.empty, 5);
+  assert.ok(checkIosPomTests(py.replace('test_005', 'test_006'), SHAPES_FLOW, '_sft_ios').errors.length);
+  assert.ok(checkIosPomTests(py, SHAPES_FLOW, '').errors.some(e => e.includes('is missing')));
+});
+
+test('iOS locators are held to what was seen; Android helpers are refused', () => {
+  const file = (text: string) => [{ path: 't.py', text }], known = new Set(['shortcutDemo.UILabel.title', 'settings.UIButton.backButton']);
+  assert.deepEqual(iosNamesIn(`x = ios_predicate_('name == "a.b" OR name CONTAINS "UIButton.back"')\ny = aid_('Done')`), { whole: ['a.b', 'Done'], part: ['UIButton.back'] });
+  assert.deepEqual(checkIosPomCode(file(`a = ios_predicate_('name == "shortcutDemo.UILabel.title" OR name CONTAINS "UIButton.back"')`), known), { errors: [], warnings: [] });
+  assert.equal(checkIosPomCode(file(`a = ios_predicate_('name == "made.up"')`), known).warnings.length, 1);
+  assert.equal(checkIosPomCode(file(`a = id_('btn_ok')`), known).errors.length, 1);
+  assert.equal(iosPredicateOf({ name: '0x1234', label: 'Next' }), `ios_predicate_('label == "Next"')`);
+  assert.equal(predicateLine(`id btnNext  ⇒ AppiumBy.ACCESSIBILITY_ID, 'btnNext'`), `id btnNext  ⇒ ios_predicate_('name == "btnNext"')`);
+});
+
+const SIBLING = ['import allure', 'from pages.locator import locator as L', '', '@allure.suite("SFT Scenario GAI")', '@allure.sub_suite("G01_01_08")', '@allure.feature("AI Hairstyle")', 'class Test_SFT_Scenario_G01_01_08:',
+  '    @pytest.fixture(scope="class", autouse=True)', '    @classmethod', '    def initial(cls):', '        cls.driver = None', '        yield', '', '    # -----------------  Test Scenario 1: Template  ----------------- #', '',
+  '    @allure.story("Enter Feature")', '    def test_G01_01_08_show_intro_page(self):', '        pass', ''].join('\r\n');
+
+test('a scenario file is one method per check, under a head copied from a sibling', () => {
+  const m = scenarioMethods(SHAPES_FLOW);
+  assert.deepEqual(m.errors, []);
+  assert.deepEqual(m.methods.map(x => [x.name, x.actions.length, x.verify]), [
+    ['test_G09_01_01_ai_demo_from_shortcut_enter_launcher', 1, 'Enter launcher'],
+    ['test_G09_01_01_ai_demo_from_shortcut_intro_page_displays', 2, 'Intro page displays'],
+    ['test_G09_01_01_ai_demo_from_shortcut_price', 0, 'Check the price → Show "5"'],
+    ['test_G09_01_01_ai_demo_from_shortcut_back_to_launcher', 1, 'Back to launcher']]);
+  const head = scenarioHead(SIBLING, SHAPES_FLOW, 'Test_SFT_Scenario_{id}')!;
+  assert.match(head, /@allure\.sub_suite\("G09_01_01"\)\n@allure\.feature\("AI Demo"\)\nclass Test_SFT_Scenario_G09_01_01:/);
+  assert.ok(head.endsWith('        yield') && !head.includes('Test Scenario 1'));
+  const py = renderScenarioTest(SHAPES_FLOW, head, '\r\n');
+  assert.ok(py.includes('\r\n') && !/[^\r]\n/.test(py));
+  const r = checkScenarioTests(py, SHAPES_FLOW, 'Test_SFT_Scenario_{id}');
+  assert.deepEqual(r.errors, []); assert.equal(r.empty, 4); assert.equal(r.steps, 4);
+  const filled = py.replace('            # [Verify] Enter launcher\r\n            result = None  # TODO: implement', '            # [Verify] Enter launcher (the home button shows)\r\n            result = self.main.is_exist(L.main.main_ui.home)');
+  assert.equal(checkScenarioTests(filled, SHAPES_FLOW, 'Test_SFT_Scenario_{id}').empty, 3);
+  assert.ok(checkScenarioTests(py.replace('  # AI Generated', ''), SHAPES_FLOW, 'Test_SFT_Scenario_{id}').errors.some(e => e.includes('AI Generated')));
+  assert.ok(checkScenarioTests(py.replace('# [Action] Tap "AI photos"', '# [Action] Tap "AI videos"'), SHAPES_FLOW, 'Test_SFT_Scenario_{id}').errors.some(e => e.includes('[Action]')));
+});
+
+test('a scenario flow that cannot become methods says why', () => {
+  const twice = { ...SHAPES_FLOW, classes: [{ title: 'A', steps: [{ action: 'Launch AP', expect: 'Enter launcher' }, { action: 'Tap back', expect: 'Enter launcher' }, { action: 'Tap x' }] }] };
+  const e = scenarioMethods(twice).errors;
+  assert.ok(e.some(x => x.includes('both become')) && e.some(x => x.includes('no expected result')));
+  assert.ok(scenarioMethods({ ...SHAPES_FLOW, scenario: undefined }).errors.some(x => x.includes('scenario.id')));
+});
+
+test('scenario locators: new ones in their own file, L names defined somewhere', () => {
+  const loc = renderScenarioLocators(SHAPES_FLOW, [{ id: 'generateBtn', note: "TextView, 'Generate'" }]);
+  assert.match(loc, /^class AiDemo:\n    generate_btn = id\('generateBtn'\)  # TextView, 'Generate'$/m);
+  assert.deepEqual(locatorNamesIn(loc), ['generate_btn']);
+  const files = [{ path: 'x/pages/locator/_new_ai_demo.py', text: loc }, { path: 'x/SFT/test.py', text: 'self.edit.click(L.edit.ai_demo.generate_btn)\nself.edit.click(L.main.main_ui.home)\nself.edit.click(L.edit.ai_demo.nope)' }];
+  assert.equal(checkScenarioCode(files, new Set(['generateBtn']), new Set(['home'])).errors.length, 1);
+  assert.equal(checkScenarioCode(files, new Set(), null).warnings.length, 2);   // the id nothing showed, and L names not checked
 });

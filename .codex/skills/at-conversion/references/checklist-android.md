@@ -76,3 +76,43 @@ Every class starts with `Launch AP → Enter launcher` (the AT fixture relaunche
 that works in the editor uses the AT repo's fixed four steps, word for word:
 `Launch AP → Enter launcher`, `Tap "New Project" button → Enter media picker`, `Select a video → Video selected`,
 `Tap "Next" button → Enter timeline`.
+
+## A scenario suite (`scenario` framework)
+
+Read from such a suite on 2026-12-15 (its own `sft-step-to-testcase` guide). The team's input is not a sheet but a
+**flat step list**, one line per step, each starting `[Action]` or `[Verify]`, kept as a comment block in the test
+file or handed over in chat:
+
+```
+[Action] Launch AP
+[Action] Tap "AI photos"
+[Action] Tap "AI hairstyle"
+[Verify] Intro page displays
+[Action] Tap "Generate"
+[Verify] Go to artwork
+[Verify] Thumbnail during generation shows "busy"
+```
+
+One test method is every `[Action]` since the previous `[Verify]` plus that `[Verify]`; consecutive `[Verify]`
+lines are a method each. The checklist is that list in rows:
+
+| The checklist | The suite |
+|---|---|
+| a section: one continuous walk | one scenario block (`# ----- Test Scenario N: <section> -----`), one `@allure.story` |
+| a row with an action and an expected result | `[Action] <action>` then `[Verify] <expected result>`: one method |
+| a row with an action and no expected result | `[Action] <action>`, carried into the next method |
+| a `Check …` row | `[Verify] <what is checked> <expected result>`: a method with no action of its own |
+| Note: the spec agent v2 cases | a `# Cases: …` comment in the method |
+
+- **No team sheet was given for such a suite**: `checklist.xlsx` uses the sheet layout above, and `checklist.txt`
+  the outline; `at.ts code` writes the `[Action]` / `[Verify]` lines from the rows (`code-scenario-android.md`).
+- **`flow.json` carries two things more for such a suite**: `"scenario": { "id", "suite", "sibling" }` beside
+  `feature` (which scenario file this is), and a `"title"` on every step that ends a method: the 2–4 word Title Case
+  label the suite names the method after (`Select Tab`, `Info Button`, `Generate`). Neither shows in the sheet.
+- **Every row that matters ends in a check**: a row without an expected result makes no method of its own, so give
+  each action the screen or state it must reach (`Enter …`, `… is selected`, `… dialog pops up`).
+- UI names in double quotes; an expected result is a short positive statement a script can read (`Intro page
+  displays`, `Male styles are listed`, `"5s" "10s" "15s" duration are listed`), since the assert message is its
+  negation.
+- Methods of a block share the app's state and nothing skips after a failure, so a section may be long; start a new
+  section where the walk restarts from the Launcher.

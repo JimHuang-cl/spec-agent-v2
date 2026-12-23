@@ -1,0 +1,20 @@
+# TC-087/090/093. A55, English Reel Creator Home at top to Cover Story after playback controls. $1 = evidence prefix.
+id iv_tutorial
+wait 1
+expect What is Reel Creator
+shot $1help
+id iv_close
+wait 1
+tap 201 1380
+wait 3
+expect Cover Story
+tap 518 926
+shot $1pause
+tap 520 926
+wait 1
+shot $1resume
+fingerdrag 100 2143 800 2143 12
+tap 959 1843
+shot $1mute
+tap 959 1843
+shot $1sound

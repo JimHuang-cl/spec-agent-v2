@@ -1,0 +1,18 @@
+[
+ {
+  "bug": "DRI261900P0008",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "16.9.0.190130"
+  ],
+  "resolve": {
+   "RootCause": "16.8.6 ships C2PA metadata only and the AI badge comes in a later version, but Menu > Settings still offered the switch, and turning it off would badge exports",
+   "Solution": "Leave the Remove AIGC Watermark row out of the settings section and add AIGCWatermarkSetting.isBadgeEnabled (false), so shouldEmbedWatermark stays false even when an earlier test build stored the switch off; badge tests open the gate, and new tests cover the missing row and the ignored stored value",
+   "Function": "none",
+   "Changeset": "PR: https://github.com/CyberLink-Team/df-ios-product-powerdirectorios/pull/3365"
+  },
+  "resolveCount": 1,
+  "comments": []
+ }
+]

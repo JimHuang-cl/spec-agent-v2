@@ -1,0 +1,13 @@
+Checked on 17.0.0.2612151 (Sony Xperia 10 III XQ-BT52 / Android 12): still reproduces. The strip does not fill within ~1 s and shows no loading state; it stays plain white.
+
+Each clip was opened for the first time (no cached thumbnails). Times are from the tap, approximate:
+- Add Media from Launcher, 8:00 1080p (2 clips): first thumbnail 2.2 - 2.5 s, strip full 7.5 - 8.2 s
+- Add Media from AI Magic, 8:00 1080p (2 clips): first thumbnail 2 - 3 s, strip full 7.2 - 7.4 s
+- Add Media from AI Magic, 12:30 1080p (1 clip): first thumbnail 2.1 s, strip full 6.7 s
+- Editor: New Project > 8:00 1080p clip > Enhance > AI Video Enhance, opened soon after the clip was added (2 clips): strip stays empty for about 95 s and 124 s, then fills
+- Reopening a clip: full at once
+
+Notes:
+- The original times (about 3.2 s full from Add Media, 0.7 s from the editor) were measured on a Samsung A53, so they are not a direct before / after comparison with this phone.
+- The phone was warm in most runs. After cooling down, the Launcher result was the same (2.5 s / 8.2 s).
+- Also seen once in 5 first opens from Add Media without screen recording: the first thumbnail was black although the video starts with colour bars, and it stayed black after reopening.

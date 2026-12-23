@@ -1,0 +1,59 @@
+{
+  "feature": "phd/my-ai-artwork-category-list",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 4,
+  "order_from": "2026-11-11-r1",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Entry and tab bar",
+      "result": "Pass",
+      "run": "2026-11-11-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-006",
+      "priority": "P1",
+      "section": "All categories sheet",
+      "result": "Pass",
+      "run": "2026-11-11-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-007",
+      "priority": "P1",
+      "section": "All categories sheet",
+      "result": "Pass",
+      "run": "2026-11-11-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-013",
+      "priority": "P1",
+      "section": "Choosing a category",
+      "result": "Pass",
+      "run": "2026-11-11-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-014",
+      "priority": "P1",
+      "section": "Choosing a category",
+      "result": "Pass",
+      "run": "2026-11-11-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    }
+  ],
+  "not_ready": []
+}

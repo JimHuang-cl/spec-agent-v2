@@ -1,0 +1,19 @@
+DRA262612P0137	Only a Home row's first card plays; other cards stay on their cover	TC-013
+DRA262612P0083	No panel / counter / Next at 0 picks	TC-027, TC-033
+DRA262612P0090	Panel reads 「N clips selected」, no (n/max)	TC-028, TC-029
+DRA262612P0089	Q-11 Unsupported-file conditions undefined	TC-034
+DRA262612P0111	Q-11 No 「Unsupported File Format」 label on a refused file	TC-034
+DRA262612P0115	Q-17 Language reads 「English (United States)」	TC-047
+DRA262612P0093	New task card shows 「Retry」 before 「Processing…」	TC-056, TC-084, TC-094
+DRA262612P0189	「Photos & Videos」 task card shows no time left and an empty bar	TC-062
+DRA262612P0097	「Share to」 lacks IG Reels / Instagram	TC-072, TC-076
+DRA262612P0099	Send Feedback attaches no result screenshot	TC-079
+DRA262612P0190	「Photos & Videos」 reel over the 5 min limit (749.8 s average in R5)	TC-080
+DRA262612P0087	Q-19 「Photos & Videos」 templates need 10 files (NAB)	TC-081
+DRA262612P0081	AI Magic card still reads 「Cinematic Reel Creator」	TC-082
+DRA262612P0088	Q-21 Reel Creator first-layer on Photo / PIP Photo toolbars, not under Effects	TC-089, TC-092
+DRA262612P0191	Editor returns at 00:09 of 00:05 after a Reel Creator reel	TC-088, TC-091, TC-094
+# 2026-12-15 ecl_query.py dedupe, product 「PowerDirector Mobile for Android」: 215 candidates searched for each entry, 89 open on 17.0.0, all read by title against ISS-RCAT5-01 and ISS-RCAT5-02. No duplicate.
+# ISS-RCAT5-01: DRA262612P0136 (example video plays on the preview page) and DRA262612P0086 (＋ cell at the limit, Close) share only 「preview page」; DRA262612P0095 (Close, leaving Recent Task during upload) is about the upload after Recent Task opens. Not duplicates.
+# ISS-RCAT5-02: DRA262612P0098 (Back from Add Text / Edit Music goes to Recent Task) is another Back path; DRA262612P0119 is the banner's icon and spacing. R6's unfiled ISS-RCAT6-02 is a background push that closes the result. Not duplicates.
+# O-6 (Memory Quest ApplyFail, View Details shows only Need Help?) is R6's unfiled draft ISS-RCAT6-01 on the A53; not drafted twice.

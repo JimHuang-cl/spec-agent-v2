@@ -1,0 +1,20 @@
+# A55 Memory Quest picker, Text to Image album. $1 evidence prefix. TC-052–055,080.
+expect "Text to Im"
+tap 198 760
+tap 540 760
+tap 880 760
+tap 198 1100
+tap 540 1100
+tap 198 1440
+shot $1-six
+tap 198 1760
+tap 540 1760
+tap 880 1760
+expect "9/40 files"
+drag 550 1650 550 650 480
+wait 1
+tap 540 900
+expect "10/40 files"
+id mediaPickerStoryboardOK
+waitfor Generate
+shot $1-ready

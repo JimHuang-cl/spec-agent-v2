@@ -1,0 +1,9 @@
+# TC-088/091/094 A53 after the newest top card shows View, unchanged normal notice height. $1 evidence prefix.
+expect View
+record start
+tap 915 665
+wait 3
+shot $1loading
+wait 8
+shot $1opened
+record stop $1-view

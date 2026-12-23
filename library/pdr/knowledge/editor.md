@@ -42,7 +42,7 @@ Check project lists after AI results and empty projects.
 
 ## KP-075 The full-screen hint covers the first Play of each project
 - kind: quirk · platform: android · use: run · tags: editor, preview, hint
-- source: AIGC Watermark Android run 2026-11-17-r1-full O-26; AIGC Watermark Android run 2026-11-23-r2-changed TC-060; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-088 · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: AIGC Watermark Android run 2026-11-17-r1-full O-26; AIGC Watermark Android run 2026-11-23-r2-changed TC-060; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-088; AIGC Watermark Android run 2026-12-18-r7-full O-8 · verified: 17.0.0 build 2612161 (2026-12-19)
 
 Every time a project opens, its first Play shows 「Double tap on preview to watch your video at full screen.」 while
 playback runs behind it. Close it with X (「Don't show again」 left unticked), seek to 0:00 and play again before
@@ -64,7 +64,7 @@ in the preview and the export; likely EXIF orientation. Use portrait photos with
 
 ## KP-112 AI tools started from the editor leave the timeline alone
 - kind: fact · platform: android · use: analysis, run · tags: editor, entry-point, timeline, ai-task
-- source: AIGC Watermark Android run 2026-11-26-e1-entries O-12 (inbox I-007, I-011, I-014); Recent Task Model Info Android run 2026-11-26-r1-full O-13 (inbox I-029); AIGC Watermark Android run 2026-12-01-r5-full (inbox I-047, I-048, I-049, I-050); Reel Creator Opus Android run 2026-12-04-r1-full TC-090 – TC-097; Reel Creator Opus Android run 2026-12-09-r2-full TC-090, TC-092, TC-095, TC-098; Reel Creator Opus Android run 2026-12-10-r3-full TC-090 – TC-098; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-086 – TC-094 · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: AIGC Watermark Android run 2026-11-26-e1-entries O-12 (inbox I-007, I-011, I-014); Recent Task Model Info Android run 2026-11-26-r1-full O-13 (inbox I-029); AIGC Watermark Android run 2026-12-01-r5-full (inbox I-047, I-048, I-049, I-050); Reel Creator Opus Android run 2026-12-04-r1-full TC-090 – TC-097; Reel Creator Opus Android run 2026-12-09-r2-full TC-090, TC-092, TC-095, TC-098; Reel Creator Opus Android run 2026-12-10-r3-full TC-090 – TC-098; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-086 – TC-094; Reel Creator AI Transition Android run 2026-12-14-r3-full O-9, TC-088 – TC-094; Reel Creator AI Transition Android run 2026-12-15-r5-full TC-088, TC-091, TC-094; Reel Creator AI Transition Android run 2026-12-16-r7-full TC-086 – TC-094; Reel Creator Opus Android run 2026-12-16-r4-full TC-090 – TC-098 (Reel Creator); Reel Creator Opus Android run 2026-12-15-r4-full · verified: 17.0.0 build 2612151 (2026-12-16)
 
 From the editor, Generate in AI Anime Video, Talking Avatar, AI Art, Text to Image, Cinematic Reel Creator or Video
 Edit by Chat goes to the tool's task list or result; results land there and in My Artwork, and Back returns to the
@@ -102,7 +102,7 @@ to Speech `TextToSpeechCloud/Cache/1_<ms>.mp3`, AI Voice Changer `AIAudioTools/<
 
 ## KP-171 Editor promotion entries do not take the selected clip
 - kind: decision · platform: android · use: analysis, run, ebug · tags: entry-point, editor, video-edit-by-chat, cinematic-reel
-- source: eCL DRA262611P0342 Cancelled (read 2026-12-02); AIGC Watermark Android run 2026-12-01-r5-full O-21 (inbox I-047, I-048); Reel Creator Opus Android run 2026-12-04-r1-full TC-093, TC-096 (Reel Creator); Reel Creator Opus Android run 2026-12-09-r2-full TC-093, TC-096; Reel Creator Opus Android run 2026-12-10-r3-full TC-093, TC-096; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-089 – TC-094 · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: eCL DRA262611P0342 Cancelled (read 2026-12-02); AIGC Watermark Android run 2026-12-01-r5-full O-21 (inbox I-047, I-048); Reel Creator Opus Android run 2026-12-04-r1-full TC-093, TC-096 (Reel Creator); Reel Creator Opus Android run 2026-12-09-r2-full TC-093, TC-096; Reel Creator Opus Android run 2026-12-10-r3-full TC-093, TC-096; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-089 – TC-094, Reel Creator AI Transition Android run 2026-12-14-r4-full TC-089, TC-092; Reel Creator AI Transition Android run 2026-12-15-r5-full TC-089, TC-092; Reel Creator AI Transition Android run 2026-12-16-r7-full TC-089, TC-092; Reel Creator Opus Android run 2026-12-15-r4-full · verified: 17.0.0 build 2612101 (2026-12-16)
 
 The clip-toolbar entries of Video Edit by Chat and Cinematic Reel Creator are promotion entry points only: they open the
 tool as from the Launcher and leave the selected clip and timeline alone. Expected, not a bug.
@@ -124,32 +124,52 @@ Full Edit adds more, KF-022).
 
 ## KP-217 AI Style Transfer and AI Voice Changer in the iOS editor
 - kind: fact · platform: ios · use: analysis · tags: style-transfer, voice-changer, editor, credits
-- source: AIGC Watermark iOS run 2026-12-09-r2-full O-27, O-29, O-30, O-35 (inbox I-094, I-139, I-142, I-149) · verified: 16.8.6 build 190051 (2026-12-10)
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-27, O-29, O-30, O-35 (inbox I-094, I-139, I-142, I-149); AIGC Watermark iOS recheck 2026-12-10 (runs/2026-12-10-recheck; inbox I-165, I-168; filed DRI261900P0006); AIGC Watermark iOS run 2026-12-17-r3-full O-18, O-19, TC-258 – TC-305 (inbox I-344, I-349) · verified: 16.9.0 build 190163 (2026-12-18)
 
 Photo / PIP photo › Portrait › AI Style Transfer opens on the AI Anime tab (Trending, AI Anime, AI Cartoon, AI Sketch,
 Body Effects); the Launcher's AI Cartoon / AI Sketch open the same panel on a new project (AI Sketch after a tips
-page). A style task that times out (-1001) ends with no message and the photo unchanged. Global › Audio lists AI Voice
+page). A style task whose `getSessionStatus` fails during 「Working our magic...」 (-1001 timeout, -1009 offline; 3 of 3
+with Wi-Fi off 5–8 s) stops polling and closes with no message, the photo unchanged and no style selected; offline at
+the tap instead shows 「Server error / No connection available」 (OK). On a stable network a style applies in 10–60 s. Global › Audio lists AI Voice
 Changer (and the denoise tools) only while the playhead is on a clip and works on that main clip. Both are free.
+On 16.9.0 (190163) each style first runs an image moderation session (~5 s, twice ~2.2 min; KP-279), then the ani
+session with `consumeTaskId=nil`. An applied style shows a 「Report」 ⓘ (`rendererViewController.UIButton.report`) that
+opens Send Feedback › AI Issues (「AI Style Transfer」 prefilled; ‹ asks 「Are you sure you want to leave?…」): never submit it.
 
 ## KP-227 New iOS projects can come with an audio track nobody added
 - kind: quirk · platform: ios · use: run · tags: editor, project, audio
-- source: AIGC Watermark iOS run 2026-12-09-r2-full O-30, O-35 · verified: 16.8.6 build 190051 (2026-12-10)
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-30, O-35; AIGC Watermark iOS run 2026-12-17-r3-full TC-282 – TC-297 · verified: 16.9.0 build 190163 (2026-12-18)
 
 In R2-l and R2-h every New Project › <video> came with a non-AI audio 「<video>(2)」 on music track 1 (after an
 earlier Extract Audio? not isolated). Check the tracks before judging an export's audio or label.
+On 16.9.0 every new project came with the extracted speech of IMG_2862 (「IMG_2862(3)(n)」) on music track 1.
 
 ## KP-231 Android's Overlay asks Photo or Video first
 - kind: fact · platform: android · use: run · tags: editor, overlay, pip, add-media
-- source: Reel Creator Opus Android run 2026-12-10-r3-full R3-e TC-090 (recipes/make-editor-project.steps fixed; inbox I-170) · verified: 17.0.0 build 2612041 (2026-12-10)
+- source: Reel Creator Opus Android run 2026-12-10-r3-full R3-e TC-090 (recipes/make-editor-project.steps fixed; inbox I-170); Reel Creator AI Transition Android 2026-12-15-r6-full TC-086 · verified: 17.0.0 build 2612101 (2026-12-15)
 
 On 17.0.0 the editor's Global toolbar 「Overlay」 first opens a small Photo / Video chooser above the toolbar, then Add
 Media for that kind. Scripts that add an overlay wait for the chooser.
 
 ## KP-245 A generating Reel Creator round trip leaves the editor's time past the project end
 - kind: quirk · platform: android · use: run, ebug · tags: editor, entry-point, playhead, timeline, reel-creator
-- source: Reel Creator Opus KF-030 (Opus run 2026-12-10-r3-full R3-e O-8, TC-090 – TC-098; inbox I-170); Reel Creator AI Transition Android run 2026-12-11-r2-full O-6, TC-088, TC-091, TC-094 (inbox I-192) · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: Reel Creator Opus KF-030 (Opus run 2026-12-10-r3-full R3-e O-8, TC-090 – TC-098; inbox I-170); Reel Creator AI Transition Android run 2026-12-11-r2-full O-6, TC-088, TC-091, TC-094 (inbox I-192); Reel Creator Opus Android run 2026-12-15-r4-full R4-e TC-088 – TC-097 (inbox I-289) · verified: 17.0.0 build 2612101 (2026-12-11)
+- status: superseded by KP-247
 
 After an editor entry (Global AI Magic, Photo / PIP Photo first-layer button) whose Reel Creator visit generated and
 viewed a reel, Back to the editor shows the time past where it should be: 00:04/00:05 (Opus, 0:04 reel), 00:10/00:05 and
 00:07/00:05 (0:10 Travel Recap), playhead drawn after the clips; Play restarts at 00:00. Clips, selection and Undo are
 unchanged (KP-112 holds); without a generation the time stays inside the project. 3 of 3 on 2612101.
+
+## KP-247 Before 2612151 a generating Reel Creator round trip moved the editor's time to the project end or past it
+- kind: quirk · platform: android · use: run, ebug · tags: editor, entry-point, playhead, timeline, reel-creator
+- source: supersedes KP-245 (Opus run 2026-12-10-r3-full R3-e O-8; Reel Creator AI Transition Android run 2026-12-11-r2-full O-6; filed DRA262612P0191); Reel Creator AI Transition Android run 2026-12-14-r3-full O-9, TC-088, TC-091, TC-094 (inbox I-223); Reel Creator AI Transition Android run 2026-12-15-r5-full TC-088, TC-091, TC-094; Reel Creator AI Transition Android 2026-12-15-r6-full TC-088, TC-091, TC-094; Reel Creator AI Transition Android run 2026-12-16-r7-full O-9, TC-088, TC-091, TC-094 (inbox I-262); Reel Creator Opus Android run 2026-12-16-r4-full O-19, TC-092, TC-095, TC-098 (inbox I-264); Reel Creator Opus Android run 2026-12-16-r5-full O-13, TC-098 · verified: 17.0.0 build 2612151 (2026-12-16)
+
+After an editor entry (Global AI Magic, Photo / PIP Photo first-layer button) whose Reel Creator visit generated and
+viewed a reel, Back to the editor no longer shows the time it had (00:00): R2 read 00:07–00:10/00:05 (past the end,
+0:10 Travel Recap; 00:04/00:05 with an 0:04 Opus reel), R3 on the same build read 00:05/00:05 (at the end) 3 of 3.
+R6 and R7 on A55 showed 00:10/00:05 on all three returns each. Where it lands varies; that it moves does not. Clips, selection and Undo are unchanged (KP-112); without a generation
+the time stays put. Judge the time only as "moved from 00:00", not by a fixed value.
+Gone on 2612151 (DRA262612P0191 fixed): the time stayed 00:00/00:05 on 3 of 3 returns (Global, Photo, PIP Photo; A53). A
+moved time there is a defect again.
+Still gone in R5 (3 of 3 returns).

@@ -1,13 +1,16 @@
 {
   "name": "PowerDirector",
   "ios": {
+    "kc_project": "powerdirector_mobile",
     "bundle_id": "com.cyberlink.ios.powerdirector",
     "testflight_name": "PowerDirector",
     "ecl_product": "PowerDirector Mobile for iOS",
     "short_prefix": "PDR-I",
-    "qr_prefix": "PDR-i"
+    "qr_prefix": "PDR-i",
+    "qr_template_id": 19038
   },
   "android": {
+    "kc_project": "powerdirector_mobile",
     "package": "com.cyberlink.powerdirector.DRA140225_01",
     "ecl_product": "PowerDirector Mobile for Android",
     "short_prefix": "PDR-A",
@@ -200,7 +203,8 @@
     ]
   },
   "at": {
-    "_note": "The product's own AT suite (user, 2026-11-27): every case already automated, one section of its own on the Dashboard's Regression (AT) tab (lib/at-results.ts), apart from the versions (user, 2026-12-03). Only SFT is shown (user, 2026-12-03: BFT and other jobs are left out): SFT runs the whole AT-PDRA pytest suite on each TR's build and reports it to ReportPortal (project pdra) launch 「SFT」, read with this computer's token (config/at-credentials.json), else the console's pytest summary; a converted feature's tests are one top-level folder of that launch (its at.json: \"folder\").",
+    "results_owner": { "_note": "Who looks after the AT code's run results on each platform (user, 2026-12-17): on the Dashboard's To do tab an AT step about what the code's runs show (failed or skipped tests of a build) is theirs, not the table's owners' (lib/summary.ts atResultsOwner; whats-next/SKILL.md).", "android": "Allen", "ios": "Angol" },
+    "_note": "The product's own AT suite (user, 2026-11-27): every case already automated, one section of its own on the Dashboard's Regression (AT) tab (lib/at-results.ts), apart from the versions (user, 2026-12-03). Only SFT is shown (user, 2026-12-03: BFT and other jobs are left out): SFT runs the whole AT-PDRA pytest suite on each TR's build and reports it to ReportPortal (project pdra) launch 「SFT」, read with this computer's token (config/at-credentials.json), else the console's pytest summary; a converted feature's tests are one top-level folder of that launch (its at.json: \"folder\"). iOS (user, 2026-12-15): the Page Object suite AT-PDRi, read from the checkout the user pointed to (BiaggiLi-cl/AT_PDRi at 2de7025, 2026-10-07); the at-conversion skill writes PowerDirector iOS tests in its shape (references/code-pom-chain-ios.md, library/pdr/profile/at-conversion.ios.md). at.material below is the Android phones' album; the iPhone's album of the same name holds other files (at.ios[0].material).",
     "android": [
       {
         "id": "core",
@@ -213,6 +217,103 @@
           "launch": "SFT"
         },
         "_setup": "From the AT coordinator's answers (2026-12-07): the checkout is rdqe-android-autotest-pdrm on main; SFT runs `python -m pytest -m \"not perf\" tests --ignore=tests/demo_video --ignore=tests/i2v_order` with --udid=auto (the first phone adb lists; the Jenkins agent PDRA uses an A54), so a new tests/<folder>/test_<folder>.py and src/pages/<feature>_page.py need no registration. The album is picked by its folder name: on the A54 R5CW31G76ST it is /sdcard/00PDRa_Testing_Material, on the Pixel 10 58221FDCR003BJ /sdcard/DCIM/00PDRa_Testing_Material; it is copied by hand (no script). The launch flow turns Display file name in library on except for skip_relaunch classes. pytest-dependency (0.6.x) is installed but not in requirements.txt; reset_app, relaunch_if_prev_failed, skip_relaunch and perf are registered in pytest.ini. The four converted features already have an older copy in the AT repo (commits b0817e7, b89b7bf) that this repo's code replaces."
+      }
+    ],
+    "ios": [
+      {
+        "id": "sft",
+        "name": "iOS SFT / BFT suite (AT-PDRi)",
+        "framework": "pom-chain",
+        "repo": "https://github.com/BiaggiLi-cl/AT_PDRi",
+        "read": {
+          "commit": "2de7025",
+          "committed": "2026-10-07",
+          "on": "2026-12-15"
+        },
+        "tests": "tests/new_sft_ios",
+        "class_suffix": "_sft_ios",
+        "sequence": {
+          "digits": 2,
+          "last": 19,
+          "_note": "File names are test_<2-digit sequence>_<feature>_ios.py, one file per feature; 19 was the last feature at 2de7025 and test_99 is the suite's teardown (clears My Artwork), so a new feature is test_20. tests/new_bft_ios/ (test_00 … test_27) is the BFT suite: one basic walk per feature, the place the SFT tests take their first locators from."
+        },
+        "phone": {
+          "model": "iPhone 17 Air",
+          "os": "iOS 26.1",
+          "device": "iphone17Air",
+          "_note": "config/capabilities.json › ios.devices names six phones (iphone17Air, iphone11, iphoneXR, iphoneX, iphoneXSMax, iphone12_mini); the README's runs and the tests' live notes are on the iPhone 17 Air. The phone is signed in to a Pro+ account with AI credits, TestFlight is installed, and Preferences › File Name in Media Library is on (test_01 turns it on in a full run)."
+        },
+        "run": "PLATFORM=ios pytest ./tests/new_sft_ios/<file> --device=iphone17Air",
+        "results": {
+          "_note": "Allure in the checkout (allure/, archived per run). Jenkins runs `pytest -m \"not perf\" tests` on the agent PDRA and reports to ReportPortal project pdra, launch SFT (pipeline.groovy, pytest.ini): the same project and launch name as the Android suite. Not read by the Dashboard: no job address was given for the iOS suite (ask before linking results)."
+        },
+        "material": {
+          "album": "00PDRa_Testing_Material",
+          "read": "2026-12-15",
+          "_note": "The iPhone's album has the Android album's name but not its files. Listed here: only the files the repo itself says are on the phone (src/core/file_names.py and the tests' own notes, read off the picker 2026-09-02 / 09-03 and 2026-09-15); the album was not read on the phone, so a file not listed may still be there, and photo_9_16.jpg, 9_16.jpg, photo_16_9.jpg and hdr.jpg are named by file_names.py without a note that they are on the iPhone. video_9_16.mp4, video_16_9.mp4, stt_eng.mp4 and speech_noise_1.mp4 are NOT on it (file_names.py). Media cells are picked by file name, case-insensitively (the picker shows mp4.MP4, slow_motion.MP4).",
+          "files": [
+            {
+              "name": "ai_source.mov",
+              "seconds": 4.442,
+              "note": "9:16, has audio: the suite's default source video"
+            },
+            {
+              "name": "mov.MOV",
+              "seconds": 61,
+              "note": "16:9"
+            },
+            {
+              "name": "slow_motion.MP4",
+              "seconds": 119,
+              "note": "16:9, no audio"
+            },
+            {
+              "name": "mp4.MP4",
+              "seconds": 131,
+              "note": "16:9"
+            },
+            {
+              "name": "TWS_Soure.mp4",
+              "seconds": 5.767,
+              "size_px": "1080x1920",
+              "note": "added 2026-09-03; the shortest clip AI Video Upscaler accepts"
+            },
+            {
+              "name": "Cardi B Court_Soure.mp4",
+              "seconds": 6.215,
+              "size_px": "1920x1080",
+              "note": "added 2026-09-03"
+            },
+            {
+              "name": "醉酒舞_Soure.mp4",
+              "seconds": 9.867,
+              "size_px": "1168x1776",
+              "note": "added 2026-09-03; refused by AI Video Upscaler"
+            },
+            {
+              "name": "jpg.jpg"
+            },
+            {
+              "name": "bmp.bmp"
+            },
+            {
+              "name": "png.png"
+            },
+            {
+              "name": "gif.gif"
+            },
+            {
+              "name": "test_face.jpeg",
+              "note": "a face: the portrait features' source"
+            },
+            {
+              "name": "test_full_body.jpeg"
+            }
+          ]
+        },
+        "build": {
+          "_note": "test_00 of each suite reinstalls the app from TestFlight (--app-version / --build-number); a conversion installs nothing, and the spec agent v2 never reinstalls the app on the QA iPhone (profile/preferences.md)."
+        }
       }
     ],
     "material": {
@@ -657,5 +758,42 @@
     "stop": [
       "Pool"
     ]
+  },
+  "cs": {
+    "_note": "Customer support on the Dashboard's Released versions tab (user, 2026-12-21). reports: the weekly reports the customer-support team mails, found by subject and read by an agent (cs-report skill, scripts/cs.ts); unit is what the report counts. suggestions: the team's suggestion sheet, shared by link and read by scripts/cs.ts <product> sheet.",
+    "reports": [
+      {
+        "id": "mobile-weekly",
+        "subject": "[PDRM] Weekly Report",
+        "platforms": [
+          "android",
+          "ios"
+        ],
+        "unit": "tickets"
+      },
+      {
+        "id": "desktop-weekly",
+        "subject": "PDR365, PHD365 & MyEdit Product Summary",
+        "platforms": [
+          "pc",
+          "mac"
+        ],
+        "unit": "inquiries"
+      }
+    ],
+    "suggestions": {
+      "sheet_id": "1isB7e19sWB3rjwi3cdm3S5KaXG2eRCRmddRo53IG5xA",
+      "gid": "1366824024",
+      "platforms": [
+        "pc",
+        "mac"
+      ],
+      "url": "https://docs.google.com/spreadsheets/d/1isB7e19sWB3rjwi3cdm3S5KaXG2eRCRmddRo53IG5xA/edit?gid=1366824024"
+    }
+  },
+  "jira": {
+    "_note": "Jira project per platform, read for who holds a roadmap item when a To do step needs a PM or RD name (whats-next/SKILL.md, Names from Jira).",
+    "android": "PDRA",
+    "ios": "PDRIOS"
   }
 }

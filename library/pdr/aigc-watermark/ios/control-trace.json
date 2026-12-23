@@ -21,8 +21,8 @@
         "K-5bbee1"
       ],
       "app": [],
-      "press": "TC-005",
-      "how": "manual"
+      "press": "n/a: the 「Remove AIGC Watermark」 switch and its ⓘ sheet are not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-2a1c7d",
@@ -215,8 +215,8 @@
         "K-54a686"
       ],
       "app": [],
-      "press": "TC-004, TC-005",
-      "how": "manual"
+      "press": "n/a: the 「Remove AIGC Watermark」 switch and its ⓘ sheet are not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-5d5610",
@@ -278,8 +278,8 @@
         "K-eb56f3"
       ],
       "app": [],
-      "press": "TC-006, TC-085, TC-086",
-      "how": "manual"
+      "press": "n/a: the 「Remove AIGC Watermark」 switch and its ⓘ sheet are not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-31d4e1",
@@ -320,8 +320,8 @@
         "K-2209f0"
       ],
       "app": [],
-      "press": "TC-127",
-      "how": "manual"
+      "press": "n/a: the visible watermark (AI label, 「AIGC Watermark」 dialogs) is not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-775d65",
@@ -383,8 +383,8 @@
         "K-43df5a"
       ],
       "app": [],
-      "press": "TC-126",
-      "how": "manual"
+      "press": "n/a: the visible watermark (AI label, 「AIGC Watermark」 dialogs) is not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "C-5b036e",
@@ -431,7 +431,7 @@
         "K-763605"
       ],
       "app": [],
-      "press": "TC-055, TC-056, TC-084, TC-064, TC-126",
+      "press": "TC-056, TC-064",
       "how": "manual"
     },
     {
@@ -544,8 +544,8 @@
         "K-f864c7"
       ],
       "app": [],
-      "press": "TC-005",
-      "how": "manual"
+      "press": "n/a: the 「Remove AIGC Watermark」 switch and its ⓘ sheet are not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-2fa49e",
@@ -817,8 +817,8 @@
         "K-2037c5"
       ],
       "app": [],
-      "press": "TC-004, TC-005",
-      "how": "manual"
+      "press": "n/a: the 「Remove AIGC Watermark」 switch and its ⓘ sheet are not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-2cf37b",
@@ -881,8 +881,8 @@
         "K-442e01"
       ],
       "app": [],
-      "press": "TC-006, TC-085, TC-086",
-      "how": "manual"
+      "press": "n/a: the 「Remove AIGC Watermark」 switch and its ⓘ sheet are not part of iOS testing (REQ-060)",
+      "how": "n/a"
     },
     {
       "group": "K-f9622f",

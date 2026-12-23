@@ -7,9 +7,9 @@
 //   tokens.jsonl: one line per assistant message (id, time, model, token counts; no text) from the sessions that name
 //   the run folder, inside its active spans. Every build adds what this machine sees; the page counts the file.
 import { execFileSync } from 'node:child_process';
-import { appendFileSync, closeSync, existsSync, openSync, readdirSync, readFileSync, readSync, statSync } from 'node:fs';
+import { appendFileSync, closeSync, existsSync, openSync, readdirSync, readFileSync, readSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
-import { transcriptMessages, transcriptRuns, type Msg } from '../token-usage.ts';
+import { ownWords, transcriptMessages, transcriptRuns, type Msg } from '../token-usage.ts';
 
 // Tracked files under a run folder that match the last commit. Their mtime is when git checked them out (a pull or a
 // clone), not when the run wrote them, so they are never stamped; the run machine stamps each one before it is committed
@@ -25,7 +25,7 @@ function cleanTracked(dir: string): Set<string> {
 const skipped = new Map<string, number>();   // file → mtime seen as a checkout time (re-checked when it changes)
 /** Activity points of a run folder: activity.log lines (with evidence times stamped into it first). `also`: more files
  *  to stamp the same way (the design check's result files in <run>/design/, design-page.ts). */
-export function activityPoints(dir: string, also: string[] = []): number[] {
+export function activityPoints(dir: string, also: string[] = [], stamp = true): number[] {
   const act = join(dir, 'activity.log');
   const text = existsSync(act) ? readFileSync(act, 'utf8') : '';
   const stamped = new Set([...text.matchAll(/^\S+ file (.+)$/gm)].map(m => m[1]));
@@ -40,10 +40,29 @@ export function activityPoints(dir: string, also: string[] = []): number[] {
     if ((clean ??= cleanTracked(dir)).has(resolve(f))) { skipped.set(f, m); continue; }
     add.push(`${new Date(m).toISOString()} file ${rel}`);
   }
-  if (add.length) { add.sort(); appendFileSync(act, (text && !text.endsWith('\n') ? '\n' : '') + add.join('\n') + '\n'); }
+  if (add.length && stamp) { add.sort(); appendFileSync(act, (text && !text.endsWith('\n') ? '\n' : '') + add.join('\n') + '\n'); }
   const pts: number[] = [];
   for (const l of (text + '\n' + add.join('\n')).split('\n')) { const t = Date.parse(l.split(' ')[0]); if (t) pts.push(t); }
   return pts;
+}
+
+export type RunTime = { wall: number; active: number; from: number; to: number; idle: [number, number][]; segments: [string, number][]; cases: { id: string; segment: string; ms: number }[] };
+export const hm = (ms: number) => `${Math.floor(ms / 3_600_000)}h ${String(Math.round(ms / 60_000) % 60).padStart(2, '0')}m`;
+/** Test time against idle time (gaps over `idleMin` minutes with no activity), per segment and case, from the activity
+ *  points and the results' Recorded At (`run-log.ts time`, and the report's time table). `stamp: false` reads the
+ *  evidence files' times without stamping them into activity.log, for a check that must write nothing. */
+export function runTime(dir: string, rows: Record<string, string>[], idleMin = 15, stamp = true): RunTime | null {
+  const pts = activityPoints(dir, [], stamp);
+  for (const r of rows) { const t = Date.parse(r['Recorded At']); if (t) pts.push(t); }
+  pts.sort((a, b) => a - b);
+  if (pts.length < 2) return null;
+  const cap = idleMin * 60_000; let active = 0; const idle: [number, number][] = [];
+  for (let i = 1; i < pts.length; i++) { const g = pts[i] - pts[i - 1]; if (g <= cap) active += g; else idle.push([pts[i - 1], pts[i]]); }
+  const activeBetween = (a: number, b: number) => { let s = 0; for (let i = 1; i < pts.length; i++) { if (pts[i] <= a || pts[i - 1] >= b) continue; const lo = Math.max(pts[i - 1], a), hi = Math.min(pts[i], b); const g = pts[i] - pts[i - 1]; if (g <= cap) s += hi - lo; } return s; };
+  const done = rows.filter(r => Date.parse(r['Recorded At'])).sort((a, b) => Date.parse(a['Recorded At']) - Date.parse(b['Recorded At']));
+  const seg: Record<string, number> = {}, cases: RunTime['cases'] = []; let prev = pts[0];
+  for (const r of done) { const t = Date.parse(r['Recorded At']), a = activeBetween(prev, t), k = r.Segment || '-'; seg[k] = (seg[k] ?? 0) + a; cases.push({ id: r.ID, segment: k, ms: a }); prev = t; }
+  return { wall: pts.at(-1)! - pts[0], active, from: pts[0], to: pts.at(-1)!, idle, segments: Object.entries(seg), cases };
 }
 
 /** Run folders named in a subagent's brief (its first user message), each with the features whose path names it ('' for
@@ -67,7 +86,7 @@ function briefRuns(file: string): Map<string, Set<string>> {
     if (!line.includes('"user"')) continue;
     let o: any; try { o = JSON.parse(line); } catch { continue; }
     if (o.type !== 'user') continue;
-    for (const m of JSON.stringify(o.message?.content ?? '').matchAll(/(?:library\/([a-z0-9-]+\/[a-z0-9-]+)\/(?:ios|android|pc|mac)\/runs\/)?\b(20\d\d-\d\d-\d\d-[A-Za-z0-9][A-Za-z0-9_-]*)/g))
+    for (const m of ownWords(o).matchAll(/(?:library\/([a-z0-9-]+\/[a-z0-9-]+)\/(?:ios|android|pc|mac)\/runs\/)?\b(20\d\d-\d\d-\d\d-[A-Za-z0-9][A-Za-z0-9_-]*)/g))
       (runs.get(m[2]) ?? runs.set(m[2], new Set()).get(m[2])!).add(m[1] ?? '');
     break;
   }
@@ -85,8 +104,11 @@ function owns(fs: Set<string> | undefined, feature?: string): boolean {
   return fs.has(feature) || (fs.has('') && fs.size === 1);
 }
 
+// A path that names no feature of the library (a made-up one in a test or an example) is not a second feature.
+const LIBRARY = join(import.meta.dirname, '..', '..', 'library');
+const isFeature = (f: string) => !f || existsSync(join(LIBRARY, f));
 /** Messages of this machine's transcripts by run folder: a session (main transcript plus its subagents) counts for every
- *  run folder that any of its files names, under `feature`'s path when given or only bare (owns): a session that names
+ *  run folder its main conversation names in its own words (token-usage.ts ownWords), under `feature`'s path when given or only bare (owns): a session that names
  *  the folder only under another feature's path is that feature's run (2026-12-04, two runs both 2026-12-04-r1-full
  *  at once: each page counted the other's session); a session naming it under several features' paths counts only
  *  through its subagents. Messages of a subagent whose brief names the run (under `feature`'s path when
@@ -96,8 +118,14 @@ export function localRunMessages(files: string[], runs: Set<string>, feature?: s
   for (const f of files) { const k = f.includes('/subagents/') ? dirname(dirname(f)) : f.replace(/\.jsonl$/, ''); (groups.get(k) ?? groups.set(k, []).get(k)!).push(f); }
   const out = new Map<string, (Msg & { whole?: boolean })[]>();
   for (const fs of groups.values()) {
-    const by = new Map<string, Set<string>>();
-    for (const f of fs) for (const [r, feats] of transcriptRuns(f)) if (runs.has(r)) for (const x of feats) (by.get(r) ?? by.set(r, new Set()).get(r)!).add(x);
+    // The session's own conversation decides (2026-12-14): a subagent that only looked into a run folder (an `ls` from
+    // an eBug session's helper) made its whole session count toward that run. Subagents count through their brief.
+    const by = new Map<string, Set<string>>(), name = (r: string, x: string) => (by.get(r) ?? by.set(r, new Set()).get(r)!).add(x);
+    for (const f of fs) {
+      if (!f.includes('/subagents/')) { for (const [r, feats] of transcriptRuns(f)) if (runs.has(r)) for (const x of feats) if (isFeature(x)) name(r, x); }
+      // a subagent briefed for the run makes its session the run's orchestrator
+      else for (const r of runs) if (briefOwns(f, r, feature)) name(r, feature ?? '');
+    }
     if (!by.size) continue;
     const msgs = transcriptMessages(fs);
     for (const [r, feats] of by) {
@@ -112,10 +140,22 @@ export function localRunMessages(files: string[], runs: Set<string>, feature?: s
   return out;
 }
 
+/** Ids of every message in this machine's sessions whose main transcript is still here: the messages this machine can
+ *  judge. A ledger line with one of these ids that localRunMessages no longer gives the run is dropped (syncTokens
+ *  `prune`); a line from another computer, or from a session whose main transcript is gone, is kept. */
+export function localKnown(files: string[]): Set<string> {
+  const have = new Set(files.filter(f => !f.includes('/subagents/')).map(f => f.replace(/\.jsonl$/, '')));
+  return new Set(transcriptMessages(files.filter(f => have.has(f.includes('/subagents/') ? dirname(dirname(f)) : f.replace(/\.jsonl$/, '')))).map(m => m.id));
+}
+
 const ledgerCache = new Map<string, { size: number; byId: Map<string, Msg> }>();
 /** The run folder's tokens.jsonl merged with `local` (messages this machine sees for it); new or changed messages are
- *  appended. Returns every message of the ledger, last line per id. */
-export function syncTokens(file: string, local: Msg[]): Msg[] {
+ *  appended. Returns every message of the ledger, last line per id.
+ *  `prune` keeps the ledger to the current rule (2026-12-14): the ledger only ever grew, so a message an earlier rule
+ *  (or a page server still running older code) gave the run stayed there for good: 18 of 68 ledgers held 168M weighted
+ *  tokens of other sessions. A line whose id is in `known` (localKnown) and not among `mine` (every message
+ *  localRunMessages gives this run, before the span filter) is removed and the file rewritten. */
+export function syncTokens(file: string, local: Msg[], prune?: { known: Set<string>; mine: Msg[] }): Msg[] {
   const size = existsSync(file) ? statSync(file).size : 0;
   let c = ledgerCache.get(file);
   if (!c || c.size !== size) {
@@ -125,6 +165,14 @@ export function syncTokens(file: string, local: Msg[]): Msg[] {
       try { const o = JSON.parse(l); byId.set(o.id, { id: o.id, ts: o.ts, t: Date.parse(o.ts), model: o.model, input: o.input, cacheWrite: o.cacheWrite, cacheRead: o.cacheRead, output: o.output }); } catch {}
     }
     c = { size, byId }; ledgerCache.set(file, c);
+  }
+  if (prune) {
+    const mine = new Set(prune.mine.map(m => m.id)), gone = [...c.byId.keys()].filter(id => prune.known.has(id) && !mine.has(id));
+    if (gone.length) {
+      for (const id of gone) c.byId.delete(id);
+      const kept = readFileSync(file, 'utf8').split('\n').filter(l => { if (!l) return false; try { return c!.byId.has(JSON.parse(l).id); } catch { return true; } });
+      writeFileSync(file, kept.length ? kept.join('\n') + '\n' : ''); c.size = statSync(file).size;
+    }
   }
   // A transcript can hold one message ID twice (a streamed partial with zero counts, then the final one): keep the
   // larger, or each build sees one of them as changed and appends both again, forever (2026-11-11)

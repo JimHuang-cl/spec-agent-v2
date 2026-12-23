@@ -1,0 +1,243 @@
+{
+  "arrows": [
+    {
+      "arrow": "2907-19948",
+      "node": "2907-19948",
+      "edge": "ds-main-flow: Launcher_AI Magic (automatic) → Demo page_Straight video",
+      "expected": "AI Magic card 「AI Music Generator」 → demo page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "2907-19949",
+      "node": "2907-19949",
+      "edge": "ds-main-flow: Demo page_Straight video · 「Try It Now」 → AI Music Generator",
+      "expected": "Demo page 「Try It Now」 → generator page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "2907-19950",
+      "node": "2907-19950",
+      "edge": "ds-main-flow: ? → AI Music Generator",
+      "expected": "Empty page → page with a description",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "2907-19954",
+      "node": "2907-19954",
+      "edge": "ds-main-flow: Recent Task (automatic) → Recent Task",
+      "expected": "Generating group → finished group",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "2907-19951",
+      "node": "2907-19951",
+      "edge": "ds-main-flow: AI Music Generator · 「Generate Song」 → AI Music Generator",
+      "expected": "「Generate Song」 → progress dialog",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "2907-19952",
+      "node": "2907-19952",
+      "edge": "ds-main-flow: AI Music Generator · 「Go to My AI Music」 → Recent Task",
+      "expected": "「Go to My AI Music」 → My AI Music",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "3051-9874",
+      "node": "3051-9874",
+      "edge": "ds-error: Recent Task · 「View Details」 → Recent Task",
+      "expected": "「View Details」 → dialog 「Try Different Content」",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "32-13885",
+      "node": "32-13885",
+      "edge": "pm-entry: AI Creation (automatic) → Demo page_Straight video",
+      "expected": "AI Creation card → demo page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "48-1851",
+      "node": "48-1851",
+      "edge": "pm-entry: ? → Demo page_Straight video",
+      "expected": "Editor Audio panel item → demo page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "54-1837",
+      "node": "54-1837",
+      "edge": "pm-entry: notify (automatic) → Demo page_Straight video",
+      "expected": "Search Music notice 「Try it」 → demo page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "83-7955",
+      "node": "83-7955",
+      "edge": "pm-entry: ? → Demo page_Straight video",
+      "expected": "Music page tab → demo page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-6130",
+      "node": "60-6130",
+      "edge": "pm-form: Add Media · 「Next」 → AI Music",
+      "expected": "Add Media 「Next」 → page with the photos",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-45175",
+      "node": "60-45175",
+      "edge": "pm-form: AI Music · round/ic_info → ",
+      "expected": "Reference image ⓘ → hint",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-45722",
+      "node": "60-45722",
+      "edge": "pm-form: AI Music · round/ic_info → ",
+      "expected": "Vocal Gender ⓘ → hint",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-46087",
+      "node": "60-46087",
+      "edge": "pm-form: AI Music · round/ic_info → ",
+      "expected": "Language ⓘ → hint",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "101-8346",
+      "node": "101-8346",
+      "edge": "pm-form: AI Music (automatic) → AI Music",
+      "expected": "Tag → tag added to the description",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "139-26840",
+      "node": "139-26840",
+      "edge": "pm-form: AI Music (automatic) → AI Music",
+      "expected": "Text box → typed description",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "139-39829",
+      "node": "139-39829",
+      "edge": "pm-form: AI Music (automatic) → Add Media",
+      "expected": "Reference image box → Add Media",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "148-13557",
+      "node": "148-13557",
+      "edge": "pm-form: AI Music · round/ic_info → AI Music",
+      "expected": "ⓘ → bubble",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "512-8289",
+      "node": "512-8289",
+      "edge": "pm-form: AI Creation (automatic) → AI Music",
+      "expected": "AI Creation card again → generator page with the bubble",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "512-8288",
+      "node": "512-8288",
+      "edge": "pm-form: Recent Task · 「My AI Music」 → AI Music",
+      "expected": "‹ of My AI Music → generator page with the bubble",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-14778",
+      "node": "60-14778",
+      "edge": "pm-recent-task: ? → Recent Task",
+      "expected": "Generating → done",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-28448",
+      "node": "60-28448",
+      "edge": "pm-recent-task: Recent Task · round/ic_more_vertical_filled → Recent Task",
+      "expected": "⋮ → menu",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-29907",
+      "node": "60-29907",
+      "edge": "pm-recent-task: Recent Task (automatic) → Recent Task",
+      "expected": "Menu 「Delete」 → question",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-29178",
+      "node": "60-29178",
+      "edge": "pm-recent-task: Recent Task (automatic) → Recent Task",
+      "expected": "Menu 「Rename」 → dialog",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-28813",
+      "node": "60-28813",
+      "edge": "pm-recent-task: Recent Task (automatic) → Recent Task",
+      "expected": "Menu 「Share」 → share sheet",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-32821",
+      "node": "60-32821",
+      "edge": "pm-recent-task: Recent Task · Launcher/ic_checkbox_n → Recent Task",
+      "expected": "Checkbox → song ticked",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-40093",
+      "node": "60-40093",
+      "edge": "pm-recent-task: Recent Task · round/ic_heart_stroke → Recent Task",
+      "expected": "Heart → 「Favorite」 tab",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-32092",
+      "node": "60-32092",
+      "edge": "pm-recent-task: Recent Task · 「Select」 → Recent Task",
+      "expected": "「Select」 (Design: 「Manage」) → selecting",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-56643",
+      "node": "60-56643",
+      "edge": "pm-recent-task: Recent Task · round/ic_share → Recent Task",
+      "expected": "Bottom bar share → share sheet",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-57281",
+      "node": "60-57281",
+      "edge": "pm-recent-task: Recent Task · round/ic_trash → Recent Task",
+      "expected": "Bottom bar trash → question",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "60-60404",
+      "node": "60-60404",
+      "edge": "pm-recent-task: Recent Task · 「Cancel」 → Recent Task",
+      "expected": "「Delete」 of everything → empty state",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "105-17352",
+      "node": "105-17352",
+      "edge": "pm-recent-task: Timeline_defualt · 「Replace」 → Frame 758532564",
+      "expected": "Audio toolbar 「Replace」 → 「Music」 page",
+      "source": "figma-inventory"
+    },
+    {
+      "arrow": "139-52818",
+      "node": "139-52818",
+      "edge": "pm-recent-task: Recent Task (automatic) → Timeline_defualt",
+      "expected": "Add → song on the timeline",
+      "source": "figma-inventory"
+    }
+  ],
+  "count": 34
+}

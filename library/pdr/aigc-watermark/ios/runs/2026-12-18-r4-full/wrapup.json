@@ -1,0 +1,59 @@
+{
+ "steps": {
+  "logs": {
+   "state": "done",
+   "note": "last pull logs/R4-m-container-20261221-122143 (devicectl, KP-277) at the end of R4-m; R4-h ran no generation (ledger re-read only); iOS keeps no live capture",
+   "at": "2026-12-21T04:33:35.710Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "ebugs/2026-12-21-r4: 3 entries (ISS-AWA-47 TC-250 missing refund, ISS-AWA-48 O-14, ISS-AWA-49 O-8), every Fail and observation reconciled; TC-250 ledger re-read 2026-12-21 12:24-12:27, still no refund; format check 0 errors, verify_ebug_drafts all pass, frames red-boxed",
+   "at": "2026-12-21T04:33:35.856Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "ecl_query dedupe on PowerDirector Mobile for iOS: 384 + 59 candidates, 2 open 16.9.0 tickets of 443 read against all 3 entries; no duplicate; dedupe.txt (DRI261900P0004 for the song rows; # lines for judged non-duplicates)",
+   "at": "2026-12-21T04:33:36.005Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "20261221_eBug_review_AIGC-Watermark-R4_16.9.0.html built by ebug-review.ts (3 cards, TR261217-0035); checked at 600 px with every details open in headless Chrome: scrollWidth 600, nothing past the edge. Hand-over in the browser pane is the orchestrator's",
+   "at": "2026-12-21T04:33:36.151Z"
+  },
+  "questions": {
+   "state": "done",
+   "note": "18 questions all settled: 15 determined, 3 not-reached (Q-1, Q-14, Q-16: visible-watermark rows Blocked on 16.9.0); R4 confirmed Q-22 and Q-24 as R3",
+   "at": "2026-12-21T04:33:36.297Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "ios/coverage.html (--draft 20261207-160000 --runs 2026-12-18-r4-full): 2,330 taps; controls 4 with proof, 5 blocked, 32 n/a; arrows 3 ran, 7 blocked; notes 32/32 (8 ran, 10 blocked, 14 n/a); blocked = visible-watermark controls not in 16.9.0",
+   "at": "2026-12-21T04:33:36.445Z"
+  },
+  "storage": {
+   "state": "done",
+   "note": "runs-storage.ts logs pdr/aigc-watermark ios --apply: 0 MB (iOS pulls are devicectl copies, no unzipped/); dedupe --apply: up to 2,206 MB cloned. Older-run media prune (R3, 3.1 GB) left for the orchestrator once finish passes",
+   "at": "2026-12-21T04:34:26.869Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "report.md › Time and AI usage: test time 12h 44m, 3,064 AI steps, 61.2 M weighted (Claude only; tokens-codex.jsonl 0 lines from this computer)",
+   "at": "2026-12-21T04:35:20.459Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-21T04:37:37.947Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-21T04:37:45.374Z"
+  },
+  "hub": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-21T04:38:08.258Z"
+  }
+ }
+}

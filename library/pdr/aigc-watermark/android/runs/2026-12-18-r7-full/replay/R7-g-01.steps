@@ -1,0 +1,18 @@
+# Replay flow R7-g-01: TC-085 … TC-086 (2 rows: TC-085, TC-086), the commands that passed them in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-085
+page cancel_text,content,content_scrollView,help_disable_tip,middle_contents,ok_text,title
+lbl [AID]ConfirmDialog_Cancel
+shot TC-085-replay-1 --settle
+shot TC-085-replay-2 --settle
+case TC-086
+page action_bar_root,adjustable_parameter_block,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_add_music,btn_fullScreen,btn_home,btn_import_vp,btn_play,btn_redo,btn_save_menu,btn_setting,btn_timeline_expander,btn_timeline_expander_hz_bottom,btn_timeline_expander_hz_top,btn_undo,color_dropper_roi_view,container_of_tracks,container_timeline_expander,content,dummy_seekbar_view,edit_action_bar,editor_control_movie_view_left_anchor_view,editor_preview_screen,effect_adjust_view_switcher,fragment_audio_ducking_tutorial,fragment_container_font,fragment_container_shift_or_push_clips,ic_popup,icon,icon_import_vp,item_view_beat_dot,item_view_border,item_view_thumbnail,item_view_thumbnail_view,item_view_tx_effect_in,item_view_tx_effect_out,item_view_type_icon,label,layout_editor_actual_view,layout_editor_all,layout_timeline_container,layout_timeline_expander,libraryEntryList,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,outro_video_entry,outro_video_icon,outro_video_text,playActionBar,playingTime,preview_control_view,root_resized_screen,sub_title_view,timeline_expander_icon,timeline_header_layout,timeline_horizontal_scroll_view
+lbl Export
+shot TC-086-replay-1 --settle
+page cancel_text,content,content_scrollView,help_disable_tip,middle_contents,ok_text,title
+back
+shot TC-086-replay-2 --settle
+shot TC-086-replay-3 --settle

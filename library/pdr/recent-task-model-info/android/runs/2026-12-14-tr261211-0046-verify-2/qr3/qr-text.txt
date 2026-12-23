@@ -1,0 +1,51 @@
+=== Template
+Standard Report
+
+=== Short Description
+17.0.0.2612111 - Bug verify report (ETHAN_HSU)
+
+=== Test Result
+PDR-A - Bug verification [OK=1, Fail=0]
+
+=== Testing Date
+2026/12/14
+
+=== Product Version
+17.0.0
+
+=== Build Day
+1211
+
+=== Build No.
+2612111
+
+=== Operation System
+Android 15
+
+=== Test Result Details
+a. Device: Samsung Galaxy A53 (SM-A5360) / Android 15
+
+b. Build: 17.0.0.2612111 (TR261211-0046), APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612081
+
+c. Server: Stage
+
+d. Account: cltqauiap2@gmail.com (Pro)
+
+e. Tested by: AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU
+
+f. Scope: DRA262612P0097, held off QR261214-0030 until Instagram was installed on the phone (third round)
+
+g. OK (1)
+g1. DRA262612P0097 - with Instagram installed, Share to reads Shorts, YouTube, IG Reels, Instagram, Facebook, More; IG Reels hands the video to Instagram's Reels share
+
+h. FAIL (0)
+
+i. Other observations, not filed (1)
+i1. Reel Creator: the shared file is named 「ImageToVideo - Dec 14 - 1 - ….mp4」 although it is a Reel Creator result.
+
+j. Evidence: screenshots and logs are attached to each eBug and named in its Reason.
+
+=== DRA262612P0097  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0097_share_to_with_instagram.png} {17.0.0.2612111_DRA262612P0097_ig_reels_targets.png} {17.0.0.2612111_DRA262612P0097_ig_reels_handoff.png} {17.0.0.2612111_DRA262612P0097_share_to_no_instagram.png} {17.0.0.2612111_DRA262612P0097_log.txt}
+

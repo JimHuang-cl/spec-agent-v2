@@ -28,21 +28,23 @@ this file.
 - **Android view data from inside the app (user, 2026-11-04, REQ-085).** `scripts/android-viewdump.ts` re-signs the
   installed PowerDirector debuggable (rdqe-spec-contract-agent's viewdump, copied with the user's approval) and dumps
   exact text colour, size, weight, lines and drawables; the first install replaces the app with an uninstall (data
-  cleared) only with `--yes-uninstall` once agreed. With that build, Android design captures save the view data and
+  cleared) only with `--yes-uninstall` (covered by standing QA app reset approval). With that build, Android design captures save the view data and
   the check reads it before OCR and pixels (REQ-086; `figma/references/conformance.md` §3).
 - **Android text against the Android font (user, 2026-11-06).** Figma is drawn for iOS (SF Pro); on Android the design
   check holds weights to the PDRM guideline's Roboto equivalents (Semibold 600 → Medium 500), KP-066
   (`library/pdr/knowledge/design-guideline.md`). Padding is measured from the letters' pixels, so a chip narrower only
   because Roboto is narrower is fine, and a chip whose padding differs is a `padding` item, never the next chip's
   position (`figma/references/conformance.md` §3).
-- **Never uninstall PowerDirector on the QA iPhone (user, 2026-10-29, until lifted).** The build cannot be installed
-  again for now, so no command may uninstall or reinstall it: `app-setup.ts reinstall` / `fresh` and every
-  fresh-install case are off; those cases are recorded Blocked `--as test-data` ("PowerDirector cannot be reinstalled
-  on the QA iPhone"). `app-setup.ts` refuses to uninstall unless `SPEC_AGENT_V2_ALLOW_REINSTALL=1`, which only the
-  user lifting this rule allows. WDA is never uninstalled either (below).
+- **QA app resets (user, 2026-12-15).** The user lifted the 2026-10-29 QA iPhone restriction. All QA workflows
+  may clear PowerDirector data and uninstall or reinstall it. On iOS first confirm TestFlight offers the target
+  with `app-setup.ts <run dir> reinstall <version> <build> --check-only`, then set `SPEC_AGENT_V2_ALLOW_REINSTALL=1`
+  for the reinstall or fresh command. Keep WDA installed.
 - **Chat waits go to the bottom (user, 2026-11-06, REQ-107).** The AI Mini Drama chat pins the sent message to the
   top (R-250), so a wait or check for a new card taps ↓ first (`waitfor … --bottom`, `expect … --bottom`, `bottom`),
   except in the rows that test the scrolling itself (`run-android.md`).
+- **iOS: no sign-in, sandbox credits as needed (user, 2026-12-16).** iOS runs and verifies need no signed-in account;
+  the agent buys sandbox credits (`topup --need auto --confirm`, 「You will not be charged」 only) before a run starts and
+  whenever rows need them, no go-ahead (`profile/spec-agent-v2.md` › *Runs on the iPhone*).
 - **Test purchases in the app (user, 2026-11-19).** The agent may always buy the Pro test subscription and credit
   packs in PowerDirector on the test account, with no separate go-ahead, as long as the Google Play sheet shows a test
   purchase (license tester, 「Test card, always approves」); a sheet showing a real payment method stops for the user

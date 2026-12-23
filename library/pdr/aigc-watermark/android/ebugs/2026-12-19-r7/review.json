@@ -1,0 +1,24 @@
+{
+ "tr": "TR261216-0056",
+ "build": "2612161",
+ "trNote": "TR261216-0056 reads 「17.0.0.2612161 (Deluxe) for CyberLink 6 Languages (R6)」 (ecl_query.py tr, 2026-12-18): the build the R7 run tested.",
+ "lede": "Seven cards from the R7 full run on 17.0.0.2612161 (Samsung SM-A5560, Stage, current run format). This batch replaces the R6 batch on the same build (never reviewed). New: ISS-AWA-46 (Talking Avatar from an audio clip: Voice Changer sheet opens empty, TC-252). Seen again on R7: ISS-AWA-32, ISS-AWA-45, ISS-AWA-31 (Q-22, PM) and ISS-AWA-17 (PM). Kept from R6, not walked again on R7: ISS-AWA-42 (TC-368 was carried under DRA262611P0351, which is the Pro tab margin, not this) and ISS-AWA-44. O-7 (a non-AI clip turns black in one AI Anime project) is held for a recheck. Every other failure is cited against an open Android ticket or dropped by a ruling (P0229, P0342).",
+ "why": {
+  "ISS-AWA-46": "RD, Functional (TC-252, O-16): new on R7; team rule R-065 (no empty state on a non-primary entry). Empty 3 of 3 opens after a launch; fills after the editor's AI Voice Changer loads or within 45 s.",
+  "ISS-AWA-32": "RD, Functional (TC-126): the C2PA sheet says VoiceChangerV2 is CyberLink-signed; the voice file reads 「No claim found」 on R5, R6 and R7.",
+  "ISS-AWA-45": "RD, Functional, S4: three rows in the playing look on TC-359's screenshot (R7), as R6 O-14; AI Music is outside the watermark tool list (KF-012), so drop it if out of scope.",
+  "ISS-AWA-31": "PM decision, Type UX (Q-22): the toolbar sheet lists Video Edit by Chat under Effects on the Video and PIP Video toolbars; the build has it as a first-layer button. Reel Creator's half is DRA262612P0088.",
+  "ISS-AWA-17": "PM decision, Functional: Jira PDRA-649 / REQ-007 say every result is signed, but the sheet and RD's scope note leave Music Generator out. Drop instead if P0229's Won't Fix is taken to cover it.",
+  "ISS-AWA-42": "RD, Functional (TC-368): seen on R6, carried on R7 under DRA262611P0351 by mistake (that ticket is the Pro tab margin); same build, so kept.",
+  "ISS-AWA-44": "RD, Functional (R6 O-4): seen twice on R6; R7 opened the result from My Artwork, not the task list. Recheck first if an R7 sighting is wanted."
+ },
+ "related": {
+  "ISS-AWA-46": "TC-252; TC-246 (Global › AI Magic entry) Pass; DRA262611P0344 (Audio toolbar entry lacks By Text / By Voice) is another point.",
+  "ISS-AWA-32": "TC-126; TC-123, TC-127 Pass. Q-13 / DRA262611P0322 is the export's manifest, a different point.",
+  "ISS-AWA-45": "TC-343, TC-351, TC-359.",
+  "ISS-AWA-31": "TC-172, TC-178. DRA262611P0341 (Cancelled for AI Remove); DRA262612P0088 (Reel Creator, photo toolbars).",
+  "ISS-AWA-17": "TC-119, TC-343, TC-351, TC-359. DRA262611P0229 / P0222 Won't Fix; KF-008.",
+  "ISS-AWA-42": "TC-368 (carried). DRA262611P0351 (Pro tab margin) is another point.",
+  "ISS-AWA-44": "TC-114 (saved from My Artwork, Pass on R6 and R7); KP-285."
+ }
+}

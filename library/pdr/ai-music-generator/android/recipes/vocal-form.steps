@@ -1,0 +1,12 @@
+# Fills a fresh generator page for one 30-second song with a voice: description, 「Vocal」 on (Female / English, the defaults), 00:30, 1 song.
+# Starts: the generator page, empty, app in English. Ends: the same page filled, 「Generate Song」 5; pick another gender or language after it.
+# $1 = description (quoted). The gender and language menus are not in the page source: open them by id and tap by position (never Back, TC-190).
+setval et_prompt $1
+hidekb
+id switch_vocal
+waitfor layout_language_dropdown --timeout 10
+wait 1
+fingerdrag 380 1791 30 1791
+wait 1
+fingerdrag 230 1971 30 1971
+wait 1

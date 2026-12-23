@@ -1,0 +1,59 @@
+{
+ "steps": {
+  "knowledge": {
+   "state": "done",
+   "note": "fresh subagent (domain-knowledge): 26 inbox items done (I-323–I-325, I-327–I-340, I-343–I-345, I-348, I-349, I-352–I-355); new KP-277–KP-282, KF-027; corrected KP-002, KP-200, KP-204, KP-206, KP-211, KF-021, KF-007; 307 entries check OK",
+   "at": "2026-12-18T05:32:23.009Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "ebugs/2026-12-18-r3: 2 drafts (ISS-AWA-40 RD, ISS-AWA-41 PM UX), every Fail and O-1–O-22 reconciled; TC-117/118/310/316/322 → DRI261900P0004 (NAB ruling), TC-219 → DRI261900P0007; format check 0 errors, frames red-boxed",
+   "at": "2026-12-18T05:35:31.662Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "iOS pool: dedupe on bodies.json plus searches per tool and all 117 open 16.9.0 tickets read; no duplicate of the 2 drafts; same-OS lines in dedupe.txt (DRI261900P0004, P0007; cited P0002, P0005, DRI261889-0064)",
+   "at": "2026-12-18T05:35:31.806Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "ebugs/2026-12-18-r3/20261218_eBug_review_AIGC-Watermark-R3_16.9.0.html: 2 cards, TR261217-0035 prefilled; opened in the browser pane at 600 px with every section open, nothing past the right edge (scrollWidth 600)",
+   "at": "2026-12-18T05:36:00.680Z"
+  },
+  "questions": {
+   "state": "done",
+   "note": "18 questions in question-status.json: 15 determined (Q-22, Q-24 re-confirmed by R3), Q-1, Q-14, Q-16 not-reached (visible watermark not in 16.9.0); none filed",
+   "at": "2026-12-18T05:36:13.540Z"
+  },
+  "logs": {
+   "state": "done",
+   "note": "last pull: logs/R3-m-container-20261218-132346 (xcrun devicectl copy of Library/Application Support/Log); the debug page does not open on 190163 (O-2), so every segment copied the logs with devicectl; no live capture running",
+   "at": "2026-12-18T05:36:36.357Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "ios/coverage.html (--runs 2026-12-17-r3-full): 2,368 taps; controls 4 with proof, 5 blocked, 32 n/a; arrows 3 ran, 7 blocked; notes 32/32 (8 ran, 10 blocked, 14 n/a); blocked = visible-watermark controls not in 16.9.0",
+   "at": "2026-12-18T05:36:45.755Z"
+  },
+  "storage": {
+   "state": "done",
+   "note": "runs-storage.ts logs/dedupe pdr/aigc-watermark ios --apply (ios only: the Android R6 run is still being written): 0 MB unzipped log copies, up to 4,083 MB of identical files cloned; media prune of the older iOS runs (R2, the 12-10 recheck, the two TR verifies): 5,595 files, 9,301 MB moved to ~/.Trash/run-media-prune-20261218/pdr-spec-agent-v2/ (layout and small text kept); ios runs now 3,328 MB",
+   "at": "2026-12-18T05:37:50.742Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "summary.ios.json saved by Claude 2026-12-18, hub push exit 0",
+   "at": "2026-12-18T05:47:08.258Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "run-log.ts time and usage read: wall 19 h 56 m, test 13 h 13 m, idle 6 h 43 m (one overnight gap); Claude Opus 5.5, 2,945 AI steps, 82.37 M weighted tokens; written in report.md",
+   "at": "2026-12-18T05:37:51.034Z"
+  },
+  "hub": {
+   "state": "done",
+   "note": "Hub: sent 217 files (119 MB) to the hub (ethanhsuqa2@ethans-mac-mini…:spec-agent-v2-hub); 3 newer on the hub kept (Android R6 files). Pushed before the orchestrator's To do refresh: push again after it",
+   "at": "2026-12-18T05:38:34.871Z"
+  }
+ }
+}

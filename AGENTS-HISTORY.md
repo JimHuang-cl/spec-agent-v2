@@ -206,6 +206,17 @@ belongs to no skill.
   user gave the link to the album the team's AT tests use (「00PDRa_Testing_Material」 on AllenCW Chen's OneDrive) and
   said the scripts created must use it too; its list is `library/pdr/product.json` › `at.material`, and `at.ts check`
   refuses a media file the code names that is not in it, unless the line says `# TODO: add <file> to the AT material`.
+- **AT references per platform and framework (user, 2026-12-15).** The user pointed to PowerDirector's iOS AT
+  checkout (`AT_PDRi`, `BiaggiLi-cl/AT_PDRi` at `2de7025`) and PhotoDirector's Android AT repo
+  (`CyberLink-Team/qadm-phd-android` at `c84404a`) and asked for the skill references of both. Until then a platform
+  implied a shape (Android = Page Object + chained classes, iOS = the recorder suite); both new repos break that:
+  PowerDirector iOS is Page Object + chained classes laid out its own way (one file per feature under
+  `tests/new_sft_ios/`, locators as iOS predicates at the top of the file), PhotoDirector Android is the older
+  ATFramework scenario layout (one method per `[Verify]`, locators in `pages/locator/`). So the references are now
+  chosen by platform **and** framework (`code-pom-chain-ios.md`, `code-scenario-android.md`), each product has a
+  profile per platform, and `at.ts` writes, checks and exports all four shapes (the two new ones in
+  `scripts/lib/at-shapes.ts`, added the same day on the user's 「Yes, add both」); a framework on a platform it was
+  never read on has no shape, and `at.ts` refuses rather than write another suite's.
 - **AT results linked by themselves (user, 2026-12-04).** Video Enhance Android had been converted and run in the SFT
   suite (ReportPortal launch 「SFT」, folder `video_enhance`), but the Regression (AT) tab showed 「No Jenkins job
   linked」: a table was read only after someone linked it by hand. The user expected the Dashboard to pick the results
@@ -411,6 +422,63 @@ belongs to no skill.
 - **One section per context (user, 2026-10-27).** Every run works section by section (segment, phase wrap-up, board
   group); the user's chat only orchestrates, each section in a new subagent with a self-contained brief, else a
   cleared worker session, else a new chat the user opens (`run.md`, "Keep going without asking").
+- **A segment reads one brief (user, 2026-12-14).** The H1 2027 plan's first change, "a shorter briefing": every
+  step of a segment re-reads all its agent carries, and each agent read SKILL.md, run.md, its platform file, the
+  product profile, the whole knowledge brief and the whole run plan first (52k tokens at its first message, 121–164k
+  at its first phone command on `pdr/reel-creator-opus` Android R3). `scripts/segment-brief.ts` cuts one brief per
+  segment from those files (27–35k tokens for the same segments) and `scripts/run-compare.ts` compares the same
+  segments of two runs; the plan expects about 10 % less AI usage per run, to be confirmed on a phone
+  (`spec-agent-v2/references/run.md` › *What a segment does*).
+- **Known failures are carried forward (user, 2026-12-14).** The H1 2027 plan's second change, "do not re-run known
+  failures": in 13 repeat runs 19 of 100 cases failed the same way as the run before and took 29 % of the phone
+  time. `run-log.ts <run dir> carry` records such a case as a known failure, not run, while eCL shows every eBug
+  linked to it as not fixed (NewCreated, Assigned, BugNeedReview, Postpone); it runs again once a ticket moves on,
+  and every case runs on a release candidate. The trade-off the plan names: a carried case is not looked at until
+  then, so a change in how it fails is seen later. Back-test on 40 past repeat runs: 11 % of cases, 15 % of the
+  phone time, 12 % of the AI usage (`spec-agent-v2/references/run.md` › *Known failures carried forward*).
+- **Replay a row that passed (user, 2026-12-14).** The H1 2027 plan's third change, "replay instead of rerun": in
+  13 repeat runs 32 of 100 cases had passed the run before and took 36 % of the AI usage, the AI finding the same
+  way again. `scripts/replay.ts` turns the last run's recorded commands for such a row into a guarded `do` list;
+  the AI judges once, from this build's screenshots. The back-test gives a list to about 45 % of the passed cases
+  where the last run recorded its actions, fewer than the half the plan counts on replaying cleanly, so the 10 %
+  is to be confirmed on a phone (`spec-agent-v2/references/run.md` step 3, *Replay*).
+- **Replay follows the last run's flow (user, 2026-12-15).** Asked after R3 of `pdr/reel-creator-ai-transition`
+  Android used 9 of 36 lists: the lists of rows the last run did one after another are joined into flows, each press
+  is checked against the page it was made on (recorded in actions.jsonl from 2026-12-15) and the element it hit, and
+  a flow that stops is looked at by the AI and carried on with `do <flow> --from N` (`run.md` step 3, *Replay*).
+- **Use the wait (user, 2026-12-14).** The plan's fourth change: a generation segment waits about a third of its
+  time (17–20 of 55–60 min). Rows that need no generated result run during the wait (`phases.json` ›
+  `while_waiting`), where the product profile says the generation survives leaving its page
+  (`spec-agent-v2/references/run.md` step 9, *Use the wait*).
+- **A run is finished when the check passes (user, 2026-12-15).** On 2026-12-14 the same full run of
+  `pdr/reel-creator-ai-transition` Android was made twice on build 2612101, R3 by Claude and R4 by Codex, each
+  segment from the same brief. Both recorded all 108 cases, but R4's wrap-up differed: its run plan had no Segments
+  table and its Status stopped at 「R4-c complete. Next TC-083」, its `report.md` was prose with no carried-failures
+  table, no table of the fails by disposition and only counts for the Open questions, two of its Fails named no
+  step, and two wrap-up steps a permission refused (the full eBug dedupe, the look at the review page) were said
+  only in a sentence. The rules were in the brief; nothing checked them: `run-log.ts set` checked a result's shape
+  and no script looked at a finished run. Now `run-log.ts <run dir> finish` lists what a run lacks and a wrap-up is
+  not complete until it passes, `report-tables --write` generates the report's tables from the records so they
+  are the same whoever ran the run, and `wrapup <step> done|not-done|n/a` keeps the wrap-up steps in
+  `wrapup.json`. Runs started before 2026-12-15 are held to the content only (R3 passes, R4 fails on eight items).
+  (`spec-agent-v2/references/run.md` › *What a segment does*, `scripts/lib/run-finish.ts`).
+- **Observations have a category and an outcome (user, 2026-12-15).** Asked with the check above. `observations.md`
+  was free text in a different form in almost every run (bullets, tables, headings), so no report could list the
+  observations and nothing showed whether one had become an eBug, a knowledge entry or nothing. `run-log.ts <run
+  dir> observe` writes each one with a category (finding, knowledge, environment, tooling, spec) and later its
+  outcome (ebug, ticket, knowledge, table, fixed, none, each with which or why); the report carries the table and
+  `finish` fails on one without either. Older files are read by O-id and take a category when settled
+  (`spec-agent-v2/references/run.md` run step 5).
+- **Codex usage in the run folder (user, 2026-12-15).** Asked with the check above. R4's `tokens.jsonl` held 11
+  Claude lines and its Codex usage was a hand-made `usage.csv`, because the ledger was built from Claude Code
+  transcripts only. `scripts/lib/codex-usage.ts` reads Codex's session logs (one `token_usage_record` per
+  response), keeps the ledger's fields (cached input taken out of input) and writes `<run dir>/tokens-codex.jsonl`:
+  a second file, because the Progress page turns `tokens.jsonl` into a share of the Claude seat. A worker thread
+  belongs to the first run folder its tool calls name when it ran the run's commands; a session that only read a
+  run counts for none. Each message is weighed by its own model's price ratios; Codex's (cached input 0.1, output
+  8, scale 1 against Claude) are an assumption until the team sets the price of the model in use. The same change
+  made a run's plan the one whose `Run folder:` line names it: the newest plan naming R4 was the recheck's
+  (`spec-agent-v2/references/run.md` › *Time and token summary*).
 - **What never gets pushed (user, 2026-11-04).** Run `node scripts/pr-check.ts` before every push or PR and fix
   each blocker: no git-ignored files (no `add -f`), no credentials, no file over 5 MB, no whole exports from other
   tools, nothing under `library/` outside a feature or `knowledge/`, no hand-edited `cases.csv`. Rebase on
@@ -558,3 +626,145 @@ belongs to no skill.
   asking whether to restart the pages server on port 4386: "remember this in the repo, if it's a external server
   (one that I manually opened in terminal), I'll always restart it myself, just tell me I need to do so when a
   change requires it".
+- **The hub (2026-12-11).** User: an earlier session (on another computer, never pushed) had been about making one
+  computer with the repo "a hosting server for the entire project, so that every products' results and logs etc.
+  will be synced to one computer and the dashboard will be complete"; asked to design it here. Decided the same day:
+  this Mac mini is the hub "for now"; a computer marks itself as the hub locally (asked whether that was possible
+  "or does it have to be set when pushed to github"), and the hub's address is committed in the repo (chosen over
+  setting it on each computer). A first build had the hub only pull from GitHub; the user: "I was expecting at least
+  the logs, key images, and cases, results, design boards will be synced? last time I researched I was recommended
+  rsync ssh to sync the files, it shouldn't be using git to sync". Rebuilt so: `hub.ts push` (rsync over SSH, the
+  whole `library/` and `at/`, logs included), and the hub's data in its own folder outside any working checkout
+  (chosen over syncing into the checkout), where git keeps only the code current. Still to build: the state
+  folder's data (To do summaries and comments, crash readings, known bugs, AT and Skip marks) having the hub as its
+  one owner, and runs in progress.
+- **The hub while a run is going (2026-12-17).** User, after asking whether another computer's results and ongoing
+  runs reach this one periodically (they did not): "the hub should have an option to be ran with the hosting pages
+  script", "figure out when the file should be synced (every x amount of cases? every y amount of time?)", "what
+  should be synced (logs and results; images for the results and design page, full image or thumbnail; ebug content;
+  anything else?)", "check the hub and see if there's anything else that should be included"; then "Build it" on the
+  plan. Decided by the agent in that plan: events with a time floor rather than a case count; small copies first and
+  originals at checkpoints; the hub keeps every original (no limit yet); removed folders are moved aside, never
+  deleted. Found on the way: this Mac's hub setting was gone and its folder followed the old repository address.
+  Left to the user: Remote Login, starting the shared server, `--with-pages` and `autostart`.
+- **The pages server restarts itself (2026-12-18).** User: "some parts of the pages can refresh without reloading
+  the entire page, some parts require reloading the entire page, and some parts require stopping and starting the
+  pages/hub again … is it possible to make it so that the page can refresh without reloading the entire page or
+  quitting and restarting again?" Found: the server held 32 files in memory, its watcher asked for a restart for 2 of
+  them and the hub restarted itself for 3, so the hub served a pulled `boards-page.tpl` with the old `lib/quality.ts`
+  the same afternoon. Phase 1 of the plan agreed that day (branch `pages-live-updates`): every start is supervised
+  and restarts for any file it imports. Phase 2, the same day: the Dashboard listens to the server's stamps (it only
+  refreshed on coming back to the tab, on its own buttons, or every 10 s during a run), the repo's `at/` folder and
+  the state folder's readings are watched (nothing watched them), the lists are built once for every viewer (130 ms
+  per view, each holding the server up), and a background redraw holds the row being read (taken from a second
+  agent's plan the user shared, with the rule that a run going quiet changes the page with no file changing; its
+  worker hot-swap, status light and per-dataset revisions were left out as more than this needs). Cutting repeated
+  file reads in `listBoards` was dropped: once the lists are kept it runs once per change, not per view. Phase 3
+  (2026-12-21): the AT pages update in place; a page is asked to reload only when its own script changed (before,
+  every scripts change and every server restart showed the Reload button), and does so by itself when its tab comes
+  back into view or after 30 s without input (the agent's recommendation, offered with "the button always" as the
+  other choice; the user went on to the phase without choosing). Phase 4 (2026-12-21): Cases takes new data in place while nothing
+  is unsaved, and a Save says what the page was built from. Found on the way: Save had no check at all (a page opened
+  on v3 wrote v5 from v3's rows after someone else's v4), edits kept in the browser were put back over a draft that
+  had changed on disk, and `templates/table.html` was watched by nothing. The refusal asks before dropping edits (a
+  native confirm, the agent's choice: no new control on the page). Phase 5 (2026-12-21): images streamed and
+  answered 304 (`lib/send-file.ts`; the Results page read each 0.7 to 1.4 MB PNG whole into memory and sent it again
+  every five minutes), pages compressed off the server's thread (6 ms for a Dashboard and 20 ms for a Progress page
+  during which nothing else was answered), 30 minutes of idle time on the hub. Shared CSS and script as cacheable
+  files was measured and dropped: about 11 KB of 129 KB.
+- **The hub's push key (2026-12-18).** User asked why a pushing computer must type the hub computer's password
+  (`ssh-copy-id`, once per computer) and whether it could go: the repo is only reached by authorized people, and they
+  wanted the fewest manual steps, "no putting in passcode or sending files manually", a key in the repo that works
+  for everyone being fine. Chosen over automatic enrolment through the hub's pages: one key pair committed in
+  `hub-key/`, which the hub installs limited to `scripts/hub-gate.ts` (rsync receiving into the hub folder's data,
+  in a sandbox on a Mac). This ends "no key is ever committed" for that one key, and `pr-check.ts` lets that file
+  through. Rule: `scripts/lib/hub.ts` › PUSH KEY; README › *The hub*.
+- **Escaped bugs by source and fix; hotfix marks; To do for everyone (2026-12-16).** User, as a list of notes on the
+  Dashboard (from a review of it): on the Crash page, 「Hotfix 版要標出來（不在 kanban 的就是 hotfix）」; per released
+  version, how many critical CS / VIP issues it had (「hotfix 修掉的，後續版本解掉的，這兩個可以分開列」; 「可以自動撈就
+  自動撈，不能就讓 user 自己上去填（像是 todo 的 comment）」), a summary of what escaped (from CS, from VIP, what QA saw
+  on the forum and reproduced; 「不只是 GM 後發的 bug」), and 「外漏原因、應涵蓋的測試表 這兩個下拉選單沒出現」; on To do,
+  「讓所有人都看得懂」, 「放的東西應該是什麼會擋 GM 需要先處理」, 「誰待辦應該要列是誰，e.g. Reel Creator - Ethan/Allen」;
+  and a bug: from Agentic runs to Crashes to Released versions the page could still show the crash page. Found: the
+  two menus were the last columns of a table wider than the window; eCL keeps the build a fix went into (「Close to
+  build」), so hotfix or later version is read, not typed; eCL has no field for the source, so CS and VIP come from
+  the project and title tags and a forum report is said on the page; the tabs shared one container and each kept
+  its own redraw key. Decided by the agent, to be confirmed: critical = S1 or S2; 「CS / VIP critical」 includes the
+  forum; a QA bug filed after the GM day but fixed in a build of that same version is not an escape; [VIP] and
+  [VVIP] title tags mean a VIP user's report.
+- **Owners from the eBug filing (2026-12-16).** User, asked for the names of the tables that showed only a team:
+  "use the ebug filing when running the case to mark them, update the process to include this information if it's
+  not there yet, alternatively before running new tests ask the user for the name". The filed batches already kept
+  each ticket's Creator, so nothing was added to the filing; the owner is read from it, and a run on a table with
+  nothing filed asks first.
+- **A run going now counts from zero (2026-12-17).** User: "on the dashboard, when a new run is started, the results
+  column should be cleared to be 0 0 0 and start going up in real time like the progress page". Before, the columns
+  kept every case's newest result from any run, so a new run changed them one case at a time and the page was read
+  again only when it came back into view. 2026-12-18, on a run whose Dashboard Fail (5) differed from Progress (13)
+  because eight failures had eBugs ruled not a bug: "match progress, update to follow the ebug rule at the end".
+- **A Fail follows its eBugs (2026-12-16).** User, on the Dashboard's Agentic tab: "when clicking the 'refresh ebug'
+  button, if a bug have been closed, the ebug number gets updated, but the case results didn't so the numbers gave the
+  appearance that there's little bugs with a lot of failures" (Christmas & New Year Sales Android showed Fail 88 beside
+  eBugs 2 / 13). Asked how to count a failed case whose eBugs are all closed, the user chose: Close counts as Pass;
+  NAB, Won't fix, Cancelled and Not reproducible leave Fail and are counted apart. Blocked cases were left as Blocked
+  (the agent's choice: nobody has seen them pass). **Changed 2026-12-17:** the ruled cases left Pass + Fail + Blocked
+  short of Cases (Reel Creator AI Transition 74 + 24 + 7 = 105 of 108, Christmas & New Year Sales 197 of 203), and the
+  user ruled "NAB should be pass, postpone and won't fix are fail": NAB, Cancelled, CreatorClose, Not reproducible and
+  the eBug review's not-a-bug rulings count as Pass; Won't fix, Postpone and External issue keep the case Fail. Asked about the other statuses eCL uses (37 in 2026), the
+  user ruled: NewFeature stays Fail, ProposeNAB stays Fail until eCL says NAB, Cancelled / CreatorClose and
+  NotReproducible (a failure recorded before the close) count as Pass.
+  Later the same day: "why are there still 'fail' cases that are not filed?", "I thought that I have asked for all
+  failed cases to be linked to a bug?" They were: the reader knew two of the six ways the batches name a case's eBug
+  (440 of 754 failed cases tied to an eBug, 626 once it read them all). A fix settles only a failure recorded before
+  eCL's CloseTime. Asked whether the eBug review's rulings should count too: "Yes, count rulings".
+- **Run-folder clean-ups run automatically (2026-12-17).** User, on finding the repo folder at 34 GB (one iOS run
+  held 16 pulls of the same app logs, each unzipped; `logs --apply` and `dedupe --apply` had never been run because
+  the rule left `--apply` to the user): "--apply should be ran automatically". The agent now applies both when a run
+  finishes, for that run's feature, skipping a feature with a run still being written.
+  Then: "add the cleanup as an enforced wrap-up step in run-log.ts finish". It is the step `storage`, asked of a run
+  started 2026-12-17 or later (the agent's choice, so the runs already finished keep passing); `finish` also fails
+  a `storage done` whose run folder still holds a restorable unzipped log copy.
+- **Not as expected = Fail (2026-12-17).** User, on two bugs held because RD asked to split off the part not fixed
+  (DRA262612P0164 / P0165, TR261216-0056): "if the results doesn't follow the expected result or any comments in the
+  bug, it's not fixed and should be a fail". Comments that change the expectation still replace that part of it (the
+  agent's reading, to keep the 2026-12-01 rule on RD's Solution); Hold stays for paths not checked.
+  Corrected the same day: the agent had read the rule as covering RD's request to split; RD objected on both bugs, and
+  the user said "do both, and modify the QR" (the PM ticket and the rule). A split RD asks for in the bug is now the
+  exception: OK with a Note, the separate ticket drafted in the same job.
+- **To do: AT run results go to the AT owner (2026-12-17).** User: "for the AT todo, if it's related to the code
+  running results (eg. video enhance have a lot of fails and skips), then it should go to the respective owner for
+  that product platform combination (pdra - Allen, pdri - Angol, phda phdi - Willy)". Until then every AT step
+  carried the table's owners (who filed its eBugs), so the failures of a build were listed under the person who
+  tested the table by hand. Kept per product in `product.json` › `at` › `results_owner`; `save` refuses an AT step
+  linking `at-results` under another name. The agent's reading: conversions, priorities and checklist steps with no
+  code keep the table's owners.
+
+- **AT results from an Allure report (user, 2026-12-18).** "this is the jenkins location of the phda results, figure
+  out how the AT tab should be wired in" (`http://192.168.17.37:8080/job/PHD_Android_SFT/`), then "Wire it in". The
+  job publishes only an Allure report (no ReportPortal launch, no JUnit), lists no Allure action, and its console's
+  pytest lines made the reader report 0 tests; five of the ten converted PhotoDirector Android tables are blocks
+  merged into a scenario file the team already had, so a sub-suite alone would have counted the team's tests as the
+  table's. The agent's reading: two lines (editor and GenAI), since their pass rates differ widely.
+- **CS tags with a ticket number (user, 2026-12-18).** "for anything regarding CS tag (CS/VIP), add regular
+  expression or add the \"[CS\" string (or both)", with four filed bugs titled 「PDR-A 17.0.0 - [AIFound][CS003194680]
+  …」: the Released versions tab matched only a bare [CS], so these were not counted as customer-service bugs. The
+  agent's reading: a letter after the tag's name ([CSV]) is another tag. The agent had widened [VIP] / [VVIP] the same
+  way; the user had it taken out the same day ("remove vip from CS section").
+- **VIP is not a source on Released versions (user, 2026-12-18).** "since VIP is no longer included in CS, the
+  released version should remove that as well": the VIP count, the 「CS / VIP critical」 column name (now 「CS
+  critical」), the VIP chip and the menu choice are gone. The agent's reading: a [VIP] / [VVIP] title is then read
+  like any other bug (a QA bug, escaped only when filed after the GM day and not fixed in that version), not
+  dropped and not counted as CS; an older 「vip」 mark is read as not said.
+- **Escaped is what users reported (user, 2026-12-22).** "figure out the escaped bug and after GM etc., are the numbers
+  correct, what does each thing mean, is there a better way to implement that". The sums followed the rules, but QA's own
+  bugs after the GM were 340 of 379 escapes on PowerDirector Android and 262 of 301 on iOS; 74 of 16.9.0's came from one
+  exploration batch filed on 12-04. Four old customer tickets filed again on 12-18 had counted against 17.0.0, two days
+  after its GM. The agent's reading: the user's list of 12-16 named CS and the forum as the sources, so QA's own bugs
+  are listed and not counted.
+- **Escaped is one number (user, 2026-12-22, later the same day).** Shown the split, the user answered 「count all, maybe
+  it should just be one number?」. Every bug found after the GM counts again and the 「QA after GM」 column is gone; the
+  version a customer's bug belongs to, the summaries and the explanations stay. Who found the bugs is a detail.
+- **To do: a named QA (user, 2026-12-22).** Asked who takes QA steps with no tester: PhotoDirector, both platforms,
+  「Willy」; PowerDirector 「for now leave them as QA, there is jira tickets that could be checked」. The Jira look-up gave
+  PM and RD names for the items that have a ticket. The two look-ups of `product.json` first shared one cache entry, so
+  the QA owner read as the AT results owner; table owners had the same fault between platforms.

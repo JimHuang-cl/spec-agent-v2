@@ -1,0 +1,18 @@
+# Dedupe — Reel Creator Opus Android R4 (17.0.0.2612151), 2026-12-16. Read only; no ticket commented on.
+# Same-OS tickets that R4 failed again (status read 2026-12-16 17:15 with ecl_query.py).
+DRA262612P0188	Template preview volume icon and sound disagree after a swipe (Assigned)	TC-017
+DRA262612P0189	Photos & Videos task card shows no time left and an empty bar (QA Propose Wont Fix, PM agreed 2026-12-15)	TC-067
+DRA262612P0098	Back from 「Add Text」 / 「Edit Music」 goes to Recent Task, not the result page (NewCreated, PM)	TC-080
+DRA262612P0190	Photos & Videos reel takes over 5 min on average (Assigned)	TC-084
+DRA262612P0081	AI Magic card still reads 「Cinematic Reel Creator」 (Fail: verified Fail on 2612151, 2026-12-16)	TC-086
+DRA262612P0088	Q-21 Reel Creator is a first-layer toolbar button, not under Effects (NewCreated, PM)	TC-093, TC-096
+DRA262612P0232	Broken emoji in the Home category titles (NewCreated, PM, filed 2026-12-16 on 2612151; O-18)	TC-090
+DRA262611P0369	「Save」 writes to the Video Enhance folder (NewCreated, PM; filed on 16.9; O-10)	TC-078
+# Ruled or fixed, not raised:
+# DRA262612P0097	Share row (Close, fixed in 2612111): RD note, an app that is not installed is hidden by design; bears on TikTok	TC-077, TC-081
+# DRA262612P0133	Blank template thumbnails (Close): its fix leaves a card plain after a failed load (O-2)	TC-006
+# DRA252508-0017	「PiP video was enabled before.」 toast on the splash (NAB, no reason given; O-11)	TC-076
+# Candidates judged not duplicates: DRA262612P0207 (Thai Paper Play description cut) and P0203 / P0208 (CMS titles and descriptions in English) against ISS-RCO-38 (text inside the reel);
+# DRA262612P0096 (offline Retry, Close), P0094 (time left stuck), P0217 / P0218 (result page closes, fixed in 2612151) and P0214 (wait before Recent Task) against ISS-RCO-39; P0107 / P0111 (toast style, unsupported mask) against ISS-RCO-37.
+# ISS-RCO-40 (broken emoji) was drafted and dropped here: DRA262612P0232. R2's unfiled ISS-RCO-15 (TC-064) was not reached in R4; ISS-RCO-16 (no Photos & Videos template on Stage) no longer holds.
+# Searched 222 candidates (ecl_query.py dedupe, full output dedupe-query.txt); 88 open on 17.0.0 read against every card.

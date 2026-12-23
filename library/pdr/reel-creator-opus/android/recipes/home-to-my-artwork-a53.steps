@@ -1,0 +1,13 @@
+# From the editor (top bar ⌂ showing) to the Launcher, AI Magic › My Artwork. $1 = case ID. Ends on My Artwork, screenshot $1-3d.
+# Written 2026-12-16 (R5-e, TC-092 / TC-095 / TC-098) on 17.0.0 (2612151), Samsung SM-A5360.
+tap 81 168 --on [AID]TimeLine_Home
+waitfor iv_ai_magic --timeout 15
+?tapif tv_close
+wait 1
+lbl AI Magic
+waitfor "My Artwork" --timeout 10
+?tapif tv_close
+lbl My Artwork
+waitfor tv_overlay_text --timeout 15
+wait 3
+shot $1-3d

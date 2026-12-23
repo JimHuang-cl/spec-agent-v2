@@ -1,0 +1,14 @@
+{
+ "tr": "TR261217-0035",
+ "build": "190163",
+ "trNote": "TR261217-0035 is 16.9.0.190163 (Deluxe), the build this run tested (REQ-034); confirm before filing.",
+ "lede": "Two cards from the R3 full run on PDR-I 16.9.0 (190163), iPhone Air, C2PA metadata only. Every saved AI result carries one CyberLink manifest. The run's six defect rows are existing iOS tickets: the songs' Google manifest is DRI261900P0004 (closed NAB: songs are not signed by design) and the AI Anime charge is DRI261900P0007 (Assigned).",
+ "why": {
+  "ISS-AWA-40": "RD, Functional: AI Storytelling refuses its own default topic and Text to Speech refuses 'Hello, this is a test…'; the texts pass once 'a' is removed. Same word as DRI261901P0002 (Text to Image): fold into it if RD's fix is the shared list.",
+  "ISS-AWA-41": "PM decision, Type UX: RD closed DRI261900P0005 for Image to Video only and suggested a separate ticket for the other tools. Character Motion Swap and Video Object Removal still write to Photos with no Save tap (5/5); Text to Video is DRI261889-0064."
+ },
+ "related": {
+  "ISS-AWA-40": "O-1 (DRI261901P0002), O-7, O-20; KP-278.",
+  "ISS-AWA-41": "O-8; DRI261900P0005 (fixed 190146), DRI261889-0064, DRI261889-0016; KP-200, KP-282."
+ }
+}

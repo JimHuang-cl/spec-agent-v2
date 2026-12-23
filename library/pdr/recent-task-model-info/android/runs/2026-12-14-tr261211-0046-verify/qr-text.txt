@@ -1,0 +1,224 @@
+=== Template
+Standard Report
+
+=== Short Description
+17.0.0.2612111 - Bug verify report (ETHAN_HSU)
+
+=== Test Result
+PDR-A - Bug verification [OK=33, Fail=0]
+
+=== Testing Date
+2026/12/14
+
+=== Product Version
+17.0.0
+
+=== Build Day
+1211
+
+=== Build No.
+2612111
+
+=== Operation System
+Android 15
+
+=== Test Result Details
+a. Device: Samsung Galaxy A53 (SM-A5360) / Android 15
+
+b. Build: 17.0.0.2612111 (TR261211-0046), APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612081
+
+c. Server: Stage
+
+d. Account: cltqauiap2@gmail.com (Free)
+
+e. Tested by: AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU
+
+f. Scope: the 33 eBugs created by ETHAN_HSU in this TR's verify list
+
+g. OK (33)
+g1. DRA262610P0362 - the first Generate video shows 「Get notified when your video is ready?」; Notify me asks the notification permission and sends the request; the next video order shows no dialog
+g2. DRA262611P0354 - ‹ on Recent tasks after Generate returns to the Text to Video page, from the Launcher shortcut and from AI Magic
+g3. DRA262611P0380 - the My Artwork tab reads 「マイ作品集」 with no space
+g4. DRA262611P0381 - My Artwork reads 「Mis creaciones」
+g5. DRA262611P0383 - the cloud notices read 「… ein Jahr lang …」 in full sentences and View reads 「Anzeigen」
+g6. DRA262611P0384 - My Artwork reads 「Mie Creazioni」 and the tool names follow the strings RD set
+g7. DRA262611P0385 - Text to Image reads 「Текст в изображение」 on My Artwork and its history page
+g8. DRA262611P0386 - Dutch sentence case: 「Mijn creaties」, 「Meer weergeven」, 「Tekst naar afbeelding」, 「Volledige bewerker」
+g9. DRA262611P0387 - Image to Video reads 「สร้างวิดีโอจากรูปภาพ」 on My Artwork, its Recent page and tool page
+g10. DRA262611P0388 - the cloud notice reads 「चाहते हैं」 on the three video Recent pages
+g11. DRA262611P0389 - the result page button reads 「Regenerar」 on Image to Video and Text to Video
+g12. DRA262611P0390 - Image to Video reads 「تحويل الصورة إلى فيديو」 on My Artwork and its Recent page
+g13. DRA262611P0391 - My Artwork, tool names, Home and Full Editor read the strings RD set (first word capitalised)
+g14. DRA262611P0392 - Polish sentence case on all labels and View reads 「Wyświetl」
+g15. DRA262611P0393 - Text to Video reads 「Metinden Videoya」 on My Artwork and its page; View reads 「Görüntüle」
+g16. DRA262611P0394 - Image to Video reads 「תמונה לסרטון」 on My Artwork and its Recent page
+g17. DRA262611P0395 - the app shows one name for the reel creator on My Artwork and its Recent page
+g18. DRA262611P0396 - 「Billede til video」 on My Artwork and its Recent page, and 「Generér igen」 on the result pages
+g19. DRA262611P0397 - the result page share row reads 「Facebook」
+g20. DRA262611P0398 - the Got it string RD changed reads 「확인」 (AIGC watermark info sheet)
+g21. DRA262611P0399 - the Got it string RD changed reads 「Ho capito」 (AIGC watermark info sheet)
+g22. DRA262611P0400 - the tips headings RD changed read 「OK 例」 / 「NG 例」 (AI Anime Video tips page), as PM decided
+g23. DRA262611P0401 - the tips heading RD changed reads 「Cadangan」 (AI Anime Video tips page)
+g24. DRA262611P0418 - the storage note sits 4 dp under the title bar and the first card 16 dp under it, in all three states
+g25. DRA262611P0422 - Share to shows Shorts before YouTube; Shorts shows the copyright notice and opens YouTube Shorts
+g26. DRA262611P0424 - Add Text on a Micro Cinema reel shows the reel frame behind 「Tap to Edit」
+g27. DRA262612P0080 - Generate opens Recent Task with the task 「Processing…」 and no toast; the reel finishes
+g28. DRA262612P0082 - a long description ends 「… More」; More expands it and a tap collapses it
+g29. DRA262612P0083 - Add Media shows the panel with 「0/40 files · Video 00:00 / 05:00」 before any pick
+g30. DRA262612P0086 - at 40/40 the ＋ cell stays at 30% opacity and shows the limit toast; full opacity after a delete
+g31. DRA262612P0091 - the preview frame follows a fast timeline drag (longest pause about 0.4 s)
+g32. DRA262612P0095 - after leaving Recent Task during upload the task goes on and finishes; nothing is uploaded twice
+g33. DRA262612P0096 - offline the card shows Retry; Retry checks the status again and the card turns View
+
+h. FAIL (0)
+
+i. Other observations, not filed (4)
+i1. On 2612111 the app asks for the notification permission at launch, so on a fresh install the AI Mini Drama pre-prompt's own permission ask only shows if that first ask was declined.
+i2. Russian: the My Artwork tab 「Мое творчество」 runs under the credit pill and shows as 「Мое творчеств」.
+i3. The date badge on My Artwork's Text to Image tile stays English (「Dec 14」) in every language checked.
+i4. Server (CMS) names not covered by the string fixes: RUS AI Magic card 「Текст для изображения」, SVE AI Magic card 「Cinematic Reel-skapare」 and shortcut 「Filmiska reels」, THA Pixverse V6 and SVE Wan 3.0 descriptions.
+
+j. Evidence: screenshots and logs are attached to each eBug and named in its Reason.
+
+=== DRA262610P0362  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262610P0362_preprompt.png} {17.0.0.2612111_DRA262610P0362_system_ask.png} {17.0.0.2612111_DRA262610P0362_video_started.png} {17.0.0.2612111_DRA262610P0362_second_order.png} {17.0.0.2612111_DRA262610P0362_log.txt}
+
+=== DRA262611P0354  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0354_recent_tasks_shortcut.png} {17.0.0.2612111_DRA262611P0354_after_back_shortcut.png} {17.0.0.2612111_DRA262611P0354_after_back_aimagic.png}
+
+=== DRA262611P0380  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0380_myartwork.png}
+
+=== DRA262611P0381  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: 「video」 in the tool names is kept, as the native linguist decided (RD note).
+Evidence: {17.0.0.2612111_DRA262611P0381_myartwork.png} {17.0.0.2612111_DRA262611P0381_t2v_recent.png}
+
+=== DRA262611P0383  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0383_i2v_recent.png} {17.0.0.2612111_DRA262611P0383_tti.png} {17.0.0.2612111_DRA262611P0383_tti_history.png}
+
+=== DRA262611P0384  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Section titles stay capitalised, as the native linguist decided (RD note).
+Evidence: {17.0.0.2612111_DRA262611P0384_myartwork.png} {17.0.0.2612111_DRA262611P0384_myartwork_rows.png}
+
+=== DRA262611P0385  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0385_myartwork_rows.png} {17.0.0.2612111_DRA262611P0385_tti_history.png}
+
+=== DRA262611P0386  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0386_myartwork.png} {17.0.0.2612111_DRA262611P0386_myartwork_rows.png} {17.0.0.2612111_DRA262611P0386_result.png}
+
+=== DRA262611P0387  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: The Pixverse V6 description comes from the server (CMS); RD asked for a separate PM/PMA ticket for it.
+Evidence: {17.0.0.2612111_DRA262611P0387_myartwork_rows.png} {17.0.0.2612111_DRA262611P0387_i2v_recent.png} {17.0.0.2612111_DRA262611P0387_models.png}
+
+=== DRA262611P0388  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0388_i2v_recent.png} {17.0.0.2612111_DRA262611P0388_t2v_recent.png} {17.0.0.2612111_DRA262611P0388_crc_recent.png}
+
+=== DRA262611P0389  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0389_i2v_result.png} {17.0.0.2612111_DRA262611P0389_t2v_result.png}
+
+=== DRA262611P0390  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0390_myartwork_rows.png} {17.0.0.2612111_DRA262611P0390_i2v_recent.png}
+
+=== DRA262611P0391  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0391_myartwork.png} {17.0.0.2612111_DRA262611P0391_myartwork_rows.png} {17.0.0.2612111_DRA262611P0391_t2v_recent.png} {17.0.0.2612111_DRA262611P0391_result.png}
+
+=== DRA262611P0392  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0392_myartwork_rows.png} {17.0.0.2612111_DRA262611P0392_i2v_recent.png} {17.0.0.2612111_DRA262611P0392_result.png}
+
+=== DRA262611P0393  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0393_myartwork_rows.png} {17.0.0.2612111_DRA262611P0393_t2v_recent.png}
+
+=== DRA262611P0394  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0394_myartwork_rows.png} {17.0.0.2612111_DRA262611P0394_i2v_recent.png}
+
+=== DRA262611P0395  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: The AI Magic card name and the Wan 3.0 description come from the server (CMS); RD asked for a separate PM/PMA ticket for them.
+Evidence: {17.0.0.2612111_DRA262611P0395_myartwork_rows.png} {17.0.0.2612111_DRA262611P0395_crc_recent.png} {17.0.0.2612111_DRA262611P0395_aimagic.png}
+
+=== DRA262611P0396  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0396_myartwork_rows.png} {17.0.0.2612111_DRA262611P0396_i2v_result.png}
+
+=== DRA262611P0397  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0397_i2v_result.png} {17.0.0.2612111_DRA262611P0397_t2v_result.png}
+
+=== DRA262611P0398  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Reel Creator on 17.0 no longer has the photo tips sheet; the same string shows 「확인」 on the AIGC watermark info sheet.
+Evidence: {17.0.0.2612111_DRA262611P0398_crc_template_no_tips.png} {17.0.0.2612111_DRA262611P0398_aigc_info.png}
+
+=== DRA262611P0399  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Reel Creator on 17.0 no longer has the photo tips sheet; the same string shows 「Ho capito」 on the AIGC watermark info sheet.
+Evidence: {17.0.0.2612111_DRA262611P0399_template_no_tips.png} {17.0.0.2612111_DRA262611P0399_aigc_info.png}
+
+=== DRA262611P0400  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Reel Creator on 17.0 no longer has the photo tips sheet; the same headings show 「OK 例」 / 「NG 例」 on the AI Anime Video tips page, as the JPN reviewer asked.
+Evidence: {17.0.0.2612111_DRA262611P0400_template_no_tips.png} {17.0.0.2612111_DRA262611P0400_anime_tips.png}
+
+=== DRA262611P0401  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Reel Creator on 17.0 no longer has the photo tips sheet; the same heading shows 「Cadangan」 on the AI Anime Video tips page.
+Evidence: {17.0.0.2612111_DRA262611P0401_anime_tips.png}
+
+=== DRA262611P0418  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0418_processing.png} {17.0.0.2612111_DRA262611P0418_done.png} {17.0.0.2612111_DRA262611P0418_history.png}
+
+=== DRA262611P0422  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0422_share_to.png} {17.0.0.2612111_DRA262611P0422_shorts_notice.png} {17.0.0.2612111_DRA262611P0422_youtube_shorts.png}
+
+=== DRA262611P0424  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262611P0424_add_text.png} {17.0.0.2612111_DRA262611P0424_tap_to_edit.png}
+
+=== DRA262612P0080  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0080_recent_task_processing.png} {17.0.0.2612111_DRA262612P0080_task_done.png} {17.0.0.2612111_DRA262612P0080_log.txt}
+
+=== DRA262612P0082  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0082_more.png} {17.0.0.2612111_DRA262612P0082_expanded.png} {17.0.0.2612111_DRA262612P0082_collapsed_again.png}
+
+=== DRA262612P0083  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0083_panel_at_0.png} {17.0.0.2612111_DRA262612P0083_after_unpick.png}
+
+=== DRA262612P0086  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: No 2-10 Photos template is on the server today; the 4-photo template Selfie Shake behaves the same.
+Evidence: {17.0.0.2612111_DRA262612P0086_plus_dimmed_40.png} {17.0.0.2612111_DRA262612P0086_plus_tap_toast.png} {17.0.0.2612111_DRA262612P0086_plus_full_39.png}
+
+=== DRA262612P0091  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0091_fast_drag_frames.jpg}
+
+=== DRA262612P0095  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Evidence: {17.0.0.2612111_DRA262612P0095_recent_task_before_home.png} {17.0.0.2612111_DRA262612P0095_reopened.png} {17.0.0.2612111_DRA262612P0095_log.txt}
+
+=== DRA262612P0096  [OK]
+Verified OK with build (v17.0.0.2612111) on Samsung Galaxy A53 (SM-A5360) / Android 15
+Note: Back online the card waits for Retry, as RD's solution describes.
+Evidence: {17.0.0.2612111_DRA262612P0096_offline_retry.png} {17.0.0.2612111_DRA262612P0096_after_retry.png} {17.0.0.2612111_DRA262612P0096_view_after_retry.png} {17.0.0.2612111_DRA262612P0096_log.txt}
+

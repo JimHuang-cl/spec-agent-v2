@@ -8,7 +8,9 @@ description: Refresh the Dashboard's 「To do / 待辦事項」 tab (formerly �
 **Before starting (2026-12-08).** Team preferences: `preferences/pages.md` (repo root; read it first).
 
 The Dashboard's first tab tells a reader, per product and platform, the tasks to plan or do now: for every agentic
-version under way, and for the AT side. The sentences are written by an agent (Claude or Codex) and saved in the
+version under way, and for the AT side. **For a version it is first of all the list of what blocks its GM and must
+be handled first, each step with the name of who does it, in words anyone in the company can follow** (user,
+2026-12-16: 「讓所有人都看得懂」, 「放的東西應該是什麼會擋 GM 需要先處理」, 「誰待辦應該要列是誰」). The sentences are written by an agent (Claude or Codex) and saved in the
 repo; the figures beside them are read live by the pages server. The server cannot write them, so this skill is how
 the tab stays current: it runs at the end of the work that changes the figures.
 
@@ -97,8 +99,9 @@ Several products or platforms due at once: one subagent per product, each replyi
         "status": { "en": "…", "zh": "…" },
         "next": [
           { "do": { "en": "…", "zh": "…" }, "why": { "en": "…", "zh": "…" },
-            "who": "QA", "when": "now", "feature": "<product>/<feature>", "link": "results" },
-          { "do": { … }, "why": { … }, "who": "PM", "when": "plan", "by": "2026-12-14" }
+            "who": "QA", "owner": "Ethan / Allen", "gm": true, "when": "now",
+            "feature": "<product>/<feature>", "link": "results" },
+          { "do": { … }, "why": { … }, "who": "PM", "owner": "<the PM's name>", "gm": false, "when": "plan", "by": "2026-12-14" }
         ] }
     ]
   },
@@ -113,12 +116,38 @@ Several products or platforms due at once: one subagent per product, each replyi
 - `status`: two or three sentences on where the version stands: how far the run is, what the failures and blocks
   come down to, what is waiting on whom. Say the cause, not only the count (「26 cases are blocked because generation
   fails on every template」, not 「42 blocked」).
-- `next`: the steps, most important first (the `now` steps in the order to do them), at most 12 per version; six is usually enough. Each step:
+- `next`: the steps, most important first (the `now` steps in the order to do them), at most 12 per version; six is usually enough.
+  **What blocks the GM comes first and is what the list is for** (2026-12-16): the page shows the `gm: true` steps
+  as 「Blocks the GM: handle first」 and the rest under 「Can wait」. Keep the steps that can wait to the few a reader
+  needs (three is usually enough); leave out housekeeping nobody outside the run would act on. Each step:
   - `do`: one action a person can start on today, in the imperative, naming the feature (「Run the 29 cases of … that
     never ran」).
   - `why`: what it unblocks or what happens when it waits. Optional, but leave it out only when `do` says it.
-  - `who`: who it waits on: `QA`, `Agent` (an agent session can do it with no decision from a person), `PM`, `RD` or
-    `Design`.
+  - `who`: the kind of work it waits on: `QA`, `Agent` (an agent session can do it with no decision from a person),
+    `PM`, `RD` or `Design`.
+  - `owner` (2026-12-16, required): the person or people who do it, by the name the team uses, 「Ethan / Allen」. For
+    a step about a table: its `owners` in the facts (who tests that table on this platform: the people who filed its
+    eBugs, or the names given by hand; an `Agent` step carries them too, as the people who start the session). For PM, RD and Design: the person the files name (the spec set,
+    the question, the eBug's assignee). Never guess a name: when the files name nobody, write the team (「PM」, 「RD」)
+    and say in your reply which tables have no owner. **A QA or Agent step no table's owner covers (2026-12-22)** goes
+    to `qa_owner` in the facts, the person the product names for this platform (`product.json` › `qa_owner`); `save`
+    then refuses 「QA」. With no `qa_owner` it stays 「QA」. **Names from Jira:** see below. A table gets one by itself once eBugs are filed from it, and a
+    run asks for the name before it starts (`run.md` › *Before a run*); the user can also name one any time
+    (`node scripts/summary.ts <product> <platform> owner <feature> "<Name>, <Name>"`).
+    **An AT step about the code's run results (2026-12-17)** is owned by `at.results_owner` in the facts, the person
+    who looks after the AT code's runs for this product on this platform, not by the table's owners: failed or
+    skipped tests of a build (a table's or the product's own suite), whatever the cause looks like (a test file
+    missing on the AT phone, a screen that did not open, a wrong step, a likely product bug), and tests skipped
+    because an earlier one failed. Such a step about one table links `at-results`, and `save` refuses it under
+    another name. The other AT steps keep their owners: choosing priorities, a conversion, confirming a converted
+    table, checklist steps with no code yet, linking a table's results. With no `results_owner` in the facts, use
+    the table's owners and say so in your reply.
+  - `gm` (2026-12-16, required on a version's steps, not on AT's): `true` when the version cannot reach its GM with
+    the step undone, `false` when it can wait. Blocking: cases of a feature shipping in this version that never ran
+    or are blocked; a failure not yet filed, or a filed S1 or S2 bug of this version with no fix verified; a PM
+    answer that changes what is expected; the MUI or design check the team requires before the GM; a roadmap item of
+    this version with no table. Not blocking: the conversion to AT, drafts and tables of a later version, S3 and S4
+    retests, tidying a table. When unsure, read the run's state before deciding; do not mark everything `true`.
   - `when` (2026-12-08: the tab tells a reader the tasks to plan or do now): `now` when its owner can start it today
     (nothing it needs is missing); `plan` when it must be put on someone's schedule: it cannot start yet (a build, a
     fix or an answer still to come) or need not start yet, and has a date it must be done by. A `plan` step takes
@@ -133,6 +162,11 @@ Several products or platforms due at once: one subagent per product, each replyi
   checklist steps with no code yet; tables in `candidates` that can be converted; tables whose results are not linked
   or not read; the product's own suite when a folder fails heavily. A product with nothing on the AT side says so in
   the headline and lists the conversions that can start.
+- **Names from Jira (2026-12-22).** Where `product.json` › `jira` › `<platform>` gives a project and Jira can be read,
+  look the item up before writing 「PM」 or 「RD」: a ticket's title is close to the roadmap item's, its parent is the
+  version. The reporter is normally the PM (check it is not an RD who filed it for the team); the assignee is whoever
+  holds the current stage, so RD while it is being built and QA while it is being tested. Use a name only when the
+  ticket is clearly the same item. Reading only: never edit or comment on a ticket.
 - Setup the agent does itself during a run is never a step (2026-12-08): restoring the tier or subscription the
   rows need, buying credits, phone settings, signing in with the phone's own account, when the product's profile lets
   the run do it. It belongs inside the run's own step (「Re-run the 39 blocked cases …」), and at most its `why` says the
@@ -144,6 +178,13 @@ Several products or platforms due at once: one subagent per product, each replyi
 - Detailed, and easy for someone outside the run to follow: plain sentences, the feature's name as the Dashboard
   shows it, no run ids, no case ids unless one case is the cause, no tool or script names in `do` (a command belongs
   in `why` only when the reader must run it).
+- **Everyone can follow it (2026-12-16).** The reader may be a PM, an RD or a manager who never saw the run. In
+  `headline`, `do` and `why`: no phone nicknames or model codes (「A55」, 「A53」: say 「the second test phone」 or leave
+  the phone out when it does not change the step), no round or batch names (「R2」, 「r6」), no shorthand of the
+  session (a model, a branch, a draft's file name), no code of an AT folder or test file (say what it tests, 「the portrait retouching tests」; `save` refuses a folder code), no list of eBug codes in `do` (say what the bug is; `why` may
+  name one or two codes), and no abbreviation beyond eBug, AT, GM, MUI, PM, RD, QA. One action per step, in about 25
+  words; `why` says in plain words what happens to the GM when it waits. The headline says how many things block the
+  GM, the biggest one, and who has it.
 - Figures come from the facts and are few: the page already shows the totals beside your text.
 - The AT suite has two sets of figures: `suite.launch` is the whole launch as the report portal shows it (its
   「Total」, converted tables included), `suite.tests`…`skip` are only the tests no table was converted into. Say

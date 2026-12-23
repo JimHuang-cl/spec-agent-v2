@@ -1,0 +1,5 @@
+2026-12-15 14:13:57.169  6332  7115 D DownloadUriTask: call mCallback.complete()
+2026-12-15 14:13:58.530  6332  6332 I VRI[CineStoryProduceActivity]@be68852: dispatchDetachedFromWindow
+2026-12-15 14:25:44.809  6332  6332 I VRI[CineStoryProduceActivity]@fd0100d: dispatchDetachedFromWindow
+2026-12-15 14:27:18.125  6332  7115 D DownloadUriTask: call mCallback.complete()
+2026-12-15 14:27:20.461  6332  6332 I VRI[CineStoryProduceActivity]@55e2902: dispatchDetachedFromWindow

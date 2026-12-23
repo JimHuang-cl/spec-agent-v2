@@ -55,3 +55,18 @@ the frames by hand on the My Artwork tab.
 
 With the phone in light theme, My Artwork turns light but the Image to Video Recent page, its edit mode and the result
 page stay dark, so a design capture of their light frames fails the dark/light match: capture those with `--anyway`.
+
+## KF-008 Back from Text to Video's Recent tasks returns to the form
+- kind: fact · platform: android · use: run, ebug · tags: text-to-video, recent, back, credits, navigation
+- source: TR261211-0046 verify S1, A53 (inbox I-202) · verified: 17.0.0 build 2612111 (2026-12-14)
+
+After Generate, ‹ (`btnBack`) and system Back return to the Text to Video form with prompt and model kept (from the
+Home shortcut and from AI Magic); the top-right home (`btnHome`) goes to the Launcher. The form's credit pill can lag
+one charge behind. Four Wan 2.7 5 s tasks were all Done within ~5 min while two cards still read 「5 minutes left…」.
+
+## KF-009 Russian cuts the My Artwork tab under the credit pill (SM-A5360)
+- kind: fact · platform: android · use: run, ebug · tags: mui, my-artwork, truncation, russian
+- source: TR261211-0046 verify S4, A53 (inbox I-218) · verified: 17.0.0 build 2612111 (2026-12-14)
+
+In Russian the My Artwork tab 「Мое творчество」 runs under the credit pill and shows 「Мое творчеств」 on the SM-A5360.
+The tile date badge stays English in every language (KP-152).

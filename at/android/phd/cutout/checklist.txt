@@ -1,0 +1,173 @@
+Cutout Undo and Redo
+	Launch AP → Enter launcher
+	Tap 'Edit' → Enter photo picker
+	Select photo 1 of the test album → Enter Edit room
+	Tap 'Cutout' → Cutout room shows 'Background' and 'Stroke' tabs
+	Check the canvas → Person is cut out of the photo
+	Check 'Background' tab → 'Background' is selected
+	Check the edit button on the canvas → Edit button is displayed
+	Check the category chips → 'Solid' is the first chip
+	Check the item row → Background items are displayed
+	Check the bottom bar → Show close, Reset, Undo, Redo, apply in this order
+	Check 'Reset', 'Undo' and 'Redo' → All three are disabled
+	Check close and apply buttons → Both are enabled
+	Tap 'Trending'
+	Tap the first template → Template is applied to the canvas
+	Check 'Undo' → 'Undo' is enabled
+	Tap 'Undo' → Entry background is back
+	Tap 'Redo' → Template is applied again
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap 'White' in the 'Solid' row → Background changes to white
+	Check 'Reset', 'Undo' and 'Redo' → 'Reset' and 'Undo' are enabled, 'Redo' is disabled
+	Tap 'Trending'
+	Tap the first template → Second background is applied
+	Tap 'Undo' → Background is white again
+	Check 'Reset', 'Undo' and 'Redo' → All three are enabled
+	Tap 'Redo' → Second background is back
+	Tap 'Undo'
+	Tap 'Undo' → Canvas is back to the entry state
+	Check 'Reset', 'Undo' and 'Redo' → Only 'Redo' is enabled
+	Tap 'Redo'
+	Tap 'Redo' → Second background is back
+	Tap 'Reset' → Canvas is back to the entry state
+	Check 'Reset', 'Undo' and 'Redo' → Only 'Undo' is enabled
+	Tap 'Undo' → Second background is back
+	Check 'Reset' → 'Reset' is enabled again
+	Tap 'Redo' → Canvas is back to the entry state
+	Check 'Reset' and 'Undo' → 'Reset' is disabled, 'Undo' is enabled
+	Tap 'Undo'
+	Tap 'Undo' → White background with 'Redo' enabled
+	Tap 'Reset' → Canvas is back to the entry state
+	Check 'Reset', 'Undo' and 'Redo' → Only 'Undo' is enabled
+	Tap 'Undo' → White background with 'Redo' enabled
+	Tap 'Trending'
+	Tap the first template → New background is applied
+	Check 'Undo' and 'Redo' → 'Undo' is enabled, 'Redo' is disabled
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap the import photo item
+	Select photo 2 of the test album → Photo shows on the canvas
+	Check 'Undo' → 'Undo' is enabled
+	Tap 'Undo' → Entry background is back
+	Tap 'Redo' → Photo shows on the canvas again
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap the colour palette item → Colour palette opens
+	Drag across several colours → 'Undo' cannot be tapped while picking
+	Tap 'Done' → 'Undo' is enabled
+	Tap 'Undo' → Entry background is back
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap 'Stroke' → 'Stroke' is selected
+	Tap the first stroke style → Stroke shows around the cutout
+	Check 'Undo' → 'Undo' is enabled
+	Tap 'Undo' → Stroke is gone
+	Tap 'Redo'
+	Tap another stroke colour → Stroke colour changes
+	Check 'Undo' and 'Redo' → 'Undo' is enabled, 'Redo' is disabled
+	Tap 'Undo' → Previous stroke colour is back
+	Tap 'Redo' → New stroke colour is back
+	Tap 'Undo'
+	Drag the thickness slider and hold → 'Redo' stays enabled, no step is recorded
+	Release the thickness slider → 'Undo' is enabled, 'Redo' is disabled
+	Tap 'Undo' → Thickness is back to its entry value
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Rotate the cutout with two fingers and hold → 'Undo' stays disabled
+	Release the fingers → 'Undo' is enabled
+	Tap 'Undo' → Cutout is back to its entry angle
+	Tap the cutout on the canvas
+	Check the canvas controls → Flip button is displayed
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap 'White' in the 'Solid' row
+	Tap 'Stroke'
+	Tap the first stroke style
+	Tap another stroke colour
+	Drag the thickness slider and release
+	Rotate the cutout with two fingers and release → Cutout is rotated
+	Tap 'Undo' → Rotation is reverted
+	Tap 'Undo' → Thickness is reverted
+	Tap 'Undo' → Stroke colour is reverted
+	Tap 'Undo' → Stroke style is reverted
+	Tap 'Undo' → White background is reverted
+	Check 'Reset', 'Undo' and 'Redo' → Only 'Redo' is enabled
+	Tap 'Redo' → White background is back
+	Tap 'Redo' → Stroke style is back
+	Tap 'Redo' → Stroke colour is back
+	Tap 'Redo' → Thickness is back
+	Tap 'Redo' → Rotation is back
+Cutout Undo across tabs and Reset
+	Launch AP → Enter launcher
+	Tap 'Edit' → Enter photo picker
+	Select photo 1 of the test album → Enter Edit room
+	Tap 'Cutout' → Cutout room opens
+	Tap 'Trending'
+	Tap the first template
+	Tap 'Stroke'
+	Tap the second stroke style → Stroke shows around the cutout
+	Tap 'Background' → 'Background' is selected
+	Tap 'Undo' → Stroke is reverted
+	Check 'Stroke' tab → 'Stroke' is selected
+	Tap 'Undo' → Template is reverted to the entry background
+	Check 'Background' tab → 'Background' is selected
+	Check 'Reset', 'Undo' and 'Redo' → Only 'Redo' is enabled
+	Tap 'Redo' → Template is back
+	Check 'Background' tab → 'Background' stays selected
+	Tap 'Redo' → Stroke is back
+	Check 'Stroke' tab → 'Stroke' is selected
+	Tap another stroke colour
+	Drag the thickness slider and release → Thickness value changes
+	Tap 'Reset' → 'Background' is selected
+	Check the canvas → Canvas is in the entry state
+	Tap 'White' in the 'Solid' row → Background changes to white
+	Tap 'Reset' → Canvas shows the cutout, not the original photo
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap the edit button on the canvas → Edit cutout page opens
+	Brush an extra area
+	Tap apply button → Cutout room opens again
+	Check the canvas → Cutout shows the edited shape
+	Check 'Reset' → 'Reset' is enabled
+	Check 'Undo' and 'Redo' → Both are disabled
+	Tap 'Stroke'
+	Tap 'Reset' → Cutout is back to its entry shape
+	Check 'Background' tab → 'Background' is selected
+	Check 'Reset' and 'Undo' → 'Reset' is disabled, 'Undo' is enabled
+	Tap 'Undo' → Edited cutout shape is back
+Leaving the Cutout room
+	Launch AP → Enter launcher
+	Tap 'Edit' → Enter photo picker
+	Select photo 1 of the test album → Enter Edit room
+	Tap 'Cutout' → Cutout room opens
+	Tap 'White' in the 'Solid' row
+	Tap 'Trending'
+	Tap the first template → Two steps are made
+	Tap close button → Room closes and Edit room opens
+	Check the photo in Edit room → Photo is as it was before the room
+	Tap 'Cutout' → 'Reset', 'Undo' and 'Redo' are all disabled
+	Tap 'Undo' → Canvas stays in the entry state
+	Tap 'White' in the 'Solid' row
+	Tap 'Stroke'
+	Tap the fourth stroke style → Stroke shows around the cutout
+	Tap apply button → Room closes and Edit room opens
+	Check the photo in Edit room → Photo shows the applied cutout
+	Tap 'Cutout' → 'Reset', 'Undo' and 'Redo' are all disabled
+	Tap 'Undo' → Canvas does not change
+	Tap close button → Edit room still shows the applied photo
+Cutout template download
+	Launch AP → Enter launcher
+	Tap 'Edit' → Enter photo picker
+	Select photo 1 of the test album → Enter Edit room
+	Tap 'Cutout' → Cutout room opens
+	Tap 'Trending'
+	Tap a template with the download arrow → 'Undo' stays disabled while it downloads
+	Wait for the template to be applied → 'Undo' is enabled
+	Tap close button
+	Tap 'Cutout' → Cutout room opens again
+	Tap 'White' in the 'Solid' row → Background changes to white
+	Tap 'Trending'
+	Tap a template with the download arrow
+	Tap 'Undo' while it downloads → White background stays
+	Check the canvas after the download → Template is not applied

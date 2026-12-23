@@ -1,0 +1,136 @@
+=== DRA262610P0388
+==============================================================================
+DRA262610P0388  —  PDR-A 16.8.0 - [AIAgent] AI Mini Drama: Failed scene images in a chat update show no 「!」 and keep their 6 credits
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.8.0 / build 2610212   fixed in 17.0.0.2612111
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-10-29T11:36:41
+  TR         TR261021-0082
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-10-30T15:01  NIKI_WEI: 兩張主圖已經扣款，但因斷網導致狀態輪詢失敗（query_status_failed），app 誤判為生成失敗，實際上 engine 有回報兩個 beat 失敗。
+  2026-11-04T15:09  REMUS_CHIANG: 地點圖實際是有更新生出來的，所以兩張場景主圖在wifi turn on 之後要更新
+  2026-11-05T16:29  ETHAN_HSU: Verify Fail with build (v16.8.0.2611041) on Samsung Galaxy A53 (SM-A5360) / Android 15 Result: Scene 4 was charged 3 credits and failed offline; its view says 「Your credits have been refunded」, but after 70 min none came back (no refund line in Credit Details). The chat says only 「Here's your story…
+  2026-11-05T17:40  YUTUNG_LEE: Hi PM, When the network drops while a storyboard image is being ordered, the app can't tell whether the order went through. Sometimes the server has already charged the credits (QA saw 3 credits charged and no refund after 31 minutes); sometimes nothing was charged. The failed image currently says …
+  2026-11-06T09:42  ETHAN_HSU: Verify Fail with build (v16.8.0.2611041) on Samsung Galaxy A53 (SM-A5360) / Android 15 Result: Scene 4 was charged 3 credits and failed offline; its view says 「Your credits have been refunded」, but after 70 min none came back (no refund line in Credit Details). The chat says only 「Here's your story…
+  2026-11-06T14:47  REMUS_CHIANG: ProposePostpone. === According to QA 這是請AI一直去嘗試, 因為fail要大量嘗試
+  2026-11-06T14:47  REMUS_CHIANG: Propose to move this bug to: PowerDirector Mobile for Android - (23176)Generic v16.9
+  2026-11-09T16:45  SAM_CHANG: Postpone to v16.9
+  2026-11-23T14:55  GARY_HSIEH: Resume to RD.
+  2026-12-01T17:38  ECYBERLINK: Moved from - Generic v16.8
+  2026-12-04T18:23  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262610P0415
+==============================================================================
+DRA262610P0415  —  PDR-A 16.8.0 - [AIAgent] AI Mini Drama: Failed storyboard images claim a refund, but the 15 credits never return
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.8.0 / build 2610212   fixed in 17.0.0.2612111
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-10-30T14:52:44
+  TR         TR261021-0082
+  Reproduce  1/2   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-11-04T13:50  YUTUNG_LEE: Hi PM, When a storyboard image fails because the app lost its connection after the order was paid, the user is not refunded. The server finished the image and treats it as delivered. Please provide a message for this case that doesn't say the credits were refunded, and tells the user what to do nex…
+  2026-11-05T16:29  ETHAN_HSU: Verify Fail with build (v16.8.0.2611041) on Samsung Galaxy A53 (SM-A5360) / Android 15 Result: One scene image was charged 3 credits and then failed. Its view says 「Your credits have been refunded」, but after 31 minutes the balance has not risen and Credit Details has no refund line. Expected Resul…
+  2026-11-06T09:42  ETHAN_HSU: Verify Fail with build (v16.8.0.2611041) on Samsung Galaxy A53 (SM-A5360) / Android 15 Result: One scene image was charged 3 credits and then failed. Its view says 「Your credits have been refunded」, but after 31 minutes the balance has not risen and Credit Details has no refund line. Expected Resul…
+  2026-11-06T14:47  REMUS_CHIANG: ProposePostpone. === According to QA 這是請AI一直去嘗試, 因為fail要大量嘗試
+  2026-11-06T14:47  REMUS_CHIANG: Propose to move this bug to: PowerDirector Mobile for Android - (23176)Generic v16.9
+  2026-11-09T16:45  SAM_CHANG: Postpone to v16.9
+  2026-11-23T14:55  GARY_HSIEH: Resume to RD.
+  2026-12-01T17:38  ECYBERLINK: Moved from - Generic v16.8
+  2026-12-04T18:23  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262611P0080
+==============================================================================
+DRA262611P0080  —  PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Completion banner's View opens a black Result page that never loads or plays
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.9.0 / build 2611091   fixed in 17.0.0.2612111
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-11-11T09:15:30
+  TR         TR261109-0041
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-11-27T15:14  YUTUNG_LEE: RD cannot reproduce on the latest develop build (stage, Pixel 9a).
+  2026-12-04T18:23  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262612P0090
+==============================================================================
+DRA262612P0090  —  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media panel reads 「N clips selected」, not 「Select … photos (n/max)」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612111
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:43:58
+  TR         TR261204-0027
+  Reproduce  3/3   previous build: Unknown
+
+=== DRA262612P0092
+==============================================================================
+DRA262612P0092  —  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Template preview flashes a black page before the cover picture
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612111
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:16
+  TR         TR261204-0027
+  Reproduce  2/2   previous build: Unknown
+
+=== DRA262612P0093
+==============================================================================
+DRA262612P0093  —  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: New task card shows 「Retry」 for about 1 s before 「Processing…」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612111
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:18
+  TR         TR261204-0027
+  Reproduce  6/6   previous build: Unknown
+
+=== DRA262612P0094
+==============================================================================
+DRA262612P0094  —  PDR-A 17.0.0 - [AIAgent] Reel Creator: Task card stays at 「7 minutes left…」 and half progress for 9.5 min
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612111
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:21
+  TR         TR261204-0027
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262612P0097
+==============================================================================
+DRA262612P0097  —  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612111
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:29
+  TR         TR261204-0027
+  Reproduce  2/2   previous build: Unknown
+
+=== DRA262612P0099
+==============================================================================
+DRA262612P0099  —  PDR-A 17.0.0 - [AIAgent] Reel Creator: Send Feedback from the result page attaches no result screenshot
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612111
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:35
+  TR         TR261204-0027
+  Reproduce  1/1   previous build: Unknown
+

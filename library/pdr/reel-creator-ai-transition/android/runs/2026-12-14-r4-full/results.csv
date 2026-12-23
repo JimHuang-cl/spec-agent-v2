@@ -1,0 +1,447 @@
+﻿ID,Phase,Segment,Needs,Section,Action,Expected Result,Result,Disposition,Actual,Evidence,Carried,Recorded At
+TC-001,R1,R4-a,,Entry points,"1. Find the shortcut 「Reel Creator」 in the Launcher shortcut grid (swipe the grid to its second page when it is not on the first, KP-012)
+2. Tap 「Reel Creator」","Step 1: the shortcut reads 「Reel Creator」 (no longer 「Cinematic Reel Creator」) with the Reel Creator icon and a 「NEW」 badge
+Step 2: the Demo page opens over the Reel Creator Home (theme shelf), not the Home alone",Fail,defect,"Known failure, not run on this build: DRA262612P0081 (NewCreated) still open, read 2026-12-14; last run in 2026-12-11-r2-full. Seen then: The Launcher shortcut still reads 「Cinematic Reel Creator」 with no 「NEW」 badge on 2612101, against the expected 「Reel Creator」 with a NEW badge (unchanged from R1, DRA262612P0081). Reset: logs pulled (logs/R2-a-pre-TC-001-*), pm clear, testserver.config present, launch en-US: Welcome 「Get Started」, notifications Allowed, 「Use credits to enjoy AI features」 (Pro from Play) closed with Back; Mine › User Sign in › Google went straight to Chrome's 「You Are All Set!」 (no password) → 「You're signed in」 Continue: PDRA qaapp.pdra@gmail.com, Pro, 107 credits (77 before the reset). Step 1 (find the shortcut): defect: page 1 of the grid reads Image to Video (HOT), Character Motion Swap, 「Cinematic Reel Creator」 (no badge), AI Mini Drama (NEW), AI Storytelling, AI Video Upscaler, Text To Video, Auto Captions; page 2 (Auto Edit … Voice Changer) has no 「Reel Creator」. Tiles are CMS-set (KP-012). Step 2 (tap it): pass: the Demo 「What is Reel Creator?」 opened as a bottom panel over the dimmed Reel Creator Home (now Cinematic 📽️ row first behind it), not the Home alone.",,DRA262612P0081 · last run in 2026-12-11-r2-full,2026-12-14T08:44:19.129Z
+TC-002,R1,R4-a,,Demo page,"1. Look at the Demo page and watch the demo video for two loops
+2. Tap ✕ at the top-left of the Demo page","Step 1: the Demo page is a panel over the Reel Creator Home, the Home dimmed behind it
+Step 1: it shows ✕ at the top-left, the title 「What is Reel Creator?」 and the line 「Pick a template, add your media, and AI turns it into a reel.」
+Step 1: the full-width demo video starts by itself and loops without a tap
+Step 1: there is no 「Don't show again」 tick
+Step 1: no 「Each template tells you what to add」 block or input-label rows show (Design 26.11 draws none, Q-2)
+Step 2: the Demo page closes and the Reel Creator Home (theme shelf) is shown",Pass,,"Logs pre002 pulled, pm clear, Stage retained, Google sign-in PDRA Free. First entry showed panel over dimmed shelf, top-left ✕, 「What is Reel Creator?」 and 「Pick a template, add your media, and AI turns it into a reel.」 Full-width clip autoplayed bench, tulips, coffee, sneakers over two loops without input (recordings/TC-002.mp4). No tick, additional block or labels. ✕ restored Home.",screenshots/mine002.png screenshots/launch002.png screenshots/demo002.png screenshots/result002.png,,2026-12-14T08:55:14.585Z
+TC-003,R1,R4-a,,Demo page,"1. Tap 「Reel Creator」
+2. Tap the dimmed area above the Demo panel","Step 1: the first-entry Demo page opens
+Step 2: the Demo page closes and the Reel Creator Home (theme shelf) is shown
+Step 2: nothing under the tapped spot opens (no template preview)",Pass,,"Pulled pre003 logs, cleared A55 app data, Stage config retained, Google sign-in to PDRA Free en-US. First Reel Creator entry showed Demo. Tap over dimmed second card dismissed panel to shelf only.",screenshots/mine003.png screenshots/launch003.png screenshots/demo003.png screenshots/result003.png,,2026-12-14T08:52:54.736Z
+TC-004,R1,R4-a,,Demo page,"1. Tap 「Reel Creator」
+2. Tap ‹ on the Reel Creator Home
+3. Close PowerDirector from the app switcher and launch it again
+4. Tap 「Reel Creator」","Step 1: the Reel Creator Home (theme shelf) opens directly, no Demo page
+Step 2: back on the Launcher
+Step 4: again the Home directly, no Demo page",Pass,,"Manual because replay starts inside Home and includes extra navigation. Step 1: entered directly to Trending without Demo. Step 2: ‹ returned to Launcher. Steps 3–4: terminate and launch en-US as app close equivalent, then same shelf directly.",screenshots/004a.png screenshots/004b.png screenshots/004c.png screenshots/004d.png,,2026-12-14T08:46:59.221Z
+TC-122,R1,R4-a,,Demo page,"1. Tap 「Reel Creator」
+2. Press system Back on the Demo page","Step 2: the Demo page closes and the Reel Creator Home is shown, as ✕ does",Pass,,"Pulled pre122 logs, pm clear, Stage config retained, Google sign-in PDRA Free. System Back on first Demo dismissed it to Trending shelf.",screenshots/mine122.png screenshots/launch122.png screenshots/demo122.png screenshots/result122.png,,2026-12-14T08:56:49.257Z
+TC-005,R1,R4-a,,Home (theme shelf),"1. Look at the top bar and the first screen of the Home
+2. Scroll the Home down to its last theme row","Step 1: the top bar shows ‹, the credit balance pill, 「?」 and the Recent Task (history) icon
+Step 1: there are no tabs
+Step 1: each theme is one row: its theme name above a row of 9:16 template cards
+Step 1: each card shows the template's example video as its picture and no input label (no 「1 Photo」 / 「2-10 Photos」 tag) at its top-left
+Steps 1–2: no 「See all」 on any theme row
+Step 2: record every theme name and the templates of each row in order (theme names, order and templates come from the CMS, Q-4)",Pass,,"Step 1: ‹, 203, ?, history, no tabs. Named rows of animated 338×599 cards without input tags. No See all through last row. Step 2: artwork order on Stage (cards have no text IDs): Trending Latte Days, Case Files, Neon Old Town, Style Twins, little dog big city, Bestie Day. Year-End Recap Yearly Recap, Golden Nights, My Year Quest, Our Family on Tape. Cinematic flowers, plaza, runner, lemons, duo, street. Transitions selfie, London, outfits, mountain, walk, landmarks. Daily Food Crawl, Corgi Days, Best Buddies, Dream Beach, Okinawa Quest, Challenge. Sport Sunset Summit, Podium Day, On the Move.",screenshots/top.png screenshots/mid.png screenshots/end.png screenshots/daily0.png screenshots/daily1.png screenshots/sport0.png screenshots/cine.png screenshots/cine0.png screenshots/tran0.png screenshots/toptwo.png screenshots/trend1.png screenshots/year0.png,,2026-12-14T08:48:52.858Z
+TC-006,R1,R4-a,,Home (theme shelf),"1. Swipe the first theme row left to its last card
+2. Swipe it back right to its first card
+3. Do the same on the last theme row","Steps 1–3: the row scrolls sideways card by card and the page does not scroll up or down
+Steps 1–3: every card keeps its 9:16 shape and picture
+Steps 1–3: the other rows do not move",Pass,,Trending scrolled from Latte Days to Bestie Day and back. Sport moved the short remaining distance to fully show On the Move and back. Card images and 9:16 shape held. Other shelves stayed put with unchanged vertical position.,screenshots/r0.png screenshots/l0.png screenshots/r20.png screenshots/sportbegin.png screenshots/sr0.png screenshots/sl0.png screenshots/sr20.png,,2026-12-14T08:49:21.681Z
+TC-007,R1,R4-a,,Home (theme shelf),"1. Launch PowerDirector
+2. Tap 「Reel Creator」
+3. Turn Wi-Fi back on and wait 10 s","Step 2: record what the Home shows offline (empty rows, cached cards, a message): the spec designs no loading or failure state and calls one a bug (Q-5), so anything but a usable shelf is recorded as Fail (question) for PM
+Step 3: record whether the shelf fills in by itself once online",Pass,,"Terminated app, Wi-Fi off on USB (both SIMs absent), launched en-US. Cached shelf usable with Trending and Year-End Recap and 「No connection available. Check your network connection and t…」 toast (new vs R3). Wi-Fi restored and reconnected automatically to 17F_QA_Wifi_5G instead of CL-WiFi. After 10 s same cards with no toast, credits still 「--」.",screenshots/offlaunch.png screenshots/off007.png screenshots/on007.png,,2026-12-14T08:50:05.400Z
+TC-008,R1,R4-a,,Home (theme shelf),"1. Tap 「?」 in the top bar
+2. Close what opened
+3. Tap the Recent Task (history) icon
+4. Tap ‹
+5. Tap the credit balance pill
+6. Tap ‹","Step 1: the Demo page opens (Q-6: no note says where Home 「?」 leads)
+Step 3: Recent Task (Reel Creator) opens (Q-6)
+Step 4: back on the Home
+Step 5: the credit page (My Credits) opens (Q-6)
+Step 6: back on the Home, nothing changed",Pass,,"Replay stopped at step 4 on splash. Manually opened shelf, ? showed What is Reel Creator?, ✕ closed. History opened Reel Creator with Paper Play, ‹ returned. Credit pill opened My Credits behind daily prompt. System Back dismissed prompt and ‹ restored same shelf at 203.",screenshots/home008.png screenshots/help008.png screenshots/hist008.png screenshots/back008.png screenshots/credits008.png screenshots/my008.png screenshots/end008.png,,2026-12-14T08:51:11.343Z
+TC-123,R1,R4-a,,Home (theme shelf),Press system Back on the Reel Creator Home,"Back on the Launcher, as ‹ does",Pass,,System Back returned from shelf to Launcher Home. Manually omitted unrelated re-entry in replay.,screenshots/end008.png screenshots/back123.png,,2026-12-14T08:51:21.037Z
+TC-009,R1,R4-a,,Template preview,"1. Tap the card of a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+2. Watch for 5 s without touching the screen","Step 1: the template preview opens full screen and its example video plays
+Step 1: the hint 「Swipe up and down to switch templates」 with a hand shows over the video
+Step 2: the hint fades out by itself about 3 s after it appeared
+Step 2: the video keeps playing",Pass,,"First preview after TC-003 reset, Paper Play (Stage Photos & Videos substitute for 2-10 Photos). Full-screen video played behind hand and 「Swipe up and down to switch templates」, faded by ~3 s, video continued through 5 s untouched. See recordings/TC-009.mp4.",screenshots/result003.png screenshots/hint009.png,,2026-12-14T08:53:23.546Z
+TC-010,R1,R4-a,,Template preview,"1. Tap the card of a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+2. While the hint shows, tap the 「Use」 button under it","Step 2: only the hint closes
+Step 2: Add Media does not open and the video does not pause",Pass,,"Shared TC-002 reset (logs pre002, pm clear, Stage PDRA). First Paper Play preview, Photos & Videos substitute. Single burst at Use while hand showed dismissed hint only. No Add Media or pause, continuing collage frames (recordings/TC-010.mp4).",screenshots/result002.png screenshots/hint010.png,,2026-12-14T08:55:41.664Z
+TC-011,R1,R4-a,,Template preview,"1. Tap the first card of a theme row that holds a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+2. While the hint shows, swipe up on the video",Step 2: the hint disappears and the next template of the same theme row shows and plays,Pass,,"First preview after TC-122 reset (pre122 logs, pm clear, Stage PDRA). Swiping up during Paper Play hint removed it, second Trending card Year in Pages played through folders and coffee scene (Photos & Videos stand-in, recordings/TC-011.mp4).",screenshots/result122.png screenshots/hint011.png,,2026-12-14T08:57:13.608Z
+TC-012,R1,R4-a,,Template preview,"1. Tap a template card
+2. Tap ‹
+3. Close PowerDirector from the app switcher and launch it again
+4. Open Reel Creator and tap another template card",Steps 1 and 4: the template preview opens with no hint,Pass,,"Paper Play reopened with no hint. ‹, terminate and launch en-US equivalent to app close, dismissed promo and paywall. Cover Story played with no hint.",screenshots/base012.png screenshots/first012.png screenshots/home012.png screenshots/second012.png screenshots/again012.png,,2026-12-14T08:58:07.839Z
+TC-013,R1,R4-a,,Template preview,"1. Tap the card of a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio and watch the first second
+2. Look at the whole preview","Step 1: a still cover picture shows until the video starts (no black or blank frame)
+Step 2: the example video fills the screen and plays with sound (sound on by default)
+Step 2: the top bar shows ‹, the credit balance pill, 「?」 and the Recent Task icon
+Step 2: at the bottom: the template name, its one-line description, the image-library icon with 「2-10 Photos」, the clock icon with the output length 「0:18」, the volume icon and a blue 「Use」 button
+Step 2: a thin blue timeline runs along the bottom edge and advances with the video",Fail,defect,"Year in Pages opened from the second Trending card stays on the cover, with no playback, timeline or active audio track after 15 s (unchanged vs R3). Step 1: no black opening sampled this time at 10 fps. Step 2: Paper Play from first card played full screen, advancing blue timeline at 5460 ms, default unmuted AudioFlinger track PID 12988, 0 dB app gain (physical sound not independently heard). Both show ‹, 203, ?, history, name, description, Photos & Videos and 1:00 (Stage substitute for 2-10 Photos), volume and blue Use. Media 0→1→0 verified for each. recordings/TC-013.mp4 and TC-013b.mp4. Logs R4-a-20261214-170703: no charge or error in slice. Live ExoPlayerImpl Init 16:58:19 and Release 16:58:42 for Paper Play. No new player initialization on direct Year in Pages entry before TC-014 at 16:59:24. Same Year in Pages played by swiping in TC-011.",screenshots/home013.png screenshots/play013.png screenshots/home013b.png screenshots/play013b.png,,2026-12-14T08:59:17.155Z
+TC-014,R1,R4-a,,Template preview,"Tap the card of a 1-photo template (label 「1 Photo」; Design sample 「Micro Cinema」, 0:08)","The info row shows the single-image icon with 「1 Photo」 and the output length (Design sample 「0:08」)
+The template name and description show above it and 「Use」 beside it",Pass,,"Micro Cinema showed its full dreamy close-ups description above single-image icon, 1 Photo, clock and 0:08 beside blue Use.",screenshots/home014.png screenshots/card014.png,,2026-12-14T08:59:34.347Z
+TC-015,R1,R4-a,,Template preview,"1. Swipe up
+2. Swipe up again until the last template of that theme row
+3. Swipe up once more on the last template
+4. Swipe down back to the first template
+5. Swipe down once more on the first template","Steps 1–2: each swipe shows the next template of the same theme in the Home order, with its own name, description, label and video
+Step 4: each swipe down shows the previous template
+Steps 3 and 5: record what happens past either end (stays, bounces, moves to another theme): the spec says only 「same theme」 (Q-7)",Pass,,"Cinematic followed TC-005 artwork in both directions: Micro Cinema, Handheld Camera, Fast Cut, One-Take Shot, Horror Movie, Time Lapse. Distinct descriptions, clips, 1 Photo, 0:08 except Horror Movie 0:10. Extra up held Time Lapse, extra down held Micro Cinema. recordings/TC-015.mp4.",screenshots/start015.png screenshots/walk0.png screenshots/walk1.png screenshots/walk2.png screenshots/walk3.png screenshots/walk4.png screenshots/walk5.png screenshots/walk6.png screenshots/walk7.png screenshots/walk8.png screenshots/walk9.png screenshots/walk10.png screenshots/walk11.png,,2026-12-14T09:00:41.380Z
+TC-016,R1,R4-a,,Template preview,"1. Tap the middle of the video
+2. Tap it again","Step 1: the video pauses and a play icon shows in the middle
+Step 2: the play icon goes and the video plays on from where it paused",Pass,,Paper Play (Photos & Videos substitute). Center tap showed play icon and held seek bar at 3889 ms across two reads. Second tap removed icon and playback advanced to 5265 ms then continued.,screenshots/before016.png screenshots/pause016.png screenshots/resume016.png screenshots/after016.png,,2026-12-14T09:02:31.861Z
+TC-017,R1,R4-a,,Template preview,"1. Press on the blue timeline and drag it to about three quarters of the way
+2. Without lifting, drag back to about one quarter
+3. Release","Steps 1–2: the timeline becomes thicker while it is dragged
+Steps 1–2: the video frame follows the finger at several moments of each drag, forward and backward, with no visible lag
+Step 3: the timeline goes back to its thin look and the video plays on from the released point",Pass,,"Paper Play substitute, recordings/TC-017.mp4 at 4 fps. One touch x300→810→270. Thick bar ~1.25–5.5 s. Group, storefront, stamps and collage frames tracked forward then reversed with bar, no visible delayed reversal at 250 ms sampling. No burned timecode for exact frame error. Released near 25%, bar thinned and video advanced from there.",screenshots/before017.png screenshots/after017.png,,2026-12-14T09:03:19.414Z
+TC-018,R1,R4-a,,Template preview,"1. Tap the volume icon
+2. Swipe up to the next template
+3. Tap the volume icon again","Step 1: the sound mutes and the icon shows muted (Q-6: no note for the icon)
+Step 2: record whether the next template starts muted or with sound
+Step 3: the sound comes back",Fail,defect,"Known failure, not run on this build: DRA262612P0188 (Assigned) still open, read 2026-12-14; last run in 2026-12-11-r2-full. Seen then: After a swipe between templates the volume icon and the sound disagree: the next template can show the unmuted icon while it plays silent (and a muted icon while it plays with sound), and the first tap on its icon after the swipe changed nothing. Walking Shift → One Shot Flow (Transitions, stand-ins, O-1), media volume 8; sound judged from the app's AudioTrack volume in dumpsys media.audio_flinger (0 dB = sound, -inf = muted) beside the icon. Step 1: pass: on Walking Shift the volume icon (iv_volume) switched to the muted icon (speaker with a slash) and its track went to -inf (TC-018-step1-icons.png). Step 2 (record): after a swipe up, One Shot Flow showed the unmuted icon and played with sound (track 0 dB): the mute is kept per template (KF-002). Step 3: defect: a tap on One Shot Flow's icon right after the swipe changed nothing (icon unmuted, track 0 dB; TC-018-step2-3-icons.png); only a second tap muted it. Back on Walking Shift (muted in step 1) the icon showed muted while the sound played (track 0 dB); a tap then silenced it and the icon stayed muted (TC-018-walkingshift-icons.png). Repeat: swiping from Walking Shift (muted) to One Shot Flow showed One Shot Flow's unmuted icon over a silent track (-inf), TC-018-mismatch-icons.png. Left both templates unmuted with sound (icons and tracks agree), media volume restored later.",,DRA262612P0188 · last run in 2026-12-11-r2-full,2026-12-14T08:44:19.129Z
+TC-019,R1,R4-a,,Template preview,"1. Open the template preview of the long-description template
+2. Swipe to the short-description template","Step 1: the description shows two lines, cut at the end of line 2 with 「… More」
+Step 2: the description shows in full with no 「More」",Pass,,"Handheld Camera ended at line two with 「… More」. Swiped down to Micro Cinema, full 「Dreamy close-ups turn a single image into a poetic cinematic video.」 without More.",screenshots/long019.png screenshots/short019.png,,2026-12-14T09:01:00.895Z
+TC-020,R1,R4-a,,Template preview,"1. Tap 「More」
+2. Tap the video away from the description
+3. Tap the video again
+4. Tap the expanded description","Step 1: the whole description shows, growing upward
+Step 1: no 「Hide」 shows
+Step 1: 「Use」 and the label / length row stay where they were
+Step 1: the video keeps playing
+Step 2: the video pauses and the description stays expanded
+Step 3: the video plays again
+Step 4: the description folds back to two lines with 「… More」",Pass,,"More expanded Handheld Camera upward to three full lines without Hide. Use, label and length held position while playback advanced. Tapping away paused with text expanded and a second tap resumed. Tapping description folded to two lines and … More.",screenshots/folded020.png screenshots/expand020.png screenshots/movie020.png screenshots/pause020.png screenshots/paused020.png screenshots/resume020.png screenshots/end020.png,,2026-12-14T09:01:28.891Z
+TC-021,R1,R4-a,,Template preview,"1. Swipe up to the next template
+2. Swipe down back to the first template",Step 2: the description is folded to two lines with 「… More」 again,Pass,,"Expanded Handheld Camera, swiped up to Fast Cut and down to Handheld Camera. Returned folded with … More on line two.",screenshots/expand021.png screenshots/next021.png screenshots/return021.png,,2026-12-14T09:01:46.392Z
+TC-022,R1,R4-a,,Template preview,"1. Tap 「?」 in the top bar
+2. Look at the Demo page
+3. Tap ✕","Step 1: the Demo page opens over the template preview
+Step 2: the same layout and texts as the first-entry Demo page (✕, 「What is Reel Creator?」, the line, the looping demo video)
+Step 3: the Demo closes and the same template preview is shown",Pass,,"Replayed from 2026-12-14-r3-full. Paper Play (Photos & Videos substitute) ? opened dimmed preview panel with ✕, 「What is Reel Creator?」 and 「Pick a template, add your media, and AI turns it into a reel.」 Same layout as first entry. Verified loop separately (recordings/TC-022loop.mp4, bench to flowers again). ✕ restored Paper Play.",screenshots/base022.png screenshots/TC-022-replay-1.png screenshots/TC-022-replay-2.png screenshots/TC-022-replay-3.png screenshots/TC-022-replay-4.png screenshots/loop022.png screenshots/end022.png,,2026-12-14T09:04:55.781Z
+TC-023,R1,R4-a,,Template preview,"1. Turn Wi-Fi and mobile data off
+2. Tap 「?」
+3. Watch the demo video for 10 s
+4. Tap the dimmed area outside the Demo panel
+5. Turn Wi-Fi back on","Steps 2–3: the Demo page shows its title, line and demo video, and the video plays offline (written in the app, not the CMS)
+Step 4: the Demo closes and the template preview is shown",Pass,,"Paper Play substitute loaded, USB connected and both SIMs absent, Wi-Fi off. ? showed 「What is Reel Creator?」 and 「Pick a template, add your media, and AI turns it into a reel.」 Offline playback through bench, flowers, coffee, sneakers over 10 s (recordings/TC-023.mp4). Outside tap restored preview. Wi-Fi restored to CL-WiFi.",screenshots/base023.png screenshots/demo023.png screenshots/result023.png,,2026-12-14T09:05:53.610Z
+TC-024,R1,R4-a,,Template preview,Tap ‹,"The Reel Creator Home is shown, at the same theme row",Pass,,"‹ from Paper Play restored the same Trending row at top, first card in place.",screenshots/back125.png screenshots/before024.png screenshots/result024.png,,2026-12-14T09:06:20.912Z
+TC-124,R1,R4-a,,Template preview,Press system Back on the template preview,"The Reel Creator Home is shown, as ‹ does",Pass,,"Replayed from 2026-12-14-r3-full. Replay captured only Home. Manual repeat confirmed Golden Year preview open, then system Back returned to populated Home.",screenshots/result024.png screenshots/TC-124-replay-1.png screenshots/TC-124-replay-2.png screenshots/TC-124-replay-3.png screenshots/confirm124.png screenshots/result124.png,,2026-12-14T09:07:00.936Z
+TC-125,R1,R4-a,,Template preview,Press system Back on the template preview with its description expanded,"Record whether Back folds the description or leaves to the Home (spec silent): either is fine, a crash or a blank screen is not",Pass,,"System Back with Handheld Camera description expanded exited to populated Home, no crash or blank screen.",screenshots/expand125.png screenshots/back125.png,,2026-12-14T09:02:02.925Z
+TC-126,R1,R4-a,,Template preview,Press system Back on the Demo page opened from 「?」,"The Demo closes and the template preview is shown, as ✕ does",Pass,,System Back closed ? Demo over Paper Play and returned to same playing preview.,screenshots/demo126.png screenshots/result126.png,,2026-12-14T09:06:07.037Z
+TC-025,R1,R4-b,,Add Media · 1 Photo,"1. Tap 「Use」
+2. Look at Add Media","Step 1: Add Media opens
+Step 2: the type row holds only 「Photo」 (no 「All」, no 「Video」) and no video thumbnail shows
+Step 2: the sources are 「Recents」 and 「My Cloud」 and no stock source (gettyimages, iStock, GIPHY, pixabay) shows (Q-10)
+Step 2: there is no 「Next」 and no 「Select … photos」 panel",Pass,,"Micro Cinema 1 Photo 0:08 Use opened Add Media. Granted 允許 and 全部允許 after File access permission is required. Photo only, no video thumbnails, Next or selection panel. All, gettyimages | iStock and Pexels per Android KP-195.",screenshots/b25a.png screenshots/b25c.png screenshots/b25d.png screenshots/b25e.png,,2026-12-14T09:09:44.153Z
+TC-026,R1,R4-b,,Add Media · 1 Photo,Tap one photo,"The preview page opens at once with that photo under 「Your media」, counter 「1/1」
+No order number, tick-and-Next step or toast comes first",Pass,,"Replayed from 2026-12-14-r3-full. First photo went directly into Your media 1/1 with no tick, number, Next or toast. Repeated to capture transition.",screenshots/TC-026-replay-1.png screenshots/b26a.png screenshots/b26b.png screenshots/b26c.png,,2026-12-14T09:10:29.168Z
+TC-127,R1,R4-b,,Add Media · 1 Photo,Press system Back on Add Media,"The template preview of the same template is shown (as ‹, Q-6)",Pass,,"Replayed from 2026-12-14-r3-full. First Back established Add Media, second system Back returned to Micro Cinema 1 Photo 0:08 Use.",screenshots/TC-127-replay-1.png screenshots/TC-127-replay-2.png,,2026-12-14T09:11:15.039Z
+TC-027,R1,R4-b,,Add Media · photo range,"1. Tap 「Use」
+2. Look at Add Media","Step 1: Add Media opens
+Step 2: the type row holds only 「Photo」 and no video thumbnail shows
+Step 2: the sources are 「Recents」 and 「My Cloud」 and no stock source shows (Q-10)
+Step 2: the bottom panel reads 「Select 2–10 photos (0/10)」
+Step 2: 「Next」 looks disabled",Fail,defect,"Zero picks still shows neither a count panel nor disabled Next. Step 1: Snap & Sway (6 Photos substitute, no 2–10 per KF-001) Use opened Select 6 photos. Step 2: Photo only, no video, sources All + stock per KP-195. Missing 0/6 panel and Next. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b27s.png screenshots/b27b.png,,2026-12-14T09:12:05.093Z
+TC-028,R1,R4-b,,Add Media · photo range,"1. Tap one photo
+2. Tap 「Next」","Step 1: the photo gets a blue frame with the number 「01」 (Q-8)
+Step 1: the panel reads 「Select 2–10 photos (1/10)」 and shows the photo with ✕
+Step 1: 「Next」 still looks disabled
+Step 2: the toast 「At least 2 photos are required.」 shows on Add Media
+Step 2: Add Media stays open",Fail,defect,"Panel still says 1 clip selected instead of 1/6. Snap & Sway substitute. Step 1: blue border 1 (not 01), ✕, dim Next. Step 2: At least 6 photos are required. stayed on picker. R4-b log slice showed 1 toast calls and no failure or charge explaining the UI.",screenshots/b27b.png screenshots/b28a.png screenshots/b28b.png,,2026-12-14T09:12:18.741Z
+TC-029,R1,R4-b,,Add Media · photo range,"1. Tap a second photo
+2. Tap four more photos
+3. Tap 「Next」","Step 1: it is numbered 「02」, the panel reads 「(2/10)」 and 「Next」 turns enabled (blue)
+Step 2: they are numbered 「03」 to 「06」 and the panel reads 「(6/10)」 with all six photos
+Step 3: the preview page opens with the six photos under 「Your media」, counter 「6/10」",Fail,defect,"Numbers still lack leading zeroes and count lacks denominator. Snap & Sway substitute. Step 1: 2 clips selected, Next dim as minimum six. Step 2: 3–6, 6 clips selected, six tiles, blue Next. Step 3: Your media 6/6. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b28b.png screenshots/b29a.png screenshots/b29b.png screenshots/b29c.png,,2026-12-14T09:12:34.300Z
+TC-030,R1,R4-b,,Add Media · photo range,"1. Tap the photo numbered 「02」 in the grid
+2. Tap ✕ on a photo in the bottom panel","Step 1: it is deselected, the panel reads 「(2/10)」 and the numbers left follow Media Room (record whether 「03」 becomes 「02」)
+Step 2: that photo leaves the panel and the grid, the panel reads 「(1/10)」 and 「Next」 looks disabled again",Pass,,"Replayed from 2026-12-14-r3-full. Snap & Sway: tapping 2 renumbered 3 to 2, 2 clips selected. Panel ✕ removed first from both, 1 clip selected, Next dim. Wording under TC-028.",screenshots/TC-030-replay-1.png screenshots/TC-030-replay-2.png screenshots/TC-030-replay-3.png,,2026-12-14T09:15:58.052Z
+TC-031,R1,R4-b,,Add Media · photo range,"1. Select photos until the panel reads 「(10/10)」
+2. Tap an eleventh photo
+3. Quickly tap two more unselected photos
+4. Wait 5 s","Step 1: 「Next」 is enabled at 10/10
+Step 2: the toast 「Up to 10 photos for this template.」 shows and the photo is not selected (still 10/10)
+Step 3: only one toast shows at a time and the count stays 10/10
+Step 4: the toast has gone by itself",Pass,,"Snap & Sway maximum six. Zero to six enabled Next. Seventh and two rapid extra taps kept six, Up to 6 photos for this template. One visible at a time (recordings/b31.mp4 sampled 3 fps), gone after 5 s.",screenshots/b31a.png screenshots/b31b.png screenshots/b31c.png screenshots/b31d.png screenshots/b31e.png,,2026-12-14T09:16:32.729Z
+TC-032,R1,R4-b,,Add Media · photo range,Tap 「Next」,"The preview page opens with the ten photos, counter 「10/10」",Pass,,"Snap & Sway maximum six. Next displayed six photos, Your media 6/6.",screenshots/b31e.png screenshots/b32.png,,2026-12-14T09:16:42.845Z
+TC-033,R1,R4-b,,Add Media · photo range,"1. Open its template preview and tap 「Use」
+2. Select photos one below its minimum and tap 「Next」
+3. Select up to its maximum and tap one more photo","Step 1: the panel reads 「Select {min}–{max} photos (0/{max})」 with that template's own numbers, matching its label
+Step 2: the toast reads 「At least {min} photos are required.」
+Step 3: the toast reads 「Up to {max} photos for this template.」",Fail,defect,Travel Recap 3 Photos (fixed-count substitute) still lacks 0/3 panel. Step 1: title Select 3 photos only. Step 2: At least 3 photos are required. Step 3: Up to 3 photos for this template. R4-b log slice showed 2 toast calls and no failure or charge explaining the UI.,screenshots/b33a.png screenshots/b33b.png screenshots/b33c.png screenshots/b33d.png,,2026-12-14T09:22:25.637Z
+TC-034,R1,R4-b,,Add Media · photo range,"1. Find each unusual photo in Recents
+2. Tap each one","Step 1: record which, if any, show the 「Unsupported File Format」 mask (conditions TBD, Q-11)
+Step 2: a masked photo cannot be selected and the count does not change
+Step 2: an unmasked one is selected normally",Fail,question,"Unusable tiles still unmasked until tapped (Q-11). Restored seven rc-unusual-* in Pictures/spec-agent-v2 then hid again. Snap & Sway: 8400×6300 and 24×24 rejected for resolution, panorama for ratio, Please choose another media file, count unchanged. GIF HEIC PNG WebP accepted 4 clips selected. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b34a.png screenshots/b34g.png screenshots/b341.png screenshots/b342.png screenshots/b343r.png screenshots/b344.png screenshots/b345.png screenshots/b346.png screenshots/b347.png,,2026-12-14T09:21:12.619Z
+TC-035,R1,R4-b,,Add Media · photo range,"1. Tap 「Use」
+2. Follow the permission prompt and allow access","Step 1: the app's existing photo-permission flow shows (no new Reel Creator screen)
+Step 2: the photos show in Recents and can be selected",Pass,,"Manual Memory Quest substitute. READ_MEDIA_IMAGES, VIDEO, VISUAL_USER_SELECTED and AUDIO verified granted, revoked with flags cleared, verified denied. Use → File access permission is required → Next → 允許 → 全部允許. Four grants restored with USER_SET. Photo > All first pick 1/40.",screenshots/b35b.png screenshots/b35c.png screenshots/b35d.png screenshots/b35e.png screenshots/b35f.png screenshots/b35g.png,,2026-12-14T09:23:56.236Z
+TC-036,R1,R4-b,,Add Media · photo range,"1. Tap ‹
+2. Tap 「Use」 again","Step 1: the template preview of the same template is shown (Q-6)
+Step 2: Add Media opens and record whether the two photos are still selected",Pass,,"Manual Snap & Sway two Camera picks, ‹ returned to same template, Use reopened Camera album with both selections cleared.",screenshots/b36a.png screenshots/b36b.png screenshots/b36c.png,,2026-12-14T09:18:54.055Z
+TC-037,R1,R4-b,,Add Media · photo range,"1. Tap the camera icon at the top-right
+2. Close the camera without taking a picture
+3. Tap the filter (slider) button beside 「Photo」
+4. Close it
+5. Tap 「Recents」 ▾
+6. Close the album list
+7. Tap 「My Cloud」","Steps 1–4: each opens the existing Media Room control (camera, filter) and closes back to Add Media with nothing selected (Q-6)
+Step 5: the album list opens
+Step 7: My Cloud lists its photos only",Pass,,"Manual from Snap & Sway picker. Samsung Camera, Sort by (Date Descending), Camera ▾ album list (All 126) each opened and closed with zero picks. No My Cloud on Android per KP-195.",screenshots/b36c.png screenshots/b37a.png screenshots/b37b.png screenshots/b37c.png screenshots/b37d.png screenshots/b37e.png screenshots/b37f.png,,2026-12-14T09:19:27.571Z
+TC-128,R1,R4-b,,Add Media · photo range,Press system Back on Add Media,"The template preview of the same template is shown (as ‹, Q-6)",Pass,,"Manual Snap & Sway two selected, system Back returned to Snap & Sway 6 Photos 0:06 Use.",screenshots/b128a.png screenshots/b128b.png screenshots/b128c.png,,2026-12-14T09:21:50.086Z
+TC-038,R1,R4-b,,Preview page,Look at the whole preview page,"The top bar shows ‹, the credit balance pill, 「?」 and the Recent Task icon
+Under it: the template picture, its name and 「2-10 Photos」 · 「0:18」 with their icons (a picture card, not a large playing video, Q-16)
+「Your media」 with the counter 「6/10」 at the right
+The first cell is a ＋ cell, then the six photos, each with ✕ and no order number
+There is no Auto Arrange, drag handle or output-length control
+The settings card shows 「Language」 「English」 ▾ and 「Aspect Ratio」 「9:16」 ▾
+At the bottom 「Generate」 with the credit icon and a price (Design 「XX」, Q-18)",Fail,question,"Snap & Sway has no Language or Aspect Ratio card (Q-16, fixed six substitute). Back, 203, ?, History, static 6 Photos 0:06 card, Your media 6/6, + then six unnumbered ✕ tiles, no arrange/handles/length. Generate ◆54. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b29c.png screenshots/b38.png,,2026-12-14T09:12:48.041Z
+TC-039,R1,R4-b,,Preview page,"1. Tap the second photo
+2. Long-press the second photo and drag it onto the fifth","Step 1: nothing happens (no viewer, no selection)
+Step 2: the photos do not move and keep their order",Pass,,"Snap & Sway six distinct Camera photos. Tap on second did nothing. Slow drag (recordings/b39.mp4) and stationary hold then drag second to fifth left phones second, keyboard fifth and full order unchanged.",screenshots/b39a.png screenshots/b39b.png screenshots/b39c.png screenshots/b39d.png,,2026-12-14T09:18:15.610Z
+TC-040,R1,R4-b,,Preview page,"1. Tap the ＋ cell
+2. Look at Add Media
+3. Select two more photos
+4. Tap 「Next」","Step 1: Add Media opens
+Step 2: the six photos are still selected and the panel reads 「(6/10)」 (Q-12)
+Step 4: the preview page shows eight photos, counter 「8/10」",Pass,,"Snap & Sway scaled 4→6. + opened picker retaining all four (4 clips selected). Added fifth manually. Replayed from 2026-12-14-r3-full for sixth pick and Next, six tiles 6/6.",screenshots/b40a.png screenshots/b40b.png screenshots/TC-040-replay-1.png screenshots/TC-040-replay-2.png,,2026-12-14T09:14:55.787Z
+TC-041,R1,R4-b,,Preview page,Tap ✕ on one photo,"That photo is gone, the counter reads 「5/10」
+「Generate」 stays enabled and no toast shows",Pass,,"Memory Quest substitute 12/40 → 11/40 on first ✕, one fewer tile, Generate ◆70 remained blue, no toast on screen or in logcat.",screenshots/b41b.png screenshots/b41c.png,,2026-12-14T09:24:28.019Z
+TC-042,R1,R4-b,,Preview page,"1. Tap ✕ on one photo
+2. Tap 「Generate」
+3. Tap the ＋ cell, select one more photo and tap 「Next」","Step 1: the photo is deleted, the toast 「At least 2 photos are required.」 shows, the counter 「1/10」 turns red and 「Generate」 is disabled
+Step 2: nothing is generated and no credits are taken
+Step 3: the counter reads 「2/10」 in its normal colour and 「Generate」 is enabled again",Pass,,"Snap & Sway substitute minimum six. ✕ showed At least 6 photos are required., red 5/6, grey Generate. Tap did nothing, 203 unchanged. +, one pick, Next restored white 6/6 and blue Generate.",screenshots/b38.png screenshots/b42a.png screenshots/b42b.png screenshots/b42c.png screenshots/b42d.png,,2026-12-14T09:13:25.836Z
+TC-043,R1,R4-b,,Preview page,Tap ✕ on the last photo,"Record whether the photo is deleted and what shows (toast text, the counter, 「Generate」)
+Assumption (PM, Q-14): the last photo is not deleted and a toast shows",Fail,question,"Last photo still deletes contrary to Q-14 assumption. Snap & Sway 1/6→red 0/6, + only, Generate dim, At least 6 photos are required. visible. R4-b log slice showed 6 toast calls and no failure or charge explaining the UI.",screenshots/b43a.png screenshots/b43b.png,,2026-12-14T09:15:12.375Z
+TC-044,R1,R4-b,,Preview page,"1. Tap ＋ and add photos until 10, tap 「Next」
+2. Tap the ＋ cell
+3. Tap ✕ on one photo
+4. Tap the ＋ cell","Step 1: the counter reads 「10/10」 and the ＋ cell looks disabled (faded)
+Step 2: the toast 「Up to 10 photos for this template.」 shows and Add Media does not open
+Step 3: the counter reads 「9/10」 and the ＋ cell looks normal again
+Step 4: Add Media opens",Pass,,"Snap & Sway scaled 4→6. Initial coordinate missed ✕, reset via delete ID. + then two picks Next gave faded + at 6/6. Up to 6 photos for this template. stayed on preview. ✕ restored white + at 5/6, + opened picker.",screenshots/b44d.png screenshots/b44e.png screenshots/b44f.png screenshots/b44g.png screenshots/b44h.png screenshots/b44i.png,,2026-12-14T09:14:08.637Z
+TC-045,R1,R4-b,,Preview page,"1. Look at the preview page
+2. Tap ✕ on the photo
+3. Tap another photo","Step 1: 「Your media」 「1/1」 with the photo and no ＋ cell
+Step 1: the settings card shows only 「Aspect Ratio」 (the sample has no text, so no Language)
+Step 2: Add Media opens to choose again
+Step 3: the preview page shows the new photo, 「1/1」",Fail,question,"Micro Cinema still lacks Aspect Ratio (Q-16). Step 1: Your media 1/1, no + or settings. Step 2: ✕ opened Add Media. Step 3: second grid pick returned to 1/1, both colour bars visually similar. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b45a.png screenshots/b45b.png screenshots/b45c.png,,2026-12-14T09:10:48.828Z
+TC-046,R1,R4-b,,Preview page,"1. Tap ‹
+2. Look at Add Media","Step 1: Add Media opens
+Step 2: no photo is selected and the panel reads 「(0/10)」 (Design 26.11: back does not keep the selection, Q-15)",Pass,,Manual Snap & Sway 6/6 ‹ opened Select 6 photos with zero badges or picks. Missing zero panel under TC-027.,screenshots/b46a.png screenshots/b46b.png,,2026-12-14T09:15:30.999Z
+TC-047,R1,R4-b,,Preview page,"1. Tap 「English」 ▾ beside 「Language」
+2. Scroll the menu
+3. Tap 「Traditional Chinese」
+4. Open the menu again and tap outside it","Step 1: a menu opens upward from the field (not a bottom sheet) with the current language 「English」 ticked
+Step 2: with more than six languages the menu scrolls (record the list, Q-17)
+Step 3: the menu closes and the field reads 「Traditional Chinese」
+Step 4: the menu closes and the field is unchanged",Fail,question,"Memory Quest uses locale names instead of English / Traditional Chinese (Q-17). Upward menu ticked English (United States). Scrolled en-US ja-JP zh-TW zh-HK ko-KR de-DE fr-FR es-ES es-MX it-IT pt-BR ru-RU id-ID hi-IN th-TH ms-MY zh-CN vi-VN nl-NL ar-SA tr-TR pl-PL fa-IR he-IL sv-SE. 中文 (台灣) selection closed, reopening and outside tap preserved it. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b41c.png screenshots/b47a.png screenshots/b47b.png screenshots/b47c.png screenshots/b47d.png screenshots/b47e.png screenshots/b47f.png screenshots/b47g.png screenshots/b47i.png screenshots/b47j.png screenshots/b47k.png,,2026-12-14T09:25:32.246Z
+TC-048,R1,R4-b,,Preview page,"1. Tap 「9:16」 ▾ beside 「Aspect Ratio」
+2. Tap 「16:9」
+3. Open the menu again and tap outside it","Step 1: a small menu opens upward with exactly 「9:16」 and 「16:9」, the current one ticked (not a sheet, not a segmented switch)
+Step 2: the field reads 「16:9」
+Step 3: the menu closes and the field is unchanged",Blocked,test-data,"No qualifying Aspect Ratio fixture on Stage after relaunch. Memory Quest only Language, Micro Cinema, Travel Recap and Snap & Sway no settings. Restored English (United States) before locale check. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b48.png screenshots/b48e.png screenshots/b38.png screenshots/b45a.png screenshots/TC-049-replay-1.png,,2026-12-14T09:25:54.460Z
+TC-049,R1,R4-b,,Preview page,Open its preview page with enough photos,No settings card shows: 「Your media」 is followed by 「Generate」,Pass,,"Replayed from 2026-12-14-r3-full. Travel Recap 3/3 Your media directly followed by Generate ◆90, no settings card.",screenshots/b33d.png screenshots/TC-049-replay-1.png,,2026-12-14T09:22:49.473Z
+TC-051,R1,R4-b,,Preview page,Look at the Language field,The Language field shows Traditional Chinese (in the app's language list wording) without being chosen,Pass,,"Before switching verified English (United States). launch --lang zh-Hant, 年度回顧 > 錄影帶回憶 12/40 (Photos & Videos substitute) 語言 defaulted to 中文 (台灣) untouched. locale reset to system zh-Hant-TW then restored en-US Stage launcher.",screenshots/b131.png screenshots/b51a.png screenshots/b51b.png screenshots/b51c.png screenshots/b51d.png screenshots/b51e.png screenshots/b51f.png,,2026-12-14T09:27:13.080Z
+TC-129,R1,R4-b,,Preview page,Press system Back on the preview page,"Add Media opens with no photo selected, as ‹ does (Q-15)",Pass,,"Manual from six Camera picks already in preview (Snap & Sway). System Back opened Select 6 photos, no selected tiles, missing zero panel TC-027.",screenshots/b129a.png screenshots/b129b.png,,2026-12-14T09:18:28.859Z
+TC-130,R1,R4-b,,Preview page,Press system Back on the open Language menu,"The menu closes, the preview page stays and the language is unchanged",Pass,,"Manual Memory Quest 11/40 system Back dismissed Language menu, preview stayed and 中文 (台灣) remained selected.",screenshots/b130a.png screenshots/b130b.png,,2026-12-14T09:25:43.542Z
+TC-131,R1,R4-b,,Preview page,Press system Back on the open Aspect Ratio menu,"The menu closes, the preview page stays and the ratio is unchanged",Blocked,test-data,"Cannot open Aspect Ratio menu for Back, same missing template fixture as TC-048. Memory Quest shows only Language. R4-b log slice showed 0 toast calls and no failure or charge explaining the UI.",screenshots/b131.png screenshots/b38.png,,2026-12-14T09:25:57.735Z
+TC-052,R1,R4-c,,Generate and credits,"1. Note the price on 「Generate」
+2. Tap 「Generate」
+3. Wait for the task to finish and open it with 「View」","Step 2: Recent Task (Reel Creator) opens at once with the new task 「Processing...」
+Step 2: no toast, no loading page, no 「View later」, 「Create another one」 or 「We'll let you know when it's ready!」
+Step 2: the balance drops by exactly the price of step 1, once (Mine › Credits › Details shows one charge)
+Step 3: the result is a 9:16 video of the template's length (0:18), its text and narration (if any) in English",Fail,defect,"The new card briefly displayed Retry instead of continuous Processing…, as in R3. Step 1: Memory Quest substitute, ten photos required, English US, fixed portrait, 70 credits at 203. Step 2: Recent Task directly, no detour or toast. One Creative Reel −70 and separate Monthly Credit Bonus +100 at 17:32 (Free became Pro without a purchase here), 233 on return. Step 3: 17:32:02 → FCM 17:46:01 → download finished 17:46:10 (14:08), View opens English captions, 1080×1920 60s matching substitute. Exported audio checked: game music and effects only, no narration. TC-062 stayed on card. Logs R4-c-20261214-194348: FCM 17:46:01 and DownloadUriTask 17:46:10. Failure match came from credit history, not this task. No initial Retry cause logged.",screenshots/c52ready.png screenshots/c62now.png recordings/c52open.mp4 screenshots/c62view.png screenshots/c52ledger.png screenshots/c52mine.png screenshots/c67.png recordings/c58.mp4 recordings/c52.mp4,,2026-12-14T09:54:47.951Z
+TC-050,R1,R4-c,,Preview page,"1. Open its preview page with enough photos and look at the settings card
+2. Generate and open the result (when TC-052 is done, reuse the order)","Step 1: no 「Aspect Ratio」 row
+Step 2: record the result's aspect ratio (the template default)",Pass,,Replay stopped at step 3 (still loading); checked manually. Micro Cinema 1 Photo 0:08 has no Aspect Ratio. TC-056 duck input result fixed 1:1 (full-width square).,screenshots/c50tpl.png screenshots/c50pre.png screenshots/c56ready.png screenshots/c65dur.png,,2026-12-14T10:01:50.588Z
+TC-053,R1,R4-c,,Generate and credits,"1. Note the price on 「Generate」
+2. Tap 「Generate」
+3. Wait for the task to finish and open it with 「View」","Step 2: Recent Task opens with the new task and the balance drops by the price once
+Step 3: the result is a 16:9 video of the template's length (0:18), its text and narration (if any) in English",Blocked,test-data,"Memory Quest English US, 10/40 has no Aspect Ratio selector. No Stage fixture for requested 16:9 as in R3. Logs R4-c-20261214-194348: No runtime error. Required 16:9 fixture unavailable.",screenshots/c53ready.png,,2026-12-14T10:04:11.988Z
+TC-054,R1,R4-c,,Generate and credits,"1. Note the price on 「Generate」
+2. Tap 「Generate」
+3. Wait for the task to finish and open it with 「View」","Step 2: Recent Task opens with the new task and the balance drops by the price once
+Step 3: the result is a 9:16 video of the template's length (0:18), its text and narration (if any) in Traditional Chinese",Pass,,"Manual (replay starts with Back and misses the completion wait). Memory Quest 10/40 substitute, 中文 (台灣), fixed portrait. Step 1: 185, price 70. Step 2: Processing…, one Creative Reel −70 18:04 →115. Step 3: TC-133 Back then TC-069 Launcher notice View. Generate 18:03:10 to FCM 18:18:59, download finished 18:19:08 (~958s). Saved file 1080×1920 60s matching template, 我的年度冒險 and 桌上一朵紅色鬱金香. Instrumental only, checked exported audio. No narration. Logs R4-c-20261214-194348: FCM 18:18:59 and download 18:19:08 fall in overlapping TC-069 window.",screenshots/c54ready.png screenshots/c54proc.png screenshots/c54mine.png screenshots/c54ledger.png screenshots/c54play.png screenshots/c54text.png screenshots/c54dur.png recordings/c54.mp4,,2026-12-14T10:20:30.641Z
+TC-055,R1,R4-c,,Generate and credits,"1. Note the price on 「Generate」
+2. Tap 「Generate」
+3. Wait for the task to finish and open it with 「View」","Step 2: Recent Task opens with the new task and the balance drops by the price once
+Step 3: the result is a 16:9 video of the template's length (0:18), its text and narration (if any) in Traditional Chinese",Blocked,test-data,"Memory Quest 中文 (台灣), 10/40 has no Aspect Ratio selector. No Stage fixture for requested 16:9 as in R3. Logs R4-c-20261214-194348: No runtime error. Required 16:9 fixture unavailable.",screenshots/c55.png,,2026-12-14T10:04:12.138Z
+TC-056,R1,R4-c,,Generate and credits,"1. Note the price on 「Generate」
+2. Tap 「Generate」
+3. Wait for the task to finish and open it with 「View」","Step 2: Recent Task opens with the new task 「Processing...」 and the balance drops by the price once
+Step 3: the result is a 9:16 video of the template's length (Design sample 0:08) made from that one photo",Fail,defect,"Micro Cinema 01 first showed Retry before Processing… while online (R3 reproduced), and delivered 1:1 rather than 9:16. Step 1: duck photo, 48 at 233. Step 2: first Retry before TC-065 network cut, then 14 minutes left…. Step 3: finished despite offline exercise, 17:55:52–18:00:26 (274 s to notice), one Cinematic Reel Creator −48 at 17:55, 185 remaining, 00:08 square video of duck. No aspect selector. Logs R4-c-20261214-194348: Create session 17:55:53, upload finished 17:55:55.493, Apply Effect finished 18:00:25.604. Initial Retry preceded intentional outage. No reason logged for square framing.",screenshots/c56ready.png recordings/c56open.mp4 screenshots/c56proc.png screenshots/c65view.png screenshots/c65dur.png screenshots/c56mine.png screenshots/c56ledger.png,,2026-12-14T10:01:50.742Z
+TC-057,R1,R4-c,,Generate and credits,"1. Note the price on 「Generate」
+2. Tap 「Generate」
+3. Wait for the task to finish and open it with 「View」","Step 2: Recent Task opens with the new task 「Processing...」 and the balance drops by the price once
+Step 3: the result is a 16:9 video of the template's length (Design sample 0:08) made from that one photo",Blocked,test-data,Micro Cinema 1/1 has no Aspect Ratio selector. No Stage fixture for requested 16:9 as in R3. Logs R4-c-20261214-194348: No runtime error. Required 16:9 fixture unavailable.,screenshots/c56ready.png,,2026-12-14T10:04:12.287Z
+TC-058,R1,R4-c,,Generate and credits,"1. Tap 「Generate」
+2. Open the finished task with 「View」
+3. Play the whole result","Step 3: each of the ten photos appears in the result at least once (AI uses all of them)
+Step 3: record the order they appear in (the AI decides it)",Fail,defect,"Only nine of ten inputs appear. New vs R3. TC-052 Memory Quest order by pick index: 2 lake cover, 3 bird, 5 sunflower, 1 duck, 4 teapot, 7 tulip, 9 bicycle, 6 snow, 8 sailboat, 2 lake again. No #10 color bars in playback or 3x3 final grid (x9). Logs R4-c-20261214-194348: No selection or input mapping logged. Confirmed visually against TC-052.",screenshots/c9.png screenshots/c10.png screenshots/c52ready.png screenshots/c72end.png recordings/c58.mp4,,2026-12-14T09:48:22.269Z
+TC-059,R1,R4-c,low-balance,Generate and credits,Tap 「Generate」,"The credit page opens (My Credits with 「Buy More」)
+No free-trial offer is shown on the way
+No task is created and no credits are taken",Pass,,"Pro 23 < 70, Memory Quest ten-photo substitute. Generate directly opened Christmas Special credit packs as in R3 (Buy More already expanded, no separate button). No trial offer, still 23 and no new task in Recent Task.",screenshots/c59ready.png screenshots/c59live.png screenshots/c59history.png screenshots/c60pre.png,,2026-12-14T11:42:32.790Z
+TC-060,R1,R4-c,low-balance purchase,Generate and credits,"1. Buy the smallest credit pack with the Google Play license-tester sheet (「Test card, always approves」, product rule); close the follow-up offer and backup dialogs (KP-071)
+2. Look at the screen after the purchase","Step 2: the preview page is back with the new balance in the credit pill
+Step 2: the six photos, 「Traditional Chinese」 and 「16:9」 are kept",Pass,,"Pro 23, Memory Quest substitute with ten photos and 中文 (台灣). No 16:9 selector, setting persistence for 16:9 untested as in R3. Step 1: smallest 50 pack on Google Play, 測試卡片，一律核准 and 測試訂單 verified, guarded 一鍵購買, declined 100 follow-up via 暫時不要. No backup prompt. Step 2: preview returned with all ten, 中文 (台灣) and 73. Logs R4-c-20261214-194348: CreditSystemManager totalRemain=73 at 19:43.",screenshots/c60pre.png screenshots/c60tile.png screenshots/c60play.png screenshots/c60offer.png screenshots/c60after.png,,2026-12-14T11:43:37.357Z
+TC-061,R1,R4-c,low-balance,Generate and credits,Tap ‹ on the credit page without buying,"The preview page is back with its photos and settings kept (Q-6)
+No task was created",Pass,,"Credit pack page ‹ returned to the preview, 23 credits, ten inputs and 中文 (台灣) retained, no new task.",screenshots/c59live.png screenshots/c61return.png screenshots/c59history.png,,2026-12-14T11:42:32.941Z
+TC-132,R1,R4-c,low-balance,Generate and credits,Press system Back on the credit page,"The preview page is back with its photos and settings kept, as ‹ (Q-6)",Pass,,"System Back from credit page returned to the preview retaining all ten photos, 中文 (台灣) and balance 23.",screenshots/c132packs.png screenshots/c132ret.png,,2026-12-14T11:42:33.090Z
+TC-062,R1,R4-c,,Recent Task,"1. Look at Recent Task
+2. Stay on the page until the task finishes, reading the card every minute","Step 1: the title reads 「Reel Creator」 with 「Select」 and the notice 「Tasks are stored on the cloud for 1 Year. Please download any you want to keep in local storage.」
+Step 1: the new card shows a thumbnail, the date, the template name, the length 「00:18」, 「Processing...」 and 「N minutes left ...」
+Step 2: the card goes to 「Downloading...」 and then shows 「View」
+Step 2: no wait without a moving indicator lasts over 10 s",Fail,defect,"The task showed no remaining minutes and a stationary bar for 14 minutes, as in R3. Step 1: Reel Creator, Select, one-year notice, 2026/12/14 Memory Quest 01:00, thumbnail and Processing… shown. Step 2: sampled every minute from 17:32:02 through 17:46:03, ProgressBar 0.0, briefly Retry (recordings/c52open.mp4), then Good news! and View. Downloading… not captured. Logs R4-c-20261214-194348: No progress markers for Memory Quest, credit history matched failure filter only. FCM 17:46:01, download finished 17:46:10.",screenshots/c62a.png screenshots/c62m1.png screenshots/c62m5.png screenshots/c62m10.png screenshots/c62m13.png screenshots/c62m14.png screenshots/c62view.png recordings/c52open.mp4,,2026-12-14T09:46:49.807Z
+TC-063,R1,R4-c,,Recent Task,"1. Tap the Home tab of PowerDirector and open another tool
+2. After 1 minute go to AI Magic › My Artwork › 「Reel Creator」","Step 2: Recent Task shows the same task still processing or finished, nothing lost
+Step 2: no extra task or second charge",Pass,,"Manual: replay would submit an extra order and omit the minute. TC-080 #2: Home, Image to Video, after a minute AI Magic → My Artwork → Reel Creator. Same processing card above four finished tasks. 253→183, one Creative Reel −70 at 18:39, one result. Logs R4-c-20261214-194348: One FCM at 18:52:23 and download completion 18:52:35 for this run.",screenshots/c802ready.png screenshots/c802proc.png screenshots/c63tool.png screenshots/c63art.png screenshots/c63ret.png screenshots/c802view.png screenshots/c803ledger.png,,2026-12-14T10:53:08.888Z
+TC-064,R1,R4-c,,Recent Task,"1. Close PowerDirector from the app switcher
+2. Wait 2 minutes and launch it again
+3. Open Recent Task (Reel Creator)",Step 3: the task is there and goes on to finish (generated in the cloud),Pass,,"TC-080 #5: swiped only PowerDirector out at 19:27:00, relaunched en-US 19:29:09, Reel Creator history retained Processing… above sailboat. Completed at 19:39:19 and View appeared. Logs R4-c-20261214-194348: FCM at 19:39:19, download completed 19:39:21 under new PID.",screenshots/c805proc.png screenshots/c64recents.png screenshots/c64closed.png screenshots/c64launch.png screenshots/c64resume.png screenshots/c805view.png,,2026-12-14T11:40:18.364Z
+TC-065,R1,R4-c,,Recent Task,"1. Turn Wi-Fi and mobile data off and keep Recent Task open until the card changes (at most 5 min)
+2. Turn Wi-Fi on
+3. Tap 「Retry」
+4. When 「View」 shows, tap it","Step 1: the card shows 「Retry」 (network error)
+Step 3: the card goes back to processing or downloading
+Step 4: the whole result opens and plays
+Steps 1–4: no second charge",Pass,,"USB and live session confirmed. Step 1: Wi-Fi off, both mobile lines disconnected (data disable requested, global flag stayed 1); Retry after 2s. Step 2: Wi-Fi restored and connected, data enable requested, flag 1. Step 3: Retry resumed Micro Cinema 01 Processing… 7 minutes left…. Step 4: View played through 00:08/00:08, one −48 only, 233→185. Logs R4-c-20261214-194348: Applying continued and Apply Effect finished 18:00:25, no second upload.",screenshots/c65off.png screenshots/c65retry.png screenshots/c65notice.png screenshots/c65view.png screenshots/c65play.png screenshots/c65dur.png screenshots/c56ledger.png,,2026-12-14T10:01:50.891Z
+TC-066,R1,R4-c,moderation,Recent Task,"1. Tap 「Generate」 and wait for the card to change
+2. Tap 「View Details」
+3. Read the balance and Mine › Credits › Details","Step 1: the card shows 「View Details」
+Step 2: the moderation explanation opens
+Step 3: the price is refunded (a refund line matching the charge, KP-007)",Blocked,test-data,Not run by policy: needs moderation (no photo the moderation refuses has been provided by RD),,,2026-12-14T08:44:08.643Z
+TC-067,R1,R4-c,,Recent Task,Tap 「View」,The result page opens with that reel,Pass,,View on the completed Memory Quest task opened its result with matching pixel-art lake cover.,screenshots/c62view.png screenshots/c67.png,,2026-12-14T09:46:49.963Z
+TC-068,R1,R4-c,,Recent Task,"1. Tap 「Select」
+2. Tap one task
+3. Leave selection without deleting (Cancel / ‹)
+4. Tap the home icon at the top-right","Step 1: the page enters selection mode (Q-6)
+Step 2: the task is marked selected
+Step 3: both tasks are still there
+Step 4: record where it leads (assumption: the Reel Creator Home, Q-6)",Pass,,"Manual because replay ends with btnBack, not Home. Step 1: Select reveals checkboxes. Step 2: Memory Quest checked. Step 3: Cancel keeps both tasks. Step 4: upper right Home opens Launcher.",screenshots/c68sel.png screenshots/c68one.png screenshots/c68exit.png screenshots/c68home.png,,2026-12-14T10:01:51.188Z
+TC-133,R1,R4-c,,Recent Task,Press system Back on Recent Task,"Record where Back leads (the preview page, Add Media or the Reel Creator Home, Q-6)
+A crash or blank screen is a fail",Pass,,"Replayed from 2026-12-14-r3-full. Back on Recent Task with new TC-054 task returned to Memory Quest preview with 10 inputs and 中文 (台灣), no crash or blank screen.",screenshots/c54proc.png screenshots/TC-133-replay-1.png screenshots/TC-133-replay-2.png,,2026-12-14T10:04:11.810Z
+TC-069,R1,R4-c,,Completion notice,"1. Wait on the Launcher until the task finishes
+2. Tap 「View」 on the notice","Step 1: an in-app notice shows with the Reel Creator icon and 「Good news! Your Reel Creator task has been completed. Tap here to view your results.」, 「Close」 and 「View」
+Step 1: record whether it comes when the task is done on the server or once downloaded (KP-061, Q-23)
+Step 2: the result page of that task opens",Pass,,"Used TC-054 because 16:9 unavailable for TC-053. Step 1: Launcher shows Reel icon and Good news! Your Reel Creator task has been completed. Tap here to view your results. with Close and View at 18:19:01 after FCM 18:18:59, before DownloadUriTask 18:19:05–08. Step 2: View opened the new sailboat-cover reel.",screenshots/c69launcher.png screenshots/c69notice.png screenshots/c69view.png screenshots/c54play.png,,2026-12-14T10:20:30.493Z
+TC-070,R1,R4-c,,Completion notice,"1. Wait for the completion notice
+2. Tap 「Close」","Step 2: the notice goes, the Launcher stays
+Step 2: the task shows 「View」 in Recent Task",Pass,,"TC-080 #2: Close removed banner and kept Launcher. My Artwork initially Processing…, Recent Task showed View on the new reel.",screenshots/c70home.png screenshots/c802notice.png screenshots/c70close.png screenshots/c70art.png screenshots/c802view.png,,2026-12-14T10:53:09.041Z
+TC-071,R1,R4-c,,Completion notice,"1. Send PowerDirector to the background (home screen)
+2. Wait for the push notification
+3. Tap it","Step 2: a push notification for the Reel Creator task arrives
+Step 3: PowerDirector opens on the result page of that task",Pass,,"Manual, replay would generate again and skip waiting. Notifications POST_NOTIFICATIONS granted/app-op allow. Step 1: Home during TC-080 #4. Step 2: new standalone Reel Creator notification 19:20 (FCM 19:20:35) above older group. Step 3: tapped at 19:24 (old group remained, wait did not detect new row), opened sailboat reel matching newest card. Logs R4-c-20261214-194348: FCM 19:20:35, download finished after tap 19:24:46.",screenshots/c804proc.png screenshots/c71home.png screenshots/c71group.png screenshots/c71status.png screenshots/c71after.png screenshots/c804view.png,,2026-12-14T11:25:11.289Z
+TC-072,R1,R4-c,,Result page,"1. Watch the result to the end
+2. Look at the page","Step 1: one video (flattened) plays, 9:16, length 0:18
+Step 2: 「Share to」 with 「Shorts」, 「Youtube」, 「TikTok」, 「IG Reels」, 「Instagram」
+Step 2: 「Quick actions」 with 「Save」, 「Full Edit」, 「Add Text」, 「Edit Music」
+Step 2: a feedback icon at the top-right",Fail,defect,"Share to still omits IG Reels and Instagram. Step 1: single portrait 9:16 reel played through to 100% COMPLETE (01:00 Memory Quest substitute). Step 2: Shorts, YouTube, TikTok, Facebook and More. Quick actions Save, Full Edit, Add Text, Edit Music and upper feedback icon present. Logs R4-c-20261214-194348: No log entry explains this UI discrepancy.",screenshots/c67.png screenshots/c72play.png screenshots/c72end.png,,2026-12-14T09:48:22.433Z
+TC-073,R1,R4-c,,Result page,"1. Tap 「Save」
+2. Open the phone's gallery","Step 1: the save is confirmed
+Step 2: the reel is in the gallery and plays with the same length and aspect",Pass,,"Replayed from 2026-12-14-r3-full. Step 1: Saved to Gallery. Step 2: manually opened gallery and played the matching lake cover to Level 1. MediaStore 1000005427, 60000 ms at 1080×1920.",screenshots/TC-073-replay-1.png screenshots/c73g.png screenshots/c73p.png screenshots/c73q.png,,2026-12-14T09:49:41.471Z
+TC-074,R1,R4-c,,Result page,Tap 「Full Edit」,The editor opens with the reel on the timeline,Pass,,Full Edit opened a 01:00 timeline with the Memory Quest lake cover and reel thumbnails. Manual to avoid redundant replay re-entry.,screenshots/c74.png,,2026-12-14T09:52:48.798Z
+TC-075,R1,R4-c,,Result page,"1. Tap 「Add Text」
+2. Go back to the result page
+3. Tap 「Edit Music」
+4. Go back to the result page","Step 1: the text (title) tool opens on the reel
+Step 3: the music tool opens on the reel
+Steps 2 and 4: the result page is back unchanged",Fail,defect,"Known failure, not run on this build: DRA262612P0098 (NewCreated) still open, read 2026-12-14; last run in 2026-12-11-r2-full. Seen then: Going back from 「Add Text」 or 「Edit Music」 never returns to the result page: both open the full editor, and Back leaves the editor for Recent Task (DRA262612P0098, unchanged on 2612101). Result of TC-052 (Memory Quest). Step 1: 「Add Text」 opened the editor on the reel with the title tool open (a gesture hint 「Swipe anywhere on the preview to move the selected object…」 first, then 「Tap to Edit」, Keyboard / Template / Style / Font tabs, ✓) — pass. Step 2: Back closed the title tool, Back again stayed in the editor (EditorActivity), a third Back opened Recent Task 「Reel Creator」, not the result page — defect. Step 3: (「View」 again) 「Edit Music」 opened the editor's 「Music」 library (Search by keywords, Creator Music, AI Music Generator, By Theme…) over the reel's project — pass. Step 4: Back → the editor, Back → Recent Task, not the result page — defect.",,DRA262612P0098 · last run in 2026-12-11-r2-full,2026-12-14T08:44:19.129Z
+TC-076,R1,R4-c,,Result page,"1. Tap 「Shorts」 and come back
+2. Tap 「Youtube」 and come back
+3. Tap 「TikTok」 and come back
+4. Tap 「IG Reels」 and come back
+5. Tap 「Instagram」 and come back",Steps 1–5: each opens sharing to that app with the reel (or the store page when the app is not installed) and nothing is posted unless confirmed there,Fail,defect,"IG Reels and Instagram are still absent. Steps 1–2: Shorts and YouTube each open the account picker (no channel, stopped there). Step 3: TikTok opened the selected reel. Steps 4–5: row ends with Facebook and More. Back returned each time. Nothing posted. Logs R4-c-20261214-194348: No log cause for missing share targets. A checkFeatureCredit exception appears during tool navigation, causality unknown.",screenshots/c76shorts.png screenshots/c76s2.png screenshots/c76yt.png screenshots/c76tik.png screenshots/c76tb.png screenshots/c76end.png,,2026-12-14T09:52:48.649Z
+TC-077,R1,R4-c,,Result page,Look at the page,"The same layout as the range result: one video, 「Share to」, 「Quick actions」 and the feedback icon",Pass,,"Micro Cinema 01 opens a single video with Share to, Quick actions and feedback icon, same layout as Memory Quest.",screenshots/c77.png screenshots/c67.png,,2026-12-14T10:01:51.041Z
+TC-078,R1,R4-c,,Result page,Tap ‹,Recent Task (Reel Creator) is shown (Q-6),Pass,,Replayed from 2026-12-14-r3-full. ‹ returned to Reel Creator Recent Task with the same Memory Quest card.,screenshots/TC-078-replay-1.png screenshots/TC-078-replay-2.png,,2026-12-14T09:53:41.044Z
+TC-134,R1,R4-c,,Result page,Press system Back on the result page,"Recent Task is shown, as ‹ (Q-6)",Pass,,Replayed from 2026-12-14-r3-full. system Back returned to Reel Creator Recent Task with the same Memory Quest card.,screenshots/TC-134-replay-1.png screenshots/TC-134-replay-2.png,,2026-12-14T09:53:41.196Z
+TC-079,R1,R4-c,,Send Feedback,"1. Tap the feedback icon at the top-right
+2. Look at the form
+3. Close the form without 「Submit」","Step 1: 「Send Feedback」 opens on the 「AI Issues」 tab (tabs 「General」, 「AI Issues」, 「Order Problems」)
+Step 2: 「AI Feature Name*」 is filled with 「Reel Creator」
+Step 2: a screenshot of the result is already attached under 「Attach Screenshots (Images)」
+Step 2: 「Contact Information*」, 「What is the issue?*」 and 「What Prompt did you use?」 show with 「Submit」
+Step 3: back on the result page",Fail,defect,"No result screenshot attached, as in R3. Step 1: Send Feedback opens AI Issues between General and Order Problems. Step 2: Reel Creator prefilled, Contact Information, issue, prompt, Submit present. Attach Screenshots (Images) empty, 0 MB of 5 MB used. Step 3: Leave returned to result, no submission. Logs R4-c-20261214-194348: No log entry explains this UI discrepancy.",screenshots/c79form.png screenshots/c79att.png screenshots/c79leave.png screenshots/c79done.png,,2026-12-14T09:50:29.036Z
+TC-135,R1,R4-c,,Send Feedback,Press system Back on Send Feedback,"Back on the result page, nothing sent",Pass,,"Manual because replay repeats feedback entry. System Back → Warning → Leave returned to the same reel, no submission.",screenshots/c135warn.png screenshots/c135ret.png,,2026-12-14T09:50:29.186Z
+TC-080,R1,R4-c,,Performance,"1. Generate five times one after the other with the same photos
+2. For each task note the time from 「Generate」 to the end of the upload (log) and from there to 「View」","Step 2: the average processing time of the five is under 5 minutes (KP-140)
+Step 2: every upload and processing time is recorded",Fail,defect,"Five sequential Memory Quest generations averaged 793.3 s to server completion, over five minutes as in R3 (end-to-end proxy only). Same ten distinct photos across runs (six cannot advance). No upload-end marker for Photos & Videos: upload and isolated processing unavailable for all five. Generate → FCM / first observed View seconds: 18:23:16 887/897 (UiAutomator2 auto-recovered), 18:39:08 796/817 (TC-063/070), 18:54:51 753/758, 19:07:58 757/1025 (TC-071, delayed push tap), 19:26:26 774/775 (TC-064). Mean observed View 854s includes navigation. All finished. Five Creative Reel −70 charges. Google Play test-card packs 200+50 before run, 50 before #3 (all test orders, declined follow-ups), shared account +30 loyalty and separate Cinematic −72, 115→23. Logs R4-c-20261214-194348: Matched across TC-063/071/064 windows by timestamp. DownloadUriTask finishes 18:38:12, 18:52:35, 19:07:29, 19:24:46 and 19:39:21. No upload boundaries, so the five-minute processing-only criterion cannot be independently confirmed.",screenshots/c80play.png screenshots/c8050.png screenshots/c80350.png screenshots/c80365.png screenshots/c802ledger.png screenshots/c803ledger.png screenshots/c80ledger.png screenshots/c80end.png screenshots/c801ready.png screenshots/c801view.png screenshots/c802ready.png screenshots/c802view.png screenshots/c803ready.png screenshots/c803view.png screenshots/c804ready.png screenshots/c804view.png screenshots/c805ready.png screenshots/c805view.png,,2026-12-14T11:40:18.517Z
+TC-081,R1,R4-c,,Performance,"Compare each template's name, label and length on the template preview, Add Media, preview page, Recent Task and result","The name is the same on every screen
+The label range is the one Add Media enforces
+The length on the label is the result's length (0:18, 0:08)",Fail,question,"Photos & Videos gives no count for the actual 10–40 range (unchanged R3). Memory Quest 1:00 from template and preview through task and 60s gallery video, six files disabled, ten enabled. Micro Cinema 1 Photo 0:08 accepted one and played 00:08, task adds 01. Neither picker nor result repeats the name. Confirm required labelling with PM. Logs R4-c-20261214-194348: No log entry explains this UI discrepancy.",screenshots/c52tpl.png screenshots/c52six.png screenshots/c58ten.png screenshots/c52ready.png screenshots/c65view.png screenshots/c67.png screenshots/c50tpl.png screenshots/c56pick.png screenshots/c56ready.png screenshots/c77.png screenshots/c65dur.png,,2026-12-14T10:04:28.210Z
+TC-082,R1,R4-d,,Entry › AI Magic tab › Reel Creator,"1. Tap the 「AI Magic」 tab
+2. Tap the 「Reel Creator」 card under 「AI Creation」
+3. Look at the landing screen
+4. Tap ‹","Step 2: the card reads 「Reel Creator」 (renamed) and the Reel Creator Home opens directly (Demo already seen)
+Step 3: nothing is brought in (no photo, no template chosen)
+Step 4: back on the AI Magic tab",Fail,defect,"Known failure, not run on this build: DRA262612P0081 (NewCreated) still open, read 2026-12-14; last run in 2026-12-11-r2-full. Seen then: The AI Creation card still reads 「Cinematic Reel Creator」, not the renamed 「Reel Creator」, on 2612101 (unchanged from R1; same CMS name as the Launcher tile, TC-001, P0081). Step 2 (card): defect, tv_title 「Cinematic Reel Creator」; tapping its image opened the Reel Creator Home directly (Trending 🔥 / Year-End Recap 📆 / Cinematic 📽️, pill 262), no Demo. Step 3: nothing brought in, no template chosen, pass. Step 4: ‹ (iv_back) returned to the AI Magic tab (AI Magic selected), pass. Account PDRA on Free this segment (the Pro test subscription had lapsed; a 「Christmas Special」 paywall opened by itself at the relaunch and was closed with ✕), credits 262.",,DRA262612P0081 · last run in 2026-12-11-r2-full,2026-12-14T08:44:19.129Z
+TC-083,R1,R4-d,,Entry › AI Magic tab › Reel Creator,"1. Tap 「?」 and close the Demo with ✕
+2. Open a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+3. Tap the video twice, drag the timeline, tap the volume icon twice
+4. Tap 「Use」, select two photos, tap 「Next」
+5. Tap ＋, add one photo, tap 「Next」, tap ✕ on one photo
+6. Open the Language and Aspect Ratio menus and pick a value in each","Steps 1–6: each control responds as on the Launcher entry (TC-013 – TC-048) with no error, crash, freeze or empty screen",Pass,,"AI Magic via Cinematic Reel Creator. Step 1: ? opened What is Reel Creator? and ✕ returned. Step 2: Cover Story substitute as R3, Photos & Videos 1:00. Step 3: paused, resumed, scrubbed and toggled mute twice. Steps 4–6: recipes/cover-story-controls.steps, two picks got ten-file minimum, ten advanced, + to 11, ✕ to 10, 日本語 (日本) selected and English (United States) restored. Available controls responsive. No Aspect Ratio on Stage (TC-048), exact 2–10 flow unavailable.",screenshots/dmagic.png screenshots/dhome.png screenshots/dhelp.png screenshots/dcover.png screenshots/dpause.png screenshots/dresume.png screenshots/dmute.png screenshots/dsound.png screenshots/d83-4toast.png screenshots/d83-6ja.png,,2026-12-14T11:50:15.073Z
+TC-084,R1,R4-d,,Entry › AI Magic tab › Reel Creator,"1. Tap 「Generate」
+2. Wait for 「View」 and tap it
+3. Tap ‹ until Reel Creator is left","Step 1: Recent Task opens with the task and the price is taken once
+Step 2: the result plays
+Step 3: back on the AI Magic tab
+Step 3: the reel is also in AI Magic › My Artwork › 「Reel Creator」",Pass,,"Pro 73 → 573 via explicit Google Play 測試卡片 / 測試訂單 500 test pack. Step 1: Travel Recap 01, three photos, Recent Task Processing…, one AI Transition −90 at 19:52 to 483. Step 2: View observed after 214 s, result played full screen on Play. Step 3: Back returned to AI Magic, My Artwork › Reel Creator first thumbnail matched. R4-d CreditSystemManager totalRemain 73 → 573 → 483. My Artwork and ledger confirmed at TC-094.",screenshots/dcredit.png screenshots/dtest.png screenshots/dafter.png screenshots/d84gen.png screenshots/d84task.png screenshots/d84view.png screenshots/d84play.png screenshots/d84b.png screenshots/d84balance.png screenshots/d84magic.png screenshots/d84art.png screenshots/d84ledger.png,,2026-12-14T11:58:12.112Z
+TC-085,R1,R4-d,,Entry › My Artwork › Reel Creator,"1. Tap the 「AI Magic」 tab › 「My Artwork」
+2. Look at the 「Reel Creator」 row
+3. Tap the row
+4. Tap 「View」 on a finished task
+5. Tap ‹ twice","Step 2: the recent-task block is named 「Reel Creator」 (not Cinematic Reel Creator) with thumbnails and a 「+ N」 card for the rest
+Step 3: Recent Task (Reel Creator) opens
+Step 4: the result opens
+Step 5: back on My Artwork",Pass,,"Replay stopped at step 14 (R3 btnBack locator absent on result), completed manually. AI Magic › My Artwork showed Reel Creator thumbnails and +6, row opened Recent Task, View opened Travel Recap 01, iv_back then btnBack returned to My Artwork.",screenshots/TC-085-replay-1.png screenshots/TC-085-replay-2.png screenshots/TC-085-replay-3.png screenshots/d85result.png screenshots/d85return.png,,2026-12-14T11:59:40.604Z
+TC-086,R1,R4-d,,Entry › Editor › Global Toolbar › AI Magic › Reel Creator,"1. Open a project in the editor with nothing selected
+2. Tap 「AI Magic」 in the Global Toolbar
+3. Tap 「Reel Creator」 (the sheet still says 「Cinematic Reel Creator」)
+4. Look at the landing screen
+5. Tap ‹","Step 3: the Reel Creator Home opens directly (Q-21)
+Step 4: nothing is brought in from the project
+Step 5: back in the editor, the project unchanged (KP-112)",Pass,,"New five-second main photo + overlay fixture. Global AI Magic › Reel Creator opened the template Home directly, no imported clip. Back to unchanged editor 00:00/00:05, nothing selected.",screenshots/dprojects.png screenshots/d86base.png screenshots/d86sheet.png screenshots/d86home.png screenshots/d86return.png,,2026-12-14T12:01:54.783Z
+TC-087,R1,R4-d,,Entry › Editor › Global Toolbar › AI Magic › Reel Creator,"1. Tap 「?」 and close the Demo with ✕
+2. Open a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+3. Tap the video twice, drag the timeline, tap the volume icon twice
+4. Tap 「Use」, select two photos, tap 「Next」
+5. Tap ＋, add one photo, tap 「Next」, tap ✕ on one photo
+6. Open the Language and Aspect Ratio menus and pick a value in each","Steps 1–6: each control responds as on the Launcher entry (TC-013 – TC-048) with no error, crash, freeze or empty screen",Pass,,"Global AI Magic, recipes/cover-story-player.steps. Step 1: ? opened What is Reel Creator? and ✕ returned. Step 2: Cover Story substitute as R3, Photos & Videos 1:00. Step 3: paused, resumed, scrubbed and toggled mute twice. Steps 4–6: recipes/cover-story-controls.steps, two picks got ten-file minimum, ten advanced, + to 11, ✕ to 10, 日本語 (日本) selected and English (United States) restored. Available controls responsive. No Aspect Ratio on Stage (TC-048), exact 2–10 flow unavailable.",screenshots/d87home.png screenshots/d87help.png screenshots/d87pause.png screenshots/d87resume.png screenshots/d87mute.png screenshots/d87sound.png screenshots/d87-4toast.png screenshots/d87-6ja.png,,2026-12-14T12:03:09.617Z
+TC-088,R1,R4-d,,Entry › Editor › Global Toolbar › AI Magic › Reel Creator,"1. Tap 「Generate」
+2. Wait for 「View」 and tap it
+3. Tap ‹ until Reel Creator is left","Step 1: Recent Task opens with the task and the price is taken once
+Step 2: the result plays
+Step 3: back in the editor, the project unchanged (KP-112)
+Step 3: the reel is also in AI Magic › My Artwork › 「Reel Creator」",Pass,,"Global AI Magic › Travel Recap 02 with three test-pattern photos. Step 1: Processing… in Recent Task, 483 → 393 (−90). Step 2: completion notice after ~288 s, View then Play showed moving reel. Step 3: unchanged five-second project and selection. Time moved from 00:00 to 00:09/00:05 (KP-247, R3 00:05/00:05). Ledger and My Artwork cross-check grouped with TC-094. R4-d CreditSystemManager totalRemain 483 → 393. My Artwork and ledger confirmed at TC-094.",screenshots/d88gen.png screenshots/d88task.png screenshots/d88view.png screenshots/d88ready.png screenshots/d88play.png screenshots/d88move.png screenshots/d88balance.png screenshots/d88return.png screenshots/d94recent.png screenshots/d94ledger.png,,2026-12-14T12:09:30.532Z
+TC-089,R1,R4-d,,Entry › Editor › Photo Toolbar › Effects › Reel Creator,"1. Open a project and select a main-track photo
+2. Tap 「Effects」
+3. Tap 「Reel Creator」 (the sheet still says 「Cinematic Reel Creator」)
+4. Look at the landing screen
+5. Tap ‹","Step 3: the Reel Creator Home opens directly (Q-21)
+Step 4: the selected photo is not brought in (KP-171)
+Step 5: back in the editor with the photo still selected and unchanged",Fail,question,"Reel Creator appears on the main photo toolbar between Split and Duration instead of under Effects (Q-21, DRA262612P0088, same as R3). Step 2: Effects did not list Reel Creator. Steps 3–5: first-layer button opened Home without importing media. Back retained selection and clips at 00:00/00:05. R4-d log slice shows no failure or toast explaining placement.",screenshots/d89base.png screenshots/d89fx.png screenshots/d89home.png screenshots/d89return.png,,2026-12-14T12:10:46.429Z
+TC-090,R1,R4-d,,Entry › Editor › Photo Toolbar › Effects › Reel Creator,"1. Tap 「?」 and close the Demo with ✕
+2. Open a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+3. Tap the video twice, drag the timeline, tap the volume icon twice
+4. Tap 「Use」, select two photos, tap 「Next」
+5. Tap ＋, add one photo, tap 「Next」, tap ✕ on one photo
+6. Open the Language and Aspect Ratio menus and pick a value in each","Steps 1–6: each control responds as on the Launcher entry (TC-013 – TC-048) with no error, crash, freeze or empty screen",Pass,,"Photo first-layer button (TC-089), recipes/cover-story-player.steps. Step 1: ? opened What is Reel Creator? and ✕ returned. Step 2: Cover Story substitute as R3, Photos & Videos 1:00. Step 3: paused, resumed, scrubbed and toggled mute twice. Steps 4–6: recipes/cover-story-controls.steps, two picks got ten-file minimum, ten advanced, + to 11, ✕ to 10, 日本語 (日本) selected and English (United States) restored. Available controls responsive. No Aspect Ratio on Stage (TC-048), exact 2–10 flow unavailable.",screenshots/d90home.png screenshots/d90help.png screenshots/d90pause.png screenshots/d90resume.png screenshots/d90mute.png screenshots/d90sound.png screenshots/d90-4toast.png screenshots/d90-6ja.png,,2026-12-14T12:11:54.296Z
+TC-091,R1,R4-d,,Entry › Editor › Photo Toolbar › Effects › Reel Creator,"1. Tap 「Generate」
+2. Wait for 「View」 and tap it
+3. Tap ‹ until Reel Creator is left","Step 1: Recent Task opens with the task and the price is taken once
+Step 2: the result plays
+Step 3: back in the editor with the photo still selected and unchanged
+Step 3: the reel is also in AI Magic › My Artwork › 「Reel Creator」",Pass,,"Photo first-layer entry (TC-089) › Travel Recap 03 with three test-pattern photos. Step 1: Processing… in Recent Task, 393 → 303 (−90). Step 2: completion notice after ~384 s, View then Play showed moving reel. Step 3: unchanged five-second project and selection. Time moved from 00:00 to 00:09/00:05 (KP-247, R3 00:05/00:05). Ledger and My Artwork cross-check grouped with TC-094. R4-d CreditSystemManager totalRemain 393 → 303. My Artwork and ledger confirmed at TC-094.",screenshots/d91gen.png screenshots/d91task.png screenshots/d91view.png screenshots/d91ready.png screenshots/d91play.png screenshots/d91move.png screenshots/d91balance.png screenshots/d91return.png screenshots/d94recent.png screenshots/d94ledger.png,,2026-12-14T12:19:38.233Z
+TC-092,R1,R4-d,,Entry › Editor › PIP Photo Toolbar › Effects › Reel Creator,"1. Open a project and select an overlay photo
+2. Tap 「Effects」
+3. Tap 「Reel Creator」 (the sheet still says 「Cinematic Reel Creator」)
+4. Look at the landing screen
+5. Tap ‹","Step 3: the Reel Creator Home opens directly (Q-21)
+Step 4: the selected overlay photo is not brought in (KP-171)
+Step 5: back in the editor with the overlay photo still selected and unchanged",Fail,question,"Reel Creator appears on the overlay photo toolbar between Split and Duration instead of under Effects (Q-21, DRA262612P0088, same as R3). Step 2: Effects did not list Reel Creator. Steps 3–5: first-layer button opened Home without importing media. Back retained selection and clips at 00:00/00:05. R4-d log slice shows no failure or toast explaining placement.",screenshots/d92base.png screenshots/d92fx.png screenshots/d92home.png screenshots/d92return.png,,2026-12-14T12:20:25.901Z
+TC-093,R1,R4-d,,Entry › Editor › PIP Photo Toolbar › Effects › Reel Creator,"1. Tap 「?」 and close the Demo with ✕
+2. Open a photo-range template (label 「2-10 Photos」; Design sample 「Doodle-Vibes」, 0:18) that offers Language and Aspect Ratio
+3. Tap the video twice, drag the timeline, tap the volume icon twice
+4. Tap 「Use」, select two photos, tap 「Next」
+5. Tap ＋, add one photo, tap 「Next」, tap ✕ on one photo
+6. Open the Language and Aspect Ratio menus and pick a value in each","Steps 1–6: each control responds as on the Launcher entry (TC-013 – TC-048) with no error, crash, freeze or empty screen",Pass,,"PIP Photo first-layer button (TC-092), recipes/cover-story-player.steps. Step 1: ? opened What is Reel Creator? and ✕ returned. Step 2: Cover Story substitute as R3, Photos & Videos 1:00. Step 3: paused, resumed, scrubbed and toggled mute twice. Steps 4–6: recipes/cover-story-controls.steps, two picks got ten-file minimum, ten advanced, + to 11, ✕ to 10, 日本語 (日本) selected and English (United States) restored. Available controls responsive. No Aspect Ratio on Stage (TC-048), exact 2–10 flow unavailable.",screenshots/d93home.png screenshots/d93help.png screenshots/d93pause.png screenshots/d93resume.png screenshots/d93mute.png screenshots/d93sound.png screenshots/d93-4toast.png screenshots/d93-6ja.png,,2026-12-14T12:21:33.419Z
+TC-094,R1,R4-d,,Entry › Editor › PIP Photo Toolbar › Effects › Reel Creator,"1. Tap 「Generate」
+2. Wait for 「View」 and tap it
+3. Tap ‹ until Reel Creator is left","Step 1: Recent Task opens with the task and the price is taken once
+Step 2: the result plays
+Step 3: back in the editor with the overlay photo still selected and unchanged
+Step 3: the reel is also in AI Magic › My Artwork › 「Reel Creator」",Pass,,"Overlay first-layer entry (TC-092) › Travel Recap 04 with three test-pattern photos. Step 1: Processing… in Recent Task, 303 → 213 (−90). Step 2: completion notice after ~210 s, View then Play showed moving reel. Step 3: unchanged five-second project and selection. Time moved from 00:00 to 00:08/00:05 (KP-247, R3 00:05/00:05). Immediate preview stale at 303. My Artwork refreshed to 213, Reel Creator row opened Travel Recap 04–01. Four AI Transition −90 at 19:52, 20:03, 20:12 and 20:22. R4-d CreditSystemManager totalRemain 303 → 213. My Artwork and ledger confirmed at TC-094.",screenshots/d94gen.png screenshots/d94task.png screenshots/d94view.png screenshots/d94ready.png screenshots/d94play.png screenshots/d94move.png screenshots/d94balance.png screenshots/d94return.png screenshots/d94art.png screenshots/d94recent.png screenshots/d94ledger.png,,2026-12-14T12:27:26.799Z

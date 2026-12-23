@@ -1,0 +1,13 @@
+# Dedupe — Reel Creator Opus Android R5 (17.0.0.2612151), 2026-12-16. Read only; no ticket commented on.
+# Same-OS tickets that R5 failed again (status read 2026-12-16 with ecl_query.py).
+DRA262612P0189	Photos & Videos task card shows no time left and an empty bar (QA Propose Wont Fix)	TC-067
+DRA262612P0190	Photos & Videos reel takes over 5 min on average (Assigned)	TC-084
+DRA262612P0088	Q-21 Reel Creator is a first-layer toolbar button, not under Effects (NewCreated, PM)	TC-093, TC-096
+# Carried forward, not run, so no line: TC-017 (DRA262612P0188), TC-080 (DRA262612P0098).
+# Repeats of R4's unfiled drafts (../2026-12-16-r4/): TC-035 = ISS-RCO-37, TC-059 / TC-060 = ISS-RCO-38, TC-067 = ISS-RCO-39.
+# Corrected since R4: DRA262612P0232 (broken emoji, Close, verified OK 18:40; O-1); DRA262612P0081 (AI Magic card name, status Fail, comment 「Verified OK」 19:28; TC-086 passes, O-11).
+# Candidates judged not duplicates of ISS-RCO-41 (the example stops about 1.6 s in, then goes on by itself):
+# DRA262612P0137 (Close, fixed 2612111, verified OK on 2612151 2026-12-16 ALLENCW_CHEN): the preview never starts and stays on its cover until swiped;
+# DRA262612P0136 (Close, verified OK 2026-12-16 ALLENCW_CHEN): the example keeps playing with sound on the preview page; DRA262612P0092 (Close): black page before the cover;
+# DRA262612P0091 (Close): frame while dragging the timeline; DRA262612P0188 (Assigned): volume icon; DRA262607-0060 / -0062 (Close, 16.5.5): demo video load on re-entry, black demo videos.
+# Searched 224 candidates (ecl_query.py dedupe, full output dedupe-query.txt; all 224 titles with 「Reel Creator」 in the product); 49 open on 17.0.0 read against the card.

@@ -1,0 +1,10 @@
+{
+ "run": false,
+ "tr": "TR261216-0056",
+ "build": "2612161",
+ "trNote": "The build's TR. The team's CMS ticket list is on TR261211-0013 (project 「content from CMS」), which is already Done.",
+ "lede": "Split from DRA262612P0164, P0165 and P0154 at RD's request. One ticket to PM.",
+ "why": {
+  "ISS-RCMS-01": "PM, not PC-Doc: the names are CMS text and RD asked for PM on all three bugs."
+ }
+}

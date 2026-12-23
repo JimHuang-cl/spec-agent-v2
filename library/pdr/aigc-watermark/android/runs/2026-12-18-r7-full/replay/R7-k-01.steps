@@ -1,0 +1,35 @@
+# Replay flow R7-k-01: TC-236 … TC-233 (3 rows: TC-236, TC-237, TC-233), the commands that passed them in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-236
+page action_bar_root,background,border_triangle,btn_try_it_now,button_area,card_view,cl_main_view,content,cv_thumbnail,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,iv_back,iv_history,iv_new_verTag,iv_thumbnail,iv_vertical_line,layout_normal,link_area,playerView,rv_area,rv_style,title_area,tv_name,tv_privacy_policy,tv_select_your_fav,tv_style,tv_sub_title,tv_term_of_use,tv_title,tv_try_it_now,view_is_selected,vp_style_preview
+id iv_back
+shot TC-236-replay-1 --settle
+shot TC-236-replay-2 --settle
+case TC-237
+page action_bar_root,adjustable_parameter_block,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_add_music,btn_delete,btn_fullScreen,btn_home,btn_keyframe,btn_keyframe_img,btn_play,btn_redo,btn_save_menu,btn_session_back,btn_session_back_icon,btn_session_switcher,btn_setting,btn_timeline_expander,btn_timeline_expander_hz_bottom,btn_timeline_expander_hz_top,btn_trim_indicator,btn_undo,color_dropper_roi_view,container_of_tracks,container_timeline_expander,content,control_point_corner_left_bottom,control_point_corner_left_top,control_point_corner_right_bottom,control_point_corner_right_top,dummy_seekbar_view,edit_action_bar,editor_control_movie_view_left_anchor_view,editor_preview_screen,effect_adjust_view_switcher,entry_list,fragment_audio_ducking_tutorial,fragment_container_font,fragment_container_shift_or_push_clips,gesture_view,header_container_of_not_main,ic_popup,icon,icon_import_vp_pinned,icon_switcher,intro_video_entry,intro_video_icon,intro_video_text,item_view_beat_dot,item_view_border,item_view_editing_keyframes,item_view_non_editing_keyframes,item_view_thumbnail_view,item_view_type_icon,iv_add_music,label,layout_editor_actual_view,layout_editor_all,layout_import_vp_pinned
+tap 713 2240 --on Effects
+page icon,label,recycler_view
+lbl "AI Anime Video"
+page action_bar_root,checkBox,content,cv_main,iv_avoid,iv_close,iv_recommend,line_avoid,line_recommendation,ll_avoid,ll_recommendation,sv_avoid,sv_recommendation,tv_avoid,tv_avoid_description,tv_avoid_name,tv_continue,tv_recommend_name,tv_recommendation,tv_recommendation_description,tv_title
+lbl Continue
+page action_bar_root,background,border_triangle,btn_try_it_now,button_area,card_view,cl_main_view,content,cv_thumbnail,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,iv_back,iv_history,iv_new_verTag,iv_thumbnail,iv_vertical_line,layout_normal,link_area,playerView,rv_area,rv_style,title_area,tv_name,tv_privacy_policy,tv_select_your_fav,tv_style,tv_sub_title,tv_term_of_use,tv_title,tv_try_it_now,view_is_selected,vp_style_preview
+back
+shot TC-237-replay-1 --settle
+shot TC-237-replay-2 --settle
+case TC-233
+page action_bar_root,adjustable_parameter_block,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_add_music,btn_delete,btn_fullScreen,btn_home,btn_keyframe,btn_keyframe_img,btn_play,btn_redo,btn_save_menu,btn_session_back,btn_session_back_icon,btn_session_switcher,btn_setting,btn_timeline_expander,btn_timeline_expander_hz_bottom,btn_timeline_expander_hz_top,btn_trim_indicator,btn_undo,color_dropper_roi_view,container_of_tracks,container_timeline_expander,content,control_point_corner_left_bottom,control_point_corner_left_top,control_point_corner_right_bottom,control_point_corner_right_top,dummy_seekbar_view,edit_action_bar,editor_control_movie_view_left_anchor_view,editor_preview_screen,effect_adjust_view_switcher,entry_list,fragment_audio_ducking_tutorial,fragment_container_font,fragment_container_shift_or_push_clips,gesture_view,header_container_of_not_main,ic_popup,icon,icon_import_vp_pinned,icon_switcher,intro_video_entry,intro_video_icon,intro_video_text,item_view_beat_dot,item_view_border,item_view_editing_keyframes,item_view_non_editing_keyframes,item_view_thumbnail_view,item_view_type_icon,iv_add_music,label,layout_editor_actual_view,layout_editor_all,layout_import_vp_pinned
+tap 713 2240 --on Effects
+page icon,label,recycler_view
+lbl "AI Anime Video"
+page action_bar_root,checkBox,content,cv_main,iv_avoid,iv_close,iv_recommend,line_avoid,line_recommendation,ll_avoid,ll_recommendation,sv_avoid,sv_recommendation,tv_avoid,tv_avoid_description,tv_avoid_name,tv_continue,tv_recommend_name,tv_recommendation,tv_recommendation_description,tv_title
+lbl Continue
+page action_bar_root,background,border_triangle,btn_try_it_now,button_area,card_view,cl_main_view,content,cv_thumbnail,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,iv_back,iv_history,iv_new_verTag,iv_thumbnail,iv_vertical_line,layout_normal,link_area,playerView,rv_area,rv_style,title_area,tv_name,tv_privacy_policy,tv_select_your_fav,tv_style,tv_sub_title,tv_term_of_use,tv_title,tv_try_it_now,view_is_selected,vp_style_preview
+lbl Vivid
+page action_bar_root,background,border_triangle,btn_try_it_now,button_area,card_view,cl_main_view,content,cv_thumbnail,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,iv_back,iv_history,iv_new_verTag,iv_thumbnail,iv_vertical_line,layout_normal,link_area,playerView,rv_area,rv_style,title_area,tv_name,tv_privacy_policy,tv_select_your_fav,tv_style,tv_sub_title,tv_term_of_use,tv_title,tv_try_it_now,view_is_selected,vp_style_preview
+id btn_try_it_now
+page action_bar_root,anime_video_plan_credit,anime_video_plan_credit_layout,anime_video_plan_duration,anime_video_plan_label,anime_video_plan_radioBtn,btnCancel,btn_display_credit,btn_purchase,content,content_ai_video_anime,credit_icon,dialog_anime_video_iap,display_view,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,header_ai_video_anime,iap_10sec_layout,iap_20sec_layout,iap_30sec_layout,iv_credit,iv_history,top_bar_area,tv_credit,tv_name,vertical_splitter,video_display
+lbl "Generate for ~40"
+shot TC-233-replay-1 --settle

@@ -1,0 +1,129 @@
+Custom panel from AI Photos
+	Launch AP → Enter launcher
+	Tap 'AI Photos'
+	Tap 'AI Hair Color'
+	Tap 'Continue' on the photo guide → Enter photo picker
+	Select a portrait photo → Enter color page
+	Check the swatch row → 'Custom' is the first cell
+	Check the 'Custom' cell → 'Custom' is not selected
+	Check the first template → The first template is selected
+	Check the first template name → Show 'Platinum'
+	Tap 'Custom' → Custom panel opens
+	Check the style list → 'Solid' and 'Ombre' are listed
+	Check the color rows → Show 'Base Color' and 'Highlight Color'
+	Check the price on 'Generate' → Show '6'
+	Check the bottom toolbar → Close, undo, redo and apply buttons are hidden
+	Check the colors before a style is chosen → All colors are disabled
+	Check 'Generate' before a style is chosen → 'Generate' is disabled
+	Tap a color in 'Base Color' → No color is selected
+	Tap 'Generate' → Custom panel stays open
+	Check the credits → The credits are unchanged
+	Tap 'Ombre' → 'Ombre' is selected
+	Check the colors after a style is chosen → All colors are enabled
+	Tap the 1st color in 'Base Color' → The color shows the selection ring
+	Check 'Generate' with only a base color → 'Generate' is disabled
+	Tap the 4th color in 'Highlight Color' → The color shows the selection ring
+	Check the chosen base color → The color still shows the selection ring
+	Check 'Generate' with both colors → 'Generate' is enabled
+	Check the price with both colors → Show '6'
+	Tap 'Solid' → 'Solid' is selected
+	Check the 'Base Color' row → 'Base Color' row shows and is enabled
+	Check the 'Highlight Color' row → 'Highlight Color' row is not shown
+	Tap the 4th color in 'Base Color' → The color shows the selection ring
+	Check 'Generate' for 'Solid' → 'Generate' is enabled
+	Check the price for 'Solid' → Show '6' with no minus sign
+	Tap 'Ombre' → 'Ombre' is selected
+	Tap the color wheel of 'Base Color' → Color palette opens
+	Check the top line of the palette → 'Cancel' is at the left and 'Done' at the right
+	Check the color square of the palette → Show the color cursor above the hue slider
+	Check the eyedropper → The eyedropper is right of the hue slider
+	Check the bottom toolbar of the palette → Close, undo, redo and apply buttons are hidden
+	Drag the hue slider to blue → The hue slider is at blue
+	Drag the color cursor to the top right
+	Tap 'Done' → Color palette closes
+	Check the first color in 'Base Color' → The picked blue is right after the color wheel
+	Check the ring in 'Base Color' → The picked blue shows the selection ring
+	Check the recommended colors → The recommended colors move one place right
+	Check 'Highlight Color' after the pick → 'Highlight Color' is unchanged
+	Tap the color wheel of 'Highlight Color' → Color palette opens
+	Drag the hue slider to purple → The hue slider is at purple
+	Drag the color cursor to the top right
+	Tap 'Done' → The picked purple is added with the selection ring
+	Check 'Base Color' after the pick → The blue still shows the selection ring
+	Check 'Generate' with the picked colors → 'Generate' is enabled
+	Drag the grab handle of the panel down → Custom panel closes
+	Check the 'Custom' cell after closing → 'Custom' is selected
+	Check the colors of the 'Custom' cell → Show the two chosen colors
+	Check 'Generate' on the color page → 'Generate' is enabled
+	Check the price on the color page → Show '6'
+	Tap the first template → The first template is selected
+	Check the colors of the 'Custom' cell again → Still show the two chosen colors
+	Tap 'Custom' → Custom panel opens with 'Ombre' selected
+	Check the chosen colors → The blue and the purple show the selection ring
+	Tap 'Balayage' → 'Balayage' is selected
+	Tap the photo above the panel → Custom panel stays open
+	Check the style after tapping the photo → 'Balayage' is still selected
+	Check the colors after tapping the photo → The blue and the purple show the selection ring
+Custom result from AI Photos
+	Launch AP → Enter launcher
+	Tap 'AI Photos'
+	Tap 'AI Hair Color'
+	Tap 'Continue' on the photo guide → Enter photo picker
+	Select a portrait photo → Enter color page
+	Tap the Artwork button → 'My AI Artwork' opens
+	Tap back button → Back to color page
+	Tap 'Custom' → Custom panel opens
+	Tap 'Solid' → 'Solid' is selected
+	Tap the color wheel of 'Base Color' → Color palette opens
+	Drag the hue slider to red → The hue slider is at red
+	Drag the color cursor to the top right
+	Tap 'Done' → The picked red is added with the selection ring
+	Check 'Generate' for 'Solid' → 'Generate' is enabled
+	Check the price for 'Solid' → Show '6'
+	Tap 'Ombre' → 'Ombre' is selected
+	Tap the dark brown in 'Base Color' → The color shows the selection ring
+	Swipe 'Highlight Color' to its end
+	Tap the last color in 'Highlight Color' → The color shows the selection ring
+	Check 'Generate' for 'Ombre' → 'Generate' is enabled
+	Tap 'Generate' → Show 'Applying your new hair color...'
+	Check 'Generate' during the generation → 'Generate' is disabled
+	Check the credits after 'Generate' → The credits drop by 6
+	Wait for the generation to finish → Button changes to 'Retry'
+	Check the Custom panel after the result → Custom panel stays open
+	Check the Intensity value → Show '100'
+	Check the price on 'Retry' → Show '6'
+	Check the Intensity row → Intensity row is above the 'Multicolor' tab
+	Drag the Intensity slider to 50 → Intensity is about 50
+	Check 'Retry' before tapping it → 'Retry' is enabled
+	Tap the first template → The photo changes from the result to the original
+	Tap 'Custom'
+	Drag the grab handle of the panel down → The Custom result comes back
+	Check the Intensity value of the result → Intensity is the same as before
+	Check the credits after coming back → The credits are unchanged
+	Check the button after coming back → Show 'Retry'
+	Drag the Intensity slider to 30 → Intensity is about 30
+	Tap the Artwork button → 'My AI Artwork' opens
+	Check the category tab → 'AI Hair' is selected
+	Check the sub-tab → 'Color' is selected
+	Check the first item → The new result is the first item
+	Tap back button → Back to the Custom result
+	Tap the close button → Pop up 'Discard changes?' dialog
+	Tap 'Keep' → The Custom result stays
+	Drag the Intensity slider to 60 → Intensity is about 60
+	Tap the apply button → Enter Edit Room
+Premium style as a Free user
+	Launch AP → Enter launcher
+	Turn 'Set to subscriber' off in the debug settings → Back to launcher
+	Tap 'AI Photos'
+	Tap 'AI Hair Color'
+	Tap 'Continue' on the photo guide → Enter photo picker
+	Select a portrait photo → Enter color page
+	Tap 'Custom' → Custom panel opens
+	Check the 'Balayage' style → Show the crown badge
+	Tap 'Balayage' → 'Balayage' is selected
+	Tap the 2nd color in 'Base Color' → The color shows the selection ring
+	Tap the 4th color in 'Highlight Color' → The color shows the selection ring
+	Check 'Generate' for the premium style → 'Generate' is enabled
+	Tap 'Generate' → 'PhotoDirector Premium' paywall opens
+	Tap the close button of the paywall → Back to the Custom panel
+	Check the credits → The credits are unchanged

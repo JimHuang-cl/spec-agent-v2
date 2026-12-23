@@ -1,0 +1,219 @@
+{
+  "feature": "my_ai_artwork",
+  "title": "My AI Artwork",
+  "scenario": {
+    "id": "G03_01",
+    "suite": "gai",
+    "sibling": "test_aPHD_SFT_Scenario_G03_01_my_ai_artwork.py"
+  },
+  "classes": [
+    {
+      "title": "All Categories",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"AI Photos\"",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"My Artwork\"",
+          "expect": "Enter \"My AI Artwork\"",
+          "title": "Enter My AI Artwork",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the selected tab",
+          "expect": "\"Recent\" is selected",
+          "title": "Recent Is Selected",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the first tab of the tab bar",
+          "expect": "It is \"Recent\"",
+          "title": "Recent Is First Tab",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check all categories button",
+          "expect": "At the far right of the tab bar",
+          "title": "All Categories Button",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Tap all categories button",
+          "expect": "Pop up \"All categories\" sheet",
+          "title": "Open All Categories",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the close button",
+          "expect": "At the top right of the sheet",
+          "title": "Close Button",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check the first row of the sheet",
+          "expect": "It is \"Recent\"",
+          "title": "Recent Is First Row",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Scroll the sheet to its last row",
+          "expect": ""
+        },
+        {
+          "action": "Check the order of the rows",
+          "expect": "\"Recent\" first, the others from A to Z",
+          "title": "Rows From A to Z",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Tap the close button",
+          "expect": "The sheet closes",
+          "title": "Close All Categories"
+        },
+        {
+          "action": "Swipe the tab bar to its last tab",
+          "expect": ""
+        },
+        {
+          "action": "Check the tabs against the rows of the sheet",
+          "expect": "Same names in the same order",
+          "title": "Same as Tab Bar",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Tap all categories button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Recent\" in the sheet (before \"AI Creative Studio\")",
+          "expect": "\"Recent\" is selected",
+          "title": "Back to Recent (AI Creative Studio)"
+        },
+        {
+          "action": "Tap all categories button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"AI Creative Studio\" in the sheet",
+          "expect": "The sheet closes",
+          "title": "Choose AI Creative Studio",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the selected tab after \"AI Creative Studio\"",
+          "expect": "\"AI Creative Studio\" is selected",
+          "title": "AI Creative Studio Is Selected",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the tab bar after \"AI Creative Studio\"",
+          "expect": "\"AI Creative Studio\" tab is in view",
+          "title": "AI Creative Studio Tab in View",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the works of \"AI Creative Studio\"",
+          "expect": "The works are listed",
+          "title": "AI Creative Studio Works",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap all categories button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"Recent\" in the sheet (before \"AI Art\")",
+          "expect": "\"Recent\" is selected",
+          "title": "Back to Recent (AI Art)"
+        },
+        {
+          "action": "Tap all categories button",
+          "expect": ""
+        },
+        {
+          "action": "Tap \"AI Art\" in the sheet",
+          "expect": "The sheet closes",
+          "title": "Choose AI Art",
+          "cases": [
+            "TC-014"
+          ]
+        },
+        {
+          "action": "Check the selected tab after \"AI Art\"",
+          "expect": "\"AI Art\" is selected",
+          "title": "AI Art Is Selected",
+          "cases": [
+            "TC-014"
+          ]
+        },
+        {
+          "action": "Check the tab bar after \"AI Art\"",
+          "expect": "\"AI Art\" tab is in view",
+          "title": "AI Art Tab in View",
+          "cases": [
+            "TC-014"
+          ]
+        },
+        {
+          "action": "Check the works of \"AI Art\"",
+          "expect": "The works are listed",
+          "title": "AI Art Works",
+          "cases": [
+            "TC-014"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-001",
+      "why": "the peach colour of the selected tab is how it looks; its selected state is checked"
+    },
+    {
+      "case": "TC-006",
+      "why": "the dimmed page behind the sheet is how it looks, with no element behind it"
+    },
+    {
+      "case": "TC-013",
+      "why": "the peach underline of the selected tab is how it looks; its selected state is checked"
+    },
+    {
+      "case": "TC-014",
+      "why": "\"old ones included\": the test does not know which works of the account are old; that AI Art works are listed is checked (the run could not see this either)"
+    }
+  ],
+  "left_out": []
+}

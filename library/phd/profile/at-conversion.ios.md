@@ -39,7 +39,7 @@ credential is copied):
 - In the suite: `pytest/tests/test_<5-digit sequence>_<case name>[_<YYYYMMDD_HHMMSS>][_<reason>].py`, the function
   and `@pytest.mark.name(...)` carrying the same name without the reason. The time stamp is the recorder's export
   time. `00228` was the last sequence number at `d63f1e8`.
-- A converted section is `test_<feature>_<NN>_<section>.py` in `at/ios/<feature>/code/pytest/tests/`;
+- A converted section is `test_<feature>_<NN>_<section>.py` in `at/ios/phd/<feature>/code/pytest/tests/`;
   `at.ts … export <checkout> --platform ios` gives each the checkout's next sequence number and never replaces a
   file that was there.
 - **A known issue is named in the file name** (`…_NeedRDLocator.py`, `…_NeedRecordAgain.py`, `…_needRecorderUpdate.py`,

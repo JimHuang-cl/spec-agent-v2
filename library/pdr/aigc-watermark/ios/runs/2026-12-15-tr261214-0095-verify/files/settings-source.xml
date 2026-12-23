@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AppiumAUT>
+  <XCUIElementTypeApplication type="XCUIElementTypeApplication" name="PowerDirector" label="PowerDirector" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="" processId="11082" bundleId="com.cyberlink.ios.powerdirector">
+    <XCUIElementTypeWindow type="XCUIElementTypeWindow" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+        <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+          <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+            <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+              <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+                <XCUIElementTypeOther type="XCUIElementTypeOther" name="settings.UIView.background" enabled="true" visible="true" accessible="false" x="0" y="0" width="420" height="912" index="0" traits="">
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="68" width="420" height="54" index="0" traits="">
+                    <XCUIElementTypeButton type="XCUIElementTypeButton" name="settings.UIButton.backButton" label="CF33E73A 3E1C 48AC 9355 78C464" enabled="true" visible="true" accessible="true" x="18" y="80" width="30" height="30" index="0" traits="Button"/>
+                    <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Menu" name="settings.UILabel.pageTitle" label="Menu" enabled="true" visible="true" accessible="true" x="60" y="83" width="311" height="24" index="1" traits="StaticText"/>
+                  </XCUIElementTypeOther>
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="122" width="420" height="1" index="1" traits=""/>
+                  <XCUIElementTypeOther type="XCUIElementTypeOther" name="settings.UIView.container" enabled="true" visible="true" accessible="false" x="0" y="131" width="420" height="747" index="2" traits="">
+                    <XCUIElementTypeTable type="XCUIElementTypeTable" enabled="true" visible="true" accessible="false" x="0" y="131" width="420" height="747" index="0" traits="">
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="131" width="420" height="1" index="0" traits=""/>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="131" width="420" height="64" index="1" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Tutorials &amp; Tips" name="Tutorials &amp; Tips" label="Tutorials &amp; Tips" enabled="true" visible="true" accessible="true" x="61" y="134" width="126" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="194" width="420" height="64" index="2" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="My Artwork" name="My Artwork" label="My Artwork" enabled="true" visible="true" accessible="true" x="61" y="197" width="94" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="257" width="420" height="64" index="3" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Produced Videos" name="Produced Videos" label="Produced Videos" enabled="true" visible="true" accessible="true" x="62" y="260" width="138" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="320" width="420" height="64" index="4" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Demo Videos" name="Demo Videos" label="Demo Videos" enabled="true" visible="true" accessible="true" x="61" y="323" width="109" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="383" width="420" height="64" index="5" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Notification" name="Notification" label="Notification" enabled="true" visible="true" accessible="true" x="61" y="386" width="94" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="446" width="420" height="1" index="6" traits=""/>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="unknownClass.InsetUILabel.label" enabled="true" visible="true" accessible="false" x="0" y="446" width="420" height="45" index="7" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Settings" name="Settings" label="Settings" enabled="true" visible="true" accessible="true" x="0" y="446" width="420" height="45" index="0" traits="Header, StaticText"/>
+                      </XCUIElementTypeOther>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="490" width="420" height="64" index="8" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Preferences" name="Preferences" label="Preferences" enabled="true" visible="true" accessible="true" x="62" y="493" width="97" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="553" width="420" height="64" index="9" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="User Sign in" name="User Sign in" label="User Sign in" enabled="true" visible="true" accessible="true" x="62" y="556" width="97" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="616" width="420" height="1" index="10" traits=""/>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" name="unknownClass.InsetUILabel.label" enabled="true" visible="true" accessible="false" x="0" y="616" width="420" height="45" index="11" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Information" name="Information" label="Information" enabled="true" visible="true" accessible="true" x="0" y="616" width="420" height="45" index="0" traits="Header, StaticText"/>
+                      </XCUIElementTypeOther>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="660" width="420" height="64" index="12" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Send Feedback" name="Send Feedback" label="Send Feedback" enabled="true" visible="true" accessible="true" x="62" y="663" width="125" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="723" width="420" height="64" index="13" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="About" name="About" label="About" enabled="true" visible="true" accessible="true" x="62" y="726" width="49" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="786" width="420" height="64" index="14" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="YouTube" name="YouTube" label="YouTube" enabled="true" visible="true" accessible="true" x="62" y="789" width="69" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeCell type="XCUIElementTypeCell" enabled="true" visible="true" accessible="true" x="0" y="849" width="420" height="64" index="15" traits="">
+                        <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Instagram" name="Instagram" label="Instagram" enabled="true" visible="true" accessible="true" x="61" y="852" width="82" height="58" index="0" traits="StaticText"/>
+                      </XCUIElementTypeCell>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="true" accessible="false" x="0" y="877" width="420" height="1" index="16" traits=""/>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="912" width="420" height="1" index="17" traits=""/>
+                      <XCUIElementTypeOther type="XCUIElementTypeOther" enabled="true" visible="false" accessible="false" x="0" y="912" width="420" height="1" index="18" traits=""/>
+                      <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Settings" name="unknownClass.InsetUILabel.label" label="Settings" enabled="true" visible="false" accessible="true" x="0" y="446" width="420" height="45" index="19" traits="StaticText"/>
+                      <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="Information" name="unknownClass.InsetUILabel.label" label="Information" enabled="true" visible="false" accessible="true" x="0" y="616" width="420" height="45" index="20" traits="StaticText"/>
+                    </XCUIElementTypeTable>
+                  </XCUIElementTypeOther>
+                </XCUIElementTypeOther>
+              </XCUIElementTypeOther>
+            </XCUIElementTypeOther>
+          </XCUIElementTypeOther>
+        </XCUIElementTypeOther>
+      </XCUIElementTypeOther>
+    </XCUIElementTypeWindow>
+  </XCUIElementTypeApplication>
+</AppiumAUT>
+

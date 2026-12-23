@@ -1,0 +1,28 @@
+{
+  "qr": "QR261214-0036",
+  "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261214-0036",
+  "tr": "TR261211-0046",
+  "filed": "2026-12-14",
+  "template": "Standard Report (QRTemplateID=14564)",
+  "counts": {
+    "OK": 1,
+    "Fail": 0
+  },
+  "readback": "fields, Details and the one row identical to qr3/qr-text.txt; no other rows set",
+  "ticketStatus": {
+    "Close": [
+      "DRA262612P0097"
+    ]
+  },
+  "files": {
+    "DRA262612P0097": [
+      "17.0.0.2612111_DRA262612P0097_share_to_with_instagram.png",
+      "17.0.0.2612111_DRA262612P0097_ig_reels_targets.png",
+      "17.0.0.2612111_DRA262612P0097_ig_reels_handoff.png",
+      "17.0.0.2612111_DRA262612P0097_share_to_no_instagram.png",
+      "17.0.0.2612111_DRA262612P0097_log.txt"
+    ]
+  },
+  "filesCheck": "all listed on the eBug page (qr3/files-readback.txt)",
+  "mismatch": null
+}

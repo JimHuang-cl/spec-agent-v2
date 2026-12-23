@@ -36,11 +36,8 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
   outcome (`analysis.md` pass 9).
 - **New rows go where they belong (2026-10-22, REQ-033).** Right after the row they extend; an old row is modified
   when the check is on the same screen (`SKILL.md` step 3).
-- **Every Open question has a row (2026-11-25).** A question is written with a row that observes its point and names
-  it, in the same draft (`analysis.md`).
-- **No question left open by a completed run (2026-11-25).** At every phase wrap-up each Open question is determined
-  (`<platform>/question-status.json`), filed as a PM eBug naming the Q-id, or marked not reached with the reason
-  (`ebugs.md` step 1).
+- **PM decisions go to Knowledge Center (2026-12-22).** Queue `[PM]` questions during analysis without a case or an eBug. Preview locally and obtain explicit approval before sending (`pm-questions.md`).
+- **Device questions have an observing row (2026-12-22).** Account for them at wrap-up and track PM decisions independently (`analysis.md`, `ebugs.md` step 1).
 - **Controls with states (2026-11-11).** Controls with states get every state-changing event (`analysis.md` pass 10b).
 - **A Figma link is the spec (2026-11-04).** A Figma link with no PDF is read directly; do not ask for a PDF export
   (`reading-the-spec.md`, *Figma-only spec*).

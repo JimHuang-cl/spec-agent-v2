@@ -19,13 +19,16 @@ file against them. The big-shortcut list follows 8/E F14 (…Video Enhance), not
 
 ## KP-012 Shortcut tiles come from the CMS
 - kind: fact · platform: both · use: analysis, run · tags: launcher, cms
-- source: exploration KB launcher-home.md (deep dive 2026-09-16, 16.7.5 build 188977, Developer Server, Pro+); Reel Creator Opus Android run 2026-12-04-r1-full TC-001, TC-086 (tile names, inbox I-062, KP-184); Reel Creator AI Transition Android run 2026-12-04-r1-full O-1 (KP-190); Reel Creator Opus Android run 2026-12-09-r2-full TC-001, TC-086; Reel Creator Opus Android run 2026-12-10-r3-full TC-001, TC-086; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-001 (tile still 「Cinematic Reel Creator」) · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: exploration KB launcher-home.md (deep dive 2026-09-16, 16.7.5 build 188977, Developer Server, Pro+); Reel Creator Opus Android run 2026-12-04-r1-full TC-001, TC-086 (tile names, inbox I-062, KP-184); Reel Creator AI Transition Android run 2026-12-04-r1-full O-1 (KP-190); Reel Creator Opus Android run 2026-12-09-r2-full TC-001, TC-086; Reel Creator Opus Android run 2026-12-10-r3-full TC-001, TC-086; Reel Creator AI Transition Android run 2026-12-11-r2-full TC-001 (tile still 「Cinematic Reel Creator」), Reel Creator AI Transition Android run 2026-12-14-r4-full O-1, O-3 (I-239); Reel Creator AI Transition Android run 2026-12-15-r5-full O-1, TC-001, TC-082 (tile now 「Reel Creator」 with NEW, card unchanged; inbox I-253); Reel Creator AI Transition Android run 2026-12-16-r7-full TC-001, TC-082; Reel Creator Opus Android run 2026-12-16-r4-full TC-001, TC-086 (A53: tile 「Reel Creator」 with NEW, card still 「Cinematic Reel Creator」); Reel Creator Opus Android run 2026-12-16-r5-full O-11, TC-086; Reel Creator Opus Android run 2026-12-15-r4-full TC-001, TC-086, O-10 (inbox I-276, I-288) · verified: 17.0.0 build 2612151 (2026-12-16)
 
 Which tools the Launcher's small shortcuts show (and in what order) is set on the CMS (Design: 「Shortcut on CMS」), up to
 16 tiles over two pages. A tile list that differs from the Design is not a defect; reach a tool through AI Magic when
 it is not on the first page.
-The tile and AI Magic card names come from the CMS too: on 2612041 both still read 「Cinematic Reel Creator」 while the
-APK names the tool 「Reel Creator」 (KP-184). Without the CMS the app shows its own layout and tiles (KP-190).
+The tile and AI Magic card names come from the CMS too: on 2612041 both read 「Cinematic Reel Creator」 while the APK
+names the tool 「Reel Creator」 (KP-184); on 2612101 (Stage en-US, 2026-12-14/15) the tile reads 「Reel Creator」 with
+「NEW」 while AI Magic › AI Creation still reads 「Cinematic Reel Creator」, so read each place on its own (KP-234). Without the CMS the app shows its own layout and tiles (KP-190).
+DRA262612P0081's note of 2026-12-15 says the CMS data was updated, yet the card was unchanged after a fresh launch on 2026-12-16.
+That evening the card read 「Reel Creator」 (2 of 2 launches, 2612151): the correction had arrived.
 
 ## KP-013 Launcher View more destinations
 - kind: rule · platform: ios · use: analysis, run · tags: launcher, navigation · authority: observed
@@ -136,16 +139,18 @@ Back from an open Recent page then lands on Home, not where it came from.
 
 ## KP-149 The Home 「Text To Video」 shortcut can hang on a spinner
 - kind: quirk · platform: android · use: run · tags: launcher, shortcut, text-to-video, loading
-- source: Recent Task Model Info Android run 2026-11-30-mui O-1 (setup, English, twice) · verified: 16.9.0 build 2611251 (2026-11-30)
+- source: Recent Task Model Info Android run 2026-11-30-mui O-1 (setup, English, twice); AIGC Watermark Android run 2026-12-18-r6-full R6-j TC-226, TC-228 (inbox I-358) · verified: 17.0.0 build 2612161 (2026-12-18)
 
 Home › shortcut 「Text To Video」 › 「Try It Now」 twice left the Text to Video page under a spinner that never cleared
 (about 1 min each, also after a relaunch; system Back did nothing, the page source held only
 `progress_hud_spinnerImageView`). From AI Magic › 「Text To Video」 the page loaded in about 15 s. Seen on one day only;
 reach Text to Video from AI Magic when the Home entry is not the row's subject.
+On 2612161 (A55) Text to Video opened from Editor › Global › AI Magic shows the same spinner about 40 s on its first open
+and ~5 s on later opens, then loads: wait for `progress_hud_spinnerImageView` to go before pressing.
 
 ## KP-157 Intro pages before the Launcher after a reset
 - kind: fact · platform: android · use: analysis, run · tags: launch, intro, reset
-- source: Christmas & New Year Sales Android run 2026-11-23-r1-christmas O-8; Reel Creator Opus Android run 2026-12-09-r2-full R2-a TC-001, TC-008, TC-012 (inbox I-109); Reel Creator Opus Android run 2026-12-10-r3-full O-5 (inbox I-153) · verified: 17.0.0 build 2612041 (2026-12-10)
+- source: Christmas & New Year Sales Android run 2026-11-23-r1-christmas O-8; Reel Creator Opus Android run 2026-12-09-r2-full R2-a TC-001, TC-008, TC-012 (inbox I-109); Reel Creator Opus Android run 2026-12-10-r3-full O-5 (inbox I-153); Reel Creator Opus Android run 2026-12-15-r4-full R4-a (inbox I-278) · verified: 17.0.0 build 2612101 (2026-12-15)
 
 On the second launch after `pm clear` (en-US) the app shows 「Welcome to PowerDirector」 「Get Started」 (Open intro),
 then an AI Mini Drama intro (「Turn your ideas and characters into captivating mini dramas.」 「Continue」, then 「Try It
@@ -153,6 +158,8 @@ Now」 with 「Don't show again」); its back arrow goes on to the next launch p
 Launcher). Rows that start from a launch walk past these pages first.
 On 2612041 with a Free account any launch can show the AI Mini Drama intro (`cancel_button`, ~135,135) and then the Pro
 paywall (`[AID]IAP_Back`); the Reel Creator Opus recipe `launch-to-launcher.steps` closes both.
+On the Sony (2612101) a fresh install's first launch showed a holiday Pro paywall (close `iv_close`), and later launches
+can show a 「New AI Models for Image to Video」 intro (close `cancel_button`).
 
 ## KP-165 The sale countdown keeps Launcher captures unsettled
 - kind: quirk · platform: android · use: run · tags: launcher, countdown, design-check, sale
@@ -164,17 +171,20 @@ capture failure.
 
 ## KP-184 Check a tool's name in the APK before calling a tile name an app bug
 - kind: howto · platform: android · use: run, ebug · tags: naming, cms, apk, launcher, ai-magic, mui
-- source: Reel Creator Opus Android run 2026-12-04-r1-full wrap-up, TC-001, TC-086 (inbox I-062); Reel Creator Opus Android run 2026-12-09-r2-full TC-001, TC-086 (names unchanged); Reel Creator Opus Android run 2026-12-10-r3-full TC-001, TC-086; Reel Creator AI Transition and Opus Android runs 2026-12-10-mui MUI-apk (inbox I-172) · verified: 17.0.0 build 2612041 (2026-12-10)
+- source: Reel Creator Opus Android run 2026-12-04-r1-full wrap-up, TC-001, TC-086 (inbox I-062); Reel Creator Opus Android run 2026-12-09-r2-full TC-001, TC-086 (names unchanged); Reel Creator Opus Android run 2026-12-10-r3-full TC-001, TC-086; Reel Creator AI Transition and Opus Android runs 2026-12-10-mui MUI-apk (inbox I-172); Reel Creator AI Transition Android run 2026-12-15-r5-full O-1, TC-082, TC-086, TC-089 (tile renamed, card not; inbox I-253); Reel Creator Opus Android run 2026-12-16-r5-full O-11, TC-086; Reel Creator Opus Android run 2026-12-15-r4-full · verified: 17.0.0 build 2612041 (2026-12-10); 17.0.0 build 2612151 (2026-12-16)
 
 `aapt2 dump resources` on the build's APK lists the app's own strings. On 2612041 menu_cine_story and
 main_title_page_4 read 「Reel Creator」 (ja 「AI シネマ動画」, zh-rTW 「AI 電影感運鏡」) and no string reads 「Cinematic Reel
-Creator」, so the Launcher tile and the AI Magic AI Creation card that still show it (zh-Hant 「AI電影感運鏡」, no space)
-take their name from the CMS (KP-012), not the app. `mui-strings.ts` only matches quoted strings of three or more
+Creator」, so the Launcher tile and the AI Magic AI Creation card that showed it on 2612041 (zh-Hant 「AI電影感運鏡」, no space)
+take their name from the CMS (KP-012), not the app. On 2612101 en-US the tile reads 「Reel Creator」 (NEW) and the card
+still 「Cinematic Reel Creator」; the editor's Global AI Magic sheet and Photo / PIP Photo button read 「Reel Creator」. `mui-strings.ts` only matches quoted strings of three or more
 words, so a two-word name such as 「Reel Creator」 is read from the aapt2 dump by hand.
+Since the evening of 2026-12-16 (Stage en-US, 2612151) the AI Magic card reads 「Reel Creator」 too, with no app change: the CMS name was corrected (DRA262612P0081).
+The old name in en-US is a defect again.
 
 ## KP-190 Without the CMS the Launcher shows the app's built-in layout
 - kind: fact · platform: android · use: analysis, run, ebug · tags: launcher, cms, offline, naming, reel-creator
-- source: Reel Creator AI Transition Android run 2026-12-04-r1-full O-1 (TC-001, TC-004, relaunch during a GW `SocketTimeoutException`) · verified: 17.0.0 build 2612041 (2026-12-04)
+- source: Reel Creator AI Transition Android run 2026-12-04-r1-full O-1 (TC-001, TC-004, relaunch during a GW `SocketTimeoutException`); Reel Creator AI Transition Android run 2026-12-15-r5-full TC-035 · verified: 17.0.0 build 2612041 (2026-12-04); 17.0.0 build 2612101 (2026-12-15)
 
 When the CMS does not answer at launch, the Launcher comes up in another layout (banner 「Kling 4.0: Realistic Motion」,
 Recent Projects) whose tiles are the app's fallback list: Video Edit by Chat (NEW), Image to Video (HOT), Character
@@ -183,13 +193,15 @@ Tools opened from it wait on a spinner (credit 「--」) until the network retur
 
 ## KP-219 iOS Launcher on the 2026-12-09 CMS
 - kind: fact · platform: ios · use: analysis · tags: launcher, cms
-- source: AIGC Watermark iOS run 2026-12-09-r2-full O-18, R2-i (inbox I-101) · verified: 16.8.6 build 190051 (2026-12-09)
+- source: AIGC Watermark iOS run 2026-12-09-r2-full O-18, R2-i (inbox I-101); AIGC Watermark iOS run 2026-12-17-r3-full TC-156, TC-182 (inbox I-338) · verified: 16.8.6 build 190051 (2026-12-09)
 
 Hero 「Create with Seedance 2.5」 › Image to Video intro. Tiles p1: Image to Video, Character Motion Swap, Cinematic
 Reel Creator, AI Storytelling, Video Object Removal, Text To Video, Auto Captions, Auto Edit; p2: Video Quick Actions,
 AI Video Upscaler, Fix Shake, Photo Enhance, Adjust Speed, Facial Mosaic, Replace BG, AI Anime Video. 「AI-Powered
 Creation」 cards lead to Cinematic Reel Creator, Video Object Removal, Video Edit by Chat, Image to Video (twice), Text
 to Video and AI Storytelling; its View more switches to AI Magic, which has Voice Changer and no Talking Avatar (KP-012).
+On 2026-12-17 (16.9.0 190163) the hero read 「Create videos from text」 › Text to Video intro, 「Create with Veo3.1」
+opened Image to Video on Veo 3.1, and AI Magic › AI Creation no longer listed AI Mini Drama (KP-012).
 
 ## KP-220 Menu › Settings by tier on iOS 16.8.6
 - kind: fact · platform: ios · use: analysis · tags: menu, settings, tier
@@ -200,12 +212,16 @@ Settings shows 「Remove Watermark」 on Free only, above 「Remove AIGC Waterma
 
 ## KP-234 The Launcher's CMS layout and shortcut labels change per language and per load
 - kind: quirk · platform: android · use: run · tags: launcher, cms, mui, shortcut, automation, reel-creator
-- source: Reel Creator AI Transition Android run 2026-12-10-mui MUI-CHT-KOR (KOR), MUI-DEU-PTB TC-101 / TC-102 (inbox I-175, I-177); Reel Creator Opus Android run 2026-12-10-mui MUI walks (per-segment labels in run-state.md) · verified: 17.0.0 build 2612041 (2026-12-10)
+- source: Reel Creator AI Transition Android run 2026-12-10-mui MUI-CHT-KOR (KOR), MUI-DEU-PTB TC-101 / TC-102 (inbox I-175, I-177); Reel Creator Opus Android run 2026-12-10-mui MUI walks (per-segment labels in run-state.md), Reel Creator AI Transition Android run 2026-12-14-r4-full O-1, O-3 (I-239); Reel Creator AI Transition Android run 2026-12-15-r5-full O-1, TC-001, TC-003, TC-082, TC-122 (inbox I-253); Reel Creator AI Transition Android run 2026-12-16-r7-full TC-001, TC-082; Reel Creator Opus Android run 2026-12-16-r5-full O-11, TC-086 · verified: 17.0.0 build 2612101 (2026-12-16); 17.0.0 build 2612151 (2026-12-16)
 
 The Launcher can switch between its grid and big-tile CMS layouts between two visits in one launch, and the Reel
 Creator shortcut's place and label change with them and with the language (KOR 「시네마틱 릴 크리에이터」 4th, then
 「시네마 릴 크리에이터」 3rd; DEU 「Reel Creator」 / 「Reel-Creator」). Enter a tool by its label read on that screen
 (recipes/mui-walk-2.steps $4), never by position.
+Check AI Magic separately. On Stage en-US (2612101), the Launcher changed from 「Cinematic Reel Creator」 to 「Reel Creator」
+with 「NEW」 (also after three `pm clear` resets) while AI Magic › AI Creation still showed 「Cinematic Reel Creator」.
+Since the evening of 2026-12-16 (Stage en-US, 2612151) the AI Magic card reads 「Reel Creator」 too, with no app change: the CMS name was corrected (14:30
+that day it still read the old name). Other languages were not read again.
 
 ## KP-242 Vietnamese cuts the Character Motion Swap shortcut label
 - kind: risk · platform: android · use: run, ebug · tags: mui, vit, launcher, shortcut, truncation
@@ -213,3 +229,11 @@ Creator shortcut's place and label change with them and with the language (KOR �
 
 On the small-tile Launcher grid the AI Character Motion Swap shortcut 「Hoán Đổi Chuyển Động Nhân Vật」 is cut to two lines
 「Hoán Đổi / Chuyển Động」 with no 「…」 (the AI Magic card shows it whole). For that feature's MUI rows.
+
+## KP-261 The AIGC Watermark info sheet on Android
+- kind: howto · platform: android · use: run · tags: aigc-watermark, settings, sheet, mui
+- source: TR261211-0046 verify S5, A53 (inbox I-221) · verified: 17.0.0 build 2612111 (2026-12-14)
+
+Launcher ☰ (`iv_menu`) › Settings › ⓘ (`[AID]remove_aigc_watermark_info`) opens the sheet; its button
+`button_aigc_watermark_info_got_it` shows the Got it string (ko 확인, it Ho capito, ms Faham, ja OK).
+`device-android.ts locale <TAG>` recreates the activity and closes the sheet: reopen it after each language.

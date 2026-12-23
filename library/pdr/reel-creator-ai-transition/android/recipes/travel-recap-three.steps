@@ -1,0 +1,32 @@
+# A55 en-US, TC-088/091/094. Cover Story preview with 10 photos to Travel Recap preview. $1 = evidence prefix.
+expect 10/40
+back
+back
+back
+wait 1
+drag 536 1920 536 595 800
+wait 1
+expect Transitions
+shot $1trans
+tap 553 1200
+wait 2
+expect Travel Recap
+tap 915 2064
+wait 2
+tap 130 496
+wait 1
+scrollto "Text to Image"
+lbl Text to Image
+wait 1
+shot $1album
+wait 2
+tap 198 760
+tap 540 760
+tap 880 760
+wait 2
+expect 3 clips selected
+id mediaPickerStoryboardOK
+wait 2
+expect 3/3
+expect reelCreatorPreviewGeneratePrice
+shot $1gen

@@ -37,6 +37,7 @@ import { dirname, join, relative } from 'node:path';
 import { ROOT, arg, assertIds, draftsDir, featureDir, readManifest, readTable, tableDir } from './lib/library.ts';
 import { zhCaseText } from './lib/zh.ts';
 import { thumbnail } from './lib/thumbs.ts';
+import { sendFile } from './lib/send-file.ts';
 import { LINK_STEP, linkBlocks } from './lib/links.ts';
 import { arrowRequirement, matchTaps, requirementRows, tcList, type MatchGroup, type TapMatch } from './lib/coverage.ts';
 import { withShared } from './lib/page-shared.ts';
@@ -78,11 +79,10 @@ async function serveMode(): Promise<never> {
         const p = join(ROOT, decodeURIComponent(f[1])), type = /\.png$/i.test(p) ? 'image/png' : /\.jpe?g$/i.test(p) ? 'image/jpeg' : '';
         if (type && relative(join(ROOT, 'library'), p).split(/[\\/]/)[0] !== '..' && existsSync(p)) {
           // revalidated on every load: a board is re-rendered (or a new Figma shot pulled) under the same name
-          const mod = new Date(Math.floor(statSync(p).mtimeMs / 1000) * 1000).toUTCString();
-          if (req.headers['if-modified-since'] === mod) { res.writeHead(304); res.end(); return; }
+          // (lib/send-file.ts: 304 when the browser's copy is still the file; the small copy is made from the board, so it is as new)
           // ?thumb: the small copy shown until the full board has arrived
-          if (/[?&]thumb\b/.test(req.url!)) { thumbnail(p).then(t => { res.writeHead(200, { 'content-type': t ? 'image/jpeg' : type, 'cache-control': 'no-cache', 'last-modified': mod }); res.end(readFileSync(t ?? p)); }).catch(() => { if (!res.headersSent) { res.writeHead(404); res.end(); } }); return; }
-          res.writeHead(200, { 'content-type': type, 'cache-control': 'no-cache', 'last-modified': mod }); res.end(readFileSync(p)); return; }
+          if (/[?&]thumb\b/.test(req.url!)) { thumbnail(p).then(t => sendFile(req, res, t ?? p, t ? 'image/jpeg' : type, 'no-cache')).catch(() => { if (!res.headersSent) { res.writeHead(404); res.end(); } }); return; }
+          sendFile(req, res, p, type, 'no-cache'); return; }
       }
       res.writeHead(404); res.end('Not found');
     } catch (e: any) { console.error(`${req.url}: ${e?.stack ?? e}`); if (res.headersSent) { res.destroy(); return; } res.writeHead(500, { 'content-type': 'text/plain' }); res.end(String(e?.message ?? e)); }

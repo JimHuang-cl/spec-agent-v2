@@ -1,0 +1,423 @@
+=== DRA262610P0362
+==============================================================================
+DRA262610P0362  —  PDR-A 16.8.0 - [AIAgent] AI Mini Drama: First video on a fresh install skips the 「Get notified」 pre-prompt
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.8.0 / build 2610212   fixed in 2612101
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-10-28T16:09:34
+  TR         TR261021-0082
+  Reproduce  2/2   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-11-19T18:27  ECYBERLINK: Moved from - Generic v16.8
+  2026-12-04T18:31  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262611P0354
+==============================================================================
+DRA262611P0354  —  PDR-A 16.9.0 - [AIAgent] Text to Video: ‹ on Recent tasks after Generate skips the Text to Video page
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.9.0 / build 2611251   fixed in 2612101
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-11-27T10:45:38
+  TR         TR261125-0064
+  Reproduce  3/3   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-12-04T18:30  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262611P0380
+==============================================================================
+DRA262611P0380  —  PDR-A 16.9.0 - [AIAgent][JPN] Recent task: My Artwork tab 「マイ 作品集」 has a stray space
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:02
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-12-01T09:23  JACKMH_LIN: Hi Natsuko, need your confirmation about the space. Or is it a NAB? Thanks.
+  2026-12-01T09:38  NATSUKO_HASHIZUME: Please change it to "マイ作品集". Thank you!
+
+=== DRA262611P0381
+==============================================================================
+DRA262611P0381  —  PDR-A 16.9.0 - [AIAgent][ESP] Recent task: 「Mi dibujo artístico」 and 「video」 in tool names need Spain Spanish wording
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:05
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0383
+==============================================================================
+DRA262611P0383  —  PDR-A 16.9.0 - [AIAgent][DEU] Recent task: Cloud notices read 「für die Dauer 1 Jahres」 and View reads 「Ansicht」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:12
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0384
+==============================================================================
+DRA262611P0384  —  PDR-A 16.9.0 - [AIAgent][ITA] Recent task: My Artwork 「Grafiche」 and tool names need better Italian wording
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:15
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0385
+==============================================================================
+DRA262611P0385  —  PDR-A 16.9.0 - [AIAgent][RUS] Recent task: Text to Image reads 「Текст для изображения」, not 「Текст в изображение」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:18
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0386
+==============================================================================
+DRA262611P0386  —  PDR-A 16.9.0 - [AIAgent][NLD] Recent task: My Artwork and result page labels use English title case
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:22
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0387
+==============================================================================
+DRA262611P0387  —  PDR-A 16.9.0 - [AIAgent][THA] Recent task: Pixverse V6 description is misspelt and Image to Video name differs
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:28
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0388
+==============================================================================
+DRA262611P0388  —  PDR-A 16.9.0 - [AIAgent][HIN] Recent task: Cloud notice reads 「चाहता हैं」, not 「चाहते हैं」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:33
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0389
+==============================================================================
+DRA262611P0389  —  PDR-A 16.9.0 - [AIAgent][ESM] Image to Video: Result page button reads 「Regenera」, not 「Regenerar」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:39
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0390
+==============================================================================
+DRA262611P0390  —  PDR-A 16.9.0 - [AIAgent][ARA] Recent task: Image to Video name 「صورة إلى فيديو」 differs from its sibling tools
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:44
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0391
+==============================================================================
+DRA262611P0391  —  PDR-A 16.9.0 - [AIAgent][VIT] Recent task: My Artwork, tool names, Home and Full Editor need better Vietnamese wording
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:53:50
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0392
+==============================================================================
+DRA262611P0392  —  PDR-A 16.9.0 - [AIAgent][PLK] Recent task: Labels use English title case and View reads 「Widok」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:54:05
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0393
+==============================================================================
+DRA262611P0393  —  PDR-A 16.9.0 - [AIAgent][TRK] Recent task: Text to Video has two names and View reads 「Görünüm」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:54:10
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0394
+==============================================================================
+DRA262611P0394  —  PDR-A 16.9.0 - [AIAgent][HEB] Recent task: Image to Video name 「מתמונה לסרטון」 differs from its sibling tools
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:54:16
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0395
+==============================================================================
+DRA262611P0395  —  PDR-A 16.9.0 - [AIAgent][SVE] Recent task: Cinematic Reel Creator has two names and a model description is lower case
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:54:22
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0396
+==============================================================================
+DRA262611P0396  —  PDR-A 16.9.0 - [AIAgent][DAN] Recent task: 「Billede til Video」 is capitalised and Regenerate reads 「Gendan」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:54:27
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0397
+==============================================================================
+DRA262611P0397  —  PDR-A 16.9.0 - [AIAgent][UKR] Image to Video: Result page share row reads 「Фейсбук」, not 「Facebook」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:54:38
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0398
+==============================================================================
+DRA262611P0398  —  PDR-A 16.9.0 - [AIAgent][KOR] Cinematic Reel Creator: Photo tips sheet button 「알았음」 should read 「확인」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:59:47
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0399
+==============================================================================
+DRA262611P0399  —  PDR-A 16.9.0 - [AIAgent][ITA] Cinematic Reel Creator: Photo tips sheet button 「Fatto」 should read 「Ho capito」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:59:50
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0400
+==============================================================================
+DRA262611P0400  —  PDR-A 16.9.0 - [AIAgent][JPN] Cinematic Reel Creator: Photo tips heading 「NG」 should read 「非推奨」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:59:54
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-12-01T09:23  JACKMH_LIN: Hi Natsuko, please help check whether this is a NAB. Thanks.
+  2026-12-01T09:49  NATSUKO_HASHIZUME: 「推奨 / 非推奨」 works, but sounds a bit too formal. I suggest changing both to 「OK 例 / NG 例」, which is more common in Japanese. Thank you!
+
+=== DRA262611P0401
+==============================================================================
+DRA262611P0401  —  PDR-A 16.9.0 - [AIAgent][MAY] Cinematic Reel Creator: Photo tips heading 「Syor」 should read 「Cadangan」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v16.9
+  Version    16.9.0 / build 2611251   fixed in 17.0.0.2612101
+  Severity   3   Priority 5   BugBelong PC-Doc
+  Creator    ETHAN_HSU   2026-11-30T14:59:58
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262611P0418
+==============================================================================
+DRA262611P0418  —  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Task list storage note and task card start 16 pt lower than drawn
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.9.0 / build 2611251   fixed in 2612101
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-11-30T18:01:56
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-12-02T16:45  ETHAN_HSU: Verify Fail with build (v16.9.0.2612021) on Samsung Galaxy A55 (SM-A5560) / Android 17 Result: On the Cinematic Reel Creator task list the storage note starts at 319 px and the first card at 467 px, the same as the filed build (318 / 466 px), while processing and from history. Expected Result: The …
+  2026-12-04T18:30  ECYBERLINK: Moved from - Generic v16.9
+  2026-12-10T17:10  AGENT_MIRA: [Claude analysis] Not reproducible on current develop — please re-verify on build 2612031 or later. 1. The earlier fix (PR #3964, commit f32be6a889, notice spacing 4dp/10dp in CineStoryRecentTaskActivity) is already on develop. It is NOT in builds 2612011 / 2612021 / 2612022; the first build contai…
+
+=== DRA262611P0422
+==============================================================================
+DRA262611P0422  —  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: 「Share to」 has no Shorts button although YouTube is installed
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.9.0 / build 2611251   fixed in 2612101
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-11-30T18:02:05
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-12-04T18:30  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262611P0424
+==============================================================================
+DRA262611P0424  —  PDR-A 16.9.0 - [AIAgent][UI] Cinematic Reel Creator: Add Text from the result page shows a black preview, not the reel
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    16.9.0 / build 2611251   fixed in 2612101
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-11-30T18:02:10
+  TR         TR261125-0064
+  Reproduce  1/1   previous build: Unknown
+
+--- Comments -----------------------------------------------------------------
+  2026-12-04T18:30  ECYBERLINK: Moved from - Generic v16.9
+
+=== DRA262612P0080
+==============================================================================
+DRA262612P0080  —  PDR-A 17.0.0 - [AIAgent] Reel Creator: Generate always shows 「An error has occurred」 and starts no reel
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 2612101
+  Severity   1   Priority 1   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T09:29:35
+  TR         TR261204-0027
+  Reproduce  12/12   previous build: Unknown
+
+=== DRA262612P0082
+  (429 — backing off 15s)
+==============================================================================
+DRA262612P0082  —  PDR-A 17.0.0 - [AIAgent] Reel Creator: Long template description is cut with 「…」 but has no 「More」
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 2612101
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T09:29:42
+  TR         TR261204-0027
+  Reproduce  2/2   previous build: Unknown
+
+=== DRA262612P0083
+==============================================================================
+DRA262612P0083  —  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media has no panel or counter until a file is picked
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 2612101
+  Severity   3   Priority 3   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T09:29:45
+  TR         TR261204-0027
+  Reproduce  3/3   previous build: Unknown
+
+=== DRA262612P0086
+==============================================================================
+DRA262612P0086  —  PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Preview page hides the ＋ cell at the file limit instead of fading it
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 2612101
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T09:29:54
+  TR         TR261204-0027
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262612P0091
+==============================================================================
+DRA262612P0091  —  PDR-A 17.0.0 - [AIAgent][UX][Performance] Reel Creator: Template preview frame does not follow a fast timeline drag
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 2612101
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:12
+  TR         TR261204-0027
+  Reproduce  2/2   previous build: Unknown
+
+=== DRA262612P0095
+==============================================================================
+DRA262612P0095  —  PDR-A 17.0.0 - [AIAgent] Reel Creator: Leaving Recent Task during upload stops the task until Recent Task is reopened
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 2612101
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:24
+  TR         TR261204-0027
+  Reproduce  1/1   previous build: Unknown
+
+=== DRA262612P0096
+==============================================================================
+DRA262612P0096  —  PDR-A 17.0.0 - [AIAgent] Reel Creator: Offline task card never shows 「Retry」 and stays 「Processing…」 after reconnecting
+==============================================================================
+  Status     TRCreated
+  Product    PowerDirector Mobile for Android  ·  Generic v17.0
+  Version    17.0.0 / build 2612041   fixed in 17.0.0.2612101
+  Severity   2   Priority 2   BugBelong RD
+  Creator    ETHAN_HSU   2026-12-07T12:44:27
+  TR         TR261204-0027
+  Reproduce  1/1   previous build: Unknown
+

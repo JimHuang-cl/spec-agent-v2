@@ -1,0 +1,21 @@
+# A55 TC-048, TC-131. Start on an English Photos & Videos template preview.
+# $1 = evidence prefix. Open its settings with ten photos, without generating.
+lbl Use
+waitfor Photo --timeout 8
+id photo_switch
+wait 1
+tap 198 1700 --on album_area
+tap 198 758 --on album_area
+tap 539 758 --on album_area
+tap 880 758 --on album_area
+tap 198 1100 --on album_area
+tap 539 1100 --on album_area
+tap 880 1100 --on album_area
+tap 198 1440 --on album_area
+tap 539 1440 --on album_area
+tap 880 1440 --on album_area
+expect "10/40 files"
+shot $1-ten
+id mediaPickerStoryboardOK
+waitfor Generate --timeout 10
+shot $1-settings

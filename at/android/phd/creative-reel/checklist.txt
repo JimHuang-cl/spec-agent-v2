@@ -1,0 +1,195 @@
+Reel Creator from launcher
+	Launch AP → Enter launcher
+	Tap shortcut 'Reel Creator' → Enter the intro page
+	Check the demo video → Is playing
+	Check the title → Title is 'Reel Creator'
+	Check the description → Show 'Turn photos into post-worthy videos with trendy transitions, cinematic styles, and creative effects!'
+	Check the button → Show 'Try Now' button
+	Check 'Don't show again' → Is not ticked
+	Check the back button of the intro page → Is at the top left
+	Tap 'Try Now' → Enter the Reel Creator room
+	Check the back button of the room → Is shown
+	Check the credit button → Show the credit balance
+	Check the history button → Is shown
+	Check the 'Cinematic Styles' section → Section title is shown
+	Check the 'Year-End Recap' section → Section title is shown
+	Check the 'Cool Transition' section → Section title is shown
+	Check the 'Top 5 of My Year' card → Card is shown
+	Tap the 'single-color-fastcut' card → Enter the template Preview
+	Check the demo of the Preview → Plays without a tap
+	Check the demo area → Fills the screen
+	Check the demo after its end → Plays again
+	Tap the info icon at the top left → 'Photo tips' sheet opens
+	Check the recommended part → Show 'Recommended'
+	Check the recommended list → Show 'Portrait (vertical) photos work best'
+	Check the part to avoid → Show 'Avoid'
+	Check the button of the sheet → Show 'Got it' button
+	Tap 'Got it' → Back to the Preview
+	Swipe up → Show the next template 'cinematic-grade'
+	Check the photo count of the next template → Show '15 - 40 Photos'
+	Swipe down → Show 'single-color-fastcut' again
+Reel Creator from edit room
+	Launch AP → Enter launcher
+	Tap 'Edit' → Enter media picker
+	Select a photo of 'Sample Photos' → Enter Edit Room
+	Tap 'Effects'
+	Apply 'Vignette'
+	Tap 'Reel Creator' → Pop up the jump dialog
+	Check the message of the dialog → Ask to continue using the Reel Creator feature
+	Tap 'Continue' → Enter the Reel Creator room
+	Check the 'PhotoDirector' folder of the Gallery → One new photo is saved
+	Tap the 'Horror Movie' card
+	Tap 'Use Template' → Enter the picker with no photo picked
+	Tap back button until the room shows → Back to the Reel Creator room
+	Tap the 'single-color-fastcut' card
+	Tap 'Use Template' → Enter the picker with no photo picked
+Reel Creator photo picker
+	Launch AP → Enter launcher
+	Tap shortcut 'Reel Creator' (and 'Try Now' on the intro page) → Enter the Reel Creator room
+	Tap the 'cinematic-grade' card
+	Tap 'Use Template' → Enter the photo picker
+	Check the title → Title is 'Add photos'
+	Check the back button of the picker → Is shown
+	Check the album button → Is shown
+	Check the tray → Show 'Select 15 to 40 photos to continue.'
+	Check the photo count → '0/40' is not shown
+	Check 'Next' with no photo picked → Nothing happens when it is tapped
+	Select 3 photos → Photos are numbered 1, 2, 3 in pick order
+	Check the tray thumbnails → 3 thumbnails with a remove button
+	Check the tray text below the minimum → Show 'Select at least 15 photos (12 more)' in red
+	Check 'Next' with 3 photos picked → Nothing happens when it is tapped
+	Select photos up to 15 → 'Select at least' text is gone
+	Tap 'Next' → Enter the confirm page with 15 photos
+	Tap the remove button of photo 1 → Photo count is '14/40'
+	Check the photo count below the minimum → '14/40' is in red
+	Check 'Generate' below the minimum → Is disabled
+	Tap the disabled 'Generate' → Show 'Please upload at least 15 photos'
+	Check the page after the tap → Stay on the confirm page
+	Check the credit balance after the tap → Is not changed
+	Tap the '+' tile → 14 photos are picked and numbered 1 to 14
+Reel Creator import and confirm page
+	Launch AP → Enter launcher
+	Tap shortcut 'Reel Creator' (and 'Try Now' on the intro page) → Enter the Reel Creator room
+	Tap the 'single-color-fastcut' card
+	Tap 'Use Template'
+	Select 7 photos
+	Tap 'Next' → Enter the confirm page with 7 photos
+	Tap back button until the room shows → Back to the Reel Creator room
+	Tap the 'single-color-fastcut' card
+	Tap 'Use Template' → Show 'Use the 7 photos you picked last time?'
+	Check the third thumbnail of the prompt → Show '+4'
+	Check the 'Import' button → Is shown
+	Check the close button of the prompt → Is shown
+	Check the photo grid → No photo is picked
+	Check 'Next' before the import → Nothing happens when it is tapped
+	Tap 'Import' → 7 photos are picked and numbered 1 to 7
+	Check the page after the import → Stay in the photo picker
+	Tap 'Next' → Enter the confirm page
+	Check the template name → Show 'single-color-fastcut'
+	Check the template photo count → Show '1 - 30 Photos'
+	Check the ratio → Show '9:16'
+	Check the back button of the confirm page → Is shown
+	Check the credit button of the confirm page → Show the credit balance
+	Check the photo title → Show 'Your photos (7/30)'
+	Check the hint → Show 'Long-press to reorder' and 'to remove'
+	Check the photos → Are numbered 1 to 7
+	Check the '+' tile → Is before photo 1
+	Check the 'Text Language' bar → Show 'English'
+	Check the price → 'Generate' shows '60'
+	Tap the 'Text Language' bar → Language sheet opens
+	Check the first language → Is 'English' with 'Device Language'
+	Check the language list → The 7 languages of the spec follow in order
+	Scroll the language list → Show 'Italiano'
+	Tap back button to close the sheet → Back to the confirm page
+	Long-press photo 3 and drag it to position 1 → The photos change places
+	Tap the '+' tile → The moved photo is number 1 and the others follow
+	Tap 'Next' → Enter the confirm page
+	Tap the remove button of photo 7 → Photo count is '6/30'
+	Tap back button until the room is left → Back to launcher
+	Tap shortcut 'Reel Creator'
+	Tap the 'single-color-fastcut' card
+	Tap 'Use Template' → No import prompt is shown
+	Tap back button until the room shows → Back to the Reel Creator room
+	Tap the 'Selfie Shake' card → Show '4 Photos'
+	Tap 'Use Template' → Show 'Select 4 photos'
+	Check 'Next' of the empty tray → Nothing happens when it is tapped
+	Select 3 photos → Photos are numbered 1 to 3
+	Check 'Next' with 3 of 4 photos → Nothing happens when it is tapped
+	Select the 4th photo → Photos are numbered 1 to 4
+	Select a 5th photo → Is not picked
+	Tap 'Next' → Enter the confirm page
+	Check the photo title of the 4 photos → Show 'Your photos (4/4)'
+	Check the hint of the 4 photos → Show 'Long-press to reorder'
+	Check the price of the AI Transition template → 'Generate' shows a price
+	Check for a 'Text Language' bar (AI Transition) → Is not shown
+	Long-press and drag the photos to the order 4, 3, 2, 1 → The photos change places
+	Check 'Generate' of the AI Transition template → Is enabled
+	Tap back button until the room shows → Back to the Reel Creator room
+	Tap the 'cinematic-grade' card
+	Tap 'Use Template'
+	Tap 'Import' → 4 photos are picked and numbered 1 to 4
+	Check the tray text after importing 4 → Show 'Select at least 15 photos (11 more)' in red
+	Check 'Next' after importing 4 → Nothing happens when it is tapped
+	Tap back button until the room shows
+	Tap the 'single-color-fastcut' card
+	Tap 'Use Template'
+	Select 10 photos
+	Tap 'Next' → Enter the confirm page with 10 photos
+	Tap back button until the room shows
+	Tap the 'Selfie Shake' card
+	Tap 'Use Template'
+	Tap 'Import' → 10 photos are picked and numbered 1 to 10
+	Check the tray text after importing 10 → Is in red
+	Check 'Next' after importing 10 → Nothing happens when it is tapped
+	Tap the picked photos until 4 are left
+	Tap 'Next' → Enter the confirm page with 4 photos
+	Tap back button until the room shows → Back to the Reel Creator room
+	Tap the 'Micro Cinema' card → Show '1 Photo'
+	Tap 'Use Template' → Show 'Select 1 photo'
+	Select a photo
+	Tap 'Next' → Enter the confirm page
+	Check the Cinematic template name → Show 'Micro Cinema'
+	Check the Cinematic template count → Show '1 Photo'
+	Check the Cinematic ratio → Show '9:16'
+	Check the Cinematic photo title → Show 'Your photos (1/1)'
+	Check the Cinematic hint → Show 'Tap the photo to replace'
+	Check the Cinematic price → 'Generate' shows '40'
+	Check for a 'Text Language' bar (Cinematic) → Is not shown
+	Check 'Generate' of the Cinematic template → Is enabled
+Reel Creator generation
+	Launch AP → Enter launcher
+	Tap shortcut 'Reel Creator' (and 'Try Now' on the intro page) → Enter the Reel Creator room
+	Tap the 'single-color-fastcut' card
+	Tap 'Use Template'
+	Select 7 photos
+	Tap 'Next' → Enter the confirm page with 7 photos
+	Tap 'Generate' 3 times quickly → Enter My AI Artwork
+	Check the selected tab → 'Reel Creator' is selected
+	Check the new card → Show 'Processing...'
+	Check the number of processing cards → Is 1
+	Check the name of the new card → Show 'single-color-fastcut'
+	Check the date of the new card → Is today
+	Check the time estimate → Show 'minutes remaining'
+	Tap back button until the room shows → Back to the Reel Creator room
+	Check the credit balance → Drops once by the price on the button
+	Check the credits spent → Is 60
+	Tap the history button
+	Wait for the generation to finish → 'Processing...' is gone from the card
+	Check the name of the finished card → Show 'single-color-fastcut'
+	Check the date of the finished card → Is today
+	Tap the finished card → Enter the page with 'Save'
+	Tap the play button → The reel plays
+	Tap 'Save' → Saved video file is 9:16
+	Tap back button until the room shows
+	Tap credit button → Enter Buy Credit page
+	Tap 'Detail' → Newest entry is 'Reel Creator'
+	Check the amount of the newest entry → Show '-60'
+Reel Creator intro turned off
+	Launch AP → Enter launcher
+	Tap shortcut 'Reel Creator' → Enter the intro page
+	Tap 'Don't show again' → Is ticked
+	Tap 'Try Now' → Enter the Reel Creator room
+	Tap back button
+	Tap shortcut 'Reel Creator' → Enter the room without the intro page
+	Force-stop and launch AP
+	Tap shortcut 'Reel Creator' → Enter the room without the intro page

@@ -1,0 +1,10 @@
+# Replay flow R5-c-06: TC-133, the commands that passed it in 2026-12-14-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-133
+back
+shot TC-133-replay-1 --settle
+shot TC-133-replay-2 --settle
+shot TC-133-replay-3 --settle

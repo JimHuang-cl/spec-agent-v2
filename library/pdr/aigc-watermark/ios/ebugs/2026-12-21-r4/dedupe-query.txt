@@ -1,0 +1,42 @@
+
+1 of 3 entries have a possible duplicate (overlap >= 34%, or a shared quoted label / rare phrase, marked !). Judge each one yourself — wording varies, so this ranks candidates, it does not decide.
+1 candidate(s) were declined (NAB / Won't Fix / Not Reproducible). Resolve each before filing.
+
+[AIGC-Watermark-R4-01] PDR-I 16.9.0 - [AIAgent] Text to Image: A generation that ends in Error keeps its credits with no refund
+      feature='Text to Image'  terms=['Text to Image']  searched 384 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R4-02] PDR-I 16.9.0 - [AIAgent] AI Cartoon: A failed safety check is shown as a Terms violation
+      feature='AI Cartoon'  terms=['AI Cartoon', 'Cartoon']  searched 59 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R4-03] PDR-I 16.9.0 - [AIAgent] Text to Image: Back from a result page's You might also like goes to Home, not the result page
+      feature='Text to Image'  terms=['Text to Image']  searched 384 candidate(s)
+    ! 44%  closed    DRI251697-0202  PDR-I 15.7.0 - [Light Mode] Text to Image: The back button and the home button in result
+              shares phrase "result page"
+              why Close: old ASP ticket, no comment API — `bug DRI251697-0202 --log`
+    ! 22%  OPEN      DRI261889-0073  PDR-I 16.7.5 - [AIFound][UX] Text to Image: result page has no Select control although t
+              shares phrase "result page"
+    ! 22%  closed    DRI261886-0024  PDR-I 16.7.5 - Text to Image (Result page): Display the I2V hint bubble when not first e
+              shares phrase "result page"
+              why Close: old ASP ticket, no comment API — `bug DRI261886-0024 --log`
+    ! 22%  closed    DRI251798-0063  PDR-I 15.9.0 - Text to Image: The loading circle is from an old version after tapping th
+              shares phrase "result page"
+              why Close: old ASP ticket, no comment API — `bug DRI251798-0063 --log`
+    ! 22%  closed    DRI251798-0062  PDR-I 15.9.0 - Text to Image: The loading circle is from an old version when entering th
+              shares phrase "result page"
+              why Close: old ASP ticket, no comment API — `bug DRI251798-0062 --log`
+    ! 22%  REJECTED  DRI251798-0057  PDR-I 15.9.0 - [UX] Text to Image: Does not display the select checkbox on the result pa
+              shares phrase "result page"
+              ⚠ Won't Fix — RD/PM already declined this. Filing again re-raises that decision: read its status log, and only refile with new grounds (e.g. a newer spec) cited against DRI251798-0057.
+              why Won't Fix: old ASP ticket, no comment API — `bug DRI251798-0057 --log`
+    ! 22%  closed    DRI231543-0025  PDR-I 13.0.0 - Shortcut(Text to Image): Doesn't return to the history page after tapping
+              shares label "back"
+              why Close: old ASP ticket, no comment API — `bug DRI231543-0025 --log`
+    ! 11%  closed    DRI231543-0007  PDR-I 13.0.0 - [UX]Shortcut(Text to Image): Applying prompts by tapping "Back" seems unu
+              shares label "back"
+              why Close: old ASP ticket, no comment API — `bug DRI231543-0007 --log`
+
+== Open in the pool on 16.9.0: 2 ticket(s) of 443 searched. Judge every entry against each one; the ranking above misses rewordings.
+      DRI261894P0021  QA Propose P PM   189463  PDR-I 16.9.0 - [AIFound] AI Mini Drama: credit details list drama charges as Text to Image / Text to Speech
+      DRI261901P0003  Assigned     RD   190163  PDR-I 16.9.0 - [AIFound] Text to Image: Forbidden words in a language other than the UI language skip the client check

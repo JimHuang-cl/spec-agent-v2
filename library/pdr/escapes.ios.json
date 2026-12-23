@@ -1,0 +1,163 @@
+{
+  "_note": "What was said about each bug that escaped a release: why it was missed (case: no case covered it; agent: a case covered it and the run missed it; scope: outside what the table tests) and the table that should have caught it; where it came from when eCL does not show it (source: cs, forum, qa = found by QA after the GM, or none = not an escape); where its fix went (fix: hotfix, later, open); and, for a bug added by hand, the version it escaped. summaries: what users reported on each version, written by an agent from the bugs in codes. Set on the Dashboard's Released versions tab or with scripts/quality.ts.",
+  "summaries": {
+    "16.9.0": {
+      "en": "Both are about AI generation. Cinematic Reel Creator said “No connection available” on Generate when the button showed an old price, and Image to Video refused a poster with a celebrity warning when using Seedance 2.0.",
+      "zh": "兩張都與 AI 生成有關。Cinematic Reel Creator 的按鈕顯示舊價格時，點 Generate 會出現「No connection available」；Image to Video 使用 Seedance 2.0 時，海報被名人警告擋下。",
+      "codes": [
+        "DRI261901P0012",
+        "DRI261902P0001"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.8.5": {
+      "en": "One report: the app crashed when + was tapped in the editor after Speech Enhance was applied.",
+      "zh": "一則回報：套用 Speech Enhance 後，在編輯器點 + 時 app 會當機。",
+      "codes": [
+        "DRI261900P0002"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.7.5": {
+      "en": "Mostly projects and files. After updating iOS, saved files or local MP3 music could not be imported. Users also reported a project that disappeared, edits lost after switching apps, a project that could not be imported after reinstalling, and text that jumped to the start of the timeline. The rest: the statement page showed the wrong monthly credits, Text to Speech made no audio, and Generate could not be tapped for one Image to Video model.",
+      "zh": "以專案與檔案問題為主。更新 iOS 後，已儲存的檔案或本機 MP3 無法匯入；另有使用者回報專案消失、切換 app 後編輯內容未儲存、重新安裝後無法匯入專案，以及文字片段跳到時間軸開頭。其餘為：帳單頁的每月點數不正確、Text to Speech 沒有產生音訊，以及 Image to Video 的某個模型無法點 Generate。",
+      "codes": [
+        "DRI261889-0097",
+        "DRI261889-0098",
+        "DRI261889-0099",
+        "DRI261889-0100",
+        "DRI261889-0101",
+        "DRI261889-0102",
+        "DRI261889-0103",
+        "DRI261889-0104",
+        "DRI261889P0001"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.7.0": {
+      "en": "A user's credits dropped to zero after AI Talking Avatar, and the text color on the video differed from the one chosen.",
+      "zh": "使用 AI Talking Avatar 後點數歸零；影片上的文字顏色與所選的不同。",
+      "codes": [
+        "DRI261881-0054",
+        "DRI261881-0055"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.6.7": {
+      "en": "One report: Retry in Text to Video did nothing.",
+      "zh": "一則回報：Text to Video 的 Retry 按鈕點了沒有反應。",
+      "codes": [
+        "DRI261881-0032"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.6.5": {
+      "en": "A project in cloud storage could not be downloaded (“Project not supported”), and in Image to Video the sound option could not be turned off.",
+      "zh": "雲端的專案無法下載（顯示「Project not supported」）；Image to Video 無法關閉由 AI 產生聲音的選項。",
+      "codes": [
+        "DRI261870-0122",
+        "DRI261873-0026"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.6.1": {
+      "en": "One report: auto captions moved out of place after Text to Speech was applied.",
+      "zh": "一則回報：套用 Text to Speech 後，自動字幕的位置跑掉。",
+      "codes": [
+        "DRI261869-0038"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.5.5": {
+      "en": "Two reports are about exporting: a project broke after the export panel was opened, and a speed curve the screen did not show blocked the export. Auto Captions said it had finished but gave no captions, and certain MP3 files were refused as unsupported.",
+      "zh": "兩張與匯出有關：開啟匯出面板後專案損毀，以及畫面上沒有顯示的速度曲線擋住匯出。Auto Captions 顯示已完成卻沒有字幕；部分 MP3 匯入時顯示不支援的格式。",
+      "codes": [
+        "DRI261861-0048",
+        "DRI261862-0069",
+        "DRI261865-0037",
+        "DRI261865-0038"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.5.0": {
+      "en": "Three of the four are lost work: edits gone after reopening a project, nothing saved when the app went to the background, and a project overwritten by an AI task when its finished notification was tapped. In the fourth, a favorite sound effect could not be added to the timeline.",
+      "zh": "四張中有三張是編輯內容遺失：重新開啟專案後編輯不見、app 進入背景後沒有儲存，以及點了 AI 任務的完成通知後專案被覆蓋。另一張是最愛的音效無法加入時間軸。",
+      "codes": [
+        "DRI261857-0052",
+        "DRI261857-0053",
+        "DRI261857-0054",
+        "DRI261857-0055"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.4.5": {
+      "en": "One report: with HDR, the text color in the preview differed from the style panel.",
+      "zh": "一則回報：使用 HDR 時，預覽中的文字顏色與樣式面板不同。",
+      "codes": [
+        "DRI261851-0074"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.4.0": {
+      "en": "Two reports are about HDR video: Face Smoother overexposed the preview, and the Blur effect looked much worse than without HDR. In the third, Text to Image drew a person when the prompt asked for a beaver.",
+      "zh": "兩張與 HDR 影片有關：Face Smoother 的預覽過曝，以及 Blur 效果明顯比關閉 HDR 時差。另一張是 Text to Image 的提示詞要求河狸，結果卻畫出人。",
+      "codes": [
+        "DRI261847-0055",
+        "DRI261848-0007",
+        "DRI261849-0002"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.3.5": {
+      "en": "Video Enhancer stopped with an unexpected error, and Auto Captions could not be made again after a caption was deleted.",
+      "zh": "Video Enhancer 出現非預期的錯誤；刪除字幕後無法再次產生自動字幕。",
+      "codes": [
+        "DRI261841-0060",
+        "DRI261842-0017"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.3.0": {
+      "en": "One report: text on the left disappeared after the Sticker animation was applied.",
+      "zh": "一則回報：套用 Sticker 動畫後，左側的文字消失。",
+      "codes": [
+        "DRI261838-0026"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.2.5": {
+      "en": "One report: the position of the Compact text intro animation was not remembered.",
+      "zh": "一則回報：文字進場動畫 Compact 的位置沒有被記住。",
+      "codes": [
+        "DRI261837-0004"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    },
+    "16.1.0": {
+      "en": "Photos could not be uploaded to cloud storage. The other two are about text: text with brackets could not be aligned, and new text did not show its default content and changed size.",
+      "zh": "照片無法上傳到雲端。另外兩張與文字有關：含括號的文字無法對齊，以及新文字沒有顯示預設內容且大小改變。",
+      "codes": [
+        "DRI261823-0010",
+        "DRI261823-0047",
+        "DRI261823-0048"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:03.379Z"
+    }
+  },
+  "tags": {}
+}

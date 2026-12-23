@@ -1,0 +1,38 @@
+{
+  "scope": ["Example product", "Editor", "Mobile QA"],
+  "period": "2026-01-05 – 2026-01-09",
+  "headline": {
+    "en": "Example · Shorter tests used less of the weekly AI allowance",
+    "zh": "範例 · 測試時間縮短，每週 AI 額度用量下降"
+  },
+  "summary": {
+    "en": "The new process used 25–40% less weekly capacity. Editing saved 12 minutes and export saved 30 minutes. Pass counts held steady, though two case outcomes changed.",
+    "zh": "新流程節省 25–40% 的每週額度。編輯與匯出測試分別縮短 12 與 30 分鐘。通過數持平，但有兩個案例的結果改變。"
+  },
+  "monthlyUSD": { "Plan A": 104, "Plan B": 78 },
+  "runs": {
+    "editOld": { "plan": "Plan A", "weeklyPct": 5, "activeMinutes": 120 },
+    "editNew": { "plan": "Plan A", "weeklyPct": 3, "activeMinutes": 108 },
+    "editOther": {
+      "plan": "Plan B", "weeklyPct": 2.4, "activeMinutes": 135,
+      "adjustment": { "factor": 2, "reason": { "en": "Plan B at double usage (scenario)", "zh": "方案 B 用量加倍的假設情境" } }
+    },
+    "exportOld": { "plan": "Plan A", "weeklyPct": 8, "activeMinutes": 150 },
+    "exportNew": { "plan": "Plan A", "weeklyPct": 6, "activeMinutes": 120 }
+  },
+  "comparisons": [
+    { "workflow": "Editing", "label": { "en": "Original vs. new process on Plan A", "zh": "方案 A 的舊流程與新流程" }, "before": "editOld", "after": "editNew", "project": true },
+    { "workflow": "Editing", "label": { "en": "Plan A vs. Plan B using the new process", "zh": "新流程下的方案 A 與方案 B" }, "before": "editNew", "after": "editOther" },
+    { "workflow": "Export", "label": { "en": "Original vs. new process on Plan A", "zh": "方案 A 的舊流程與新流程" }, "before": "exportOld", "after": "exportNew", "project": true }
+  ],
+  "methods": [
+    { "name": { "en": "Shorter briefs", "zh": "精簡說明" }, "detail": { "en": "Give each tester only the instructions for their section.", "zh": "每位測試人員只需閱讀負責段落的說明。" } },
+    { "name": { "en": "Review known failures", "zh": "確認已知問題" }, "detail": { "en": "Check open issues before carrying forward an eligible failure.", "zh": "確認問題仍未修正後，才沿用符合條件的失敗結果。" } },
+    { "name": { "en": "Replay actions", "zh": "重播操作" }, "detail": { "en": "Repeat recorded steps and check the new result.", "zh": "重播已記錄的操作，並檢查這次的結果。" } },
+    { "name": { "en": "Use waiting time", "zh": "利用等待時間" }, "detail": { "en": "Run independent checks during export. This applied only to export tests.", "zh": "匯出期間先執行其他獨立檢查。這項調整僅適用於匯出測試。" } }
+  ],
+  "annual": { "currency": "TWD", "spend": 1000000, "testingPct": 80 },
+  "notes": [
+    { "en": "All figures and prices in this example are fictional.", "zh": "此範例的數據及價格均為虛構。" }
+  ]
+}

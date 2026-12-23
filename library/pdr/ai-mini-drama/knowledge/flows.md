@@ -95,3 +95,23 @@ On the production server the template row collapses to empty, 「More >」 does 
 
 The first video is a 15/30-s preview (or the chosen length); afterwards the chat offers 「Create the full episode
 (N sec)」 (60–210 s seen). A full video can also be asked for directly in the chat.
+
+## KF-060 iOS 16.9.0: the entry moved to AI Magic and its cell did nothing
+- kind: fact · platform: ios · use: analysis, run, ebug · tags: entry-point, launcher, ai-magic, shortcut
+- source: TR261211-0045 verify, QA iPhone Air, Developer Server, signed out, Pro+ by Pink (inbox I-195) · verified: 16.9.0 build 190090 (2026-12-14)
+
+Home shortcut tiles no longer include AI Mini Drama (page 1: Image to Video, Character Motion Swap, Cinematic Reel
+Creator, AI Storytelling, Video Object Removal, Text To Video, Auto Captions, Auto Edit); the entry is AI Magic › AI
+Mini Drama (`launcher.collectionViewCell.pdrm_launcher_AI_create_AI_Mini_Drama`). Tapping it did nothing (no page,
+sheet or log line) three times, also after a relaunch, while Text to Video beside it opened. Cause unknown; not sign-in
+(iOS runs always run signed out, tier by Pink: user, 2026-12-14).
+
+## KF-061 The 「Get notified」 pre-prompt and the second video order (Android)
+- kind: fact · platform: android · use: run, ebug · tags: notification, pre-prompt, credits, logs, leave
+- source: TR261211-0046 verify S1, A53 (inbox I-200) · verified: 17.0.0 build 2612111 (2026-12-14)
+
+「Get notified when your video is ready?」: `titleTextView`, `descriptionTextView`, `action1Button` (Notify me),
+`action2Button` (Not now); the answer is followed by `[USER] AnswerVideoVendor…` and `AnswerVideoLength…`. The drama's
+second order 「Create the rest of the video (60 sec)」 › Generate (180 credits, `[USER] AnswerCreateRestVideo60`) has no
+pre-prompt. Back while 「preparing」 asks 「Leave while we're preparing?」 (Leave anyway / Stay). Fast Preview 30 sec
+charged 90 (2 × RefToVideo 45, Seedance 2.0 Mini 720p). Reaching the system ask again: KP-252.

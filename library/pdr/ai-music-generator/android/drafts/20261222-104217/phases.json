@@ -1,0 +1,822 @@
+{
+ "draft": "20261222-104217",
+ "current": [
+  "R1"
+ ],
+ "needs": {
+  "TC-049": [
+   "credits"
+  ],
+  "TC-053": [
+   "credits"
+  ],
+  "TC-054": [
+   "credits"
+  ],
+  "TC-055": [
+   "credits"
+  ],
+  "TC-056": [
+   "credits"
+  ],
+  "TC-057": [
+   "credits"
+  ],
+  "TC-058": [
+   "credits"
+  ],
+  "TC-059": [
+   "credits"
+  ],
+  "TC-060": [
+   "credits"
+  ],
+  "TC-061": [
+   "credits"
+  ],
+  "TC-062": [
+   "credits"
+  ],
+  "TC-063": [
+   "credits"
+  ],
+  "TC-065": [
+   "credits"
+  ],
+  "TC-066": [
+   "credits"
+  ],
+  "TC-068": [
+   "credits"
+  ],
+  "TC-069": [
+   "credits"
+  ],
+  "TC-070": [
+   "credits"
+  ],
+  "TC-071": [
+   "credits"
+  ],
+  "TC-072": [
+   "credits"
+  ],
+  "TC-073": [
+   "credits"
+  ],
+  "TC-074": [
+   "credits"
+  ],
+  "TC-075": [
+   "credits"
+  ],
+  "TC-076": [
+   "credits"
+  ],
+  "TC-077": [
+   "credits"
+  ],
+  "TC-078": [
+   "credits"
+  ],
+  "TC-079": [
+   "credits"
+  ],
+  "TC-080": [
+   "credits"
+  ],
+  "TC-081": [
+   "credits"
+  ],
+  "TC-082": [
+   "credits"
+  ],
+  "TC-083": [
+   "credits"
+  ],
+  "TC-084": [
+   "credits"
+  ],
+  "TC-085": [
+   "credits"
+  ],
+  "TC-086": [
+   "credits"
+  ],
+  "TC-087": [
+   "credits"
+  ],
+  "TC-088": [
+   "credits"
+  ],
+  "TC-089": [
+   "credits"
+  ],
+  "TC-090": [
+   "credits"
+  ],
+  "TC-091": [
+   "credits"
+  ],
+  "TC-092": [
+   "credits"
+  ],
+  "TC-093": [
+   "credits"
+  ],
+  "TC-094": [
+   "credits"
+  ],
+  "TC-095": [
+   "credits"
+  ],
+  "TC-096": [
+   "credits"
+  ],
+  "TC-097": [
+   "credits"
+  ],
+  "TC-098": [
+   "credits"
+  ],
+  "TC-099": [
+   "credits"
+  ],
+  "TC-100": [
+   "credits"
+  ],
+  "TC-101": [
+   "credits"
+  ],
+  "TC-102": [
+   "credits"
+  ],
+  "TC-103": [
+   "credits"
+  ],
+  "TC-104": [
+   "credits"
+  ],
+  "TC-105": [
+   "credits"
+  ],
+  "TC-106": [
+   "credits"
+  ],
+  "TC-107": [
+   "credits"
+  ],
+  "TC-108": [
+   "credits"
+  ],
+  "TC-109": [
+   "credits"
+  ],
+  "TC-110": [
+   "credits"
+  ],
+  "TC-111": [
+   "credits"
+  ],
+  "TC-112": [
+   "credits"
+  ],
+  "TC-113": [
+   "credits"
+  ],
+  "TC-114": [
+   "credits"
+  ],
+  "TC-115": [
+   "credits"
+  ],
+  "TC-116": [
+   "credits"
+  ],
+  "TC-117": [
+   "credits"
+  ],
+  "TC-118": [
+   "credits"
+  ],
+  "TC-119": [
+   "credits"
+  ],
+  "TC-159": [
+   "credits"
+  ],
+  "TC-161": [
+   "credits",
+   "refused-content"
+  ],
+  "TC-163": [
+   "credits"
+  ],
+  "TC-164": [
+   "credits",
+   "refused-content"
+  ],
+  "TC-165": [
+   "credits",
+   "copyrighted-image"
+  ],
+  "TC-166": [
+   "credits",
+   "refused-content"
+  ],
+  "TC-175": [
+   "credits"
+  ],
+  "TC-177": [
+   "credits"
+  ],
+  "TC-216": [
+   "credits"
+  ],
+  "TC-048": [
+   "low-balance"
+  ],
+  "TC-155": [
+   "empty-account"
+  ],
+  "TC-120": [
+   "empty-account"
+  ],
+  "TC-178": [
+   "empty-account"
+  ],
+  "TC-043": [
+   "app-language"
+  ],
+  "TC-044": [
+   "app-language"
+  ],
+  "TC-045": [
+   "app-language"
+  ]
+ },
+ "unavailable": {
+  "copyrighted-image": "test-data: no image of a well-known copyrighted character provided (user, 2026-12-22)",
+  "low-balance": "test-data: the account holds about 24,500 credits and no account with few credits is on the phone",
+  "refused-content": "test-data: the description / image the content check refuses has to come from RD (table precondition)"
+ },
+ "credits": {
+  "default": 5,
+  "TC-049": 10,
+  "TC-062": 30,
+  "TC-216": 25,
+  "TC-156": 15,
+  "TC-161": 10
+ },
+ "phases": [
+  {
+   "id": "R1",
+   "name": "Round 1: first full run of Android v1 on 17.1.0 (2612211, TR261221-0046), Samsung Galaxy A53",
+   "round": true,
+   "note": "REQ-003. Every row but MUI. Waits are taken in place: whether a generation may be left has not been checked for this feature.",
+   "origin": {
+    "TC-160": "R1",
+    "TC-001": "R1",
+    "TC-002": "R1",
+    "TC-003": "R1",
+    "TC-004": "R1",
+    "TC-186": "R1",
+    "TC-005": "R1",
+    "TC-006": "R1",
+    "TC-007": "R1",
+    "TC-008": "R1",
+    "TC-009": "R1",
+    "TC-010": "R1",
+    "TC-187": "R1",
+    "TC-011": "R1",
+    "TC-188": "R1",
+    "TC-012": "R1",
+    "TC-013": "R1",
+    "TC-014": "R1",
+    "TC-015": "R1",
+    "TC-189": "R1",
+    "TC-016": "R1",
+    "TC-017": "R1",
+    "TC-018": "R1",
+    "TC-019": "R1",
+    "TC-020": "R1",
+    "TC-021": "R1",
+    "TC-022": "R1",
+    "TC-023": "R1",
+    "TC-024": "R1",
+    "TC-025": "R1",
+    "TC-026": "R1",
+    "TC-027": "R1",
+    "TC-028": "R1",
+    "TC-029": "R1",
+    "TC-030": "R1",
+    "TC-031": "R1",
+    "TC-032": "R1",
+    "TC-033": "R1",
+    "TC-034": "R1",
+    "TC-035": "R1",
+    "TC-036": "R1",
+    "TC-037": "R1",
+    "TC-038": "R1",
+    "TC-191": "R1",
+    "TC-039": "R1",
+    "TC-040": "R1",
+    "TC-041": "R1",
+    "TC-190": "R1",
+    "TC-042": "R1",
+    "TC-046": "R1",
+    "TC-047": "R1",
+    "TC-048": "R1",
+    "TC-043": "R1",
+    "TC-044": "R1",
+    "TC-045": "R1",
+    "TC-049": "R1",
+    "TC-050": "R1",
+    "TC-051": "R1",
+    "TC-052": "R1",
+    "TC-053": "R1",
+    "TC-054": "R1",
+    "TC-192": "R1",
+    "TC-055": "R1",
+    "TC-056": "R1",
+    "TC-057": "R1",
+    "TC-058": "R1",
+    "TC-157": "R1",
+    "TC-059": "R1",
+    "TC-060": "R1",
+    "TC-061": "R1",
+    "TC-062": "R1",
+    "TC-063": "R1",
+    "TC-064": "R1",
+    "TC-065": "R1",
+    "TC-216": "R1",
+    "TC-068": "R1",
+    "TC-069": "R1",
+    "TC-070": "R1",
+    "TC-071": "R1",
+    "TC-072": "R1",
+    "TC-073": "R1",
+    "TC-074": "R1",
+    "TC-075": "R1",
+    "TC-076": "R1",
+    "TC-077": "R1",
+    "TC-078": "R1",
+    "TC-079": "R1",
+    "TC-080": "R1",
+    "TC-081": "R1",
+    "TC-082": "R1",
+    "TC-083": "R1",
+    "TC-084": "R1",
+    "TC-085": "R1",
+    "TC-086": "R1",
+    "TC-087": "R1",
+    "TC-088": "R1",
+    "TC-089": "R1",
+    "TC-090": "R1",
+    "TC-091": "R1",
+    "TC-092": "R1",
+    "TC-093": "R1",
+    "TC-094": "R1",
+    "TC-095": "R1",
+    "TC-096": "R1",
+    "TC-097": "R1",
+    "TC-098": "R1",
+    "TC-099": "R1",
+    "TC-100": "R1",
+    "TC-101": "R1",
+    "TC-102": "R1",
+    "TC-103": "R1",
+    "TC-104": "R1",
+    "TC-105": "R1",
+    "TC-106": "R1",
+    "TC-107": "R1",
+    "TC-108": "R1",
+    "TC-109": "R1",
+    "TC-110": "R1",
+    "TC-111": "R1",
+    "TC-112": "R1",
+    "TC-113": "R1",
+    "TC-114": "R1",
+    "TC-115": "R1",
+    "TC-116": "R1",
+    "TC-117": "R1",
+    "TC-118": "R1",
+    "TC-119": "R1",
+    "TC-163": "R1",
+    "TC-197": "R1",
+    "TC-162": "R1",
+    "TC-153": "R1",
+    "TC-168": "R1",
+    "TC-161": "R1",
+    "TC-164": "R1",
+    "TC-165": "R1",
+    "TC-166": "R1",
+    "TC-167": "R1",
+    "TC-121": "R1",
+    "TC-122": "R1",
+    "TC-123": "R1",
+    "TC-124": "R1",
+    "TC-125": "R1",
+    "TC-193": "R1",
+    "TC-126": "R1",
+    "TC-194": "R1",
+    "TC-127": "R1",
+    "TC-128": "R1",
+    "TC-129": "R1",
+    "TC-130": "R1",
+    "TC-195": "R1",
+    "TC-131": "R1",
+    "TC-134": "R1",
+    "TC-156": "R1",
+    "TC-158": "R1",
+    "TC-159": "R1",
+    "TC-132": "R1",
+    "TC-196": "R1",
+    "TC-133": "R1",
+    "TC-138": "R1",
+    "TC-139": "R1",
+    "TC-140": "R1",
+    "TC-142": "R1",
+    "TC-199": "R1",
+    "TC-143": "R1",
+    "TC-144": "R1",
+    "TC-145": "R1",
+    "TC-146": "R1",
+    "TC-147": "R1",
+    "TC-154": "R1",
+    "TC-141": "R1",
+    "TC-148": "R1",
+    "TC-149": "R1",
+    "TC-150": "R1",
+    "TC-198": "R1",
+    "TC-151": "R1",
+    "TC-152": "R1",
+    "TC-169": "R1",
+    "TC-170": "R1",
+    "TC-171": "R1",
+    "TC-172": "R1",
+    "TC-173": "R1",
+    "TC-174": "R1",
+    "TC-175": "R1",
+    "TC-176": "R1",
+    "TC-177": "R1",
+    "TC-179": "R1",
+    "TC-180": "R1",
+    "TC-181": "R1",
+    "TC-182": "R1",
+    "TC-183": "R1",
+    "TC-185": "R1",
+    "TC-201": "R1",
+    "TC-202": "R1",
+    "TC-203": "R1",
+    "TC-204": "R1",
+    "TC-205": "R1",
+    "TC-206": "R1",
+    "TC-207": "R1",
+    "TC-209": "R1",
+    "TC-210": "R1",
+    "TC-211": "R1",
+    "TC-212": "R1",
+    "TC-200": "R1",
+    "TC-213": "R1",
+    "TC-214": "R1",
+    "TC-215": "R1",
+    "TC-135": "R1",
+    "TC-136": "R1",
+    "TC-137": "R1",
+    "TC-184": "R1",
+    "TC-208": "R1",
+    "TC-066": "R1",
+    "TC-067": "R1",
+    "TC-155": "R1",
+    "TC-120": "R1",
+    "TC-178": "R1"
+   },
+   "segments": [
+    {
+     "id": "R1-a",
+     "name": "Old tasks after the update, demo page, generator page, description, tags",
+     "cases": [
+      "TC-160",
+      "TC-001",
+      "TC-002",
+      "TC-003",
+      "TC-004",
+      "TC-186",
+      "TC-005",
+      "TC-006",
+      "TC-007",
+      "TC-008",
+      "TC-009",
+      "TC-010",
+      "TC-187",
+      "TC-011",
+      "TC-188",
+      "TC-012",
+      "TC-013",
+      "TC-014",
+      "TC-015",
+      "TC-189",
+      "TC-016",
+      "TC-017",
+      "TC-018",
+      "TC-019",
+      "TC-020",
+      "TC-021",
+      "TC-022",
+      "TC-023",
+      "TC-024",
+      "TC-025",
+      "TC-026",
+      "TC-027",
+      "TC-028"
+     ]
+    },
+    {
+     "id": "R1-b",
+     "name": "Reference images, Vocal settings, length, number and price (nothing generated)",
+     "cases": [
+      "TC-029",
+      "TC-030",
+      "TC-031",
+      "TC-032",
+      "TC-033",
+      "TC-034",
+      "TC-035",
+      "TC-036",
+      "TC-037",
+      "TC-038",
+      "TC-191",
+      "TC-039",
+      "TC-040",
+      "TC-041",
+      "TC-190",
+      "TC-042",
+      "TC-046",
+      "TC-047",
+      "TC-048",
+      "TC-043",
+      "TC-044",
+      "TC-045"
+     ]
+    },
+    {
+     "id": "R1-c",
+     "name": "Generate, waits and interruptions, reference-image songs, timing",
+     "cases": [
+      "TC-049",
+      "TC-050",
+      "TC-051",
+      "TC-052",
+      "TC-053",
+      "TC-054",
+      "TC-192",
+      "TC-055",
+      "TC-056",
+      "TC-057",
+      "TC-058",
+      "TC-157",
+      "TC-059",
+      "TC-060",
+      "TC-061",
+      "TC-062",
+      "TC-063",
+      "TC-064",
+      "TC-065",
+      "TC-216"
+     ]
+    },
+    {
+     "id": "R1-d",
+     "name": "Vocal gender and language, first half",
+     "cases": [
+      "TC-068",
+      "TC-069",
+      "TC-070",
+      "TC-071",
+      "TC-072",
+      "TC-073",
+      "TC-074",
+      "TC-075",
+      "TC-076",
+      "TC-077",
+      "TC-078",
+      "TC-079",
+      "TC-080",
+      "TC-081",
+      "TC-082",
+      "TC-083",
+      "TC-084",
+      "TC-085",
+      "TC-086",
+      "TC-087"
+     ]
+    },
+    {
+     "id": "R1-e",
+     "name": "Vocal gender and language, second half",
+     "cases": [
+      "TC-088",
+      "TC-089",
+      "TC-090",
+      "TC-091",
+      "TC-092",
+      "TC-093",
+      "TC-094",
+      "TC-095",
+      "TC-096",
+      "TC-097",
+      "TC-098",
+      "TC-099",
+      "TC-100",
+      "TC-101",
+      "TC-102",
+      "TC-103",
+      "TC-104",
+      "TC-105"
+     ]
+    },
+    {
+     "id": "R1-f",
+     "name": "Description against settings, failed generation",
+     "cases": [
+      "TC-106",
+      "TC-107",
+      "TC-108",
+      "TC-109",
+      "TC-110",
+      "TC-111",
+      "TC-112",
+      "TC-113",
+      "TC-114",
+      "TC-115",
+      "TC-116",
+      "TC-117",
+      "TC-118",
+      "TC-119",
+      "TC-163",
+      "TC-197",
+      "TC-162",
+      "TC-153",
+      "TC-168",
+      "TC-161",
+      "TC-164",
+      "TC-165",
+      "TC-166",
+      "TC-167"
+     ]
+    },
+    {
+     "id": "R1-g",
+     "name": "My AI Music, Copy & Generate",
+     "cases": [
+      "TC-121",
+      "TC-122",
+      "TC-123",
+      "TC-124",
+      "TC-125",
+      "TC-193",
+      "TC-126",
+      "TC-194",
+      "TC-127",
+      "TC-128",
+      "TC-129",
+      "TC-130",
+      "TC-195",
+      "TC-131",
+      "TC-134",
+      "TC-156",
+      "TC-158",
+      "TC-159",
+      "TC-132",
+      "TC-196",
+      "TC-133"
+     ]
+    },
+    {
+     "id": "R1-h",
+     "name": "Favorite and Sort By, Manage",
+     "cases": [
+      "TC-138",
+      "TC-139",
+      "TC-140",
+      "TC-142",
+      "TC-199",
+      "TC-143",
+      "TC-144",
+      "TC-145",
+      "TC-146",
+      "TC-147",
+      "TC-154",
+      "TC-141",
+      "TC-148",
+      "TC-149",
+      "TC-150",
+      "TC-198",
+      "TC-151",
+      "TC-152"
+     ]
+    },
+    {
+     "id": "R1-i",
+     "name": "Landscape",
+     "cases": [
+      "TC-169",
+      "TC-170",
+      "TC-171",
+      "TC-172",
+      "TC-173",
+      "TC-174",
+      "TC-175",
+      "TC-176",
+      "TC-177",
+      "TC-179",
+      "TC-180",
+      "TC-181",
+      "TC-182",
+      "TC-183",
+      "TC-185"
+     ]
+    },
+    {
+     "id": "R1-j",
+     "name": "Entries: editor Audio, editor AI Magic, Music library, Search Music; add to timeline",
+     "cases": [
+      "TC-201",
+      "TC-202",
+      "TC-203",
+      "TC-204",
+      "TC-205",
+      "TC-206",
+      "TC-207",
+      "TC-209",
+      "TC-210",
+      "TC-211",
+      "TC-212",
+      "TC-200",
+      "TC-213",
+      "TC-214",
+      "TC-215",
+      "TC-135",
+      "TC-136"
+     ]
+    },
+    {
+     "id": "R1-k",
+     "name": "Fresh app data and one-way states (last)",
+     "cases": [
+      "TC-137",
+      "TC-184",
+      "TC-208",
+      "TC-066",
+      "TC-067",
+      "TC-155",
+      "TC-120",
+      "TC-178"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "MUI",
+   "name": "MUI: translations and truncation walk per language",
+   "note": "REQ-002. Run on request only, never in a full run (references/mui.md).",
+   "hold": "run on request",
+   "segments": [
+    {
+     "id": "MUI-1",
+     "name": "MUI rows (cut into walks when asked)",
+     "cases": [
+      "TC-217",
+      "TC-218",
+      "TC-219",
+      "TC-220",
+      "TC-221",
+      "TC-222",
+      "TC-223",
+      "TC-224",
+      "TC-225",
+      "TC-226",
+      "TC-227",
+      "TC-228",
+      "TC-229",
+      "TC-230",
+      "TC-231",
+      "TC-232",
+      "TC-233",
+      "TC-234",
+      "TC-235",
+      "TC-236",
+      "TC-237",
+      "TC-238",
+      "TC-239",
+      "TC-240",
+      "TC-241",
+      "TC-242",
+      "TC-243"
+     ]
+    }
+   ]
+  }
+ ]
+}

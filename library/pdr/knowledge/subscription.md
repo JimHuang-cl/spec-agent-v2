@@ -88,9 +88,14 @@ currencies and a run finding of it is not filed.
 
 ## KP-064 A sandbox purchase stops at the Apple Account password
 - kind: fact · platform: ios · use: run · tags: iap, purchase
-- source: exploration KB ai-mini-drama.md; run.md Setup tools (`topup`)
+- source: exploration KB ai-mini-drama.md; run-ios.md Setup tools (`topup`); AIGC Watermark iOS verify 2026-12-16-tr261215-0042-verify step 0 · verified: iOS 16.9.0 build 190163 (2026-12-22)
 
-A sandbox or TestFlight purchase asks for the Apple Account password: the user types it, never the agent.
+A sandbox or TestFlight purchase can ask for the Apple Account password: the user types it, never the agent. Not at
+every purchase: on 2026-12-16 the first try stopped at 「Apple Account Verification」, and once the user had answered it
+the next went straight to the 「You will not be charged」 sheet and added 2000 credits. On 2026-12-22 (190163) it came
+after Purchase on that sheet: 「TestFlight / Enter the password for <account> to authorise this transaction. Beta testers
+are not charged for this In-App purchase」. A first purchase and one some minutes later both asked; the packs bought
+straight after that one, with the app relaunched before each, did not. So buy several packs in one go.
 
 ## KP-072 What a Pro purchase or sign-in changes on Android
 - kind: fact · platform: android · use: analysis, run · tags: subscription, tier, credits, sign-in
@@ -107,7 +112,7 @@ visible effect.
 
 ## KP-074 The Pro paywall opens by itself on a Free account
 - kind: quirk · platform: android · use: run · tags: paywall, tier, export
-- source: AIGC Watermark Android run 2026-11-17-r1-full O-2, O-21, O-23; AIGC Watermark Android run 2026-11-23-r3-full O-7, O-8; corrected by AIGC Watermark Android run 2026-11-26-r4-changed O-4; Video Enhance Android run 2026-11-26-r4-full O-25; AIGC Watermark Android run 2026-12-01-r5-full O-33 (inbox I-053); Reel Creator AI Transition Android run 2026-12-11-r2-full O-7 (paywall at the R2-d relaunch on Free) · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: AIGC Watermark Android run 2026-11-17-r1-full O-2, O-21, O-23; AIGC Watermark Android run 2026-11-23-r3-full O-7, O-8; corrected by AIGC Watermark Android run 2026-11-26-r4-changed O-4; Video Enhance Android run 2026-11-26-r4-full O-25; AIGC Watermark Android run 2026-12-01-r5-full O-33 (inbox I-053); Reel Creator AI Transition Android run 2026-12-11-r2-full O-7 (paywall at the R2-d relaunch on Free); Reel Creator AI Transition Android run 2026-12-14-r3-full O-2 (TC-004, TC-008 replays stopped by it) · verified: 17.0.0 build 2612101 (2026-12-14)
 
 On a Free account the 「PowerDirector Pro」 paywall can open at a launch, and opens at 「Produce」 (2611201: right away,
 before 「Saved to Gallery」). Some exports show a 「Your video is awesome!」 rating dialog (「Not now」 / 「Rate now」) instead.
@@ -144,6 +149,8 @@ The 「PowerDirector Pro」 paywall's footer gives each link a third of the widt
 breaks mid-word (JPN 「プライバシー ポリシー」, DEU 「Nutzungsbedingung / en」, RUS, THA, NOR; short CHT / CHS / HEB / SVE / DAN
 links fit). Its badge and tile strings are translated word for word: '59% OFF' becomes a switch's Off (NLD UIT, ESM
 DESACTIVADO, ARA إيقاف, VIT TẮT, TRK KAPALI, NOR AV). Walk it on Free below a tool's price (KF-005).
+The yearly plan's badge is `summer_discount_off` (upper-cased) or `premiumIAPDlg_price_difference`, not `abc_capital_off`
+(TRK KAPAT); both strings changed in 2612151 (APK pre-check TR261215-0049, 2026-12-16, inbox I-292).
 
 ## KP-243 Paywall eBugs name the feature 「IAP page」
 - kind: rule · platform: android · use: ebug · tags: ebug, paywall, iap, short-description · authority: team

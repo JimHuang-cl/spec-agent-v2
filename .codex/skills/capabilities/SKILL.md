@@ -24,7 +24,12 @@ A guide, not a workflow: it shows the menu, checks this computer, and hands over
    with the command or page, not with the menu.
 4. **Give the card for the chosen capability**, from *What each one needs*: what to bring, the access it uses, the
    equipment, what stays theirs, what it makes and where, and one sentence they can say to start it. Add this
-   computer's readiness from step 1, with the fix for anything missing. When a product is involved, name its standing
+   computer's readiness from step 1, with the fix for anything missing. **Then its guide**, from
+   `references/guides.md` under the capability's script id (read that section, not the whole file): when to pick it
+   and which neighbour fits a slightly different goal, how to set it up once on this computer, and how to use it step
+   by step. For a capability that drives a phone, the phone's set-up is in `references/guides-android.md` or
+   `references/guides-ios.md`: read only the one for the person's phone. When the person asks "how do I set up …" or
+   "how do I use …", give the guide's steps in full, with the commands, leaving out the steps step 1 shows are done. When a product is involved, name its standing
    rules with `node scripts/profile.ts <product>` (they win over a skill).
 5. **Offer to start**: on a yes, load the named skill (or open the page from the pages server) and follow it. Starting
    is the person's call: nothing is run, filed, bought or signed in on from this skill.
@@ -37,6 +42,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 |---|---|---|---|
 | Tables and analysis | Turn a spec (PM / Design / MX PDF, Figma link or Jira ticket) into a reviewed test-case table per platform; update it for a new spec; reuse an approved one | `spec-agent-v2` | `table` |
 | Tables and analysis | Grill slide / DOCX specs and deliver an interactive PM question report | `spec-agent-v2` | `table` |
+| Tables and analysis | Dry run current PM questions across the library, review one draft, or send one explicitly approved question to Knowledge Center | `spec-agent-v2` (PM questions) | `pm-questions` |
 | Tables and analysis | Answer open questions, add a check or a standing rule, record a ruling | `spec-agent-v2` (request ledger) | `table` |
 | Tables and analysis | Add domain knowledge (terms, product rules, PM decisions, debug menus, quirks) | `domain-knowledge` | `knowledge` |
 | Tables and analysis | Compare the spec agent v2 with another tool's cases (on request only) | `spec-agent-v2` | `table` |
@@ -50,11 +56,13 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Bugs, verifies and reports | Imported drafting/review/publication workflow with product-specific profiles | `ebug-creator` | `creator` |
 | Bugs, verifies and reports | Imported desktop old/new-build fix verification and QR preparation | `powerdirector-bug-verify` | `desktop-verify` |
 | Design, Figma, AT and pages | Bounded desktop issue-reproduction recording and incident evidence | `spec-agent-recording-guard` | `desktop-recording` |
+| Bugs, verifies and reports | Compare completed runs for managers in a bilingual HTML report | `spec-agent-v2` (run comparison) | `run-comparison` |
 | Design, Figma, AT and pages | Design check: does the app match the Design, screen by screen | `figma` (conformance) | `design` |
 | Design, Figma, AT and pages | Full Design Figma data (geometry, styling, text, variables, arrows) | `figma` (source) | `figma-data` |
 | Design, Figma, AT and pages | Convert a finished table to an AT checklist (team sheet format) and pytest code | `at-conversion` | `at` |
 | Design, Figma, AT and pages | Refresh the Dashboard's 「To do」 summary (done by itself after every test on a device) | `whats-next` | `whats-next` |
 | Design, Figma, AT and pages | Crash rates from iDelphiva and the product's known bugs from eCL, on the Dashboard's last tab | `crash-rate` | `crash` |
+| Design, Figma, AT and pages | The support team's weekly report read into each version's CS issues and the customers' top concerns | `cs-report` | `cs` |
 | Design, Figma, AT and pages | Read a team's AT repo into the product's AT reference; mark a table as AT and read its AT results | `at-conversion`, `scripts/at-reference.ts`, `scripts/regression.ts` | `at` |
 | Design, Figma, AT and pages | Dashboard and pages: Cases, Progress, Results, Coverage, Design, AT, Settings | `node scripts/pages.ts` | `dashboard` |
 | Design, Figma, AT and pages | Start, share on the network, and stop the page servers | `node scripts/pages.ts` | `dashboard` |
@@ -67,6 +75,31 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Knowledge, rules and upkeep | Disk used by run folders and safe clean-ups; what stays local | `scripts/runs-storage.ts` | `upkeep` |
 | Knowledge, rules and upkeep | Check before a commit or push; keep skills and pages to their rules | `scripts/pr-check.ts`, `skill-lint.ts`, `page-lint.ts`, `npm test` | `upkeep` |
 | Knowledge, rules and upkeep | Check this computer's setup, and fix what is missing | `scripts/capabilities.ts`, README › Setup | (all) |
+
+## Which one to pick
+
+When a goal could belong to two capabilities, this is how they divide. The full "pick it when" of each is in
+`references/guides.md`.
+
+| The person wants | Pick | Not |
+|---|---|---|
+| Test cases from a spec, or a table brought up to a newer spec | `spec-agent-v2` | `domain-knowledge` (facts no spec states) |
+| The agent to keep a fact about the product | `domain-knowledge` | a standing rule (that is how to work, not what is true) |
+| The agent to work differently from now on | a standing rule (`AGENTS.md`, `preferences/`, the product's profile) | `domain-knowledge` |
+| A table executed on a build | `spec-agent-v2` run | `qa-report` (that verifies a TR's listed bugs) |
+| Only the questions a run could not reach | a recheck run | a full run |
+| Only translations and truncation | the MUI phase (on request only) | a full run (it never includes MUI) |
+| To know whether the app looks like the Design | `figma` conformance | a run (that checks what the feature does) |
+| The Design file's exact data, no phone | `figma` source | `figma` conformance |
+| Bug texts to review or paste | `ebug-draft-generator` | `ebug-tr-filer` |
+| Real tickets on a TR, from reviewed drafts | `ebug-tr-filer` | `ebug-draft-generator` alone |
+| A TR's bugs verified and its QA Report filed | `qa-report` | the eBug skills (those raise new tickets) |
+| Automated tests from a finished table | `at-conversion` | running the AT suite (done in the team's AT repo) |
+| Crash rates, open eBugs of a product | `crash-rate` | the eBug skills |
+| What customers reported after a release, from the weekly support report | `cs-report` | `crash-rate` (crashes and eBugs) |
+| To see tables, runs and results on this computer | `node scripts/pages.ts` | the hub |
+| One Dashboard with every computer's files | the hub (`hub.ts`) | `pages.ts --lan` (that shows one computer's pages) |
+| To send files to the hub | nothing to choose: `hub.ts push` with the repo's key | a personal key (only for looking after the hub) |
 
 ## What each one needs
 
@@ -91,6 +124,16 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 - Say: "Make the Android and iOS test cases for <feature> from these spec files." or "Run spec agent v2 on
   <Jira ticket link>" (the ticket's PM and Design links, text, attachments and comments are used, for the platform
   of the ticket's project).
+
+**PM decisions** (`spec-agent-v2`, `references/pm-questions.md`)
+- Say "Dry run all existing PM questions and show me the proposed Knowledge Center messages. Do not post."
+- Run `node scripts/kc-pm.ts --dry-run` for the library or put `<product>/<feature> <platform> [--draft <id>]`
+  before `--dry-run` for one source. This uses local files and Node only. Follow the `pm-questions` guide.
+- Report the tagged previews separately from older unmarked questions, settled items and holds. Show proposed
+  wording without invented replies, search results or spec approvals. Send only with explicit approval for one question.
+- Live use also needs the company network, a trusted certificate, the platform's KC project and your account
+  and token entered privately in Terminal. The readiness check covers local preview only.
+- Keep the decision separate from device cases and eBugs. Link the verified KC number and apply the PM reply in review.
 
 **Run on a phone** (`spec-agent-v2`, run)
 - Bring: which table and platform; the build under test or its TR (the build is downloaded from the TR's folder
@@ -128,6 +171,12 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 - Makes: a batch folder under `<platform>/ebugs/` with drafts, the review page, and after filing the bug codes.
 - Say: "Draft the eBugs for the last run", then "file them" after the review.
 
+**Management comparison** (`spec-agent-v2`, `references/run-comparison.md`)
+- Bring: completed runs and the comparisons to make. The agent uses the Progress estimates and run evidence.
+  Supply plan fees for estimated costs and a testing budget for an annual scenario when available.
+- Output: local bilingual HTML with the conclusion, comparisons, methods and estimated impact. No phone or
+  account sign-in is needed to render a prepared draft. Sharing is a separate decision.
+
 **TR verify and QA Report** (`qa-report`)
 - Bring: the TR code; which phones to use if several are connected.
 - Access: the eCL token; the phone(s) with the TR's build (downloaded automatically).
@@ -162,7 +211,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
   <platform> --ids` (one line each), `--grep <word>`, `--check` (validates), `inbox` (what is parked).
 - Say: "What do you know about <topic> on <product>?", "Show me the knowledge page.", "Process the knowledge inbox."
 
-**AT conversion** (`at-conversion`; Android, and iOS where the product has an iOS AT repo)
+**AT conversion** (`at-conversion`; any platform where the product names its AT repo)
 - Bring: the platform and the priorities to convert (P1, P2, P3 or a mix); the team's checklist sample if the
   platform's format reference has none; for a product or platform new to AT, the AT repo's checkout (it is read
   into the product's AT reference: `scripts/at-reference.ts`).
@@ -181,7 +230,14 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
   token (`~/.ecl_token`).
 - Stays yours: connecting the connector; any notification, schedule or alert it could send.
 - Say: "Update the crash rates of <product> <platform>." The eBug report and the Released versions tab update
-  themselves every Monday at 08:00; "Say why the escaped bugs of <version> were missed." tags them.
+  themselves every Monday at 08:00; "Say why the escaped bugs of <version> were missed." tags them, and "<BugCode>
+  came from the forum and escaped <version>" adds what eCL does not show.
+
+**Customer-support reports** (`cs-report`)
+- Bring: the product and the week's support report (the mail as a file, or its link), or a mail connector whose
+  mailbox receives it. Access: none for the suggestion sheet (shared by link).
+- Stays yours: forwarding the report when your mailbox does not get it; anything sent back to the support team.
+- Say: "Read this week's CS report for <product>." `node scripts/cs.ts due` lists the weeks still missing.
 
 **Starting, sharing and stopping the page servers** (`node scripts/pages.ts`)
 - **Start**: `node scripts/pages.ts` serves everything on `http://127.0.0.1:4386/` (the Dashboard; each table under
@@ -189,11 +245,27 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
   table (`pages.ts <product>/<feature> <platform> [--draft <id>] [--plan <RUN-PLAN.md>]`) it prints that table's
   address. One server is enough: a second start prints the running one's address and ends. The agent opens pages
   for you in the browser pane from this server, never as a file.
+- **The hub**: one computer holds everyone's files and hosts the pages. `node scripts/hub.ts` shows it (from
+  `hub.json`) and whether it answers; open its address (it asks for a passcode only if its owner set one). `node
+  scripts/hub.ts push [<product>/<feature>]` sends this computer's cases, results, screenshots, logs and design
+  files there with rsync over SSH, signed in with the repo's own key (`hub-key/`): nothing is set up or typed first. It also happens by itself:
+  the small files and small copies of the screenshots after each recorded case and, while `pages.ts` is open, every
+  10 minutes for a running feature and every hour for everything; the originals and logs at each checkpoint and
+  wrap-up. To make a computer the hub: `node scripts/hub.ts on`, turn on Remote Login, then `node scripts/pages.ts
+  --hub` (this checkout's pages and the hub's in one start) or `node scripts/hub.ts serve`; `hub.ts autostart on`
+  starts it at login. `node scripts/capabilities.ts hub` says whether this computer is ready for it. Stays yours:
+  which computer is the hub, turning on Remote Login, starting it, an optional passcode, and who gets a personal key.
+- **The hub's two keys**: the **repo key** (`hub-key/`, committed) is what every push signs in with; it needs no
+  set-up on a sending computer and can only send files into the hub folder's data. A **personal key** (a computer's
+  own `~/.ssh` key, added with `ssh-copy-id <the account hub.json names>` and the hub account's password, or by the
+  hub's owner) is a full login to the hub and is only for whoever looks after it. Which to pick, how to set up, check
+  and take away each: `references/guides.md` › *hub* › The two keys.
 - **It looks after itself**: a table's pages start on the first visit and stop after 10 idle minutes (`--idle
-  <minutes>`); a change to a script or to the library reaches open pages without a restart (only a change to
-  `pages.ts` itself needs one). A second server for a test goes on its own port (`--port <n>`).
-- **Share on the network**: `--lan` lets other computers open it after a passcode (printed at start; `--passcode
-  <code>` keeps people signed in across restarts). Pages are not encrypted. Saving a review, marking AT and changing
+  <minutes>`); a change to a script or to the library reaches open pages without a restart, and when the
+  server's own code changes (`pages.ts` or a lib file it imports) it starts again by itself on the same address, with
+  nobody signed out (only a change to `lib/supervise.ts` needs Ctrl+C and a new start). A second server for a test goes on its own port (`--port <n>`).
+- **Share on the network**: `--lan` lets other computers on the network open it; it asks them for a passcode only
+  when started with `--passcode <code>`. Pages are not encrypted. Saving a review, marking AT and changing
   Settings work only on the computer running the server.
 - **Stop**: Ctrl+C in its terminal. The agent stops a server it started for a table once you say you saved, and
   never stops one you started or another feature's without being asked.
@@ -250,7 +322,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 
 **Disk and what stays local** (`scripts/runs-storage.ts`)
 - `node scripts/runs-storage.ts` measures the run folders; `logs` and `dedupe` are clean-ups that change no evidence
-  and do nothing without `--apply`, which is left to you. Run screenshots, logs, original spec files and app builds
+  that the agent applies itself when a run finishes (`--apply`). Run screenshots, logs, original spec files and app builds
   are never committed; older runs' media are moved to the Trash when a newer run finishes (you empty it).
 - Say: "How much disk do the runs use?"
 
@@ -266,7 +338,8 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 
 **Setting up this computer** (`scripts/capabilities.ts`, README › Setup)
 - `node scripts/capabilities.ts` says, per capability, Ready or what is missing and the fix (Node, npm packages,
-  Python, the eCL token, the Figma and Atlassian servers, each phone's tools, AT credentials).
+  Python, the eCL token, the Figma and Atlassian servers, each phone's tools, AT credentials, and for the hub:
+  whether one is named, whether this computer can send to it or hosts it, whether its pages answer).
   Sign-ins and tokens are yours to do; the agent walks you through each and never prints a token.
 - Say: "Is this computer ready for Android runs?"
 
@@ -280,7 +353,7 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
 | Knowledge | `library/knowledge/`, `library/<product>/knowledge/`, `library/<product>/<feature>/knowledge/` |
 | Rules | `AGENTS.md`, `preferences/`, `library/<product>/profile/` |
 | A product's app ids, eCL names, languages, AT suites | `library/<product>/product.json` |
-| AT conversions | `at/<platform>/<feature>/` |
+| AT conversions | `at/<platform>/<product>/<feature>/` |
 | How a page must look and behave | `scripts/PAGES.md` |
 | The skills | `.claude/skills/<skill>/` (`SKILL.md`, `references/`, `HISTORY.md`) |
 | This computer's settings and tokens (never in the repo) | `~/.spec-agent-v2/`, `~/.ecl_token` |
@@ -292,6 +365,9 @@ Answer in the person's language (English or Traditional Chinese), plainly, witho
   without the person asking.
 - When a capability is missing something, give the fix from the script (or README › Setup) and let the person choose
   whether to set it up now.
+- Every capability has a guide (user, 2026-12-18): a section in `references/guides.md` under its script id with
+  *Pick it when*, *Set up once* and *Use*, and a row in *Which one to pick* when a neighbour could be mistaken for
+  it. A capability added without them is not finished. One platform's phone set-up goes in that platform's guide.
 - Keep the menu and cards in step with the repo, not only the skills (user, 2026-12-08): when a skill, a script a
-  person would ask for, a page or a place where things are kept is added or changes, update this file, the `CAPS`
+  person would ask for, a page or a place where things are kept is added or changes, update this file, its guide, the `CAPS`
   list in `scripts/capabilities.ts` and README (*What to ask for*, *Skills*, *Scripts*, *Repository layout*).

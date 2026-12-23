@@ -1,0 +1,41 @@
+# Replay of TC-085: the commands that passed it in 2026-12-14-r3-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 10 screenshot(s) (`look TC-085-replay-1 TC-085-replay-2 TC-085-replay-3 TC-085-replay-4 TC-085-replay-5 TC-085-replay-6 TC-085-replay-7 TC-085-replay-8 TC-085-replay-9 TC-085-replay-10`) and record the result.
+case TC-085
+back
+back
+back
+back
+expect "My Artwork"
+id tv_my_artwork_title
+wait 3
+shot TC-085-replay-1 --settle
+tap 168 1043 --on layout_normal
+shot TC-085-replay-2 --settle
+tap 916 669 --on View
+shot TC-085-replay-3 --settle
+id btnBack
+id iv_back
+shot TC-085-replay-4 --settle
+lbl Project
+shot TC-085-replay-5 --settle
+shot TC-085-replay-6 --settle
+id tv_ai_magic
+wait 2
+id tv_my_artwork_title
+wait 2
+tap 168 1043 --on layout_normal
+wait 3
+shot TC-085-replay-7 --settle
+tap 916 669 --on View
+wait 4
+shot TC-085-replay-8 --settle
+id iv_back
+wait 2
+id btnBack
+wait 3
+shot TC-085-replay-9 --settle
+tap 757 2135 --on Project
+wait 2
+shot TC-085-replay-10 --settle

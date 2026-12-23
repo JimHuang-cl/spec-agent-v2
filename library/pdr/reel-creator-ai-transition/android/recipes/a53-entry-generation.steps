@@ -1,0 +1,12 @@
+# TC-088/091/094 A53, Travel Recap 3/3. $1 evidence prefix. Wait on the newest task only.
+expect 3/3
+expect Travel Recap
+expect 90
+shot $1balance
+tap 542 2155
+waitfor Processing…|Processing...|Retry --timeout 180
+shot $1recent
+waitfor Processing…|Processing... --timeout 360
+shot $1live
+waitfor Processing --gone --timeout 1000 --every 3
+shot $1ready

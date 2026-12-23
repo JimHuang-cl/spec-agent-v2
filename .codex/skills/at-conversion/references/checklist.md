@@ -4,10 +4,10 @@ The checklist is the same thing on every platform: sections of numbered steps, o
 per row, rendered from `at/flow.json`. What differs per platform is the **format the team reads it in** and what a
 section becomes in the code:
 
-| Platform | Format | A section becomes |
+| Platform | Format | A section becomes (by the suite's framework, `product.json` › `at.<platform>[].framework`) |
 |---|---|---|
-| Android | `checklist-android.md` (the team's sheet and the AT repo's outline) | one chained test class (`code-android.md`) |
-| iOS | `checklist-ios.md` (the sheet, and the recorder's ordered step list) | one flat test function in its own file (`code-ios.md`) |
+| Android | `checklist-android.md` (the team's sheet and the AT repo's outline; a scenario suite's step list) | `pom-chain`: one chained test class (`code-android.md`) · `scenario`: one scenario block of methods, one per check (`code-scenario-android.md`) |
+| iOS | `checklist-ios.md` (the sheet, and the recorder's ordered step list) | `recorder`: one flat test function in its own file (`code-ios.md`) · `pom-chain`: one chained test class (`code-pom-chain-ios.md`) |
 
 Read the platform's format file before writing `flow.json`; a product's own sheet, title row and wording are in its
 profile. The rules below hold for both.
@@ -40,9 +40,12 @@ The checklist is rendered from `at/flow.json`, which also keeps the trace from e
   are in the product's profile and knowledge).
 - `cases`: the spec agent v2 IDs the step's expected result checks. A step without `cases` is a linking step (launch,
   navigation, setup, cleanup). One step may check several cases; a case may be checked by several steps.
-- `pages` (optional, Android only): `[{ "module": "ai_magic_page", "class": "AiMagicPage", "attr": "ai_magic" }]`, the page
-  objects beside the four default ones. Left out, the feature's own `<feature>_page.py` is assumed. The iOS recorder
-  suite has no page objects.
+- `pages` (optional, the Android `pom-chain` shape only): `[{ "module": "ai_magic_page", "class": "AiMagicPage", "attr": "ai_magic" }]`, the page
+  objects beside the four default ones. Left out, the feature's own `<feature>_page.py` is assumed. The other
+  shapes have no feature page object.
+- `scenario` and a step's `title` (the `scenario` shape only): which scenario file the flow becomes and what each
+  method is called (`checklist-android.md` › *A scenario suite*). In the other shapes `feature` alone names the
+  files: an iOS `pom-chain` suite's one file is `test_<feature>_ios.py`.
 - `partial`: cases that have steps but not for everything their row expects, each saying what is not checked. A
   check the case shares with another case and that is made there (a merged row, the one generation's results when
   they are the same for this case) is checked, not missing; such a case is not partial.

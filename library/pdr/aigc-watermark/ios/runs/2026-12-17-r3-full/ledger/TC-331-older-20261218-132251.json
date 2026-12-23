@@ -1,0 +1,56 @@
+[
+ {
+  "time": "2026-12-18 12:57",
+  "credits": "+12",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:56",
+  "credits": "-12",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:35",
+  "credits": "+12",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:35",
+  "credits": "-12",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:08",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:01",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 11:50",
+  "credits": "-5",
+  "feature": "AI Music Generator",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 10:59",
+  "credits": "-2",
+  "feature": "Text to Speech",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 10:48",
+  "credits": "-2",
+  "feature": "Text to Speech",
+  "product": "PowerDirector (iOS)"
+ }
+]

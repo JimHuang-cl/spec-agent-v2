@@ -1,0 +1,31 @@
+# Replay flow R7-n-04: TC-362 … TC-363 (2 rows: TC-362, TC-363), the commands that passed them in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-362
+page action_back,action_bar_root,album_area,audio_source_area,bottom_line_ai,card_audio_source,card_favorite,card_recent,content,creatorMusicSearchArea,creatorMusicSearchIcon,creatorMusicSearchText,creator_music,favorite_area,first_icon,first_recycler_view,first_see_all,first_title,fragment_container,full_screen_container,icon_audio_source,icon_favorite,icon_profile,icon_recent,library_message_area,library_unit_background,library_unit_caption,library_unit_card_view,library_unit_thumbnail,personal_area,recent_area,second_icon,second_recycler_view,second_see_all,second_title,tab_ai_music,tab_ai_music_icon,tab_ai_music_text,tab_container,tab_creator_music_sound_clip,tab_meta_sound,tab_meta_sound_info,tab_meta_sound_text,tab_scroll_view,tab_sound_stripe,tab_sound_stripe_text,title_music,tv_audio,tv_favorite,tv_personal_library,tv_recent
+lbl "AI Music Generator"
+shot TC-362-replay-1 --settle
+page action_bar_root,btn_generate,container,content,fragment_container,genre_container,iv_back,iv_credit,iv_history,layout_credit,length_container,mood_container,number_container,recycler_view,slider,theme_container,title,tv_credit,tv_credit_hint,tv_generate,tv_name,tv_title,value
+id iv_back
+shot TC-362-replay-2 --settle
+page action_back,action_bar_root,album_area,audio_source_area,bottom_line_ai,card_audio_source,card_favorite,card_recent,content,creatorMusicSearchArea,creatorMusicSearchIcon,creatorMusicSearchText,creator_music,favorite_area,first_icon,first_recycler_view,first_see_all,first_title,fragment_container,full_screen_container,icon_audio_source,icon_favorite,icon_profile,icon_recent,library_message_area,library_unit_background,library_unit_caption,library_unit_card_view,library_unit_thumbnail,personal_area,recent_area,second_icon,second_recycler_view,second_see_all,second_title,tab_ai_music,tab_ai_music_icon,tab_ai_music_text,tab_container,tab_creator_music_sound_clip,tab_meta_sound,tab_meta_sound_info,tab_meta_sound_text,tab_scroll_view,tab_sound_stripe,tab_sound_stripe_text,title_music,tv_audio,tv_favorite,tv_personal_library,tv_recent
+id action_back
+shot TC-362-replay-3 --settle
+shot TC-362-replay-4 --settle
+case TC-363
+page action_bar_root,adjustable_parameter_block,aspect_ratio_frame,boundary_constraint_layout,boundary_container,btn_add_music,btn_fullScreen,btn_home,btn_play,btn_redo,btn_save_menu,btn_setting,btn_timeline_expander,btn_timeline_expander_hz_bottom,btn_timeline_expander_hz_top,btn_undo,color_dropper_roi_view,container_of_tracks,container_timeline_expander,content,dummy_seekbar_view,edit_action_bar,editor_control_movie_view_left_anchor_view,editor_preview_screen,effect_adjust_view_switcher,fragment_audio_ducking_tutorial,fragment_container_font,fragment_container_shift_or_push_clips,header_container_of_not_main,ic_popup,icon,icon_import_vp_pinned,intro_video_entry,intro_video_icon,intro_video_text,item_view_beat_dot,item_view_border,item_view_thumbnail_view,item_view_type_icon,iv_add_music,label,layout_editor_actual_view,layout_editor_all,layout_import_vp_pinned,layout_timeline_container,layout_timeline_expander,layout_timeline_header,libraryEntryList,master_mute_entry,master_mute_icon,master_mute_text,motion_tracker_view,movie_view,movie_view_container,movie_view_layout,outro_video_entry,outro_video_icon,outro_video_text,playActionBar,playingTime
+lbl Audio
+page icon,label,recycler_view
+lbl Music
+page action_back,action_bar_root,album_area,audio_source_area,bottom_line_ai,card_audio_source,card_favorite,card_recent,content,creatorMusicSearchArea,creatorMusicSearchIcon,creatorMusicSearchText,creator_music,favorite_area,first_icon,first_recycler_view,first_see_all,first_title,fragment_container,full_screen_container,icon_audio_source,icon_favorite,icon_profile,icon_recent,library_message_area,library_unit_background,library_unit_caption,library_unit_card_view,library_unit_thumbnail,personal_area,recent_area,second_icon,second_recycler_view,second_see_all,second_title,tab_ai_music,tab_ai_music_icon,tab_ai_music_text,tab_container,tab_creator_music_sound_clip,tab_meta_sound,tab_meta_sound_info,tab_meta_sound_text,tab_scroll_view,tab_sound_stripe,tab_sound_stripe_text,title_music,tv_audio,tv_favorite,tv_personal_library,tv_recent
+lbl "AI Music Generator"
+shot TC-363-replay-1 --settle
+page action_bar_root,btn_generate,container,content,fragment_container,genre_container,iv_back,iv_credit,iv_history,layout_credit,length_container,mood_container,number_container,recycler_view,slider,theme_container,title,tv_credit,tv_credit_hint,tv_generate,tv_name,tv_title,value
+back
+shot TC-363-replay-2 --settle
+page action_back,action_bar_root,album_area,audio_source_area,bottom_line_ai,card_audio_source,card_favorite,card_recent,content,creatorMusicSearchArea,creatorMusicSearchIcon,creatorMusicSearchText,creator_music,favorite_area,first_icon,first_recycler_view,first_see_all,first_title,fragment_container,full_screen_container,icon_audio_source,icon_favorite,icon_profile,icon_recent,library_message_area,library_unit_background,library_unit_caption,library_unit_card_view,library_unit_thumbnail,personal_area,recent_area,second_icon,second_recycler_view,second_see_all,second_title,tab_ai_music,tab_ai_music_icon,tab_ai_music_text,tab_container,tab_creator_music_sound_clip,tab_meta_sound,tab_meta_sound_info,tab_meta_sound_text,tab_scroll_view,tab_sound_stripe,tab_sound_stripe_text,title_music,tv_audio,tv_favorite,tv_personal_library,tv_recent
+back
+shot TC-363-replay-3 --settle
+shot TC-363-replay-4 --settle

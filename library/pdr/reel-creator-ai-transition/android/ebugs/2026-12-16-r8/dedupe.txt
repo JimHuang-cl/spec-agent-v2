@@ -1,0 +1,20 @@
+# Android 17.0.0.2612101 R8. Live ECL 2026-12-16, PowerDirector Mobile for Android. Reel Creator 222 titles, My Artwork 69 titles. No carry lines.
+# ISS-RCAT8-01: dedupe searched 69 My Artwork titles (0 open on 17.0.0). DRA262607-0080 closed, fixed 16.5.5.2607221, missing project rather than blank images. R6 A55 ISS-RCAT6A-01 remains unfiled.
+# TC-017 Q-7: DRA262612P0091 long freeze not reproduced. A brief lag was observed.
+DRA262612P0092	Preview black flash, verified fixed on newer 2612111	TC-013
+DRA262612P0083	No panel at zero picks. Marked fixed in 2612101 but only verified on newer 2612111. Persisted in R7 and R8 on 2612101	TC-027, TC-033
+DRA262612P0090	Clip count lacks target. Fixed in 2612111	TC-028, TC-029
+DRA262612P0089	Q-11 Unsupported file limits	TC-034
+DRA262612P0111	Q-11 Missing unsupported format label	TC-034
+DRA262612P0115	Q-17 Regional language names	TC-047
+DRA262612P0216	Memory Quest ApplyFail, View Details only offers support	TC-054, O-5
+DRA262612P0189	No estimate for Photos & Videos, proposed Won’t Fix	TC-062
+DRA262612P0217	Completion notification returns to Launcher. Verified fixed on newer 2612151	TC-071
+# DRA262612P0097	Share targets, verified on newer 2612111. Also see KP-273 on installed apps	TC-072, TC-076
+DRA262612P0099	Missing feedback attachment, verified on newer 2612111	TC-079
+DRA262612P0190	Processing over five minutes on average	TC-080
+DRA262612P0087	Q-19 Minimum set by template, NAB after spec change	TC-081
+DRA262612P0081	AI Creation card keeps old name after CMS change. Verify Fail on 2612151	TC-082
+DRA262612P0088	Q-21 First-layer Photo and PIP Photo entry	TC-089, TC-092
+DRA262612P0093	Transient Retry at upload, verified on newer 2612111	O-3, O-6, O-10
+DRA262612P0191	Editor playhead moves past project end, fixed on newer 2612151	TC-088, TC-091, TC-094

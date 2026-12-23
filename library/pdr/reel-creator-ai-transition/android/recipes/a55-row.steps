@@ -1,0 +1,13 @@
+# A55 horizontal shelf to last and back. $1 row y, $2 shot prefix.
+drag 950 $1 100 $1 430
+wait 0.8
+shot $2-left
+drag 950 $1 100 $1 430
+wait 0.8
+shot $2-last
+drag 100 $1 950 $1 430
+wait 0.8
+shot $2-right
+drag 100 $1 950 $1 430
+wait 0.8
+shot $2-first

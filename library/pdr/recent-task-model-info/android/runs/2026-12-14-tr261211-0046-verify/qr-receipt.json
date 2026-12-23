@@ -1,0 +1,170 @@
+{
+  "qr": "QR261214-0028",
+  "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261214-0028",
+  "tr": "TR261211-0046",
+  "filed": "2026-12-14",
+  "template": "Standard Report (QRTemplateID=14564)",
+  "counts": {
+    "OK": 33,
+    "Fail": 0
+  },
+  "readback": {
+    "fields": "Short Description, Test Result, Test Result Details, Product Version, Build Day, Build No., Operation System match qr-text.txt",
+    "rows": "33 rows, all OK, Reasons identical to qr-text.txt; no other rows set"
+  },
+  "ticketStatus": "all 33 Close (ecl_query tr, about 1 min after Create)",
+  "files": {
+    "DRA262610P0362": [
+      "17.0.0.2612111_DRA262610P0362_preprompt.png",
+      "17.0.0.2612111_DRA262610P0362_system_ask.png",
+      "17.0.0.2612111_DRA262610P0362_video_started.png",
+      "17.0.0.2612111_DRA262610P0362_second_order.png",
+      "17.0.0.2612111_DRA262610P0362_log.txt"
+    ],
+    "DRA262611P0354": [
+      "17.0.0.2612111_DRA262611P0354_recent_tasks_shortcut.png",
+      "17.0.0.2612111_DRA262611P0354_after_back_shortcut.png",
+      "17.0.0.2612111_DRA262611P0354_after_back_aimagic.png"
+    ],
+    "DRA262611P0380": [
+      "17.0.0.2612111_DRA262611P0380_myartwork.png"
+    ],
+    "DRA262611P0381": [
+      "17.0.0.2612111_DRA262611P0381_myartwork.png",
+      "17.0.0.2612111_DRA262611P0381_t2v_recent.png"
+    ],
+    "DRA262611P0383": [
+      "17.0.0.2612111_DRA262611P0383_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0383_tti.png",
+      "17.0.0.2612111_DRA262611P0383_tti_history.png"
+    ],
+    "DRA262611P0384": [
+      "17.0.0.2612111_DRA262611P0384_myartwork.png",
+      "17.0.0.2612111_DRA262611P0384_myartwork_rows.png"
+    ],
+    "DRA262611P0385": [
+      "17.0.0.2612111_DRA262611P0385_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0385_tti_history.png"
+    ],
+    "DRA262611P0386": [
+      "17.0.0.2612111_DRA262611P0386_myartwork.png",
+      "17.0.0.2612111_DRA262611P0386_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0386_result.png"
+    ],
+    "DRA262611P0387": [
+      "17.0.0.2612111_DRA262611P0387_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0387_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0387_models.png"
+    ],
+    "DRA262611P0388": [
+      "17.0.0.2612111_DRA262611P0388_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0388_t2v_recent.png",
+      "17.0.0.2612111_DRA262611P0388_crc_recent.png"
+    ],
+    "DRA262611P0389": [
+      "17.0.0.2612111_DRA262611P0389_i2v_result.png",
+      "17.0.0.2612111_DRA262611P0389_t2v_result.png"
+    ],
+    "DRA262611P0390": [
+      "17.0.0.2612111_DRA262611P0390_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0390_i2v_recent.png"
+    ],
+    "DRA262611P0391": [
+      "17.0.0.2612111_DRA262611P0391_myartwork.png",
+      "17.0.0.2612111_DRA262611P0391_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0391_t2v_recent.png",
+      "17.0.0.2612111_DRA262611P0391_result.png"
+    ],
+    "DRA262611P0392": [
+      "17.0.0.2612111_DRA262611P0392_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0392_i2v_recent.png",
+      "17.0.0.2612111_DRA262611P0392_result.png"
+    ],
+    "DRA262611P0393": [
+      "17.0.0.2612111_DRA262611P0393_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0393_t2v_recent.png"
+    ],
+    "DRA262611P0394": [
+      "17.0.0.2612111_DRA262611P0394_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0394_i2v_recent.png"
+    ],
+    "DRA262611P0395": [
+      "17.0.0.2612111_DRA262611P0395_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0395_crc_recent.png",
+      "17.0.0.2612111_DRA262611P0395_aimagic.png"
+    ],
+    "DRA262611P0396": [
+      "17.0.0.2612111_DRA262611P0396_myartwork_rows.png",
+      "17.0.0.2612111_DRA262611P0396_i2v_result.png"
+    ],
+    "DRA262611P0397": [
+      "17.0.0.2612111_DRA262611P0397_i2v_result.png",
+      "17.0.0.2612111_DRA262611P0397_t2v_result.png"
+    ],
+    "DRA262611P0398": [
+      "17.0.0.2612111_DRA262611P0398_crc_template_no_tips.png",
+      "17.0.0.2612111_DRA262611P0398_aigc_info.png"
+    ],
+    "DRA262611P0399": [
+      "17.0.0.2612111_DRA262611P0399_template_no_tips.png",
+      "17.0.0.2612111_DRA262611P0399_aigc_info.png"
+    ],
+    "DRA262611P0400": [
+      "17.0.0.2612111_DRA262611P0400_template_no_tips.png",
+      "17.0.0.2612111_DRA262611P0400_anime_tips.png"
+    ],
+    "DRA262611P0401": [
+      "17.0.0.2612111_DRA262611P0401_anime_tips.png"
+    ],
+    "DRA262611P0418": [
+      "17.0.0.2612111_DRA262611P0418_processing.png",
+      "17.0.0.2612111_DRA262611P0418_done.png",
+      "17.0.0.2612111_DRA262611P0418_history.png"
+    ],
+    "DRA262611P0422": [
+      "17.0.0.2612111_DRA262611P0422_share_to.png",
+      "17.0.0.2612111_DRA262611P0422_shorts_notice.png",
+      "17.0.0.2612111_DRA262611P0422_youtube_shorts.png"
+    ],
+    "DRA262611P0424": [
+      "17.0.0.2612111_DRA262611P0424_add_text.png",
+      "17.0.0.2612111_DRA262611P0424_tap_to_edit.png"
+    ],
+    "DRA262612P0080": [
+      "17.0.0.2612111_DRA262612P0080_recent_task_processing.png",
+      "17.0.0.2612111_DRA262612P0080_task_done.png",
+      "17.0.0.2612111_DRA262612P0080_log.txt"
+    ],
+    "DRA262612P0082": [
+      "17.0.0.2612111_DRA262612P0082_more.png",
+      "17.0.0.2612111_DRA262612P0082_expanded.png",
+      "17.0.0.2612111_DRA262612P0082_collapsed_again.png"
+    ],
+    "DRA262612P0083": [
+      "17.0.0.2612111_DRA262612P0083_panel_at_0.png",
+      "17.0.0.2612111_DRA262612P0083_after_unpick.png"
+    ],
+    "DRA262612P0086": [
+      "17.0.0.2612111_DRA262612P0086_plus_dimmed_40.png",
+      "17.0.0.2612111_DRA262612P0086_plus_tap_toast.png",
+      "17.0.0.2612111_DRA262612P0086_plus_full_39.png"
+    ],
+    "DRA262612P0091": [
+      "17.0.0.2612111_DRA262612P0091_fast_drag_frames.jpg"
+    ],
+    "DRA262612P0095": [
+      "17.0.0.2612111_DRA262612P0095_recent_task_before_home.png",
+      "17.0.0.2612111_DRA262612P0095_reopened.png",
+      "17.0.0.2612111_DRA262612P0095_log.txt"
+    ],
+    "DRA262612P0096": [
+      "17.0.0.2612111_DRA262612P0096_offline_retry.png",
+      "17.0.0.2612111_DRA262612P0096_after_retry.png",
+      "17.0.0.2612111_DRA262612P0096_view_after_retry.png",
+      "17.0.0.2612111_DRA262612P0096_log.txt"
+    ]
+  },
+  "filesCheck": "every named file listed on its eBug page (files-readback.txt)",
+  "mismatch": null,
+  "notInScope": "9 more ETHAN_HSU eBugs were attached to the TR after the verify started (DRA262610P0388, P0415, DRA262611P0080, DRA262612P0090, P0092, P0093, P0094, P0097, P0099): not verified, not on this QR, still TRCreated"
+}

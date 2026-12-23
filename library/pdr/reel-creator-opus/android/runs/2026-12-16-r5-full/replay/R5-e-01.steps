@@ -1,0 +1,83 @@
+# Replay flow R5-e-01: TC-088 … TC-089 (2 rows: TC-088, TC-089), the commands that passed them in 2026-12-16-r4-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-088
+page action_bar_root,content,fragment_container,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,reelCreatorDropdownSelectBox,reelCreatorDropdownSelectChevron,reelCreatorDropdownSelectLabel,reelCreatorDropdownSelectValue,reelCreatorPreviewAddCell,reelCreatorPreviewCounter,reelCreatorPreviewCover,reelCreatorPreviewCoverCard,reelCreatorPreviewDivider,reelCreatorPreviewDurationIcon,reelCreatorPreviewDurationLabel,reelCreatorPreviewGenerateButton,reelCreatorPreviewGenerateContainer,reelCreatorPreviewGenerateCreditIcon,reelCreatorPreviewGenerateGradient,reelCreatorPreviewGenerateLabel,reelCreatorPreviewGeneratePrice,reelCreatorPreviewInputTypeIcon,reelCreatorPreviewInputTypeLabel,reelCreatorPreviewLanguageSelect,reelCreatorPreviewMediaDelete,reelCreatorPreviewMediaDuration,reelCreatorPreviewMediaGrid,reelCreatorPreviewMediaThumbnail,reelCreatorPreviewSettingsCard,reelCreatorPreviewTemplateInfo,reelCreatorPreviewTemplateName,reelCreatorPreviewYourMediaTitle,tv_credit
+tap 540 2158 --on Generate
+shot TC-088-replay-1 --settle
+shot TC-088-replay-2 --settle
+shot TC-088-replay-3 --settle
+shot TC-088-replay-4 --settle
+shot TC-088-replay-5 --settle
+shot TC-088-replay-6 --settle
+shot TC-088-replay-7 --settle
+shot TC-088-replay-8 --settle
+shot TC-088-replay-9 --settle
+shot TC-088-replay-10 --settle
+shot TC-088-replay-11 --settle
+shot TC-088-replay-12 --settle
+shot TC-088-replay-13 --settle
+shot TC-088-replay-14 --settle
+shot TC-088-replay-15 --settle
+shot TC-088-replay-16 --settle
+shot TC-088-replay-17 --settle
+shot TC-088-replay-18 --settle
+shot TC-088-replay-19 --settle
+shot TC-088-replay-20 --settle
+shot TC-088-replay-21 --settle
+shot TC-088-replay-22 --settle
+page ai_anime_video_hint,content,iv_thumbnail,layout_background,layout_task_hint_container,tv_close,tv_title,tv_view
+id tv_close
+page action_bar_root,action_container,action_pill,btnBack,btnHome,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+tap 916 668 --on View
+shot TC-088-replay-23 --settle
+shot TC-088-replay-24 --settle
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+tap 540 859 --on iv_play
+shot TC-088-replay-25 --settle
+shot TC-088-replay-26 --settle
+page action_bar_root,aspect_ratio_frame,boundary_constraint_layout,boundary_container,content,editor_preview_screen,effect_adjust_view_switcher,movie_view,movie_view_layout,photo_preview,preview_control_view,root_resized_screen,water_mark_preview_view
+back
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+tap 80 156 --on iv_back
+shot TC-088-replay-27 --settle
+page action_bar_root,action_container,action_pill,btnBack,btnHome,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+id btnBack
+shot TC-088-replay-28 --settle
+page action_bar_root,content,fragment_container,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,reelCreatorDropdownSelectBox,reelCreatorDropdownSelectChevron,reelCreatorDropdownSelectLabel,reelCreatorDropdownSelectValue,reelCreatorPreviewAddCell,reelCreatorPreviewCounter,reelCreatorPreviewCover,reelCreatorPreviewCoverCard,reelCreatorPreviewDivider,reelCreatorPreviewDurationIcon,reelCreatorPreviewDurationLabel,reelCreatorPreviewGenerateButton,reelCreatorPreviewGenerateContainer,reelCreatorPreviewGenerateCreditIcon,reelCreatorPreviewGenerateGradient,reelCreatorPreviewGenerateLabel,reelCreatorPreviewGeneratePrice,reelCreatorPreviewInputTypeIcon,reelCreatorPreviewInputTypeLabel,reelCreatorPreviewLanguageSelect,reelCreatorPreviewMediaDelete,reelCreatorPreviewMediaDuration,reelCreatorPreviewMediaGrid,reelCreatorPreviewMediaThumbnail,reelCreatorPreviewSettingsCard,reelCreatorPreviewTemplateInfo,reelCreatorPreviewTemplateName,reelCreatorPreviewYourMediaTitle,tv_credit
+tap 80 156 --on iv_back
+shot TC-088-replay-29 --settle
+page action_bar_root,album_area,album_arrow,album_text,all_switch,appBar,btn_camera,category_scroll_view,content,divider,fade_mask,iv_sort_button,library_menu_all_icon,library_menu_all_text,library_menu_photo_icon,library_menu_photo_text,library_menu_video_icon,library_menu_video_text,mediaPickerStoryboardArea,mediaPickerStoryboardTip,mediaPickerStoryboardToolbar,media_switcher_button_row,media_tag_container,photo_switch,pickerCategoryTabs,pickerTabs,picker_area,select_album_area,sort_button,switcher_view,tabsContainer,toolbarTop,top_toolbar_back,top_toolbar_title,video_switch
+tap 85 165 --on top_toolbar_back
+shot TC-088-replay-30 --settle
+page action_bar_root,content,exo_ad_overlay,exo_content_frame,exo_overlay,exo_subtitles,fragment_container,iv_back,iv_credit,iv_duration,iv_history,iv_input_type,iv_tutorial,iv_volume,layout_credit,layout_info,layout_page,pager_templates,player_view,seek_bar_timeline,tv_credit,tv_description,tv_duration,tv_input_type,tv_name,tv_use
+tap 80 156 --on iv_back
+shot TC-088-replay-31 --settle
+page action_bar_root,content,fragment_container,image_template_card,iv_back,iv_credit,iv_history,iv_tutorial,layout_credit,recycler_template_cards,recycler_theme_shelves,text_theme_name,tv_credit
+tap 80 156 --on iv_back
+shot TC-088-replay-32 --settle
+page action_bar_root,ai_magic_recycler_view,ai_magic_title_view,card_view,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_ai_tools,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_title_view,tv_ai_magic,tv_ai_magic_title,tv_home,tv_my_artwork_title,tv_premium,tv_subtitle,tv_title,view_bottom_bg,view_bottom_divider
+lbl "My Artwork"
+shot TC-088-replay-33 --settle
+shot TC-088-replay-34 --settle
+case TC-089
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider,view_mask
+lbl "AI Magic"
+page action_bar_root,ai_magic_recycler_view,ai_magic_title_view,card_view,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_my_artwork_title_select,iv_premium,iv_sticker,layout_ai_magic,layout_ai_tools,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_title_view,tv_ai_magic,tv_ai_magic_title,tv_home,tv_my_artwork_title,tv_premium,tv_subtitle,tv_title,view_bottom_bg,view_bottom_divider
+lbl "My Artwork"
+shot TC-089-replay-1 --settle
+page action_bar_root,ai_magic_title_view,artwork_recycler_view,card_view,child_container,content,credit_icon,credit_point_textview,credit_remain_area,full_layout_container,iv_ai_magic,iv_ai_magic_title_select,iv_home,iv_media_type,iv_my_artwork_title_select,iv_premium,iv_sticker,iv_thumbnail,layout_ai_magic,layout_container,layout_home,layout_normal,layout_premium,layout_project,layout_tabs,layout_template,my_artwork_category,my_artwork_title_view,recent_container,root_container,rv_recent,rv_result,selection_view,tv_ai_magic,tv_ai_magic_title,tv_category,tv_home,tv_my_artwork_title,tv_overlay_text,tv_premium,tv_recent,tv_view_more,view_bottom_bg,view_bottom_divider,view_mask
+tap 168 1040 --on layout_normal
+shot TC-089-replay-2 --settle
+page action_bar_root,action_container,action_pill,btnBack,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+tap 916 668 --on View
+shot TC-089-replay-3 --settle
+page action_bar_root,card_preview,content,icon_share,iv_action_add_sticker,iv_action_add_text,iv_action_edit_music,iv_action_full_edit,iv_action_save,iv_back,iv_feedback,iv_home,iv_play,iv_preview,layout_action_add_sticker,layout_action_add_text,layout_action_edit_music,layout_action_full_edit,layout_action_save,layout_quick_actions_container,layout_share_container,scroll_quick_actions,scroll_share,text_share,tv_action_add_sticker,tv_action_add_text,tv_action_edit_music,tv_action_full_edit,tv_action_save,tv_quick_actions,tv_share_to
+tap 80 156 --on iv_back
+shot TC-089-replay-4 --settle
+page action_bar_root,action_container,action_pill,btnBack,btnMultiselect,card_background,content,create_time,hint,output_length,recent_task_title,task_recycler_view,template_name,thumbnail_card,thumbnail_image,thumbnail_placeholder
+id btnBack
+shot TC-089-replay-5 --settle
+shot TC-089-replay-6 --settle

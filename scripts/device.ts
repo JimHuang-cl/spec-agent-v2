@@ -1,16 +1,26 @@
 // Minimal Appium (W3C WebDriver) client for running cases on the real QA iPhone through Appium + WebDriverAgent.
 // Usage: node scripts/device.ts <run dir> <command> [args]
-//   start [udid]              create a session (noReset) and remember it in <run dir>/.session (+ .udid, .wda-started)
+//   start [udid]              create a session (noReset) and remember it in <run dir>/.session (+ .udid, .wda-started).
+//                             WDA owned here (2026-12-21, lib/wda-own.ts): the prebuilt WDA is launched by device.ts and
+//                             Appium gets only appium:webDriverAgentUrl, so it never builds, signs or uninstalls WDA and a
+//                             failed launch keeps the phone's trust (SPEC_AGENT_V2_WDA_APPIUM=1: the old Appium launch)
 //   restart [udid] [--force]  end the session, stop this phone's xcodebuild (the WDA process) and start a fresh one,
 //                             then bring the app back to the front; run it at every segment start so one WDA never
 //                             serves many hours. A live WDA younger than 3 h is kept (the app is only brought back to
-//                             the front); --force restarts it anyway. Each restart rebuilds, re-signs and reinstalls
-//                             WDA, and a launch that fails makes Appium uninstall it, which drops the phone's trust in
-//                             the developer certificate (only the user can restore it on the phone, with the passcode;
-//                             2026-12-09 18:54), so restarts are kept to what a long-lived WDA needs.
+//                             the front); --force restarts it anyway. Under the old Appium launch a failed restart
+//                             made Appium uninstall WDA and the phone dropped its trust (2026-12-09 18:54); with WDA owned
+//                             by device.ts (below) a failed restart uninstalls nothing.
 //                             WDA stays installed: uninstalling it (useNewWDA) drops that trust too.
-//   install-wda [app path]    install the built WebDriverAgentRunner-Runner.app (newest in Xcode's DerivedData) with
-//                             devicectl and leave it installed, so the phone keeps the QA certificate it can trust
+//   install-wda [path]        install the WDA build `start` launches (or the .app / derived data folder given) with
+//                             devicectl and leave it installed, so the phone keeps a developer certificate it trusts
+// Trust anchor (2026-12-21, lib/wda-build.ts ensureAnchor): start and install-wda also install <team prefix>.TrustAnchor
+// (WDA's IntegrationApp signed by the WDA build's team, built once into DerivedData/TrustAnchor-<team>), never launched
+// or uninstalled, so the developer keeps an app on the phone when Appium uninstalls WDA after a failed launch and the
+// trust survives; status reports whether it is there.
+// WDA build (2026-12-18, lib/wda-build.ts): start, install-wda and status pick the same DerivedData/WebDriverAgent-*
+// build: SPEC_AGENT_V2_WDA_DERIVED if set, else of the builds whose certificate is not revoked or expired and whose
+// profile is live, the one whose bundle is on the phone, else the newest. An uninstallable build is refused (BLOCKER,
+// exit 75) before Appium sees it, since its failed install makes Appium uninstall the phone's WDA and lose the trust.
 //   status                    Appium status, whether the stored session is alive, how long WDA has been up and when the
 //                             newest WDA build's provisioning profile expires (a free team profile lasts 7 days)
 // WDA recovery (2026-10-27): a command that fails because WDA is gone (socket hang up, connection refused, dead
@@ -22,14 +32,17 @@
 //                             (dark or light, keyboard up or down; --anyway keeps it with the reason), to
 //                             screenshots/design/<id>.png/.xml, logged in
 //                             design/captures.jsonl with the case running (`case ID`) and the window size
-//   shot NAME                 save <run dir>/screenshots/NAME.png (device pixels)
+//   shot NAME [--settle]      save <run dir>/screenshots/NAME.png (device pixels); --settle waits first until the
+//                             screen holds still (replay lists)
 //   look NAME [NAME…] [--crop Y1-Y2] [--h PX]
 //                             one small JPEG of those screenshots side by side (cropped to rows Y1–Y2, PX high, default
 //                             900) → screenshots/look/<names>.jpg: read it in place of the full PNGs (lib/look.ts)
 //   els [filter]              visible accessible elements: type | name | label | value | x,y,w,h (points)
 //   tap X Y | hold X Y [s]    tap / long-press at points (every press is logged to taps.jsonl, see logTap); [--on A|B]
 //                             presses only when the element under the spot (type, name, label) contains A or B
-//   case ID | case -          name the case now running for the tap log (taps.jsonl), or clear it
+//   case ID | case -          name the case now running for the tap log (taps.jsonl) and the action log
+//                             (actions.jsonl: every action that succeeded, whole, with the element it hit), or clear it
+//   page ID,ID,… [--timeout s]  the screen is the page a press was done on last time (a replay flow's check)
 //                             With a design plan it also arms the automatic design captures (lib/design-watch.ts): the
 //                             page sources this script reads anyway are matched against the Design screens still to
 //                             capture, and a match is saved as `design` would (one `design: captured …` line)
@@ -73,14 +86,16 @@
 //                             「Generation failed, credits returned +60」) into <run dir>/ledger/<ID>-<time>.json and print them
 // The Appium server and WebDriverAgent are shared services: this script never stops them, and `stop` only
 // deletes the session this run created.
-import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
+import { appendFileSync, closeSync, existsSync, mkdirSync, openSync, readSync, readdirSync, readFileSync, statSync, unlinkSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
 import { configForRunDir, productValue } from './lib/feature-config.ts';
 import { look } from './lib/look.ts';
-import { BLOCKER, env, logActivity, onMatches, runRecipe, sleep, stamp, takeOn, webdriver } from './lib/device-common.ts';
-import { armWatch, saveCapture, settledCapture, stateMismatch, watchSource } from './lib/design-watch.ts';
-import { appiumServersLine } from './lib/appium-server.ts';
+import { BLOCKER, env, iosActionEl, iosPageIds, logAction, logActivity, onMatches, pageMatch, runRecipe, sleep, stamp, takeOn, webdriver, type ActionEl } from './lib/device-common.ts';
+import { armWatch, saveCapture, settledCapture, stateMismatch, waitStill, watchSource } from './lib/design-watch.ts';
+import { appiumServersLine, ensureAppium } from './lib/appium-server.ts';
+import { launchOwnedWda, stopOwnedWda, wdaLogFile, type LaunchFailure } from './lib/wda-own.ts';
+import { chooseWdaBuild, ensureAnchor, profileLine, readWdaBuild, refusedLines, type WdaChoice } from './lib/wda-build.ts';
 
 const BASE = process.env.APPIUM_URL ?? 'http://127.0.0.1:4723';
 const [runDir, cmd, ...rest] = process.argv.slice(2);
@@ -125,30 +140,38 @@ async function describe(id: string) {
   const [label, r] = await Promise.all([s('GET', `/element/${id}/attribute/label`).then(x => x.value).catch(() => ''), s('GET', `/element/${id}/rect`).then(x => x.value).catch(() => null)]);
   return `${String(label ?? '').slice(0, 120)}${r ? ` | ${r.x},${r.y},${r.width},${r.height}` : ''}`;
 }
-function blocker(why: string): never {
-  console.error(`BLOCKER (device): ${why}\nUnlock the iPhone and leave it on the home screen; if that is not enough, unplug and replug the USB cable. Then: node scripts/device.ts <run dir> restart`);
+function blocker(why: string, fix = 'Unlock the iPhone and leave it on the home screen; if that is not enough, unplug and replug the USB cable.'): never {
+  console.error(`BLOCKER (device): ${why}\n${fix} Then: node scripts/device.ts <run dir> restart`);
   process.exit(BLOCKER);
 }
-// The provisioning profile of the newest WDA build in Xcode's DerivedData: a free (personal) team profile lasts 7 days,
-// and once it expires WDA no longer launches (run-ios.md › The WDA profile lasts 7 days).
+// The WDA build device.ts launches (lib/wda-build.ts chooses it the same way for start, install-wda and status) and its
+// provisioning profile: a free (personal) team profile lasts 7 days, and once it expires WDA no longer launches
+// (run-ios.md › The WDA profile lasts 7 days).
+let wdaChoice: WdaChoice | undefined;
+const storedUdid = () => existsSync(UDID_FILE) ? readFileSync(UDID_FILE, 'utf8').trim() : env('UDID');
+function chosenWda(udid = storedUdid()): WdaChoice { return wdaChoice ??= chooseWdaBuild(udid); }
 function wdaProfileLine(): string {
   try {
-    const dd = join(process.env.HOME ?? '', 'Library/Developer/Xcode/DerivedData');
-    const app = readdirSync(dd).filter(d => d.startsWith('WebDriverAgent-'))
-      .map(d => join(dd, d, 'Build/Products/Debug-iphoneos/WebDriverAgentRunner-Runner.app')).filter(existsSync)
-      .sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
-    if (!app) return 'WDA profile: no WDA build in DerivedData';
-    const xml = execFileSync('security', ['cms', '-D', '-i', join(app, 'embedded.mobileprovision')], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });
-    const exp = /<key>ExpirationDate<\/key>\s*<date>([^<]+)<\/date>/.exec(xml)?.[1];
-    if (!exp) return 'WDA profile: expiry not readable';
-    const h = (Date.parse(exp) - Date.now()) / 3_600_000;
-    const when = new Date(exp).toLocaleString('sv-SE').slice(0, 16);
-    if (h <= 0) return `WDA profile EXPIRED ${when}: WDA will not launch; rebuild it (run-ios.md › The WDA profile lasts 7 days) before any restart`;
-    return `WDA profile expires ${when} (${h < 48 ? `${h.toFixed(1)} h` : `${(h / 24).toFixed(1)} days`})${h < 24 ? ' — WARNING: rebuild it before it runs out, between segments (run-ios.md › The WDA profile lasts 7 days)' : ''}`;
+    const c = chosenWda();
+    if (!c.build) return `WDA build: none usable (${c.why})${c.refused.length ? '\n' + refusedLines(c) : ''}`;
+    return profileLine(c.build) + (c.warn ? `\nWDA WARNING: ${c.warn}` : '');
   } catch (e) { return `WDA profile: not read (${String(e).slice(0, 80)})`; }
 }
+// A launch device.ts made itself failed: nothing was uninstalled, so the phone keeps WDA and its trust (lib/wda-own.ts).
+function ownedBlocker(f: LaunchFailure): never {
+  const log = ` (xcodebuild log: ${wdaLogFile(storedUdid() ?? '')})`;
+  switch (f.kind) {
+    case 'untrusted': blocker(`WDA cannot launch: the phone does not trust the developer certificate. ${f.detail}`, 'On the iPhone: Settings › General › VPN & Device Management › the Developer App certificate › Trust (passcode).');
+    case 'automation': blocker(`WDA cannot launch: 「Timed out while enabling automation mode」. The phone was locked or asleep, or is showing a prompt to allow UI automation.${log}`, 'Unlock the iPhone; if it asks to enable UI Automation, allow it with the passcode.');
+    case 'locked': blocker(`WDA cannot launch: the phone is locked or Xcode holds a "preparation error". ${f.detail}${log}`);
+    case 'revoked': case 'expired': blocker(`WDA cannot launch: ${f.detail}. Nothing was uninstalled.${log}`, REBUILD_FIX);
+    default: blocker(`WDA cannot launch: ${f.detail}${log}. Nothing was uninstalled from the phone.`);
+  }
+}
+const REBUILD_FIX = 'Rebuild WDA with a signing account whose certificate is valid (run-ios.md › The WDA profile lasts 7 days, the xcodebuild build-for-testing command), or set SPEC_AGENT_V2_WDA_DERIVED to a build that is. Nothing was installed or uninstalled on the phone.';
 // The last lines of the Appium server log, when APPIUM_LOG points at it (xcodebuild's own reason for code 70).
-function appiumTail() { try { const f = process.env.APPIUM_LOG; if (!f) return ''; const b = readFileSync(f); return b.subarray(Math.max(0, b.length - 200_000)).toString('utf8'); } catch { return ''; } }
+// Without APPIUM_LOG, the log of the shared server on APPIUM_URL's port (lib/appium-server.ts writes it there).
+function appiumTail() { try { const f = process.env.APPIUM_LOG ?? join(process.env.HOME ?? '', 'Library/Logs', `appium-android-${new URL(BASE).port || '4723'}.log`); if (!existsSync(f)) return ''; const size = statSync(f).size, n = Math.min(size, 200_000), b = Buffer.alloc(n), fd = openSync(f, 'r'); try { readSync(fd, b, 0, n, size - n); } finally { closeSync(fd); } return b.toString('utf8'); } catch { return ''; } }
 // Run another command without its own output (for composite commands).
 async function quiet(c: string, a: string[]) { const o = console.log; console.log = () => {}; try { return await run(c, a); } finally { console.log = o; } }
 
@@ -181,7 +204,16 @@ function elsAt(xml: string, x: number, y: number): El | undefined {
   return hits[0];
 }
 let tapSeq = 0;
+// actions.jsonl (2026-12-21), as device-android.ts keeps it: every press, gesture, text entry, wait and check that
+// succeeded, with its whole arguments, the case running, the element it hit and, for a coordinate press, the
+// identifiers on screen just before it (`page`). It is what a replay list is made from (lib/replay.ts) and what the
+// AT conversion reads first; taps.jsonl stays as the coverage proof. SPEC_AGENT_V2_NO_ACTION_LOG=1 turns it off.
+const RECORDED = new Set(['tap', 'hold', 'burst', 'id', 'lbl', 'tapif', 'drag', 'pinch', 'scrollto', 'type', 'clear', 'setval', 'hidekb',
+  'launch', 'activate', 'terminate', 'waitfor', 'expect', 'expect-not']);
+let hitEl: ActionEl | undefined, hitNote: string | undefined, prePage: string[] | undefined;
 async function logTap(cmd: string, at: { x: number; y: number } | null, el?: El, shotXml?: { png?: string }) {
+  hitEl = el ? iosActionEl(el) : undefined;
+  if (!el && at) hitNote = 'no element under the spot in the page source';
   if (process.env.TAP_LOG === '0') return;
   try {
     const t = new Date().toISOString(), n = `${stamp()}-${String(++tapSeq).padStart(2, '0')}`;
@@ -206,6 +238,7 @@ async function beforePress(x: number, y: number) {
   if (process.env.TAP_LOG === '0') { if (watching()) await pageSource().catch(() => ''); return { el: undefined, png: undefined }; }
   const [xml, png] = await Promise.all([s('GET', '/source').then(r => r.value as string).catch(() => ''), s('GET', '/screenshot').then(r => r.value as string).catch(() => undefined)]);
   if (xml && watching()) await watch(xml, png);
+  if (xml) prePage = iosPageIds(xml);
   return { el: xml ? elsAt(xml, x, y) : undefined, png };
 }
 // `--on A|B` on a coordinate press: press only when the element under the spot (type, name, label) contains A or B;
@@ -243,14 +276,17 @@ function parseEls(xml: string, filter?: string) {
 
 // One automatic WDA restart per command when WDA has gone away; start / restart / stop / status are never retried.
 async function runRecovering(c: string, a: string[]) {
-  try { return await run(c, a); }
+  const record = <T,>(r: T) => { if (RECORDED.has(c)) logAction(runDir, c, a, hitEl, hitNote, prePage); hitEl = hitNote = prePage = undefined; return r; };
+  hitEl = hitNote = prePage = undefined;
+  try { return record(await run(c, a)); }
   catch (e: any) {
+    hitEl = hitNote = prePage = undefined;
     const msg = String(e?.message ?? e);
     if (['start', 'restart', 'stop', 'status'].includes(c) || !WDA_GONE.test(msg) || !existsSync(UDID_FILE)) throw e;
     console.error(`WDA gone (${msg.slice(0, 120)}); restarting it once and retrying "${c}"`);
     logActivity(runDir, 'restart', [`(auto, after: ${msg.slice(0, 60)})`]);
     await run('restart', []);
-    return await run(c, a);
+    return record(await run(c, a));
   }
 }
 async function run(cmd: string, rest: string[]): Promise<string | void> {
@@ -258,24 +294,59 @@ switch (cmd) {
   case 'start': {
     const udid = (rest[0] && !rest[0].startsWith('--') ? rest[0] : undefined) ?? (existsSync(UDID_FILE) ? readFileSync(UDID_FILE, 'utf8').trim() : undefined) ?? env('UDID');
     if (!udid) throw new Error('Pass the device UDID (xcrun xctrace list devices) or set SPEC_AGENT_V2_UDID.');
+    // Refuse an uninstallable WDA build before Appium sees it: its failed install would make Appium uninstall the WDA
+    // that is on the phone, and the phone would drop its trust in that developer (2026-12-18, lib/wda-build.ts).
+    // The shared iOS Appium server on BASE's port (2026-12-21): started here when none answers, as device-android.ts
+    // does, so a run never stops on 「fetch failed」 because nobody had started Appium by hand.
+    await ensureAppium(BASE, { label: 'Appium (iOS)', ping: ms => call('GET', '/status', undefined, ms).then(() => true, () => false),
+      log: join(process.env.HOME ?? '', 'Library/Logs', `appium-android-${new URL(BASE).port || '4723'}.log`) });
+    const preinstalled = env('WDA_PREINSTALLED') === '1';
+    const choice = preinstalled ? undefined : chosenWda(udid);
+    if (choice && !choice.build && (choice.refused.length || env('WDA_DERIVED')))
+      blocker(`WDA not launched: ${choice.why}.\n${refusedLines(choice)}`, REBUILD_FIX);
+    const wda = choice?.build;
+    if (wda) console.error(`WDA build ${wda.dir.split('/').pop()} (${wda.bundle}, ${wda.teamName}): ${choice!.why}${choice!.warn ? `\nWDA WARNING: ${choice!.warn}` : ''}`);
+    // A second app of the same team on the phone, so an uninstall of WDA never costs the trust (2026-12-21).
+    if (wda) console.error(ensureAnchor(udid, wda));
+    // WDA owned by device.ts (2026-12-21, lib/wda-own.ts): launch the prebuilt WDA here and give Appium only its URL, so
+    // Appium never builds, signs, installs or uninstalls it. SPEC_AGENT_V2_WDA_APPIUM=1 lets Appium launch it as before.
+    if (wda?.xctestrun && !preinstalled && env('WDA_APPIUM') !== '1') {
+      const l = await launchOwnedWda(udid, wda);
+      if ('kind' in l) ownedBlocker(l);
+      let r;
+      try {
+        r = await call('POST', '/session', { capabilities: { alwaysMatch: { platformName: 'iOS', 'appium:automationName': 'XCUITest',
+          'appium:udid': udid, 'appium:noReset': true, 'appium:newCommandTimeout': 7200, 'appium:webDriverAgentUrl': l.url } } }, 300_000);
+      } catch (e) { stopOwnedWda(udid); throw e; }
+      writeFileSync(SID, r.value.sessionId); writeFileSync(UDID_FILE, udid); writeFileSync(WDA_FILE, new Date().toISOString());
+      console.log('session', r.value.sessionId, `(WDA launched by device.ts at ${l.url}; Appium never uninstalls it)`);
+      console.log(wdaProfileLine());
+      break;
+    }
     const caps = { platformName: 'iOS', 'appium:automationName': 'XCUITest', 'appium:udid': udid, 'appium:noReset': true,
       'appium:newCommandTimeout': 7200, 'appium:wdaLaunchTimeout': 180000, 'appium:wdaConnectionTimeout': 180000,
       // WDA signing (the QA team's, as the AT_PDRi suite uses it); without it a rebuild fails with "requires a development team".
-      'appium:xcodeOrgId': env('WDA_TEAM') ?? 'LR55RBG94F', 'appium:xcodeSigningId': 'Apple Development',
-      'appium:updatedWDABundleId': env('WDA_BUNDLE') ?? 'com.cyberlinkqa1-4.WebDriverAgentRunner',
+      // The chosen prebuilt build's own team and bundle, so Appium launches and looks for the WDA that is installed.
+      'appium:xcodeOrgId': env('WDA_TEAM') ?? wda?.team ?? 'LR55RBG94F', 'appium:xcodeSigningId': 'Apple Development',
+      'appium:updatedWDABundleId': env('WDA_BUNDLE') ?? wda?.bundle ?? 'com.cyberlinkqa1-4.WebDriverAgentRunner',
       'appium:showXcodeLog': true,
       // lets xcodebuild renew the 7-day team profile through the account signed in to Xcode instead of failing on it
       'appium:allowProvisioningUpdates': true,
       // SPEC_AGENT_V2_WDA_PREINSTALLED=1 launches the WDA already on the phone through devicectl (no xcodebuild, never uninstalled),
       // but on iOS 26.2 with this WDA build it never listened on 8100 (10/27), so xcodebuild stays the default. Appium
       // uninstalls WDA after a failed xcodebuild launch; then `install-wda` and the user trusts the certificate again.
-      ...(env('WDA_PREINSTALLED') === '1' ? { 'appium:usePreinstalledWDA': true } : {}) };
+      ...(preinstalled ? { 'appium:usePreinstalledWDA': true } : {}),
+      // Since Xcode 27 the WDA project's own deployment target (12.0) no longer builds, so Appium's own build fails with
+      // code 65 (2026-12-14). When the run-ios.md rebuild (IPHONEOS_DEPLOYMENT_TARGET=15.0) is in its derived data,
+      // launch that build (test-without-building) instead of letting Appium build it again. lib/wda-build.ts picks it.
+      ...(wda ? { 'appium:usePrebuiltWDA': true, 'appium:derivedDataPath': wda.dir } : {}) };
     let r;
     try { r = await call('POST', '/session', { capabilities: { alwaysMatch: caps } }, 900_000); }
     catch (e: any) {
       const m = String(e?.message ?? e) + appiumTail();
       if (/not (been explicitly )?trusted/i.test(m)) blocker('WDA cannot launch: the phone does not trust the developer certificate (after a failed launch Appium uninstalls WDA, and removing the last app of that developer drops the trust). On the iPhone: Settings › General › VPN & Device Management › the Developer App certificate › Trust, and enter the passcode. ' + wdaProfileLine());
       if (LOCKED.test(m)) blocker('WDA cannot launch (xcodebuild code 70): the phone is locked, or Xcode still holds a "preparation error" from an earlier lock.');
+      if (/0xe8008018|-402620392|identity used to sign the executable is no longer valid/i.test(m)) blocker('WDA could not be installed: the phone says the identity that signed it is no longer valid (its certificate was revoked, usually by another Mac signing in to Xcode with the same Apple ID). Appium has uninstalled the WDA on the phone, so the next WDA needs the phone to trust its developer once. ' + wdaProfileLine(), REBUILD_FIX.replace(' Nothing was installed or uninstalled on the phone.', ''));
       if (/xcodebuild failed with code 6\d/.test(m)) blocker('WDA cannot launch (xcodebuild code 65): usually the phone no longer trusts the developer certificate (Settings › General › VPN & Device Management › Developer App › Trust), or the phone is locked. Set APPIUM_LOG to the Appium server log to see which.');
       throw e;
     }
@@ -285,12 +356,20 @@ switch (cmd) {
     break;
   }
   case 'install-wda': {
-    const udid = existsSync(UDID_FILE) ? readFileSync(UDID_FILE, 'utf8').trim() : env('UDID');
-    const dd = join(process.env.HOME ?? '', 'Library/Developer/Xcode/DerivedData');
-    const app = rest[0] ?? readdirSync(dd).filter(d => d.startsWith('WebDriverAgent-'))
-      .map(d => join(dd, d, 'Build/Products/Debug-iphoneos/WebDriverAgentRunner-Runner.app')).filter(existsSync)
-      .sort((a, b) => statSync(b).mtimeMs - statSync(a).mtimeMs)[0];
-    if (!app) throw new Error('No built WebDriverAgentRunner-Runner.app in DerivedData; pass its path');
+    const udid = storedUdid();
+    // The same build `start` launches (lib/wda-build.ts); a path names an .app or a derived data folder instead.
+    let app: string | undefined;
+    if (rest[0]) {
+      const b = rest[0].endsWith('.app') ? undefined : readWdaBuild(rest[0]);
+      if (b?.problem) blocker(`WDA not installed: ${rest[0]}: ${b.problem}.`, REBUILD_FIX);
+      app = b?.app ?? rest[0];
+    } else {
+      const c = chosenWda(udid);
+      if (!c.build) blocker(`WDA not installed: ${c.why}.\n${refusedLines(c)}`, REBUILD_FIX);
+      app = c.build.app;
+      console.log(`WDA build ${c.build.dir.split('/').pop()} (${c.build.bundle}, ${c.build.teamName}): ${c.why}`);
+    }
+    if (!app || !existsSync(app)) throw new Error(`No WebDriverAgentRunner-Runner.app at ${app}`);
     // devicectl wants its own device identifier; map the UDID through `devicectl list devices`.
     let dev = udid ?? '';
     try {
@@ -300,6 +379,7 @@ switch (cmd) {
       if (d) dev = d.identifier;
     } catch {}
     execFileSync('xcrun', ['devicectl', 'device', 'install', 'app', '--device', dev, app], { stdio: 'inherit' });
+    { const b = rest[0] ? readWdaBuild(rest[0].replace(/\/Build\/Products\/.*$/, '')) : chosenWda(udid).build; if (b) console.log(ensureAnchor(dev, b)); }
     console.log(`installed ${app} — if the phone asks, trust the Developer App certificate (Settings › General › VPN & Device Management)`);
     break;
   }
@@ -329,6 +409,7 @@ switch (cmd) {
     if (existsSync(SID)) { try { await s('GET', '/window/rect'); console.log('session alive', sid()); } catch (e) { console.log('session not alive:', String(e).slice(0, 200)); } }
     if (existsSync(WDA_FILE)) { const h = (Date.now() - Date.parse(readFileSync(WDA_FILE, 'utf8'))) / 3_600_000; console.log(`WDA started ${h.toFixed(1)} h ago${h > 3 ? ' — run `restart` at the next segment start' : ''}`); }
     console.log(wdaProfileLine());
+    { const b = chosenWda().build; if (b) console.log(ensureAnchor(storedUdid(), b, { checkOnly: true })); }
     break;
   }
   case 'design': {
@@ -350,6 +431,8 @@ switch (cmd) {
   case 'shot': {
     const dir = join(runDir, 'screenshots'); mkdirSync(dir, { recursive: true });
     const p = join(dir, `${rest[0]}.png`);
+    if (rest.includes('--settle') && !(await waitStill(async () => (await s('GET', '/source')).value).catch(() => true)))
+      console.log('(the screen kept changing: this screenshot may show it moving)');
     writeFileSync(p, Buffer.from((await s('GET', '/screenshot')).value, 'base64'));
     console.log(p);
     return p;
@@ -383,8 +466,12 @@ switch (cmd) {
     for (let i = 0; i < n; i++) acts.push({ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 40 }, { type: 'pointerUp', button: 0 }, { type: 'pause', duration: 90 });
     const b = await beforePress(x, y); await pointer(acts); await logTap('burst', { x, y }, b.el, b); console.log('burst', n, x, y); break;
   }
-  case 'hold': { const { args: r, on } = takeOn(rest); const [x, y] = [+r[0], +r[1]]; const b = await guardedPress(x, y, on);
-    await mobile('touchAndHold', { x, y, duration: +(r[2] ?? 1.5) }); await logTap('hold', { x, y }, b.el, b); console.log('held'); break; }
+  case 'hold': { const { args: r, on } = takeOn(rest); const [x, y] = [+r[0], +r[1]];
+    // Seconds, at most 30 (2026-12-21): `hold x y 2000` held for 33 min and kept WDA busy; a restart then risks the trust.
+    const dur = +(r[2] ?? 1.5);
+    if (!(dur > 0 && dur <= 30)) throw new Error(`hold duration is in seconds (0–30), got ${r[2]}: did you mean ${dur >= 100 ? dur / 1000 : dur}?`);
+    const b = await guardedPress(x, y, on);
+    await mobile('touchAndHold', { x, y, duration: dur }); await logTap('hold', { x, y }, b.el, b); console.log('held'); break; }
   case 'case': {
     // case <ID>: the case now running, so the tap log names it; `case -` clears it
     if (!rest[0] || rest[0] === '-') { try { unlinkSync(join(runDir, '.case')); } catch {} console.log('case cleared'); }
@@ -567,11 +654,24 @@ switch (cmd) {
     if (cmd === 'expect-not' && hit) throw new Error(`expect-not: "${hit}" is visible`);
     console.log(`${cmd} ok${hit ? `: ${hit}` : ''}`); return;
   }
+  case 'page': {
+    // page <id,id,…> [--timeout s]: the screen is the page an action was done on last time (a replay flow's check
+    // before each press, lib/replay.ts); waits up to 6 s for it, then fails and nothing after it is pressed.
+    const ti = rest.indexOf('--timeout'), limit = ti >= 0 ? Number(rest[ti + 1]) || 6 : 6, want = (rest[0] ?? '').split(',').filter(Boolean);
+    let m = pageMatch(want, []);
+    for (const end = Date.now() + limit * 1000; ;) {
+      m = pageMatch(want, iosPageIds((await s('GET', '/source')).value));
+      if (m.ok || Date.now() >= end) break; await sleep(0.5);
+    }
+    if (!m.ok) throw new Error(`a page the last run did not have here: ${m.missing.length} of its ${want.length} ids are missing (${m.missing.slice(0, 8).join(', ')}${m.missing.length > 8 ? ', …' : ''}); `
+      + `on screen now and not then: ${m.extra.slice(0, 12).join(', ') || 'nothing'}${m.extra.length > 12 ? ', …' : ''}`);
+    console.log(`page ok (${want.length - m.missing.length}/${want.length} ids)`); return;
+  }
   case 'tapif': {
     // tapif TEXT: tap the visible element whose name or label is exactly TEXT (else contains it); skip if absent.
     const t = rest.join(' ');
     const e = (await visibleIds(exactPred(t)))[0] ?? await visibleContaining(t);
-    if (!e) { console.log(`not present: ${t}`); return; }
+    if (!e) { hitNote = 'not present, nothing tapped'; console.log(`not present: ${t}`); return; }
     const b = await beforeElement(e);
     await s('POST', `/element/${e}/click`, {}); await logTap('tapif', b.at, b.el, b); console.log(`tapped ${t}`); return;
   }

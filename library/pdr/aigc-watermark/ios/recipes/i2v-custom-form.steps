@@ -1,0 +1,8 @@
+# i2v-custom-form.steps — fills the Image to Video › Custom form: model $1 (sheet row id suffix, e.g. Kling-O1, ViduQ2, Veo3.1, Seedance_2.0), input photo $2 (e.g. IMG_4708.JPG), the tulip prompt.
+# Starts on the Custom form scrolled to the top (the model sheet opens scrolled to the selected model: drag inside it first if the row is off screen). Ends on the form with the keyboard closed. (R4-c)
+id i2vModelDropdown.UIView.headerView
+id i2vModelSheet.UIView.row.Model_$1
+id ttvReferenceImageView_UIButton_addButton
+id mediaRoom.collectionViewCell.fileName="$2"
+setval itvPromptContent.UITextView.prompt The tulip slowly sways in soft morning light
+lbl Done

@@ -42,9 +42,10 @@ newest of each supersedes earlier ones.
    stay as before (「a real failure still shows the error」).
 4. **Expected behaviour.** A Solution that changes the expectation ("ux modify", "after discussion, we decided …")
    is what the build is held to: the build doing what the Solution says is OK, even where the bug's Expect Result
-   asked for more. A PM comment, a newer spec item that contradicts the Solution, or a "no need fix" note that
-   leaves the filed symptom as it was, go to the user before the verdict (list them in the run's result), not into
-   Fail or OK on the agent's own reading.
+   asked for more. A "no need fix" note changes nothing in the build: where the filed symptom is still there, the bug is
+   Fail; a "please file this part separately" note is the exception in *Not as expected = Fail*. Only when comments, a newer spec item and
+   the Solution contradict each other on what the build should do does the question go to the user before the
+   verdict (list it in the run's result).
 5. **Side effects from the impact field.** The *might impact* field names the area the change can break; check it
    on the build as part of the same journey, plus everything the Solution says it changed beyond the bug itself:
    - "only affect <room / feature>": walk that room's other actions that touch the changed code;
@@ -91,10 +92,27 @@ Then judge the build's current behaviour against the current spec:
 - The spec changed and the build does what it now says → OK, with a `Note:` naming the newer frame.
 - The build differs from the current spec too → Fail. Write `Expected Result:` from the current spec (name the frame
   or rule), not from the bug's original text, and test every stage the newer spec splits the flow into.
-- An open question decides it (RD's reading is not a PM ruling) → Hold. Tell the user which question it is.
+- An open question does not turn a build that differs into a Hold: it is Fail. Tell the user which question it is.
 
 **Does what the bug expected = pass.** When the build now does what the bug's Expect Result says, it is OK. An
 unread or newer board, a pending Figma check or an open question does not hold it: list that in the run's result and
 tell the user, since a newer spec that wants something else is a new finding, not a reason to keep this ticket open.
-Hold is only for a path not checked, or for a build that differs from the bug's Expect Result where an open question
-decides which is right.
+Hold is only for a path not checked, or for instructions that contradict each other (*RD's notes* step 4).
+
+## Not as expected = Fail
+
+User, 2026-12-17: a result that does not follow the bug's Expect Result, or any comment in the bug, is not fixed and is
+a Fail.
+
+- **Check each one.** List every item the Expect Result names and every comment that says what the build should do
+  (RD's Solution, PM's or a tester's comment), and check the build against each. One that is not met makes the bug
+  Fail, however many others are.
+- **What counts as the expectation.** A comment or Solution that changes the expected behaviour replaces that part of the
+  Expect Result (*RD's notes* step 4), and today's spec still applies (*Expected = today's spec*).
+- **What does not excuse it.** A partial fix; "cannot reproduce" when this run reproduced it; "no need fix".
+- **The exception: RD asks to split it (user, 2026-12-17).** RD's note in the bug says the part that is left is not theirs (a server
+  or CMS text, another team's) and asks for a separate ticket, and everything RD can fix is fixed and seen on the build:
+  OK. The `Note:` says what is fixed, what is left and that it goes to a separate ticket; draft that ticket in the same job
+  (dedupe first, `ebug-draft-generator`), so the part left is never untracked. Without such a request in the bug, Fail.
+- **On the form.** `Result:` says what is fixed and what still is not; `Expected Result:` names only the part not met.
+  Filing a separate ticket is the user's call, after its review page.

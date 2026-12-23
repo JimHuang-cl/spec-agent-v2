@@ -1,0 +1,8264 @@
+{
+ "ENU": {
+  "sheet": {
+   "tv_title": [
+    "What is Reel Creator?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Pick a template, add your media, and AI turns it into a reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie Shake",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Turn 4 selfies into a video that shakes from one shot to the next.",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 Photos",
+    [
+     127,
+     1986,
+     159,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     402,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Use",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Add Media",
+    [
+     161,
+     39,
+     284,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Photo",
+    [
+     429,
+     287,
+     77,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Select 4 photos (1/4)",
+    [
+     69,
+     2019,
+     406,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Next",
+    [
+     875,
+     1976,
+     147,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Select 4 photos (4/4)",
+    [
+     69,
+     2019,
+     406,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Next",
+    [
+     875,
+     1976,
+     147,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Shake",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Photos",
+    [
+     430,
+     278,
+     170,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Your media",
+    [
+     46,
+     650,
+     234,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generate",
+    [
+     353,
+     2247,
+     228,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Shake",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Photos",
+    [
+     430,
+     278,
+     170,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Your media",
+    [
+     46,
+     650,
+     234,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generate",
+    [
+     353,
+     2247,
+     228,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Paper Play",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Photos & Videos",
+    [
+     127,
+     1986,
+     295,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Use",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Select photos & videos",
+    [
+     161,
+     39,
+     603,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "All",
+    [
+     158,
+     287,
+     33,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Photo",
+    [
+     722,
+     287,
+     77,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 files · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     585,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Next",
+    [
+     875,
+     1976,
+     147,
+     138
+    ]
+   ]
+  }
+ },
+ "PTB": {
+  "sheet": {
+   "tv_title": [
+    "O que é Criador de Reel?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Escolha um modelo, adicione sua mídia e a IA transforma tudo em um reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Tremor da Selfie",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Transforme 4 selfies em um vídeo que treme de uma foto para a… Mais",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 fotos",
+    [
+     127,
+     1986,
+     126,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     369,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Usar",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Adicionar Mídia",
+    [
+     161,
+     39,
+     414,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Selecionar 4 fotos (1/4)",
+    [
+     69,
+     2019,
+     456,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Próximo",
+    [
+     803,
+     1976,
+     219,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Selecionar 4 fotos (4/4)",
+    [
+     69,
+     2019,
+     456,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Próximo",
+    [
+     803,
+     1976,
+     219,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Tremor da Selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Sua mídia",
+    [
+     46,
+     650,
+     205,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Gerar",
+    [
+     398,
+     2247,
+     138,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Tremor da Selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Sua mídia",
+    [
+     46,
+     650,
+     205,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Gerar",
+    [
+     398,
+     2247,
+     138,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Diversão em Papel",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Fotos e vídeos",
+    [
+     127,
+     1986,
+     260,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Usar",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Selecionar fotos e vídeos",
+    [
+     161,
+     39,
+     666,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Tudo",
+    [
+     142,
+     287,
+     65,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Vídeo",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 arquivos · Vídeo 05:00 / 05:00",
+    [
+     69,
+     2019,
+     671,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Próximo",
+    [
+     803,
+     1976,
+     219,
+     138
+    ]
+   ]
+  }
+ },
+ "CHT": {
+  "sheet": {
+   "tv_title": [
+    "什麼是「圖片轉短影音」？",
+    [
+     161,
+     785,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "選擇範本、加入您的媒體，AI 就會將其製作成短影音。",
+    [
+     105,
+     923,
+     871,
+     128
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "一鏡到底",
+    [
+     69,
+     1776,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "將 4 張照片串聯成一個流暢鏡頭，透過指向動作在場景間移動。",
+    [
+     69,
+     1847,
+     711,
+     120
+    ]
+   ],
+   "tv_input_type": [
+    "4 張圖片",
+    [
+     127,
+     1986,
+     152,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:10",
+    [
+     395,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "使用",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "新增媒體",
+    [
+     161,
+     39,
+     236,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "圖片",
+    [
+     439,
+     287,
+     58,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "選取 4 張圖片 (1/4)",
+    [
+     69,
+     2019,
+     368,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "下一步",
+    [
+     835,
+     1976,
+     187,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "選取 4 張圖片 (4/4)",
+    [
+     69,
+     2019,
+     368,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "下一步",
+    [
+     835,
+     1976,
+     187,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "一鏡到底",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 張圖片",
+    [
+     430,
+     278,
+     164,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "您的媒體",
+    [
+     46,
+     650,
+     184,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "生成",
+    [
+     395,
+     2247,
+     112,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "一鏡到底",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 張圖片",
+    [
+     430,
+     278,
+     164,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "您的媒體",
+    [
+     46,
+     650,
+     184,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "生成",
+    [
+     395,
+     2247,
+     112,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "年度頁面",
+    [
+     69,
+     1776,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "圖片和影片",
+    [
+     127,
+     1986,
+     200,
+     54
+    ]
+   ],
+   "tv_use": [
+    "使用",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "選取圖片和影片",
+    [
+     161,
+     39,
+     413,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "全部",
+    [
+     146,
+     287,
+     58,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "影片",
+    [
+     438,
+     287,
+     58,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "圖片",
+    [
+     731,
+     287,
+     58,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 個檔案 · 影片 05:00 / 05:00",
+    [
+     69,
+     2019,
+     612,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "下一步",
+    [
+     835,
+     1976,
+     187,
+     138
+    ]
+   ]
+  }
+ },
+ "CHS": {
+  "sheet": {
+   "tv_title": [
+    "什么是“图像转短视频”？",
+    [
+     161,
+     785,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "选择一个模板，添加您的媒体，AI 就会将其制作成短视频。",
+    [
+     105,
+     923,
+     871,
+     128
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "自拍抖动",
+    [
+     69,
+     1776,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "将 4 张自拍制作成一段在镜头切换时产生抖动效果的视频。",
+    [
+     69,
+     1847,
+     711,
+     120
+    ]
+   ],
+   "tv_input_type": [
+    "4 张照片",
+    [
+     127,
+     1986,
+     152,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     395,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "使用",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "添加媒体",
+    [
+     161,
+     39,
+     236,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "照片",
+    [
+     439,
+     287,
+     58,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "选择 4 张照片 (1/4)",
+    [
+     69,
+     2019,
+     368,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "下一步",
+    [
+     835,
+     1976,
+     187,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "选择 4 张照片 (4/4)",
+    [
+     69,
+     2019,
+     368,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "下一步",
+    [
+     835,
+     1976,
+     187,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "自拍抖动",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 张照片",
+    [
+     430,
+     278,
+     164,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "您的媒体",
+    [
+     46,
+     650,
+     184,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "生成",
+    [
+     411,
+     2247,
+     112,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "自拍抖动",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 张照片",
+    [
+     430,
+     278,
+     164,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "您的媒体",
+    [
+     46,
+     650,
+     184,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "生成",
+    [
+     411,
+     2247,
+     112,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "纸趣",
+    [
+     69,
+     1776,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "照片和视频",
+    [
+     127,
+     1986,
+     200,
+     54
+    ]
+   ],
+   "tv_use": [
+    "使用",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "选择照片和视频",
+    [
+     161,
+     39,
+     413,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "全部",
+    [
+     146,
+     287,
+     58,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "视频",
+    [
+     438,
+     287,
+     58,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "照片",
+    [
+     731,
+     287,
+     58,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 个文件 · 视频 05:00 / 05:00",
+    [
+     69,
+     2019,
+     612,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "下一步",
+    [
+     835,
+     1976,
+     187,
+     138
+    ]
+   ]
+  }
+ },
+ "MAY": {
+  "sheet": {
+   "tv_title": [
+    "Apa itu Pencipta Reel?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Pilih templat, tambah media anda dan AI akan mengubahnya menjadi reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Goncang Swafoto",
+    [
+     69,
+     1788,
+     632,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Jadikan 4 swafoto sebuah video yang bergoncang dari satu… Lagi",
+    [
+     69,
+     1859,
+     632,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 foto",
+    [
+     127,
+     1986,
+     105,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     348,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Gunakan",
+    [
+     736,
+     1921,
+     275,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Tambah media",
+    [
+     161,
+     39,
+     392,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Pilih 4 foto (1/4)",
+    [
+     69,
+     2019,
+     313,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Seterusnya",
+    [
+     750,
+     1976,
+     272,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Pilih 4 foto (4/4)",
+    [
+     69,
+     2019,
+     313,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Seterusnya",
+    [
+     750,
+     1976,
+     272,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Goncang Swafoto",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 foto",
+    [
+     430,
+     278,
+     112,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Media anda",
+    [
+     46,
+     650,
+     241,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Hasilkan",
+    [
+     359,
+     2247,
+     217,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Goncang Swafoto",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 foto",
+    [
+     430,
+     278,
+     112,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Media anda",
+    [
+     46,
+     650,
+     241,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Hasilkan",
+    [
+     359,
+     2247,
+     217,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Main Kertas",
+    [
+     69,
+     1788,
+     632,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Foto dan video",
+    [
+     127,
+     1986,
+     264,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Gunakan",
+    [
+     736,
+     1921,
+     275,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Pilih foto dan video",
+    [
+     161,
+     39,
+     508,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Semua",
+    [
+     130,
+     287,
+     89,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 fail · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     564,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Seterusnya",
+    [
+     750,
+     1976,
+     272,
+     138
+    ]
+   ]
+  }
+ },
+ "KOR": {
+  "sheet": {
+   "tv_title": [
+    "시네마 릴 크리에이터란 무엇인가요?",
+    [
+     161,
+     785,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "템플릿을 선택하고 미디어를 추가하면 AI가 릴로 만들어 드립니다.",
+    [
+     105,
+     923,
+     871,
+     128
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "셀카 흔들기",
+    [
+     69,
+     1776,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "셀카 4장으로 장면이 흔들리며 전환되는 동영상을 만드세요.",
+    [
+     69,
+     1847,
+     711,
+     120
+    ]
+   ],
+   "tv_input_type": [
+    "사진 4장",
+    [
+     127,
+     1986,
+     143,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     386,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "사용",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "미디어 추가",
+    [
+     161,
+     39,
+     285,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "사진",
+    [
+     441,
+     287,
+     54,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "사진 4장 선택 (1/4)",
+    [
+     69,
+     2019,
+     353,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "다음",
+    [
+     884,
+     1976,
+     138,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "사진 4장 선택 (4/4)",
+    [
+     69,
+     2019,
+     353,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "다음",
+    [
+     884,
+     1976,
+     138,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "셀카 흔들기",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "사진 4장",
+    [
+     430,
+     278,
+     155,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "내 미디어",
+    [
+     46,
+     650,
+     179,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "생성",
+    [
+     415,
+     2247,
+     104,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "셀카 흔들기",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "사진 4장",
+    [
+     430,
+     278,
+     155,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "내 미디어",
+    [
+     46,
+     650,
+     179,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "생성",
+    [
+     415,
+     2247,
+     104,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "페이퍼 플레이",
+    [
+     69,
+     1776,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "사진 및 동영상",
+    [
+     127,
+     1986,
+     242,
+     54
+    ]
+   ],
+   "tv_use": [
+    "사용",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "사진 및 동영상 선택",
+    [
+     161,
+     39,
+     477,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "모두",
+    [
+     148,
+     287,
+     54,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "비디오",
+    [
+     427,
+     287,
+     81,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "사진",
+    [
+     733,
+     287,
+     54,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "파일 1/40개 · 동영상 05:00 / 05:00",
+    [
+     69,
+     2019,
+     637,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "다음",
+    [
+     884,
+     1976,
+     138,
+     138
+    ]
+   ]
+  }
+ },
+ "ESP": {
+  "sheet": {
+   "tv_title": [
+    "¿Qué es Creador de Reels?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Elige una plantilla, añade tu contenido multimedia y la IA lo convierte en un reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Sacudida de selfie",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Convierte 4 selfies en un video que se sacude al pasar de una tom… Más",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 fotos",
+    [
+     127,
+     1986,
+     126,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     369,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Usar",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Agregar multimedia",
+    [
+     161,
+     39,
+     523,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Seleccionar 4 fotos (1/4)",
+    [
+     69,
+     2019,
+     479,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Siguiente",
+    [
+     786,
+     1976,
+     236,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Seleccionar 4 fotos (4/4)",
+    [
+     69,
+     2019,
+     479,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Siguiente",
+    [
+     786,
+     1976,
+     236,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Sacudida de selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Tu contenido multimedia",
+    [
+     46,
+     650,
+     514,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generar",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Sacudida de selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Tu contenido multimedia",
+    [
+     46,
+     650,
+     514,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generar",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Diversión en papel",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Fotos y videos",
+    [
+     127,
+     1986,
+     258,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Usar",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Seleccionar fotos y videos",
+    [
+     161,
+     39,
+     694,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Todos",
+    [
+     134,
+     287,
+     81,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "video",
+    [
+     433,
+     287,
+     69,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 archivos · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     669,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Siguiente",
+    [
+     786,
+     1976,
+     236,
+     138
+    ]
+   ]
+  }
+ },
+ "ESM": {
+  "sheet": {
+   "tv_title": [
+    "¿Qué es Creador de reels?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Elige una plantilla, agrega tus archivos multimedia y la IA los convierte en un reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Sacudida de selfie",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Convierte 4 selfies en un video que se sacude de una toma a la… Más",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 fotos",
+    [
+     127,
+     1986,
+     126,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     369,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Usar",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Agrega medios",
+    [
+     161,
+     39,
+     399,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Elegir 4 fotos (1/4)",
+    [
+     69,
+     2019,
+     360,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Siguiente",
+    [
+     786,
+     1976,
+     236,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Elegir 4 fotos (4/4)",
+    [
+     69,
+     2019,
+     360,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Siguiente",
+    [
+     786,
+     1976,
+     236,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Sacudida de selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Tus archivos multimedia",
+    [
+     46,
+     650,
+     507,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Genera",
+    [
+     378,
+     2247,
+     179,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Sacudida de selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Tus archivos multimedia",
+    [
+     46,
+     650,
+     507,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Genera",
+    [
+     378,
+     2247,
+     179,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Juego de Papel",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Fotos y videos",
+    [
+     127,
+     1986,
+     258,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Usar",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Elegir fotos y videos",
+    [
+     161,
+     39,
+     532,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Todo",
+    [
+     142,
+     287,
+     66,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 archivos · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     669,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Siguiente",
+    [
+     786,
+     1976,
+     236,
+     138
+    ]
+   ]
+  }
+ },
+ "FRA": {
+  "sheet": {
+   "tv_title": [
+    "Qu'est-ce que le Créateur de Reels ?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Choisissez un modèle, ajoutez vos médias et l'IA les transforme en Reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie Secoué",
+    [
+     69,
+     1788,
+     669,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Transformez 4 selfies en vidéo avec effet de secousse.",
+    [
+     69,
+     1859,
+     669,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 photos",
+    [
+     127,
+     1986,
+     156,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     399,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Utiliser",
+    [
+     773,
+     1921,
+     238,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Ajouter un média",
+    [
+     161,
+     39,
+     452,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Photo",
+    [
+     429,
+     287,
+     77,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Sélectionner 4 photos (1/4)",
+    [
+     69,
+     2019,
+     527,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Suivant",
+    [
+     822,
+     1976,
+     200,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Sélectionner 4 photos (4/4)",
+    [
+     69,
+     2019,
+     527,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Suivant",
+    [
+     822,
+     1976,
+     200,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Secoué",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 photos",
+    [
+     430,
+     278,
+     167,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Vos médias",
+    [
+     46,
+     650,
+     242,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Générer",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Secoué",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 photos",
+    [
+     430,
+     278,
+     167,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Vos médias",
+    [
+     46,
+     650,
+     242,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Générer",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Jeu de papier",
+    [
+     69,
+     1788,
+     669,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Photos et vidéos",
+    [
+     127,
+     1986,
+     298,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Utiliser",
+    [
+     773,
+     1921,
+     238,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Sélectionner des photos et des vidéos",
+    [
+     161,
+     39,
+     919,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Tous",
+    [
+     143,
+     287,
+     64,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Vidéo",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Photo",
+    [
+     722,
+     287,
+     77,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 fichiers · Vidéo 05:00 / 05:00",
+    [
+     69,
+     2019,
+     647,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Suivant",
+    [
+     822,
+     1976,
+     200,
+     138
+    ]
+   ]
+  }
+ },
+ "ITA": {
+  "sheet": {
+   "tv_title": [
+    "Cos'è il Creatore di Reel?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Scegli un modello, aggiungi i tuoi contenuti e l'AI li trasforma in un reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie in Movimento",
+    [
+     69,
+     1788,
+     622,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Trasforma 4 selfie in un video che trema passando da u… Altro",
+    [
+     69,
+     1859,
+     622,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 Foto",
+    [
+     127,
+     1986,
+     113,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     356,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Utilizzare",
+    [
+     726,
+     1921,
+     285,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Aggiungi media",
+    [
+     161,
+     39,
+     412,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Seleziona 4 foto (1/4)",
+    [
+     69,
+     2019,
+     417,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Avanti",
+    [
+     845,
+     1976,
+     177,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Seleziona 4 foto (4/4)",
+    [
+     69,
+     2019,
+     417,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Avanti",
+    [
+     845,
+     1976,
+     177,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie in Movimento",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Foto",
+    [
+     430,
+     278,
+     121,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "I tuoi contenuti",
+    [
+     46,
+     650,
+     309,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Genera",
+    [
+     378,
+     2247,
+     179,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie in Movimento",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Foto",
+    [
+     430,
+     278,
+     121,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "I tuoi contenuti",
+    [
+     46,
+     650,
+     309,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Genera",
+    [
+     378,
+     2247,
+     179,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Gioco di Carta",
+    [
+     69,
+     1788,
+     622,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Foto e Video",
+    [
+     127,
+     1986,
+     224,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Utilizzare",
+    [
+     726,
+     1921,
+     285,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Seleziona foto e video",
+    [
+     161,
+     39,
+     584,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Tutto",
+    [
+     141,
+     287,
+     67,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 file · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     563,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Avanti",
+    [
+     845,
+     1976,
+     177,
+     138
+    ]
+   ]
+  }
+ },
+ "RUS": {
+  "sheet": {
+   "tv_title": [
+    "Что такое Создатель рилсов?",
+    [
+     161,
+     743,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Выберите шаблон, добавьте свои файлы мультимедиа, и ИИ превратит их в рилс.",
+    [
+     105,
+     881,
+     871,
+     170
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Встряхивание Селфи",
+    [
+     69,
+     1788,
+     507,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Создайте видео из 4 селфи с эффек… Больше",
+    [
+     69,
+     1859,
+     507,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 фото",
+    [
+     127,
+     1986,
+     125,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     368,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Использовать",
+    [
+     611,
+     1921,
+     400,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Добавить медиа",
+    [
+     161,
+     39,
+     465,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Фото",
+    [
+     433,
+     287,
+     70,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Выберите 4 фото (1/4)",
+    [
+     69,
+     2019,
+     452,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Далее",
+    [
+     838,
+     1976,
+     184,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Выберите 4 фото (4/4)",
+    [
+     69,
+     2019,
+     452,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Далее",
+    [
+     838,
+     1976,
+     184,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Встряхивание Селфи",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 фото",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Ваши файлы мультимедиа",
+    [
+     46,
+     650,
+     582,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Сгенерировать",
+    [
+     268,
+     2247,
+     399,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Встряхивание Селфи",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 фото",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Ваши файлы мультимедиа",
+    [
+     46,
+     650,
+     582,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Сгенерировать",
+    [
+     268,
+     2247,
+     399,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Бумажная Игра",
+    [
+     69,
+     1788,
+     507,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Фото и видео",
+    [
+     127,
+     1986,
+     252,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Использовать",
+    [
+     611,
+     1921,
+     400,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Выберите фото и видео",
+    [
+     161,
+     39,
+     660,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Все",
+    [
+     151,
+     287,
+     48,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Видео",
+    [
+     425,
+     287,
+     85,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Фото",
+    [
+     725,
+     287,
+     70,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Файлы: 1/40 · Видео: 05:00 / 05:00",
+    [
+     69,
+     2019,
+     682,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Далее",
+    [
+     838,
+     1976,
+     184,
+     138
+    ]
+   ]
+  }
+ },
+ "NLD": {
+  "sheet": {
+   "tv_title": [
+    "Wat is Reelmaker?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Kies een sjabloon, voeg je media toe en AI maakt er een reel van.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfietrilling",
+    [
+     69,
+     1788,
+     604,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Maak van 4 selfies een video die van de ene opname… Meer",
+    [
+     69,
+     1859,
+     604,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 foto's",
+    [
+     127,
+     1986,
+     129,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     372,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Gebruiken",
+    [
+     708,
+     1921,
+     303,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Media toevoegen",
+    [
+     161,
+     39,
+     455,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Selecteer 4 foto's (1/4)",
+    [
+     69,
+     2019,
+     438,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Volgende",
+    [
+     784,
+     1976,
+     238,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Selecteer 4 foto's (4/4)",
+    [
+     69,
+     2019,
+     438,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Volgende",
+    [
+     784,
+     1976,
+     238,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfietrilling",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 foto's",
+    [
+     430,
+     278,
+     137,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Je media",
+    [
+     46,
+     650,
+     190,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Genereren",
+    [
+     338,
+     2247,
+     259,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfietrilling",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 foto's",
+    [
+     430,
+     278,
+     137,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Je media",
+    [
+     46,
+     650,
+     190,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Genereren",
+    [
+     338,
+     2247,
+     259,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Papieren Spel",
+    [
+     69,
+     1788,
+     604,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Foto's en video's",
+    [
+     127,
+     1986,
+     287,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Gebruiken",
+    [
+     708,
+     1921,
+     303,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Selecteer foto's en video's",
+    [
+     161,
+     39,
+     678,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Alle",
+    [
+     151,
+     287,
+     48,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 bestanden · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     707,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Volgende",
+    [
+     784,
+     1976,
+     238,
+     138
+    ]
+   ]
+  }
+ },
+ "THA": {
+  "sheet": {
+   "tv_title": [
+    "เครื่องสร้างรีล คืออะไร?",
+    [
+     161,
+     789,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "เลือกแม่แบบ เพิ่มสื่อของคุณ แล้ว AI จะเปลี่ยนให้เป็นรีล",
+    [
+     105,
+     927,
+     871,
+     124
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "เซลฟี่สั่น",
+    [
+     69,
+     1779,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "เปลี่ยน 4 ภาพเซลฟีให้เป็นวิดีโอที่สลับช็อตด้วยเอฟเฟกต์สั่น",
+    [
+     69,
+     1850,
+     711,
+     117
+    ]
+   ],
+   "tv_input_type": [
+    "ภาพถ่าย 4 ภาพ",
+    [
+     127,
+     1986,
+     258,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     501,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "ใช้",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "เพิ่มสื่อ",
+    [
+     161,
+     39,
+     166,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "ภาพถ่าย",
+    [
+     416,
+     287,
+     104,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "เลือกภาพถ่าย 4 ภาพ (1/4)",
+    [
+     69,
+     2019,
+     479,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "ถัดไป",
+    [
+     860,
+     1976,
+     162,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "เลือกภาพถ่าย 4 ภาพ (4/4)",
+    [
+     69,
+     2019,
+     479,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "ถัดไป",
+    [
+     860,
+     1976,
+     162,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "เซลฟี่สั่น",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "ภาพถ่าย 4 ภาพ",
+    [
+     430,
+     278,
+     280,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "สื่อของคุณ",
+    [
+     46,
+     650,
+     209,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "สร้าง",
+    [
+     409,
+     2247,
+     117,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "เซลฟี่สั่น",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "ภาพถ่าย 4 ภาพ",
+    [
+     430,
+     278,
+     280,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "สื่อของคุณ",
+    [
+     46,
+     650,
+     209,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "สร้าง",
+    [
+     409,
+     2247,
+     117,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "เล่นกระดาษ",
+    [
+     69,
+     1779,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "ภาพถ่ายและวิดีโอ",
+    [
+     127,
+     1986,
+     298,
+     54
+    ]
+   ],
+   "tv_use": [
+    "ใช้",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "เลือกภาพถ่ายและวิดีโอ",
+    [
+     161,
+     39,
+     566,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "ทั้งหมด",
+    [
+     130,
+     287,
+     89,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "วิดีโอ",
+    [
+     436,
+     287,
+     63,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "ภาพถ่าย",
+    [
+     708,
+     287,
+     104,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 ไฟล์ · วิดีโอ 05:00 / 05:00",
+    [
+     69,
+     2019,
+     568,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "ถัดไป",
+    [
+     860,
+     1976,
+     162,
+     138
+    ]
+   ]
+  }
+ },
+ "HIN": {
+  "sheet": {
+   "tv_title": [
+    "रील क्रिएटर क्या है?",
+    [
+     161,
+     789,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "एक टेम्पलेट चुनें, अपना मीडिया जोड़ें, और AI उसे रील में बदल देता है.",
+    [
+     105,
+     927,
+     871,
+     124
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "सेल्फी कंपन",
+    [
+     69,
+     1780,
+     630,
+     71
+    ]
+   ],
+   "tv_description": [
+    "4 सेल्फियाँ ऐसे वीडियो में बदलें जिसमें एक शॉट से दूसरे शॉट में जाते स… अधिक",
+    [
+     69,
+     1851,
+     630,
+     116
+    ]
+   ],
+   "tv_input_type": [
+    "4 फ़ोटो",
+    [
+     127,
+     1986,
+     103,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     346,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "उपयोग करें",
+    [
+     734,
+     1921,
+     277,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "मीडिया जोड़ें",
+    [
+     161,
+     39,
+     265,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "फ़ोटो",
+    [
+     441,
+     287,
+     53,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "4 फ़ोटो चुनें (1/4)",
+    [
+     69,
+     2019,
+     281,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "अगला",
+    [
+     867,
+     1976,
+     155,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "4 फ़ोटो चुनें (4/4)",
+    [
+     69,
+     2019,
+     281,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "अगला",
+    [
+     867,
+     1976,
+     155,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "सेल्फी कंपन",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 फ़ोटो",
+    [
+     430,
+     278,
+     115,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "आपका मीडिया",
+    [
+     46,
+     650,
+     253,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "जनरेट करें",
+    [
+     363,
+     2247,
+     208,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "सेल्फी कंपन",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 फ़ोटो",
+    [
+     430,
+     278,
+     115,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "आपका मीडिया",
+    [
+     46,
+     650,
+     253,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "जनरेट करें",
+    [
+     363,
+     2247,
+     208,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "कागज़ी खेल",
+    [
+     69,
+     1780,
+     630,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "फ़ोटो और वीडियो",
+    [
+     127,
+     1986,
+     246,
+     54
+    ]
+   ],
+   "tv_use": [
+    "उपयोग करें",
+    [
+     734,
+     1921,
+     277,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "फ़ोटो और वीडियो चुनें",
+    [
+     161,
+     39,
+     464,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "सभी",
+    [
+     151,
+     287,
+     48,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "वीडियो",
+    [
+     430,
+     287,
+     74,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "फ़ोटो",
+    [
+     734,
+     287,
+     53,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 फ़ाइलें · वीडियो 05:00 / 05:00",
+    [
+     69,
+     2019,
+     598,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "अगला",
+    [
+     867,
+     1976,
+     155,
+     138
+    ]
+   ]
+  }
+ },
+ "VIT": {
+  "sheet": {
+   "tv_title": [
+    "Trình tạo reel là gì?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Chọn một mẫu, thêm phương tiện của bạn và AI sẽ biến chúng thành một reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Lắc nhịp selfie",
+    [
+     69,
+     1788,
+     644,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Biến 4 bức ảnh selfie thành video chuyển cảnh rung lắc đầy… Thêm",
+    [
+     69,
+     1859,
+     644,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 ảnh",
+    [
+     127,
+     1986,
+     98,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     341,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Sử dụng",
+    [
+     748,
+     1921,
+     263,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Thêm Tệp",
+    [
+     161,
+     39,
+     266,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Ảnh",
+    [
+     442,
+     287,
+     51,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Chọn 4 ảnh (1/4)",
+    [
+     69,
+     2019,
+     325,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Tiếp",
+    [
+     881,
+     1976,
+     141,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Chọn 4 ảnh (4/4)",
+    [
+     69,
+     2019,
+     325,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Tiếp",
+    [
+     881,
+     1976,
+     141,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Lắc nhịp selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 ảnh",
+    [
+     430,
+     278,
+     106,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Phương tiện của bạn",
+    [
+     46,
+     650,
+     425,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Tạo",
+    [
+     421,
+     2247,
+     93,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Lắc nhịp selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 ảnh",
+    [
+     430,
+     278,
+     106,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Phương tiện của bạn",
+    [
+     46,
+     650,
+     425,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Tạo",
+    [
+     421,
+     2247,
+     93,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Cắt dán giấy",
+    [
+     69,
+     1788,
+     644,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Ảnh và video",
+    [
+     127,
+     1986,
+     227,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Sử dụng",
+    [
+     748,
+     1921,
+     263,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Chọn ảnh và video",
+    [
+     161,
+     39,
+     484,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Tất cả",
+    [
+     135,
+     287,
+     79,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Ảnh",
+    [
+     735,
+     287,
+     51,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 tệp · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     567,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Tiếp",
+    [
+     881,
+     1976,
+     141,
+     138
+    ]
+   ]
+  }
+ },
+ "JPN": {
+  "sheet": {
+   "tv_title": [
+    "AI ショート動画作成とは?",
+    [
+     161,
+     743,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "テンプレートを選んでメディアを追加するだけで、AI がショート動画を自動作成します。",
+    [
+     105,
+     881,
+     871,
+     170
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "ワンショットフロー",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "指さしの動きでシーンを切り替え、4枚の写真をスムーズにつな… その他",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "画像 4 枚",
+    [
+     127,
+     1986,
+     162,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:10",
+    [
+     405,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "使用",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "メディアの追加",
+    [
+     161,
+     39,
+     413,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "画像",
+    [
+     439,
+     287,
+     58,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "画像を 4 枚選択 (1/4)",
+    [
+     69,
+     2019,
+     411,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "次へ",
+    [
+     878,
+     1976,
+     144,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "画像を 4 枚選択 (4/4)",
+    [
+     69,
+     2019,
+     411,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "次へ",
+    [
+     878,
+     1976,
+     144,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "ワンショットフロー",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "画像 4 枚",
+    [
+     430,
+     278,
+     175,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "メディア",
+    [
+     46,
+     650,
+     184,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "生成",
+    [
+     395,
+     2247,
+     112,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "ワンショットフロー",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "画像 4 枚",
+    [
+     430,
+     278,
+     175,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "メディア",
+    [
+     46,
+     650,
+     184,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "生成",
+    [
+     395,
+     2247,
+     112,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "1年のアルバム",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "画像と動画",
+    [
+     127,
+     1986,
+     200,
+     54
+    ]
+   ],
+   "tv_use": [
+    "使用",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "画像と動画を選択",
+    [
+     161,
+     39,
+     472,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "すべて",
+    [
+     131,
+     287,
+     87,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "動画",
+    [
+     438,
+     287,
+     58,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "画像",
+    [
+     731,
+     287,
+     58,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "ファイル 1/40 · 動画 05:00/05:00",
+    [
+     69,
+     2019,
+     633,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "次へ",
+    [
+     878,
+     1976,
+     144,
+     138
+    ]
+   ]
+  }
+ },
+ "DEU": {
+  "sheet": {
+   "tv_title": [
+    "Was ist Reel-Creator?",
+    [
+     161,
+     743,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Wählen Sie eine Vorlage, fügen Sie Ihre Medien hinzu, und die KI macht daraus ein Reel.",
+    [
+     105,
+     881,
+     871,
+     170
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie-Wackeln",
+    [
+     69,
+     1788,
+     620,
+     71
+    ]
+   ],
+   "tv_description": [
+    "4 Selfies zu einem Video mit wackelnden Szenen verbinden.",
+    [
+     69,
+     1859,
+     620,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 Fotos",
+    [
+     127,
+     1986,
+     134,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     377,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Benutzen",
+    [
+     724,
+     1921,
+     287,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Medien hinzufügen",
+    [
+     161,
+     39,
+     508,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Fotos",
+    [
+     431,
+     287,
+     74,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "4 Fotos auswählen (1/4)",
+    [
+     69,
+     2019,
+     468,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Weiter",
+    [
+     841,
+     1976,
+     181,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "4 Fotos auswählen (4/4)",
+    [
+     69,
+     2019,
+     468,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Weiter",
+    [
+     841,
+     1976,
+     181,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie-Wackeln",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Fotos",
+    [
+     430,
+     278,
+     143,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Ihre Medien",
+    [
+     46,
+     650,
+     245,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generieren",
+    [
+     330,
+     2247,
+     274,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie-Wackeln",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Fotos",
+    [
+     430,
+     278,
+     143,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Ihre Medien",
+    [
+     46,
+     650,
+     245,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generieren",
+    [
+     330,
+     2247,
+     274,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Papierspaß",
+    [
+     69,
+     1788,
+     620,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Fotos & Videos",
+    [
+     127,
+     1986,
+     270,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Benutzen",
+    [
+     724,
+     1921,
+     287,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Fotos & Videos auswählen",
+    [
+     161,
+     39,
+     696,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Alle",
+    [
+     151,
+     287,
+     48,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Fotos",
+    [
+     723,
+     287,
+     74,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 Dateien · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     651,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Weiter",
+    [
+     841,
+     1976,
+     181,
+     138
+    ]
+   ]
+  }
+ },
+ "ARA": {
+  "sheet": {
+   "tv_title": [
+    "ما هو منشئ الريل؟",
+    [
+     161,
+     789,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "اختر قالباً وأضف وسائطك، ويحوّلها الذكاء الاصطناعي إلى ريل.",
+    [
+     105,
+     927,
+     871,
+     124
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "اهتزاز السيلفي",
+    [
+     69,
+     1779,
+     682,
+     71
+    ]
+   ],
+   "tv_description": [
+    "حوّل 4 صور سيلفي إلى فيديو يهتز من لقطة إلى أخرى.",
+    [
+     69,
+     1850,
+     682,
+     117
+    ]
+   ],
+   "tv_input_type": [
+    "صور: ٤",
+    [
+     127,
+     1986,
+     100,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     343,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "استخدم",
+    [
+     786,
+     1921,
+     225,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "أضف وسائط",
+    [
+     161,
+     39,
+     267,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "صورة",
+    [
+     438,
+     284,
+     60,
+     39
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "اختر ٤ من الصور (١/٤)",
+    [
+     69,
+     2019,
+     345,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "التالي",
+    [
+     879,
+     1976,
+     143,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "اختر ٤ من الصور (٤/٤)",
+    [
+     69,
+     2019,
+     349,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "التالي",
+    [
+     879,
+     1976,
+     143,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "اهتزاز السيلفي",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "صور: ٤",
+    [
+     430,
+     278,
+     108,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "وسائطك",
+    [
+     46,
+     650,
+     140,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "٤/٤",
+    [
+     980,
+     653,
+     54,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "توليد",
+    [
+     417,
+     2247,
+     100,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "اهتزاز السيلفي",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "صور: ٤",
+    [
+     430,
+     278,
+     108,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "وسائطك",
+    [
+     46,
+     650,
+     140,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "٣/٤",
+    [
+     977,
+     653,
+     57,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "توليد",
+    [
+     417,
+     2247,
+     100,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "مرح الورق",
+    [
+     69,
+     1779,
+     682,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "صور وفيديوهات",
+    [
+     127,
+     1986,
+     238,
+     54
+    ]
+   ],
+   "tv_use": [
+    "استخدم",
+    [
+     786,
+     1921,
+     225,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "اختر الصور ومقاطع الفيديو",
+    [
+     161,
+     39,
+     571,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "الكل",
+    [
+     153,
+     284,
+     43,
+     39
+    ]
+   ],
+   "library_menu_video_text": [
+    "فيديو",
+    [
+     437,
+     284,
+     60,
+     39
+    ]
+   ],
+   "library_menu_photo_text": [
+    "صورة",
+    [
+     730,
+     284,
+     60,
+     39
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "الملفات: ١/٤٠ · الفيديو: 05:00 / 05:00",
+    [
+     69,
+     2019,
+     605,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "التالي",
+    [
+     879,
+     1976,
+     143,
+     138
+    ]
+   ]
+  }
+ },
+ "TRK": {
+  "sheet": {
+   "tv_title": [
+    "Reel Oluşturucu nedir?",
+    [
+     161,
+     743,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Bir şablon seçin, medyanızı ekleyin; yapay zekâ bunları bir reel videosuna dönüştürsün.",
+    [
+     105,
+     881,
+     871,
+     170
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Özçekim Sarsıntısı",
+    [
+     69,
+     1788,
+     673,
+     71
+    ]
+   ],
+   "tv_description": [
+    "4 selfie'yi çekimden çekime sallanan bir videoya dönüştürün.",
+    [
+     69,
+     1859,
+     673,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 resim",
+    [
+     127,
+     1986,
+     133,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     376,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Uygula",
+    [
+     777,
+     1921,
+     234,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Medya ekle",
+    [
+     161,
+     39,
+     303,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Resim",
+    [
+     428,
+     287,
+     80,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "4 resim seç (1/4)",
+    [
+     69,
+     2019,
+     329,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "İleri",
+    [
+     894,
+     1976,
+     128,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "4 resim seç (4/4)",
+    [
+     69,
+     2019,
+     329,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "İleri",
+    [
+     894,
+     1976,
+     128,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Özçekim Sarsıntısı",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 resim",
+    [
+     430,
+     278,
+     143,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Medyanız",
+    [
+     46,
+     650,
+     200,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Oluştur",
+    [
+     376,
+     2247,
+     183,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Özçekim Sarsıntısı",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 resim",
+    [
+     430,
+     278,
+     143,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Medyanız",
+    [
+     46,
+     650,
+     200,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Oluştur",
+    [
+     376,
+     2247,
+     183,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Kağıt Oyunu",
+    [
+     69,
+     1788,
+     673,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Resim ve video",
+    [
+     127,
+     1986,
+     268,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Uygula",
+    [
+     777,
+     1921,
+     234,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Resim ve video seç",
+    [
+     161,
+     39,
+     506,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Tümü",
+    [
+     138,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Resim",
+    [
+     720,
+     287,
+     80,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 dosya · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     620,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "İleri",
+    [
+     894,
+     1976,
+     128,
+     138
+    ]
+   ]
+  }
+ },
+ "FAR": {
+  "sheet": {
+   "tv_title": [
+    "سازنده ریل چیست؟",
+    [
+     161,
+     789,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "یک قالب انتخاب کنید، رسانه‌های خود را اضافه کنید و AI آن را به یک ریل تبدیل می‌کند.",
+    [
+     105,
+     927,
+     871,
+     124
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "لرزش سلفی",
+    [
+     69,
+     1779,
+     689,
+     71
+    ]
+   ],
+   "tv_description": [
+    "۴ سلفی را به ویدیویی تبدیل کنید که از یک نما به نمای بعدی می‌لرزد.",
+    [
+     69,
+     1850,
+     689,
+     117
+    ]
+   ],
+   "tv_input_type": [
+    "۴ عکس",
+    [
+     127,
+     1986,
+     108,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     351,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "استفاده",
+    [
+     793,
+     1921,
+     218,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "افزودن رسانه",
+    [
+     161,
+     39,
+     283,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "عکس",
+    [
+     439,
+     284,
+     57,
+     39
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "انتخاب ۴ عکس (۱/۴)",
+    [
+     69,
+     2019,
+     332,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "بعدی",
+    [
+     887,
+     1976,
+     135,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "انتخاب ۴ عکس (۴/۴)",
+    [
+     69,
+     2019,
+     338,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "بعدی",
+    [
+     887,
+     1976,
+     135,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "لرزش سلفی",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "۴ عکس",
+    [
+     430,
+     278,
+     117,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "رسانه‌های شما",
+    [
+     46,
+     650,
+     228,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "۴/۴",
+    [
+     976,
+     653,
+     58,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "تولید",
+    [
+     417,
+     2247,
+     100,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "لرزش سلفی",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "۴ عکس",
+    [
+     430,
+     278,
+     117,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "رسانه‌های شما",
+    [
+     46,
+     650,
+     228,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "۳/۴",
+    [
+     975,
+     653,
+     59,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "تولید",
+    [
+     417,
+     2247,
+     100,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "بازی کاغذی",
+    [
+     69,
+     1779,
+     689,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "عکس و ویدیو",
+    [
+     127,
+     1986,
+     203,
+     54
+    ]
+   ],
+   "tv_use": [
+    "استفاده",
+    [
+     793,
+     1921,
+     218,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "انتخاب عکس‌ها و ویدیوها",
+    [
+     161,
+     39,
+     555,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "همه",
+    [
+     155,
+     284,
+     40,
+     39
+    ]
+   ],
+   "library_menu_video_text": [
+    "ویدیو",
+    [
+     436,
+     284,
+     62,
+     39
+    ]
+   ],
+   "library_menu_photo_text": [
+    "عکس",
+    [
+     732,
+     284,
+     57,
+     39
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "۱/۴۰ فایل · ویدیو 05:00 / 05:00",
+    [
+     69,
+     2019,
+     532,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "بعدی",
+    [
+     887,
+     1976,
+     135,
+     138
+    ]
+   ]
+  }
+ },
+ "HEB": {
+  "sheet": {
+   "tv_title": [
+    "מה זה יוצר רילסים?",
+    [
+     161,
+     789,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "בחרו תבנית, הוסיפו מדיה ו-AI יהפוך אותה לריל.",
+    [
+     105,
+     927,
+     871,
+     124
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "שייק לסלפי",
+    [
+     69,
+     1779,
+     691,
+     71
+    ]
+   ],
+   "tv_description": [
+    "הפוך 4 סלפי לסרטון שמטלטל בין צילום לצילום.",
+    [
+     69,
+     1850,
+     691,
+     117
+    ]
+   ],
+   "tv_input_type": [
+    "4 תמונות",
+    [
+     127,
+     1986,
+     151,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     394,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "שימוש",
+    [
+     795,
+     1921,
+     216,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "הוסף מדיה",
+    [
+     161,
+     39,
+     267,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "תמונה",
+    [
+     429,
+     284,
+     77,
+     39
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "בחירת 4 תמונות (1/4)",
+    [
+     69,
+     2019,
+     400,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "הבא",
+    [
+     884,
+     1976,
+     138,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "בחירת 4 תמונות (4/4)",
+    [
+     69,
+     2019,
+     400,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "הבא",
+    [
+     884,
+     1976,
+     138,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "שייק לסלפי",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 תמונות",
+    [
+     430,
+     278,
+     164,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "המדיה שלך",
+    [
+     46,
+     650,
+     221,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "צור",
+    [
+     429,
+     2247,
+     76,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "שייק לסלפי",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 תמונות",
+    [
+     430,
+     278,
+     164,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "המדיה שלך",
+    [
+     46,
+     650,
+     221,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "צור",
+    [
+     429,
+     2247,
+     76,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "משחק נייר",
+    [
+     69,
+     1779,
+     691,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "תמונות וסרטונים",
+    [
+     127,
+     1986,
+     274,
+     54
+    ]
+   ],
+   "tv_use": [
+    "שימוש",
+    [
+     795,
+     1921,
+     216,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "בחירת תמונות וסרטונים",
+    [
+     161,
+     39,
+     584,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "הכל",
+    [
+     151,
+     284,
+     48,
+     39
+    ]
+   ],
+   "library_menu_video_text": [
+    "וידאו",
+    [
+     438,
+     284,
+     58,
+     39
+    ]
+   ],
+   "library_menu_photo_text": [
+    "תמונה",
+    [
+     722,
+     284,
+     77,
+     39
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 קבצים · וידאו 05:00 / 05:00",
+    [
+     69,
+     2019,
+     595,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "הבא",
+    [
+     884,
+     1976,
+     138,
+     138
+    ]
+   ]
+  }
+ },
+ "SVE": {
+  "sheet": {
+   "tv_title": [
+    "Vad är Reelskapare?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Välj en mall och lägg till dina media, så förvandlar AI dem till en reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie Skakning",
+    [
+     69,
+     1788,
+     658,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Gör 4 selfies till en video som skakar från en tagning till nästa.",
+    [
+     69,
+     1859,
+     658,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 foton",
+    [
+     127,
+     1986,
+     127,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     370,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Använd",
+    [
+     762,
+     1921,
+     249,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Lägg till media",
+    [
+     161,
+     39,
+     388,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Välj 4 foton (1/4)",
+    [
+     69,
+     2019,
+     325,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Nästa",
+    [
+     851,
+     1976,
+     171,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Välj 4 foton (4/4)",
+    [
+     69,
+     2019,
+     325,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Nästa",
+    [
+     851,
+     1976,
+     171,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Skakning",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 foton",
+    [
+     430,
+     278,
+     136,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Dina media",
+    [
+     46,
+     650,
+     232,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generera",
+    [
+     353,
+     2247,
+     228,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Skakning",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 foton",
+    [
+     430,
+     278,
+     136,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Dina media",
+    [
+     46,
+     650,
+     232,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generera",
+    [
+     353,
+     2247,
+     228,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Papperslek",
+    [
+     69,
+     1788,
+     658,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Foton och videor",
+    [
+     127,
+     1986,
+     299,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Använd",
+    [
+     762,
+     1921,
+     249,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Välj foton och videor",
+    [
+     161,
+     39,
+     543,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Alla",
+    [
+     150,
+     287,
+     49,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 filer · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     578,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Nästa",
+    [
+     851,
+     1976,
+     171,
+     138
+    ]
+   ]
+  }
+ },
+ "DAN": {
+  "sheet": {
+   "tv_title": [
+    "Hvad er Reelskaber?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Vælg en skabelon, tilføj dine medier, så forvandler AI dem til en reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie Rystelse",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Lav 4 selfies om til en video, der ryster fra det ene billede til de… Mere",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 fotos",
+    [
+     127,
+     1986,
+     126,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     369,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Brug",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Tilføj Medier",
+    [
+     161,
+     39,
+     335,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Vælg 4 fotos (1/4)",
+    [
+     69,
+     2019,
+     351,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Næste",
+    [
+     838,
+     1976,
+     184,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Vælg 4 fotos (4/4)",
+    [
+     69,
+     2019,
+     351,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Næste",
+    [
+     838,
+     1976,
+     184,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Rystelse",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Dine medier",
+    [
+     46,
+     650,
+     248,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generer",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Rystelse",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 fotos",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Dine medier",
+    [
+     46,
+     650,
+     248,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generer",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Papirleg",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Fotos og videoer",
+    [
+     127,
+     1986,
+     298,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Brug",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Vælg fotos og videoer",
+    [
+     161,
+     39,
+     579,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Alle",
+    [
+     151,
+     287,
+     48,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 filer · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     578,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Næste",
+    [
+     838,
+     1976,
+     184,
+     138
+    ]
+   ]
+  }
+ },
+ "NOR": {
+  "sheet": {
+   "tv_title": [
+    "Hva er Reelskaper?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Velg en mal, legg til medier, så gjør AI dem om til en reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Selfie Rystelse",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Lag en video av 4 selfier som rister fra ett bilde til det neste.",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 bilder",
+    [
+     127,
+     1986,
+     132,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     375,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Bruk",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Legg til medier",
+    [
+     161,
+     39,
+     394,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Bilde",
+    [
+     436,
+     287,
+     63,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Velg 4 bilder (1/4)",
+    [
+     69,
+     2019,
+     343,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Neste",
+    [
+     851,
+     1976,
+     171,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Velg 4 bilder (4/4)",
+    [
+     69,
+     2019,
+     343,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Neste",
+    [
+     851,
+     1976,
+     171,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Rystelse",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 bilder",
+    [
+     430,
+     278,
+     143,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Dine medier",
+    [
+     46,
+     650,
+     248,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generer",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Selfie Rystelse",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 bilder",
+    [
+     430,
+     278,
+     143,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Dine medier",
+    [
+     46,
+     650,
+     248,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Generer",
+    [
+     368,
+     2247,
+     199,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Papirlek",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Bilder og videoer",
+    [
+     127,
+     1986,
+     299,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Bruk",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Velg bilder og videoer",
+    [
+     161,
+     39,
+     572,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Alle",
+    [
+     151,
+     287,
+     48,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Bilde",
+    [
+     729,
+     287,
+     63,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 filer · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     578,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Neste",
+    [
+     851,
+     1976,
+     171,
+     138
+    ]
+   ]
+  }
+ },
+ "UKR": {
+  "sheet": {
+   "tv_title": [
+    "Що таке Творець роликів?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Виберіть шаблон, додайте свої медіа, і AI створить із них ролик.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Селфі-тряска",
+    [
+     69,
+     1788,
+     537,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Перетворіть 4 селфі на відео з ритмічною… Ще",
+    [
+     69,
+     1859,
+     537,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 фото",
+    [
+     127,
+     1986,
+     125,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     368,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Використати",
+    [
+     641,
+     1921,
+     370,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Додати медіа",
+    [
+     161,
+     39,
+     380,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Фото",
+    [
+     433,
+     287,
+     70,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Виберіть 4 фото (1/4)",
+    [
+     69,
+     2019,
+     431,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Далі",
+    [
+     874,
+     1976,
+     148,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Виберіть 4 фото (4/4)",
+    [
+     69,
+     2019,
+     431,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Далі",
+    [
+     874,
+     1976,
+     148,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Селфі-тряска",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 фото",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Ваші медіа",
+    [
+     46,
+     650,
+     240,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Згенерувати",
+    [
+     303,
+     2247,
+     328,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Селфі-тряска",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 фото",
+    [
+     430,
+     278,
+     134,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Ваші медіа",
+    [
+     46,
+     650,
+     240,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Згенерувати",
+    [
+     303,
+     2247,
+     328,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Паперова гра",
+    [
+     69,
+     1788,
+     537,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Фото та відео",
+    [
+     127,
+     1986,
+     257,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Використати",
+    [
+     641,
+     1921,
+     370,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Виберіть фото та відео",
+    [
+     161,
+     39,
+     638,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Усі",
+    [
+     155,
+     287,
+     40,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Відео",
+    [
+     430,
+     287,
+     75,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Фото",
+    [
+     725,
+     287,
+     70,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Файли: 1/40 · Відео: 05:00 / 05:00",
+    [
+     69,
+     2019,
+     659,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Далі",
+    [
+     874,
+     1976,
+     148,
+     138
+    ]
+   ]
+  }
+ },
+ "PLK": {
+  "sheet": {
+   "tv_title": [
+    "Czym jest Kreator rolek?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Wybierz szablon, dodaj swoje multimedia, a AI zamieni je w rolkę.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Drganie Selfie",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Zamień 4 selfie w wideo, które trzęsie się przy przejściu z j… Więcej",
+    [
+     69,
+     1859,
+     711,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "Zdjęcia: 4",
+    [
+     127,
+     1986,
+     173,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     416,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Użyj",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Dodaj media",
+    [
+     161,
+     39,
+     330,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Zdjęcie",
+    [
+     422,
+     287,
+     92,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Wybierz zdjęcia: 4 (1/4)",
+    [
+     69,
+     2019,
+     448,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Dalej",
+    [
+     870,
+     1976,
+     152,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Wybierz zdjęcia: 4 (4/4)",
+    [
+     69,
+     2019,
+     448,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Dalej",
+    [
+     870,
+     1976,
+     152,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Drganie Selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "Zdjęcia: 4",
+    [
+     430,
+     278,
+     186,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Twoje multimedia",
+    [
+     46,
+     650,
+     368,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Wygeneruj",
+    [
+     335,
+     2247,
+     264,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Drganie Selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "Zdjęcia: 4",
+    [
+     430,
+     278,
+     186,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Twoje multimedia",
+    [
+     46,
+     650,
+     368,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Wygeneruj",
+    [
+     335,
+     2247,
+     264,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Papierowa Zabawa",
+    [
+     69,
+     1788,
+     711,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Zdjęcia i wideo",
+    [
+     127,
+     1986,
+     268,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Użyj",
+    [
+     815,
+     1921,
+     196,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Wybierz zdjęcia i wideo",
+    [
+     161,
+     39,
+     617,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Wszystkie",
+    [
+     110,
+     287,
+     130,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Wideo",
+    [
+     427,
+     287,
+     81,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Zdjęcie",
+    [
+     714,
+     287,
+     92,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Pliki: 1/40 · Wideo: 05:00 / 05:00",
+    [
+     69,
+     2019,
+     616,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Dalej",
+    [
+     870,
+     1976,
+     152,
+     138
+    ]
+   ]
+  }
+ },
+ "IND": {
+  "sheet": {
+   "tv_title": [
+    "Apa itu Pembuat Reel?",
+    [
+     161,
+     797,
+     758,
+     138
+    ]
+   ],
+   "tv_content": [
+    "Pilih templat, tambahkan media Anda, lalu AI akan mengubahnya menjadi reel.",
+    [
+     105,
+     935,
+     871,
+     116
+    ]
+   ]
+  },
+  "tpl": {
+   "tv_name": [
+    "Goyangan Selfie",
+    [
+     69,
+     1788,
+     632,
+     71
+    ]
+   ],
+   "tv_description": [
+    "Ubah 4 selfie menjadi video yang berguncang dari satu j… Lainnya",
+    [
+     69,
+     1859,
+     632,
+     108
+    ]
+   ],
+   "tv_input_type": [
+    "4 Foto",
+    [
+     127,
+     1986,
+     113,
+     54
+    ]
+   ],
+   "tv_duration": [
+    "0:04",
+    [
+     356,
+     1986,
+     76,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Gunakan",
+    [
+     736,
+     1921,
+     275,
+     115
+    ]
+   ]
+  },
+  "am1": {
+   "top_toolbar_title": [
+    "Tambahkan media",
+    [
+     161,
+     39,
+     488,
+     80
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     438,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "Pilih 4 foto (1/4)",
+    [
+     69,
+     2019,
+     313,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Berikutnya",
+    [
+     762,
+     1976,
+     260,
+     138
+    ]
+   ]
+  },
+  "am4": {
+   "mediaPickerStoryboardTip": [
+    "Pilih 4 foto (4/4)",
+    [
+     69,
+     2019,
+     313,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Berikutnya",
+    [
+     762,
+     1976,
+     260,
+     138
+    ]
+   ]
+  },
+  "preview": {
+   "reelCreatorPreviewTemplateName": [
+    "Goyangan Selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Foto",
+    [
+     430,
+     278,
+     121,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Media Anda",
+    [
+     46,
+     650,
+     247,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "4/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Buat",
+    [
+     410,
+     2247,
+     115,
+     76
+    ]
+   ]
+  },
+  "preview3": {
+   "reelCreatorPreviewTemplateName": [
+    "Goyangan Selfie",
+    [
+     360,
+     174,
+     674,
+     81
+    ]
+   ],
+   "reelCreatorPreviewInputTypeLabel": [
+    "4 Foto",
+    [
+     430,
+     278,
+     121,
+     58
+    ]
+   ],
+   "reelCreatorPreviewYourMediaTitle": [
+    "Media Anda",
+    [
+     46,
+     650,
+     247,
+     62
+    ]
+   ],
+   "reelCreatorPreviewCounter": [
+    "3/4",
+    [
+     968,
+     653,
+     66,
+     58
+    ]
+   ],
+   "reelCreatorPreviewGenerateLabel": [
+    "Buat",
+    [
+     410,
+     2247,
+     115,
+     76
+    ]
+   ]
+  },
+  "pvtpl": {
+   "tv_name": [
+    "Bermain Kertas",
+    [
+     69,
+     1788,
+     632,
+     71
+    ]
+   ],
+   "tv_input_type": [
+    "Foto dan Video",
+    [
+     127,
+     1986,
+     270,
+     54
+    ]
+   ],
+   "tv_use": [
+    "Gunakan",
+    [
+     736,
+     1921,
+     275,
+     115
+    ]
+   ]
+  },
+  "pvam": {
+   "top_toolbar_title": [
+    "Pilih foto dan video",
+    [
+     161,
+     39,
+     508,
+     80
+    ]
+   ],
+   "library_menu_all_text": [
+    "Semua",
+    [
+     130,
+     287,
+     89,
+     34
+    ]
+   ],
+   "library_menu_video_text": [
+    "Video",
+    [
+     431,
+     287,
+     73,
+     34
+    ]
+   ],
+   "library_menu_photo_text": [
+    "Foto",
+    [
+     731,
+     287,
+     59,
+     34
+    ]
+   ],
+   "mediaPickerStoryboardTip": [
+    "1/40 file · Video 05:00 / 05:00",
+    [
+     69,
+     2019,
+     563,
+     76
+    ]
+   ],
+   "mediaPickerStoryboardOK": [
+    "Berikutnya",
+    [
+     762,
+     1976,
+     260,
+     138
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "at": "2026-12-15T09:48:33.874Z",
+ "windows": [
+  {
+   "minutes": 10080,
+   "resetsAt": 1797659982,
+   "plan": "self_serve_business_prolite",
+   "run": {
+    "from": 1797237778104,
+    "to": 1797319388603,
+    "pctFrom": 2,
+    "pctTo": 10
+   },
+   "basis": {
+    "kind": "model",
+    "model": "gpt-6.3-astra",
+    "ticks": 8,
+    "perPoint": 2577371,
+    "median": 1956848,
+    "from": 1797213577357,
+    "to": 1797319365389
+   },
+   "rate": 3.8799226033039093e-7,
+   "rates": {
+    "gpt-6.2-astra": 0.0000010912646447715328,
+    "gpt-6.3-astra": 3.8799226033039093e-7
+   }
+  }
+ ]
+}

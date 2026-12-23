@@ -30,7 +30,11 @@ export const LINKS = ['cases', 'progress', 'results', 'coverage', 'design', 'at'
 /** When a step is for (user, 2026-12-08: the tab tells a reader the tasks to plan or do now): `now` = can start today;
  *  `plan` = to be scheduled, done by the date in `by` (YYYY-MM-DD). Summaries saved before then have no `when`: now. */
 export const WHEN = ['now', 'plan'] as const;
-export type Step = { do: T; why?: T; who: typeof WHO[number]; when?: typeof WHEN[number]; by?: string; feature?: string; link?: typeof LINKS[number] };
+/** `owner` (user, 2026-12-16: a step names who does it, 「Reel Creator: Ethan / Allen」): the person or people, by the
+ *  name the team uses; `who` stays the kind of work it waits on. `gm` (same day: the tab holds what blocks the GM and
+ *  must be handled first): true when the version cannot reach its GM with the step undone. Summaries saved before
+ *  then have neither: the page shows the role, and the Do now / Plan groups. */
+export type Step = { do: T; why?: T; who: typeof WHO[number]; owner?: string; gm?: boolean; when?: typeof WHEN[number]; by?: string; feature?: string; link?: typeof LINKS[number] };
 export type Summary = {
   product: string; platform: string; written_at: string; by: string; fingerprint: string; facts: Facts;
   /** ids of the readers' comments on this computer when it was saved: the ones it was written with in view */
@@ -49,30 +53,89 @@ export type TableFacts = {
   last_run: string; tested_on: string; running: boolean; drafts: number; questions_open: number; answers_to_apply: number; notes_open: number;
   bugs: Pair; design_bugs: Pair; mui_bugs: Pair; mui: 'due' | 'run' | 'none'; design: 'due' | 'none' | { screens: number; differs: number; unreviewed: number };
   at: 'waiting' | 'to-confirm' | 'not-capable'; blocked_why: { n: number; why: string }[];
+  /** who tests this table on this platform: the names given by hand (feature.json › owners › <platform>;
+   *  `summary.ts … owner`), else the people who filed its eBugs. The names a step about it carries; empty when the
+   *  table has neither. Not part of the fingerprint. */
+  owners?: string[];
 };
 export type VersionFacts = { version: string; gm: string; stage: 'next' | 'later' | 'past' | 'none'; ongoing: boolean; days_to_gm?: number; uncovered_items: string[];
   /** roadmap items with no table that the team skips: tested by hand, filed by hand (lib/skipped.ts). Not work for the agent, never in `uncovered_items`. */
   skipped_items?: string[]; tables: TableFacts[] };
 export type AtTableFacts = {
-  feature: string; title: string; version: string; state: 'in-at' | 'to-confirm'; linked: boolean; error: string;
+  feature: string; title: string; version: string; state: 'in-at' | 'to-confirm'; linked: boolean; error: string; owners?: string[];
   build: number; build_on: string; tests: number; pass: number; fail: number; skip: number; bugs_open: number;
   checklist: { steps: number; todo: number; cases_chosen: number; left_out: number; not_ready: number } | null;
   agentic_fail: number; failures: { test: string; step: string; msg: string; bugs: string[] }[];
 };
 export type Facts = {
   product: string; product_name: string; platform: string; today?: string;
+  /** who takes a QA step no table's owner covers (user, 2026-12-22): product.json › qa_owner › <platform>. Not in the fingerprint. */
+  qa_owner?: string;
   versions: VersionFacts[];
-  at: { tables: AtTableFacts[]; suite: { name: string; build: number; build_on: string; version: string; tests: number; pass: number; fail: number; skip: number; launch: { name: string; tests: number; pass: number; fail: number; blocked: number; skip: number }; worst: { folder: string; fail: number; tests: number }[] } | null; candidates: { feature: string; title: string; version: string; cases: number; fail: number; blocked: number }[] };
+  /** `results_owner` (user, 2026-12-17): who looks after the AT code's run results of this product on this platform
+   *  (product.json › at › results_owner › <platform>); an AT step about what the runs show is theirs. Not in the fingerprint. */
+  at: { results_owner?: string; tables: AtTableFacts[]; suite: { name: string; build: number; build_on: string; version: string; tests: number; pass: number; fail: number; skip: number; launch: { name: string; tests: number; pass: number; fail: number; blocked: number; skip: number }; worst: { folder: string; fail: number; tests: number }[] } | null; candidates: { feature: string; title: string; version: string; cases: number; fail: number; blocked: number; owners?: string[] }[] };
 };
 
 const verKey = (v: string) => v.split('.').map(n => n.padStart(6, '0')).join('.');
 const json = (file: string) => { try { return JSON.parse(readFileSync(file, 'utf8')); } catch { return null; } };
 const memo = new Map<string, { key: string; value: unknown }>();
+// (kept per file, not per reader: `read` must return the same thing for every caller, so pick a platform's part outside it)
 function byFile<V>(file: string, read: () => V): V | null {
   let st; try { st = statSync(file); } catch { return null; }
   const key = `${st.mtimeMs}|${st.size}`, was = memo.get(file);
   if (was?.key === key) return was.value as V;
   const value = read(); memo.set(file, { key, value }); return value;
+}
+
+/** The name the team uses for an eCL login: library/people.json › names where it has one (「ALLENCW_CHEN」: 「Allen」),
+ *  else the login's first part (「ETHAN_HSU」 → 「Ethan」). */
+export function personName(login: string): string {
+  const file = join(LIBRARY, 'people.json'), named = byFile(file, () => json(file)?.names)?.[login.toUpperCase()];
+  const first = login.split(/[_.\s]/)[0] ?? '';
+  return text(named, 30) || (first ? first[0].toUpperCase() + first.slice(1).toLowerCase() : '');
+}
+/** Who filed the table's eBugs (user, 2026-12-16: the eBug filing of a run says who owns the table): the Creator of
+ *  every ticket in its batches' filed_bugcodes.json, the one with the most tickets first. */
+export function filersOf(feature: string, platform: string): string[] {
+  const dir = join(tableDir(feature, platform), 'ebugs'), n = new Map<string, number>();
+  let batches: string[] = []; try { batches = readdirSync(dir).sort(); } catch { return []; }
+  for (const b of batches) { const file = join(dir, b, 'filed_bugcodes.json'), who = byFile(file, () => { const j = json(file);
+      return [...(j?.bugs ?? []), ...(j?.meta?.later_filings ?? [])].filter((x: any) => x?.bugcode).map((x: any) => String(x.creator || j?.meta?.creator || '').trim()).filter(Boolean); }) ?? [];
+    for (const w of who) n.set(w, (n.get(w) ?? 0) + 1); }
+  return [...new Set([...n].sort((a, b) => b[1] - a[1]).map(([login]) => personName(login)).filter(Boolean))].slice(0, 4);
+}
+/** Who tests a table on one platform, and how that is known: the names given by hand (feature.json › owners ›
+ *  <platform>; they win), else the people who filed its eBugs, else nobody yet. */
+export function ownersFrom(feature: string, platform: string): { names: string[]; from: 'named' | 'filed' | 'none' } {
+  const file = join(LIBRARY, feature, 'feature.json'), o = byFile(file, () => json(file))?.owners?.[platform];
+  const named = Array.isArray(o) ? o.map(n => text(n, 30)).filter(Boolean) : [];
+  if (named.length) return { names: named, from: 'named' };
+  const filed = filersOf(feature, platform); return { names: filed, from: filed.length ? 'filed' : 'none' };
+}
+export const ownersOf = (feature: string, platform: string): string[] => ownersFrom(feature, platform).names;
+/** Name who tests a table on one platform (kept in git, in the feature's feature.json); no names clears it. */
+export function setOwners(feature: string, platform: string, names: string[]): string[] {
+  if (!/^[a-z0-9-]+\/[a-z0-9-]+$/.test(feature) || !PLATFORMS.includes(platform) || !existsSync(tableDir(feature, platform))) throw new Error(`No table ${feature} on ${platform}`);
+  const file = join(LIBRARY, feature, 'feature.json'), cur = json(file) ?? {}, clean = [...new Set(names.map(n => text(n, 30)).filter(Boolean))].slice(0, 6);
+  const owners = { ...(cur.owners ?? {}) }; if (clean.length) owners[platform] = clean; else delete owners[platform];
+  const { owners: _was, ...rest } = cur; writeJson(file, { ...rest, ...(Object.keys(owners).length ? { owners } : {}) });
+  return clean;
+}
+
+/** Who takes the QA steps of a product on one platform that no table's owner covers (user, 2026-12-22): product.json ›
+ *  qa_owner › <platform>; '' when the product names nobody, and the step then says 「QA」. */
+export function qaOwner(product: string, platform: string): string {
+  const file = join(LIBRARY, product, 'product.json');
+  return text(byFile(file, () => json(file))?.qa_owner?.[platform], 30);
+}
+
+/** Who looks after the AT code's run results of a product on one platform (user, 2026-12-17: a To do step about the
+ *  code's running results, many fails and skips, goes to that product and platform's AT owner): product.json › at ›
+ *  results_owner › <platform>; '' when the product names nobody. */
+export function atResultsOwner(product: string, platform: string): string {
+  const file = join(LIBRARY, product, 'product.json');
+  return text(byFile(file, () => json(file))?.at?.results_owner?.[platform], 30);
 }
 
 /** Why the table's cases are blocked: each case at its newest result, the blocked ones grouped by the first sentence
@@ -112,7 +175,7 @@ export function summaryFacts(product: string, platform: string, products: any[] 
       questions_open: p.waiting?.questions ?? 0, answers_to_apply: p.waiting?.answers ?? 0, notes_open: p.waiting?.notes ?? 0,
       bugs: p.bugs.fn, design_bugs: p.bugs.ui, mui_bugs: p.bugs.mui, mui: p.mui?.due ? 'due' : p.mui ? 'run' : 'none',
       design: p.design?.due ? 'due' : p.design ? { screens: p.design.screens, differs: p.design.differs, unreviewed: p.design.unreviewed } : 'none',
-      at: awaiting(p) ? 'to-confirm' : p.at?.state === 'na' ? 'not-capable' : 'waiting', blocked_why: l.blocked ? blockedWhy(f.id, platform) : [] };
+      at: awaiting(p) ? 'to-confirm' : p.at?.state === 'na' ? 'not-capable' : 'waiting', blocked_why: l.blocked ? blockedWhy(f.id, platform) : [], owners: ownersOf(f.id, platform) };
   };
   // Versions under way (user, 2026-12-07): those still before their GM (or not on the roadmap yet) that have a table
   // or at least a draft, and the next GM whatever it holds. A version past its GM is done here, and a later one with
@@ -136,13 +199,19 @@ export function summaryFacts(product: string, platform: string, products: any[] 
 
   const atTables = tables.filter(x => isAt(x.p) || awaiting(x.p)).map(({ f, p }): AtTableFacts => {
     const r = p.at_result, c = p.conversion, tests = atReading(f.id, platform)?.tests?.items ?? [];
-    return { feature: f.id, title: f.title, version: p.app || '', state: isAt(p) ? 'in-at' : 'to-confirm', linked: !!p.at_job, error: r ? '' : String(p.at_error ?? ''),
+    return { feature: f.id, title: f.title, version: p.app || '', owners: ownersOf(f.id, platform), state: isAt(p) ? 'in-at' : 'to-confirm', linked: !!p.at_job, error: r ? '' : String(p.at_error ?? ''),
       build: r?.build ?? 0, build_on: r?.when?.slice(0, 10) ?? '', tests: r?.total ?? 0, pass: r?.pass ?? 0, fail: r?.fail ?? 0, skip: r?.skip ?? 0, bugs_open: p.at_bugs?.open ?? 0,
       checklist: c ? { steps: c.steps ?? 0, todo: c.code?.todo ?? 0, cases_chosen: c.cases?.chosen ?? 0, left_out: c.cases?.left_out ?? 0, not_ready: c.cases?.not_ready ?? 0 } : null,
       agentic_fail: p.latest?.fail ?? 0,
       failures: tests.filter(t => t.s === 'F').slice(0, 8).map(t => ({ test: `${t.c}::${t.n}`, step: String(t.d ?? '').slice(0, 140), msg: String(t.msg ?? '').split('\n')[0].slice(0, 160), bugs: t.bugs ?? [] })) };
   }).sort((a, b) => a.title.localeCompare(b.title));
-  const su = (pr.at_suites ?? []).find((x: any) => x.platform === platform && x.result), sr = su?.result;
+  // several suites of one job (its Allure suites, each a line of its own) are one suite here: their figures added up
+  const sus = (pr.at_suites ?? []).filter((x: any) => x.platform === platform && x.result);
+  const su = sus.length > 1 ? (() => { const add = (k: string, of = (x: any) => x.result) => sus.reduce((a: number, x: any) => a + (of(x)?.[k] ?? 0), 0), all = (x: any) => x.result.launch_all ?? x.result;
+    return { name: sus.map((x: any) => x.name).join(' + '), result: { ...sus[0].result, total: add('total'), pass: add('pass'), fail: add('fail'), skip: add('skip'), blocked: add('blocked'),
+      launch_all: { total: add('total', all), pass: add('pass', all), fail: add('fail', all), skip: add('skip', all), blocked: add('blocked', all) },
+      folders: Object.assign({}, ...sus.map((x: any) => x.result.folders ?? {})), excluded: sus.flatMap((x: any) => x.result.excluded ?? []) } }; })() : sus[0];
+  const sr = su?.result;
   const suite = sr ? { name: su.name, build: sr.build, build_on: sr.when?.slice(0, 10) ?? '', version: sr.version ?? '', tests: sr.total, pass: sr.pass, fail: sr.fail, skip: sr.skip,
     // `tests`…`skip` are the suite's own tests (the converted tables' folders left out: they are `tables`); `launch` is the
     // whole launch, converted tables included, the 「Total」 ReportPortal shows (user, 2026-12-07)
@@ -151,8 +220,9 @@ export function summaryFacts(product: string, platform: string, products: any[] 
   // ready for its conversion: every case run, nothing going, still 「Waiting」
   // (a table of a version past its GM is still a candidate: AT is where it goes next)
   const candidates = agentic.filter(({ p }) => !p.at && !p.conversion && (p.cases ?? 0) > 0 && p.ran_cases >= p.cases && !p.last?.live)
-    .map(({ f, p }) => ({ feature: f.id, title: f.title, version: p.app || '', cases: p.cases, fail: p.latest?.fail ?? 0, blocked: p.latest?.blocked ?? 0 })).sort((a, b) => a.title.localeCompare(b.title));
-  return { product, product_name: pr.name, platform, today, versions, at: { tables: atTables, suite, candidates } };
+    .map(({ f, p }) => ({ feature: f.id, title: f.title, version: p.app || '', owners: ownersOf(f.id, platform), cases: p.cases, fail: p.latest?.fail ?? 0, blocked: p.latest?.blocked ?? 0 })).sort((a, b) => a.title.localeCompare(b.title));
+  const resultsOwner = atResultsOwner(product, platform), qa = qaOwner(product, platform);
+  return { product, product_name: pr.name, platform, today, ...(qa ? { qa_owner: qa } : {}), versions, at: { ...(resultsOwner ? { results_owner: resultsOwner } : {}), tables: atTables, suite, candidates } };
 }
 
 /** The facts without what moves by the calendar alone (today, the days left), hashed: a summary is out of date when
@@ -244,7 +314,9 @@ const both = (v: any, what: string, max: number): T => {
   if (!t.en || !t.zh) throw new Error(`${what}: needs both "en" and "zh"`);
   return t;
 };
-export const checkSteps = (list: unknown, what: string, features: Set<string>, today = taipeiToday()): Step[] => {
+/** `strict` (a draft being saved, 2026-12-16): every step names its `owner`, and a version's step says whether it
+ *  blocks the GM (`gm`; the AT side has no GM). */
+export const checkSteps = (list: unknown, what: string, features: Set<string>, today = taipeiToday(), strict: false | 'version' | 'at' = false): Step[] => {
   if (!Array.isArray(list)) throw new Error(`${what}: "next" must be a list`);
   if (list.length > 12) throw new Error(`${what}: at most 12 steps (${list.length}); keep the ones that matter next`);
   return list.map((s: any, i): Step => {
@@ -256,7 +328,12 @@ export const checkSteps = (list: unknown, what: string, features: Set<string>, t
     if (s.when === 'now' && s.by != null) throw new Error(`${at}: a "now" step has no "by"; a step with a date to meet is "plan"`);
     if (s.when === 'plan' && (!/^\d{4}-\d\d-\d\d$/.test(String(s.by ?? '')) || isNaN(Date.parse(s.by)))) throw new Error(`${at}: a "plan" step needs "by", the date it must be done by (YYYY-MM-DD)`);
     if (s.when === 'plan' && s.by < today) throw new Error(`${at}: "by" ${s.by} is already past; a step that is late is "now"`);
-    return { do: both(s.do, `${at} "do"`, 400), ...(s.why ? { why: both(s.why, `${at} "why"`, 500) } : {}), who: s.who, when: s.when, ...(s.when === 'plan' ? { by: s.by } : {}), ...(s.feature ? { feature: s.feature } : {}), ...(s.link ? { link: s.link } : {}) };
+    const owner = text(s.owner, 60);
+    if (strict && !owner) throw new Error(`${at}: "owner" is missing: the person or people who do it, by name (the table's "owners" in the facts; the PM, RD or designer the files name); the team's name only when the files name nobody`);
+    if (s.gm != null && typeof s.gm !== 'boolean') throw new Error(`${at}: "gm" is true (the version cannot reach its GM with this undone) or false`);
+    if (strict === 'version' && s.gm == null) throw new Error(`${at}: "gm" is missing: true when the version cannot reach its GM with this undone, false when it can wait`);
+    if (strict === 'at' && s.gm != null) throw new Error(`${at}: an AT step has no "gm" (the AT side is not tied to a version)`);
+    return { do: both(s.do, `${at} "do"`, 400), ...(s.why ? { why: both(s.why, `${at} "why"`, 500) } : {}), who: s.who, ...(owner ? { owner } : {}), ...(s.gm != null ? { gm: s.gm } : {}), when: s.when, ...(s.when === 'plan' ? { by: s.by } : {}), ...(s.feature ? { feature: s.feature } : {}), ...(s.link ? { link: s.link } : {}) };
   });
 };
 
@@ -277,14 +354,25 @@ export function saveSummary(product: string, platform: string, draft: any, by: s
     const version = String(v?.version ?? '');
     if (!known.has(version)) throw new Error(`agentic: version "${version}" is not in the facts (${[...known].join(', ')})`);
     if (seen.has(version)) throw new Error(`agentic: version ${version} is listed twice`); seen.add(version);
-    return { version, status: both(v.status, `agentic ${version} "status"`, 900), next: checkSteps(v.next, `agentic ${version}`, features) };
+    return { version, status: both(v.status, `agentic ${version} "status"`, 900), next: checkSteps(v.next, `agentic ${version}`, features, undefined, 'version') };
   });
   const missing = facts.versions.filter(v => v.ongoing && !seen.has(v.version)).map(v => v.version);
   if (missing.length) throw new Error(`agentic: every version under way needs an entry; missing ${missing.join(', ')}`);
+  const atNext = checkSteps(draft?.at?.next, 'at', features, undefined, 'at'), ro = facts.at.results_owner;
+  // plain words and a name (user, 2026-12-22): a step for 「QA」 goes to the product's named person, and nobody outside
+  // the AT repo can read a folder code
+  const said: [string, Step[]][] = [...versions.map((v: { version: string; next: Step[] }): [string, Step[]] => [v.version, v.next]), ['at', atNext]];
+  for (const [where, list] of said) list.forEach((st, i) => {
+    if (facts.qa_owner && String(st.owner).split(/\s*[\/,、，]\s*/).some(n => n.toUpperCase() === 'QA')) throw new Error(`${where} step ${i + 1}: "owner" says QA; ${facts.qa_owner} takes the QA steps no table's owner covers on this platform ("qa_owner" in the facts)`);
+    const code = [st.do.en, st.do.zh, st.why?.en, st.why?.zh].join(' ').match(/\b\d\d_\d\d_\d\d\b/)?.[0]; if (code) throw new Error(`${where} step ${i + 1}: "${code}" is an AT folder code nobody outside the AT repo can read: say what the folder tests`);
+  });
+  // the code's run results have their own owner (user, 2026-12-17): a step that opens the AT results is theirs
+  if (ro) atNext.forEach((st, i) => { if (st.link === 'at-results' && !String(st.owner ?? '').split(/\s*[\/,、，]\s*/).some(n => n.toLowerCase() === ro.toLowerCase()))
+    throw new Error(`at step ${i + 1}: a step about the AT code's run results (failed or skipped tests of a build; it links "at-results") is owned by ${ro}, who looks after them for this product and platform ("at.results_owner" in the facts), not "${st.owner}"; when the step is not about the run results, link the page it is about`); });
   const t = readThread(product, platform);
   const s: Summary = { product, platform, written_at: new Date().toISOString(), by: text(by, 60) || 'Agent', fingerprint: fingerprint(facts), facts, comments_read: t.comments.map(c => c.id),
     agentic: { headline: both(draft.agentic.headline, 'agentic "headline"', 600), versions },
-    at: { headline: both(draft?.at?.headline, 'at "headline"', 600), next: checkSteps(draft?.at?.next, 'at', features) } };
+    at: { headline: both(draft?.at?.headline, 'at "headline"', 600), next: atNext } };
   writeJson(summaryFile(product, platform), s);
   // the request is answered, and the marks were on the steps of the summary this one replaces
   if (t.asked || t.marks_on) writeThread(product, platform, { asked: null, comments: t.comments });

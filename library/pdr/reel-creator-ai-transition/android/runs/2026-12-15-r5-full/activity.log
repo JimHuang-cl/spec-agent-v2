@@ -1,0 +1,3314 @@
+2026-12-15T03:29:26.426Z run-log carry 5
+2026-12-15T03:30:16.042Z restart 
+2026-12-15T03:30:23.008Z logcat start
+2026-12-15T03:30:23.418Z build 
+2026-12-15T03:30:26.428Z shot start.png
+2026-12-15T03:30:27.683Z texts 
+2026-12-15T03:30:44.821Z launch --lang en-US
+2026-12-15T03:30:52.139Z texts 
+2026-12-15T03:30:52.778Z shot a-start
+2026-12-15T03:30:58.875Z case TC-004
+2026-12-15T03:30:59.020Z lbl Reel Creator
+2026-12-15T03:31:03.139Z shot TC-004-1
+2026-12-15T03:31:04.612Z texts 
+2026-12-15T03:30:23.187Z file logs/.live
+2026-12-15T03:30:27.476Z file screenshots/start.png.png
+2026-12-15T03:30:54.096Z file screenshots/a-start.png
+2026-12-15T03:31:04.432Z file screenshots/TC-004-1.png
+2026-12-15T03:31:09.570Z id iv_back
+2026-12-15T03:31:12.105Z texts 
+2026-12-15T03:31:12.741Z shot TC-004-2
+2026-12-15T03:31:14.058Z terminate 
+2026-12-15T03:31:14.843Z launch --lang en-US
+2026-12-15T03:31:22.617Z texts 
+2026-12-15T03:31:26.527Z lbl Reel Creator
+2026-12-15T03:31:30.852Z shot TC-004-4
+2026-12-15T03:31:32.292Z texts 
+2026-12-15T03:31:32.874Z run-log set TC-004 Pass
+2026-12-15T03:31:35.428Z case TC-005
+2026-12-15T03:31:35.570Z els 
+2026-12-15T03:31:37.969Z fingerdrag 540 1900 540 700
+2026-12-15T03:31:40.231Z shot TC-005-s1
+2026-12-15T03:31:41.536Z els text_theme_name
+2026-12-15T03:31:41.853Z fingerdrag 540 1900 540 700
+2026-12-15T03:31:43.977Z shot TC-005-s2
+2026-12-15T03:31:45.409Z els text_theme_name
+2026-12-15T03:31:45.672Z fingerdrag 540 1900 540 700
+2026-12-15T03:31:48.031Z shot TC-005-s3
+2026-12-15T03:31:49.536Z els text_theme_name
+2026-12-15T03:31:49.802Z fingerdrag 540 1900 540 700
+2026-12-15T03:31:51.993Z shot TC-005-s4
+2026-12-15T03:31:53.432Z els text_theme_name
+2026-12-15T03:32:04.470Z run-log set TC-005 Pass
+2026-12-15T03:32:07.317Z case TC-006
+2026-12-15T03:32:07.451Z els 
+2026-12-15T03:32:07.720Z shot TC-006-0
+2026-12-15T03:32:09.100Z fingerdrag 950 1750 100 1750
+2026-12-15T03:32:11.259Z fingerdrag 950 1750 100 1750
+2026-12-15T03:32:13.468Z fingerdrag 950 1750 100 1750
+2026-12-15T03:32:15.678Z shot TC-006-sport-end
+2026-12-15T03:32:17.182Z els 
+2026-12-15T03:32:20.331Z fingerdrag 100 1750 950 1750
+2026-12-15T03:32:22.589Z fingerdrag 100 1750 950 1750
+2026-12-15T03:32:24.779Z shot TC-006-sport-back
+2026-12-15T03:32:26.190Z els 
+2026-12-15T03:32:26.463Z fingerdrag 540 600 540 1900
+2026-12-15T03:32:27.673Z fingerdrag 540 600 540 1900
+2026-12-15T03:32:28.872Z fingerdrag 540 600 540 1900
+2026-12-15T03:32:30.063Z fingerdrag 540 600 540 1900
+2026-12-15T03:32:32.265Z els 
+2026-12-15T03:32:34.968Z fingerdrag 950 650 100 650
+2026-12-15T03:32:37.213Z fingerdrag 950 650 100 650
+2026-12-15T03:32:39.345Z fingerdrag 950 650 100 650
+2026-12-15T03:32:41.535Z fingerdrag 950 650 100 650
+2026-12-15T03:32:43.764Z fingerdrag 950 650 100 650
+2026-12-15T03:32:45.967Z shot TC-006-trend-end
+2026-12-15T03:32:47.311Z els 
+2026-12-15T03:32:47.612Z fingerdrag 100 650 950 650
+2026-12-15T03:32:48.789Z fingerdrag 100 650 950 650
+2026-12-15T03:32:49.949Z fingerdrag 100 650 950 650
+2026-12-15T03:32:51.139Z fingerdrag 100 650 950 650
+2026-12-15T03:32:52.296Z fingerdrag 100 650 950 650
+2026-12-15T03:32:54.492Z shot TC-006-trend-back
+2026-12-15T03:32:55.879Z els 
+2026-12-15T03:33:02.976Z run-log set TC-006 Pass
+2026-12-15T03:33:05.655Z case TC-007
+2026-12-15T03:33:05.809Z terminate 
+2026-12-15T03:33:06.634Z wifi status
+2026-12-15T03:33:06.948Z wifi off
+2026-12-15T03:33:07.612Z launch --lang en-US
+2026-12-15T03:33:16.387Z shot TC-007-launch
+2026-12-15T03:33:17.891Z texts 
+2026-12-15T03:33:20.540Z lbl Reel Creator
+2026-12-15T03:33:23.559Z shot TC-007-offline
+2026-12-15T03:33:25.096Z texts 
+2026-12-15T03:33:29.077Z wifi on
+2026-12-15T03:33:42.975Z wifi status
+2026-12-15T03:33:43.338Z shot TC-007-online
+2026-12-15T03:33:44.662Z texts 
+2026-12-15T03:33:48.540Z run-log set TC-007 Pass
+2026-12-15T03:33:50.550Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:33:50.551Z case TC-008
+2026-12-15T03:33:50.554Z launch --lang en-US
+2026-12-15T03:33:51.670Z tapif More subscription plan
+2026-12-15T03:33:52.304Z shot TC-008-replay-1 --settle
+2026-12-15T03:33:56.554Z lbl Reel Creator
+2026-12-15T03:33:57.420Z wait 2
+2026-12-15T03:33:59.456Z shot TC-008-replay-2 --settle
+2026-12-15T03:34:02.301Z id iv_tutorial
+2026-12-15T03:34:02.847Z wait 1
+2026-12-15T03:34:03.891Z shot TC-008-replay-3 --settle
+2026-12-15T03:34:06.944Z id iv_close
+2026-12-15T03:34:07.735Z wait 1
+2026-12-15T03:34:08.769Z id iv_history
+2026-12-15T03:34:09.305Z wait 2
+2026-12-15T03:34:11.348Z shot TC-008-replay-4 --settle
+2026-12-15T03:34:13.972Z id btnBack
+2026-12-15T03:34:14.715Z wait 1
+2026-12-15T03:34:15.760Z shot TC-008-replay-5 --settle
+2026-12-15T03:34:18.666Z id layout_credit
+2026-12-15T03:34:18.945Z wait 2
+2026-12-15T03:34:20.982Z shot TC-008-replay-6 --settle
+2026-12-15T03:34:23.465Z back 
+2026-12-15T03:34:23.759Z shot TC-008-replay-7 --settle
+2026-12-15T03:34:26.643Z id btn_back
+2026-12-15T03:34:31.109Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:34:31.114Z case TC-008
+2026-12-15T03:34:31.117Z launch --lang en-US
+2026-12-15T03:34:32.318Z tapif More subscription plan
+2026-12-15T03:34:32.879Z shot TC-008-replay-1 --settle
+2026-12-15T03:34:36.709Z lbl Reel Creator
+2026-12-15T03:34:37.710Z wait 2
+2026-12-15T03:34:39.752Z shot TC-008-replay-2 --settle
+2026-12-15T03:34:42.519Z id iv_tutorial
+2026-12-15T03:34:42.838Z wait 1
+2026-12-15T03:34:43.866Z shot TC-008-replay-3 --settle
+2026-12-15T03:34:46.906Z id iv_close
+2026-12-15T03:34:47.814Z wait 1
+2026-12-15T03:34:48.850Z id iv_history
+2026-12-15T03:34:49.209Z wait 2
+2026-12-15T03:34:51.244Z shot TC-008-replay-4 --settle
+2026-12-15T03:34:53.839Z id btnBack
+2026-12-15T03:34:54.558Z wait 1
+2026-12-15T03:34:55.598Z shot TC-008-replay-5 --settle
+2026-12-15T03:34:58.436Z id layout_credit
+2026-12-15T03:34:58.679Z wait 2
+2026-12-15T03:35:00.710Z shot TC-008-replay-6 --settle
+2026-12-15T03:35:03.075Z back 
+2026-12-15T03:35:03.765Z shot TC-008-replay-7 --settle
+2026-12-15T03:35:06.661Z id btn_back
+2026-12-15T03:35:18.739Z id layout_credit
+2026-12-15T03:35:21.516Z els 
+2026-12-15T03:35:27.174Z shot TC-008-credit2
+2026-12-15T03:35:28.110Z id btn_back
+2026-12-15T03:35:30.008Z shot TC-008-home-end
+2026-12-15T03:35:31.461Z texts 
+2026-12-15T03:35:31.682Z run-log set TC-008 Pass
+2026-12-15T03:35:33.678Z case TC-123
+2026-12-15T03:35:33.815Z back 
+2026-12-15T03:35:36.294Z shot TC-123
+2026-12-15T03:35:37.237Z texts 
+2026-12-15T03:35:40.250Z run-log set TC-123 Pass
+2026-12-15T03:35:40.384Z lbl Mine
+2026-12-15T03:35:45.165Z texts 
+2026-12-15T03:35:45.749Z shot mine-start
+2026-12-15T03:35:49.974Z case TC-001
+2026-12-15T03:35:50.107Z pull-logs R5-a-pre-TC-001
+2026-12-15T03:36:04.515Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:36:04.517Z launch --lang en-US
+2026-12-15T03:36:05.039Z waitfor Get Started --timeout 30
+2026-12-15T03:36:07.327Z lbl Get Started
+2026-12-15T03:36:07.532Z wait 3
+2026-12-15T03:36:10.574Z tap 540 1886
+2026-12-15T03:36:11.243Z wait 4
+2026-12-15T03:36:15.297Z id btn_close
+2026-12-15T03:36:15.872Z tapif Continue
+2026-12-15T03:36:16.513Z wait 3
+2026-12-15T03:36:19.533Z id layout_premium
+2026-12-15T03:36:20.530Z wait 3
+2026-12-15T03:36:23.567Z lbl User Sign in
+2026-12-15T03:36:24.574Z wait 4
+2026-12-15T03:36:28.623Z tap 413 1375
+2026-12-15T03:36:28.834Z wait 6
+2026-12-15T03:36:34.856Z activate 
+2026-12-15T03:36:35.124Z waitfor You're signed in --timeout 30
+2026-12-15T03:36:37.338Z lbl Continue
+2026-12-15T03:36:37.762Z waitfor qaapp.pdra@gmail.com --timeout 20
+2026-12-15T03:36:40.624Z shot signedin-mine
+2026-12-15T03:36:43.829Z lbl Home
+2026-12-15T03:36:47.975Z shot TC-001-launcher
+2026-12-15T03:36:49.192Z els 
+2026-12-15T03:36:51.686Z lbl Reel Creator
+2026-12-15T03:36:56.016Z record start
+2026-12-15T03:36:58.015Z shot TC-001-demo
+2026-12-15T03:36:59.425Z texts 
+2026-12-15T03:37:15.685Z record stop TC-002
+2026-12-15T03:37:23.065Z els 
+2026-12-15T03:37:37.011Z run-log set TC-001 Pass
+2026-12-15T03:37:41.471Z case TC-002
+2026-12-15T03:37:41.605Z id iv_close
+2026-12-15T03:37:44.730Z shot TC-002-closed
+2026-12-15T03:37:46.145Z texts 
+2026-12-15T03:37:46.375Z run-log set TC-002 Pass
+2026-12-15T03:37:54.295Z do case TC-010 ;; record start ;; tap 199 600 --on image_template_card ;; burst 916
+2026-12-15T03:37:54.297Z case TC-010
+2026-12-15T03:37:54.299Z record start
+2026-12-15T03:37:54.997Z tap 199 600 --on image_template_card
+2026-12-15T03:37:55.155Z burst 916 2064 1
+2026-12-15T03:37:55.358Z wait 4
+2026-12-15T03:37:59.569Z record stop TC-010
+2026-12-15T03:38:06.126Z shot TC-010-after
+2026-12-15T03:38:08.141Z els 
+2026-12-15T03:38:31.202Z run-log set TC-010 Pass
+2026-12-15T03:38:35.123Z case TC-003
+2026-12-15T03:38:35.258Z pull-logs R5-a-pre-TC-003
+2026-12-15T03:38:41.710Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:38:41.713Z launch --lang en-US
+2026-12-15T03:38:42.274Z waitfor Get Started --timeout 30
+2026-12-15T03:38:44.497Z lbl Get Started
+2026-12-15T03:38:44.886Z wait 3
+2026-12-15T03:38:47.918Z tap 540 1886
+2026-12-15T03:38:48.871Z wait 4
+2026-12-15T03:38:52.912Z id btn_close
+2026-12-15T03:38:53.427Z tapif Continue
+2026-12-15T03:38:53.998Z wait 3
+2026-12-15T03:38:57.022Z id layout_premium
+2026-12-15T03:38:58.271Z wait 3
+2026-12-15T03:39:01.317Z lbl User Sign in
+2026-12-15T03:39:02.039Z wait 4
+2026-12-15T03:39:06.084Z tap 413 1375
+2026-12-15T03:39:06.283Z wait 6
+2026-12-15T03:39:12.322Z activate 
+2026-12-15T03:39:12.627Z waitfor You're signed in --timeout 30
+2026-12-15T03:39:14.738Z lbl Continue
+2026-12-15T03:39:15.114Z waitfor qaapp.pdra@gmail.com --timeout 20
+2026-12-15T03:39:17.878Z shot signedin-mine
+2026-12-15T03:39:18.553Z lbl Home
+2026-12-15T03:39:22.712Z lbl Reel Creator
+2026-12-15T03:39:26.674Z shot TC-003-demo
+2026-12-15T03:39:28.274Z texts 
+2026-12-15T03:39:30.909Z tap 580 450
+2026-12-15T03:39:33.459Z shot TC-003-after
+2026-12-15T03:39:34.870Z texts 
+2026-12-15T03:39:35.119Z els 
+2026-12-15T03:39:38.822Z run-log set TC-003 Pass
+2026-12-15T03:39:38.954Z do case TC-009 ;; record start ;; tap 199 600 --on image_template_card ;; wait 5
+2026-12-15T03:39:38.955Z case TC-009
+2026-12-15T03:39:38.958Z record start
+2026-12-15T03:39:39.657Z tap 199 600 --on image_template_card
+2026-12-15T03:39:39.853Z wait 5
+2026-12-15T03:39:45.052Z record stop TC-009
+2026-12-15T03:39:51.505Z els 
+2026-12-15T03:39:59.409Z run-log set TC-009 Pass
+2026-12-15T03:40:03.097Z case TC-122
+2026-12-15T03:40:03.236Z pull-logs R5-a-pre-TC-122
+2026-12-15T03:40:08.804Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:40:08.806Z launch --lang en-US
+2026-12-15T03:40:09.473Z waitfor Get Started --timeout 30
+2026-12-15T03:40:11.629Z lbl Get Started
+2026-12-15T03:40:12.032Z wait 3
+2026-12-15T03:40:15.062Z tap 540 1886
+2026-12-15T03:40:16.114Z wait 4
+2026-12-15T03:40:20.153Z id btn_close
+2026-12-15T03:40:20.612Z tapif Continue
+2026-12-15T03:40:21.343Z wait 3
+2026-12-15T03:40:24.365Z id layout_premium
+2026-12-15T03:40:25.411Z wait 3
+2026-12-15T03:40:28.453Z lbl User Sign in
+2026-12-15T03:40:29.225Z wait 4
+2026-12-15T03:40:33.258Z tap 413 1375
+2026-12-15T03:40:33.453Z wait 6
+2026-12-15T03:40:39.521Z activate 
+2026-12-15T03:40:40.118Z waitfor You're signed in --timeout 30
+2026-12-15T03:40:42.320Z lbl Continue
+2026-12-15T03:40:42.756Z waitfor qaapp.pdra@gmail.com --timeout 20
+2026-12-15T03:40:45.722Z shot signedin-mine
+2026-12-15T03:40:46.548Z lbl Home
+2026-12-15T03:31:13.871Z file screenshots/TC-004-2.png
+2026-12-15T03:31:32.119Z file screenshots/TC-004-4.png
+2026-12-15T03:31:41.341Z file screenshots/TC-005-s1.png
+2026-12-15T03:31:45.225Z file screenshots/TC-005-s2.png
+2026-12-15T03:31:49.343Z file screenshots/TC-005-s3.png
+2026-12-15T03:31:53.239Z file screenshots/TC-005-s4.png
+2026-12-15T03:32:08.920Z file screenshots/TC-006-0.png
+2026-12-15T03:32:16.980Z file screenshots/TC-006-sport-end.png
+2026-12-15T03:32:26.011Z file screenshots/TC-006-sport-back.png
+2026-12-15T03:32:47.091Z file screenshots/TC-006-trend-end.png
+2026-12-15T03:32:55.698Z file screenshots/TC-006-trend-back.png
+2026-12-15T03:33:17.707Z file screenshots/TC-007-launch.png
+2026-12-15T03:33:24.911Z file screenshots/TC-007-offline.png
+2026-12-15T03:33:44.480Z file screenshots/TC-007-online.png
+2026-12-15T03:34:27.959Z file screenshots/do-fail-20261215-113426.png
+2026-12-15T03:34:36.707Z file screenshots/TC-008-replay-1.png
+2026-12-15T03:34:42.516Z file screenshots/TC-008-replay-2.png
+2026-12-15T03:34:46.904Z file screenshots/TC-008-replay-3.png
+2026-12-15T03:34:53.839Z file screenshots/TC-008-replay-4.png
+2026-12-15T03:34:58.436Z file screenshots/TC-008-replay-5.png
+2026-12-15T03:35:03.075Z file screenshots/TC-008-replay-6.png
+2026-12-15T03:35:06.658Z file screenshots/TC-008-replay-7.png
+2026-12-15T03:35:07.980Z file screenshots/do-fail-20261215-113506.png
+2026-12-15T03:35:27.957Z file screenshots/TC-008-credit2.png
+2026-12-15T03:35:31.283Z file screenshots/TC-008-home-end.png
+2026-12-15T03:35:37.074Z file screenshots/TC-123.png
+2026-12-15T03:35:46.266Z file screenshots/mine-start.png
+2026-12-15T03:36:02.823Z file logs/R5-a-pre-TC-001-20261215-113550
+2026-12-15T03:36:49.037Z file screenshots/TC-001-launcher.png
+2026-12-15T03:36:59.246Z file screenshots/TC-001-demo.png
+2026-12-15T03:37:45.970Z file screenshots/TC-002-closed.png
+2026-12-15T03:38:07.954Z file screenshots/TC-010-after.png
+2026-12-15T03:38:40.672Z file logs/R5-a-pre-TC-003-20261215-113835
+2026-12-15T03:39:28.081Z file screenshots/TC-003-demo.png
+2026-12-15T03:39:34.691Z file screenshots/TC-003-after.png
+2026-12-15T03:40:07.945Z file logs/R5-a-pre-TC-122-20261215-114003
+2026-12-15T03:40:46.240Z file screenshots/signedin-mine.png
+2026-12-15T03:40:50.913Z lbl Reel Creator
+2026-12-15T03:40:55.189Z shot TC-122-demo
+2026-12-15T03:40:56.836Z texts 
+2026-12-15T03:40:57.169Z back 
+2026-12-15T03:40:59.951Z shot TC-122-after
+2026-12-15T03:40:56.643Z file screenshots/TC-122-demo.png
+2026-12-15T03:41:01.373Z texts 
+2026-12-15T03:41:05.259Z run-log set TC-122 Pass
+2026-12-15T03:41:05.432Z do case TC-011 ;; record start ;; tap 199 600 --on image_template_card ;; fingerdra
+2026-12-15T03:41:05.434Z case TC-011
+2026-12-15T03:41:05.437Z record start
+2026-12-15T03:41:06.118Z tap 199 600 --on image_template_card
+2026-12-15T03:41:06.282Z fingerdrag 540 1900 540 300 6
+2026-12-15T03:41:01.191Z file screenshots/TC-122-after.png
+2026-12-15T03:41:07.442Z wait 4
+2026-12-15T03:41:11.693Z record stop TC-011
+2026-12-15T03:41:18.271Z els 
+2026-12-15T03:41:26.914Z run-log set TC-011 Pass
+2026-12-15T03:41:30.843Z do case TC-012 ;; tap 70 156 --on iv_back ;; wait 2 ;; record start ;; tap 199 600 
+2026-12-15T03:41:30.844Z case TC-012
+2026-12-15T03:41:30.847Z tap 70 156 --on iv_back
+2026-12-15T03:41:31.110Z wait 2
+2026-12-15T03:41:33.132Z record start
+2026-12-15T03:41:34.014Z tap 199 600 --on image_template_card
+2026-12-15T03:41:34.180Z wait 4
+2026-12-15T03:41:38.375Z record stop TC-012-a
+2026-12-15T03:41:44.936Z els 
+2026-12-15T03:41:45.836Z id iv_back
+2026-12-15T03:41:47.417Z terminate 
+2026-12-15T03:41:48.171Z launch --lang en-US
+2026-12-15T03:41:56.096Z texts 
+2026-12-15T03:41:58.073Z shot TC-012-promo
+2026-12-15T03:41:59.351Z back 
+2026-12-15T03:42:03.697Z texts 
+2026-12-15T03:41:59.195Z file screenshots/TC-012-promo.png
+2026-12-15T03:42:05.694Z tapif [AID]IAP_Back
+2026-12-15T03:42:06.144Z id btn_close
+2026-12-15T03:42:09.977Z texts 
+2026-12-15T03:42:13.611Z lbl Reel Creator
+2026-12-15T03:42:18.047Z do record start ;; tap 584 600 --on image_template_card ;; wait 4
+2026-12-15T03:42:18.048Z record start
+2026-12-15T03:42:18.852Z tap 584 600 --on image_template_card
+2026-12-15T03:42:19.052Z wait 4
+2026-12-15T03:42:23.256Z record stop TC-012-b
+2026-12-15T03:42:29.539Z els 
+2026-12-15T03:42:36.446Z run-log set TC-012 Pass
+2026-12-15T03:42:40.306Z case TC-013
+2026-12-15T03:42:48.501Z els 
+2026-12-15T03:42:48.819Z shot TC-013-yip
+2026-12-15T03:42:53.913Z id iv_back
+2026-12-15T03:42:56.703Z do record start ;; tap 199 600 --on image_template_card ;; wait 6
+2026-12-15T03:42:56.705Z record start
+2026-12-15T03:42:57.392Z tap 199 600 --on image_template_card
+2026-12-15T03:42:57.618Z wait 6
+2026-12-15T03:42:49.871Z file screenshots/TC-013-yip.png
+2026-12-15T03:43:03.815Z record stop TC-013b
+2026-12-15T03:43:10.306Z els 
+2026-12-15T03:43:10.860Z shot TC-013-pp
+2026-12-15T03:43:12.869Z file screenshots/TC-013-pp.png
+2026-12-15T03:43:28.101Z run-log set TC-013 Fail
+2026-12-15T03:43:27.791Z file screenshots/TC-013-open-strip.png
+2026-12-15T03:43:31.177Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:43:31.181Z case TC-014
+2026-12-15T03:43:31.187Z tap 70 156 --on iv_back
+2026-12-15T03:43:31.543Z wait 1
+2026-12-15T03:43:32.558Z shot TC-014-replay-1 --settle
+2026-12-15T03:43:35.521Z tap 208 2005 --on image_template_card
+2026-12-15T03:43:35.640Z wait 2
+2026-12-15T03:43:37.658Z shot TC-014-replay-2 --settle
+2026-12-15T03:43:35.521Z file screenshots/TC-014-replay-1.png
+2026-12-15T03:43:45.511Z shot TC-014-replay-3 --settle
+2026-12-15T03:43:45.509Z file screenshots/TC-014-replay-2.png
+2026-12-15T03:43:53.509Z els 
+2026-12-15T03:43:58.682Z run-log set TC-014 Pass
+2026-12-15T03:43:53.143Z file screenshots/TC-014-replay-3.png
+2026-12-15T03:44:01.664Z case TC-015
+2026-12-15T03:44:01.827Z record start
+2026-12-15T03:44:02.910Z fingerdrag 540 1700 540 400
+2026-12-15T03:44:05.928Z els 
+2026-12-15T03:44:06.320Z fingerdrag 540 1700 540 400
+2026-12-15T03:44:09.217Z els 
+2026-12-15T03:44:09.599Z fingerdrag 540 1700 540 400
+2026-12-15T03:44:12.587Z els 
+2026-12-15T03:44:12.947Z fingerdrag 540 1700 540 400
+2026-12-15T03:44:15.991Z els 
+2026-12-15T03:44:16.370Z fingerdrag 540 1700 540 400
+2026-12-15T03:44:19.353Z els 
+2026-12-15T03:44:19.783Z fingerdrag 540 1700 540 400
+2026-12-15T03:44:23.125Z els 
+2026-12-15T03:44:25.908Z fingerdrag 540 500 540 1800
+2026-12-15T03:44:29.178Z els 
+2026-12-15T03:44:29.620Z fingerdrag 540 500 540 1800
+2026-12-15T03:44:32.923Z els 
+2026-12-15T03:44:33.294Z fingerdrag 540 500 540 1800
+2026-12-15T03:44:36.496Z els 
+2026-12-15T03:44:36.834Z fingerdrag 540 500 540 1800
+2026-12-15T03:44:39.897Z els 
+2026-12-15T03:44:40.336Z fingerdrag 540 500 540 1800
+2026-12-15T03:44:43.400Z els 
+2026-12-15T03:44:43.754Z fingerdrag 540 500 540 1800
+2026-12-15T03:44:47.018Z els 
+2026-12-15T03:44:47.427Z record stop TC-015
+2026-12-15T03:45:01.026Z run-log set TC-015 Pass
+2026-12-15T03:45:04.289Z case TC-019
+2026-12-15T03:45:04.456Z fingerdrag 540 1700 540 400
+2026-12-15T03:45:07.144Z els 
+2026-12-15T03:45:07.529Z shot TC-019-long
+2026-12-15T03:45:09.586Z fingerdrag 540 500 540 1800
+2026-12-15T03:45:09.347Z file screenshots/TC-019-long.png
+2026-12-15T03:45:12.315Z els 
+2026-12-15T03:45:12.722Z shot TC-019-short
+2026-12-15T03:45:18.300Z run-log set TC-019 Pass
+2026-12-15T03:45:18.441Z case TC-020
+2026-12-15T03:45:18.577Z fingerdrag 540 1700 540 400
+2026-12-15T03:45:14.487Z file screenshots/TC-019-short.png
+2026-12-15T03:45:21.179Z els 
+2026-12-15T03:45:21.628Z tap 724 2024
+2026-12-15T03:45:23.206Z shot TC-020-1
+2026-12-15T03:45:25.068Z els 
+2026-12-15T03:45:26.435Z els 
+2026-12-15T03:45:30.612Z tap 540 900
+2026-12-15T03:45:32.173Z els 
+2026-12-15T03:45:34.119Z els 
+2026-12-15T03:45:34.444Z shot TC-020-2
+2026-12-15T03:45:35.707Z tap 540 900
+2026-12-15T03:45:37.772Z els 
+2026-12-15T03:45:39.219Z els 
+2026-12-15T03:45:39.663Z tap 400 1960
+2026-12-15T03:45:41.177Z els 
+2026-12-15T03:45:41.521Z shot TC-020-4
+2026-12-15T03:45:48.795Z run-log set TC-020 Pass
+2026-12-15T03:45:48.928Z case TC-021
+2026-12-15T03:45:49.063Z tap 724 2024
+2026-12-15T03:45:50.706Z els 
+2026-12-15T03:45:51.214Z fingerdrag 540 1700 540 400
+2026-12-15T03:45:53.829Z els 
+2026-12-15T03:45:54.330Z fingerdrag 540 500 540 1800
+2026-12-15T03:45:56.945Z els 
+2026-12-15T03:45:57.292Z shot TC-021
+2026-12-15T03:46:03.074Z run-log set TC-021 Pass
+2026-12-15T03:46:03.206Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:46:03.208Z case TC-125
+2026-12-15T03:46:03.211Z tap 724 2024 --on Handheld camera motion with focus shifts. One photo becomes a h… M
+2026-12-15T03:46:03.538Z shot TC-125-replay-1 --settle
+2026-12-15T03:46:11.437Z back 
+2026-12-15T03:46:11.781Z wait 1
+2026-12-15T03:46:12.797Z shot TC-125-replay-2 --settle
+2026-12-15T03:46:15.697Z shot TC-125-replay-3 --settle
+2026-12-15T03:46:18.721Z case TC-016
+2026-12-15T03:46:18.723Z tap 190 600 --on image_template_card
+2026-12-15T03:46:18.910Z wait 2
+2026-12-15T03:46:20.930Z shot TC-016-replay-1 --settle
+2026-12-15T03:46:28.923Z tap 531 1150 --on Paper Play
+2026-12-15T03:46:29.113Z shot TC-016-replay-2 --settle
+2026-12-15T03:46:33.055Z wait 1
+2026-12-15T03:46:34.068Z tap 531 1150 --on Paper Play
+2026-12-15T03:46:34.254Z shot TC-016-replay-3 --settle
+2026-12-15T03:46:42.334Z wait 1
+2026-12-15T03:46:43.354Z shot TC-016-replay-4 --settle
+2026-12-15T03:46:50.674Z shot TC-016-replay-5 --settle
+2026-12-15T03:47:07.955Z tap 531 1150
+2026-12-15T03:47:09.019Z els 
+2026-12-15T03:47:10.574Z els 
+2026-12-15T03:47:10.900Z tap 531 1150
+2026-12-15T03:47:11.717Z els 
+2026-12-15T03:47:16.507Z run-log set TC-125 Pass
+2026-12-15T03:47:16.638Z run-log set TC-016 Pass
+2026-12-15T03:47:21.930Z do case TC-017 ;; record start ;; fingerdrag 300 2164 810 2164 15 --then 270 2164 ;
+2026-12-15T03:47:21.931Z case TC-017
+2026-12-15T03:47:21.934Z record start
+2026-12-15T03:47:22.654Z fingerdrag 300 2164 810 2164 15 --then 270 2164
+2026-12-15T03:47:26.841Z wait 3
+2026-12-15T03:47:30.071Z record stop TC-017
+2026-12-15T03:47:36.969Z els 
+2026-12-15T03:47:54.139Z run-log set TC-017 Pass
+2026-12-15T03:47:57.668Z do case TC-022 ;; id iv_tutorial ;; wait 1 ;; record start
+2026-12-15T03:47:57.670Z case TC-022
+2026-12-15T03:47:57.672Z id iv_tutorial
+2026-12-15T03:47:58.167Z wait 1
+2026-12-15T03:47:59.188Z record start
+2026-12-15T03:48:14.098Z record stop TC-022
+2026-12-15T03:48:20.778Z shot TC-022-demo
+2026-12-15T03:48:22.542Z els 
+2026-12-15T03:48:22.969Z id iv_close
+2026-12-15T03:48:24.942Z els 
+2026-12-15T03:48:32.705Z run-log set TC-022 Pass
+2026-12-15T03:48:32.839Z case TC-023
+2026-12-15T03:48:32.976Z wifi off
+2026-12-15T03:48:33.794Z id iv_tutorial
+2026-12-15T03:48:34.582Z record start
+2026-12-15T03:48:46.731Z record stop TC-023
+2026-12-15T03:48:53.448Z shot TC-023-demo
+2026-12-15T03:48:55.239Z els 
+2026-12-15T03:45:24.869Z file screenshots/TC-020-1.png
+2026-12-15T03:45:35.546Z file screenshots/TC-020-2.png
+2026-12-15T03:45:43.569Z file screenshots/TC-020-4.png
+2026-12-15T03:45:58.932Z file screenshots/TC-021.png
+2026-12-15T03:46:11.437Z file screenshots/TC-125-replay-1.png
+2026-12-15T03:46:15.697Z file screenshots/TC-125-replay-2.png
+2026-12-15T03:46:18.721Z file screenshots/TC-125-replay-3.png
+2026-12-15T03:46:28.922Z file screenshots/TC-016-replay-1.png
+2026-12-15T03:46:33.055Z file screenshots/TC-016-replay-2.png
+2026-12-15T03:46:42.334Z file screenshots/TC-016-replay-3.png
+2026-12-15T03:46:50.674Z file screenshots/TC-016-replay-4.png
+2026-12-15T03:46:58.843Z file screenshots/TC-016-replay-5.png
+2026-12-15T03:48:22.348Z file screenshots/TC-022-demo.png
+2026-12-15T03:48:54.887Z file screenshots/TC-023-demo.png
+2026-12-15T03:48:56.217Z tap 540 400
+2026-12-15T03:48:57.997Z els 
+2026-12-15T03:48:58.475Z shot TC-023-after
+2026-12-15T03:49:00.963Z wifi on
+2026-12-15T03:49:00.775Z file screenshots/TC-023-after.png
+2026-12-15T03:49:10.674Z wifi status
+2026-12-15T03:49:19.499Z run-log set TC-023 Pass
+2026-12-15T03:49:19.635Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T03:49:19.636Z case TC-126
+2026-12-15T03:49:19.639Z tap 898 156 --on iv_tutorial
+2026-12-15T03:49:19.880Z wait 1
+2026-12-15T03:49:20.907Z shot TC-126-replay-1 --settle
+2026-12-15T03:49:24.050Z back 
+2026-12-15T03:49:24.554Z wait 1
+2026-12-15T03:49:24.050Z file screenshots/TC-126-replay-1.png
+2026-12-15T03:49:25.573Z shot TC-126-replay-2 --settle
+2026-12-15T03:49:33.565Z shot TC-126-replay-3 --settle
+2026-12-15T03:49:33.564Z file screenshots/TC-126-replay-2.png
+2026-12-15T03:49:41.659Z case TC-024
+2026-12-15T03:49:41.660Z shot TC-024-replay-1 --settle
+2026-12-15T03:49:41.659Z file screenshots/TC-126-replay-3.png
+2026-12-15T03:49:49.071Z tap 70 156 --on iv_back
+2026-12-15T03:49:49.258Z wait 1
+2026-12-15T03:49:50.276Z shot TC-024-replay-2 --settle
+2026-12-15T03:49:53.379Z shot TC-024-replay-3 --settle
+2026-12-15T03:49:49.071Z file screenshots/TC-024-replay-1.png
+2026-12-15T03:49:53.378Z file screenshots/TC-024-replay-2.png
+2026-12-15T03:49:56.358Z file screenshots/TC-024-replay-3.png
+2026-12-15T03:50:05.138Z run-log set TC-126 Pass
+2026-12-15T03:50:05.283Z run-log set TC-024 Pass
+2026-12-15T03:50:05.423Z do case TC-124 ;; tap 584 600 --on image_template_card ;; wait 2
+2026-12-15T03:50:05.424Z case TC-124
+2026-12-15T03:50:05.427Z tap 584 600 --on image_template_card
+2026-12-15T03:50:05.607Z wait 2
+2026-12-15T03:50:07.824Z els 
+2026-12-15T03:50:08.184Z shot TC-124-preview
+2026-12-15T03:50:09.495Z back 
+2026-12-15T03:50:12.073Z texts 
+2026-12-15T03:50:12.395Z shot TC-124-home
+2026-12-15T03:50:09.289Z file screenshots/TC-124-preview.png
+2026-12-15T03:50:13.717Z file screenshots/TC-124-home.png
+2026-12-15T03:50:17.261Z run-log set TC-124 Pass
+2026-12-15T03:50:22.935Z pull-logs R5-a
+2026-12-15T03:50:23.495Z file logs/R5-a-20261215-115022
+2026-12-15T03:50:36.099Z run-log set TC-013 Fail
+2026-12-15T03:50:44.923Z run-log set TC-013 Fail
+2026-12-15T03:50:45.211Z wifi status
+2026-12-15T03:50:56.837Z logcat status
+2026-12-15T03:51:15.981Z restart 
+2026-12-15T03:51:41.250Z build 
+2026-12-15T03:51:41.661Z logcat status
+2026-12-15T03:51:41.886Z shot b5-start
+2026-12-15T03:51:43.546Z els 
+2026-12-15T03:51:43.359Z file screenshots/b5-start.png
+2026-12-15T03:51:56.775Z back 
+2026-12-15T03:51:59.185Z shot b5-launcher
+2026-12-15T03:52:00.527Z els 
+2026-12-15T03:52:03.153Z case TC-025
+2026-12-15T03:52:03.287Z lbl Reel Creator
+2026-12-15T03:52:00.339Z file screenshots/b5-launcher.png
+2026-12-15T03:52:04.339Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T03:52:04.347Z case TC-025
+2026-12-15T03:52:04.351Z waitfor Cinematic --timeout 8
+2026-12-15T03:52:04.739Z tap 188 2000 --on image_template_card
+2026-12-15T03:52:04.939Z shot TC-025-replay-1 --settle
+2026-12-15T03:52:12.356Z lbl Use
+2026-12-15T03:52:12.915Z shot TC-025-replay-2 --settle
+2026-12-15T03:52:12.355Z file screenshots/TC-025-replay-1.png
+2026-12-15T03:52:15.779Z shot TC-025-replay-3 --settle
+2026-12-15T03:52:17.758Z lbl Next
+2026-12-15T03:52:18.193Z tapif 全部允許
+2026-12-15T03:52:18.398Z tapif 允許
+2026-12-15T03:52:18.444Z shot TC-025-replay-4 --settle
+2026-12-15T03:52:20.408Z tap 540 1886 --on 允許
+2026-12-15T03:52:20.570Z waitfor 全部允許 --timeout 5
+2026-12-15T03:52:20.651Z tap 540 1886 --on 全部允許
+2026-12-15T03:52:20.828Z shot TC-025-replay-5 --settle
+2026-12-15T03:52:15.778Z file screenshots/TC-025-replay-2.png
+2026-12-15T03:52:17.757Z file screenshots/TC-025-replay-3.png
+2026-12-15T03:52:20.408Z file screenshots/TC-025-replay-4.png
+2026-12-15T03:52:23.141Z shot TC-025-replay-6 --settle
+2026-12-15T03:52:25.475Z case TC-026
+2026-12-15T03:52:25.476Z tap 198 758 --on source_image_view
+2026-12-15T03:52:25.749Z shot TC-026-replay-1 --settle
+2026-12-15T03:52:23.141Z file screenshots/TC-025-replay-5.png
+2026-12-15T03:52:25.475Z file screenshots/TC-025-replay-6.png
+2026-12-15T03:52:32.346Z shot TC-026-replay-2 --settle
+2026-12-15T03:52:32.345Z file screenshots/TC-026-replay-1.png
+2026-12-15T03:52:38.935Z shot TC-026-replay-3 --settle
+2026-12-15T03:52:38.934Z file screenshots/TC-026-replay-2.png
+2026-12-15T03:52:45.535Z back 
+2026-12-15T03:52:46.502Z waitfor Photo --timeout 6
+2026-12-15T03:52:46.726Z shot TC-026-replay-4 --settle
+2026-12-15T03:52:49.265Z tap 198 758 --on source_image_view
+2026-12-15T03:52:49.891Z shot TC-026-replay-5 --settle
+2026-12-15T03:52:56.589Z shot TC-026-replay-6 --settle
+2026-12-15T03:52:45.534Z file screenshots/TC-026-replay-3.png
+2026-12-15T03:52:49.265Z file screenshots/TC-026-replay-4.png
+2026-12-15T03:52:56.588Z file screenshots/TC-026-replay-5.png
+2026-12-15T03:53:03.368Z shot TC-026-replay-7 --settle
+2026-12-15T03:53:03.368Z file screenshots/TC-026-replay-6.png
+2026-12-15T03:53:15.683Z look TC-025-replay-1 TC-025-replay-2 TC-025-replay-4 TC-025-replay-6 TC-026-replay-3 
+2026-12-15T03:53:10.127Z file screenshots/TC-026-replay-7.png
+2026-12-15T03:53:26.762Z run-log set TC-025 Pass
+2026-12-15T03:53:26.894Z run-log set TC-026 Pass
+2026-12-15T03:53:27.029Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T03:53:27.031Z case TC-127
+2026-12-15T03:53:27.033Z back 
+2026-12-15T03:53:28.180Z shot TC-127-replay-1 --settle
+2026-12-15T03:53:31.302Z back 
+2026-12-15T03:53:32.444Z shot TC-127-replay-2 --settle
+2026-12-15T03:53:40.299Z shot TC-127-replay-3 --settle
+2026-12-15T03:53:47.961Z shot TC-127-replay-4 --settle
+2026-12-15T03:53:15.920Z file screenshots/look/TC-025-replay-1+TC-025-replay-2+TC-025-replay-4+TC-025-replay-6+TC-026-replay-3+TC-026-replay-4+TC-026-replay-7.jpg
+2026-12-15T03:53:31.302Z file screenshots/TC-127-replay-1.png
+2026-12-15T03:53:40.299Z file screenshots/TC-127-replay-2.png
+2026-12-15T03:53:47.960Z file screenshots/TC-127-replay-3.png
+2026-12-15T03:53:56.345Z look TC-127-replay-1 TC-127-replay-2
+2026-12-15T03:53:56.170Z file screenshots/TC-127-replay-4.png
+2026-12-15T03:53:56.535Z file screenshots/look/TC-127-replay-1+TC-127-replay-2.jpg
+2026-12-15T03:54:02.598Z run-log set TC-127 Pass
+2026-12-15T03:54:02.732Z case TC-045
+2026-12-15T03:54:02.883Z lbl Use
+2026-12-15T03:54:04.658Z tap 198 758
+2026-12-15T03:54:07.711Z shot b5-45a --settle
+2026-12-15T03:54:14.654Z els 
+2026-12-15T03:54:14.482Z file screenshots/b5-45a.png
+2026-12-15T03:54:17.871Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:54:20.213Z shot b5-45b --settle
+2026-12-15T03:54:23.625Z tap 539 1100
+2026-12-15T03:54:23.253Z file screenshots/b5-45b.png
+2026-12-15T03:54:26.768Z shot b5-45c --settle
+2026-12-15T03:54:34.006Z els 
+2026-12-15T03:54:34.469Z look b5-45a b5-45b b5-45c
+2026-12-15T03:54:33.850Z file screenshots/b5-45c.png
+2026-12-15T03:54:34.628Z file screenshots/look/b5-45a+b5-45b+b5-45c.jpg
+2026-12-15T03:54:41.869Z run-log set TC-045 Fail
+2026-12-15T03:54:45.790Z back 
+2026-12-15T03:54:48.075Z back 
+2026-12-15T03:54:49.776Z back 
+2026-12-15T03:54:52.443Z fingerdrag 540 1900 540 700
+2026-12-15T03:54:55.167Z els 
+2026-12-15T03:54:57.370Z case TC-027
+2026-12-15T03:54:57.513Z tap 214 1860
+2026-12-15T03:55:00.923Z fingerdrag 540 1700 540 500
+2026-12-15T03:55:03.735Z fingerdrag 540 1700 540 500
+2026-12-15T03:55:06.255Z fingerdrag 540 1700 540 500
+2026-12-15T03:55:09.092Z fingerdrag 540 1700 540 500
+2026-12-15T03:55:11.943Z fingerdrag 540 1700 540 500
+2026-12-15T03:55:14.848Z texts 
+2026-12-15T03:55:17.050Z shot b5-27s
+2026-12-15T03:55:19.349Z lbl Use
+2026-12-15T03:55:22.276Z shot b5-27b --settle
+2026-12-15T03:55:19.164Z file screenshots/b5-27s.png
+2026-12-15T03:55:25.575Z els 
+2026-12-15T03:55:28.829Z case TC-028
+2026-12-15T03:55:28.980Z tap 198 758
+2026-12-15T03:55:31.417Z shot b5-28a --settle
+2026-12-15T03:55:25.403Z file screenshots/b5-27b.png
+2026-12-15T03:55:35.031Z els 
+2026-12-15T03:55:34.854Z file screenshots/b5-28a.png
+2026-12-15T03:55:38.370Z id mediaPickerStoryboardOK
+2026-12-15T03:55:40.392Z shot b5-28b
+2026-12-15T03:55:41.134Z look b5-27s b5-27b b5-28a b5-28b
+2026-12-15T03:55:40.976Z file screenshots/b5-28b.png
+2026-12-15T03:55:41.345Z file screenshots/look/b5-27s+b5-27b+b5-28a+b5-28b.jpg
+2026-12-15T03:55:49.633Z run-log set TC-027 Fail
+2026-12-15T03:55:49.790Z run-log set TC-028 Fail
+2026-12-15T03:55:49.946Z case TC-029
+2026-12-15T03:55:50.077Z tap 539 758
+2026-12-15T03:55:52.152Z shot b5-29a --settle
+2026-12-15T03:55:55.286Z tap 880 758
+2026-12-15T03:55:56.987Z tap 198 1100
+2026-12-15T03:55:55.117Z file screenshots/b5-29a.png
+2026-12-15T03:55:58.766Z tap 539 1100
+2026-12-15T03:56:00.532Z tap 880 1100
+2026-12-15T03:56:02.305Z shot b5-29b --settle
+2026-12-15T03:56:05.631Z els 
+2026-12-15T03:56:05.454Z file screenshots/b5-29b.png
+2026-12-15T03:56:09.369Z tap 880 758
+2026-12-15T03:56:11.148Z tap 198 1100
+2026-12-15T03:56:12.799Z tap 539 1100
+2026-12-15T03:56:14.590Z tap 880 1100
+2026-12-15T03:56:16.501Z shot b5-29b --settle
+2026-12-15T03:56:19.809Z els 
+2026-12-15T03:56:20.885Z id mediaPickerStoryboardOK
+2026-12-15T03:56:24.215Z shot b5-29c --settle
+2026-12-15T03:56:31.428Z look b5-29a b5-29b b5-29c
+2026-12-15T03:56:31.259Z file screenshots/b5-29c.png
+2026-12-15T03:56:31.531Z file screenshots/look/b5-29a+b5-29b+b5-29c.jpg
+2026-12-15T03:56:41.025Z run-log set TC-029 Fail
+2026-12-15T03:56:41.203Z case TC-038
+2026-12-15T03:56:41.345Z shot b5-38 --settle
+2026-12-15T03:56:48.463Z run-log set TC-038 Fail
+2026-12-15T03:56:48.629Z case TC-042
+2026-12-15T03:56:48.762Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:56:50.142Z shot b5-42a
+2026-12-15T03:56:50.912Z els 
+2026-12-15T03:56:53.841Z tap 540 2098
+2026-12-15T03:56:48.289Z file screenshots/b5-38.png
+2026-12-15T03:56:50.731Z file screenshots/b5-42a.png
+2026-12-15T03:56:56.014Z shot b5-42b --settle
+2026-12-15T03:57:02.899Z els 
+2026-12-15T03:57:03.389Z id reelCreatorPreviewAddCell
+2026-12-15T03:57:02.734Z file screenshots/b5-42b.png
+2026-12-15T03:57:05.687Z shot b5-42c --settle
+2026-12-15T03:57:08.908Z els 
+2026-12-15T03:57:08.739Z file screenshots/b5-42c.png
+2026-12-15T03:57:12.912Z tap 198 1440
+2026-12-15T03:57:15.113Z id mediaPickerStoryboardOK
+2026-12-15T03:57:18.604Z shot b5-42d --settle
+2026-12-15T03:57:25.702Z els 
+2026-12-15T03:57:26.135Z look b5-42a b5-42b b5-42c b5-42d
+2026-12-15T03:57:25.530Z file screenshots/b5-42d.png
+2026-12-15T03:57:26.302Z file screenshots/look/b5-42a+b5-42b+b5-42c+b5-42d.jpg
+2026-12-15T03:57:37.057Z run-log set TC-042 Pass
+2026-12-15T03:57:37.192Z case TC-044
+2026-12-15T03:57:37.324Z id reelCreatorPreviewAddCell
+2026-12-15T03:57:38.716Z shot b5-44a
+2026-12-15T03:57:39.482Z els 
+2026-12-15T03:57:42.149Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:57:44.527Z shot b5-44b --settle
+2026-12-15T03:57:39.323Z file screenshots/b5-44a.png
+2026-12-15T03:57:51.556Z els 
+2026-12-15T03:57:52.040Z id reelCreatorPreviewAddCell
+2026-12-15T03:57:54.465Z shot b5-44c --settle
+2026-12-15T03:57:51.387Z file screenshots/b5-44b.png
+2026-12-15T03:57:58.012Z els 
+2026-12-15T03:57:58.733Z look b5-44a b5-44b b5-44c
+2026-12-15T03:57:57.831Z file screenshots/b5-44c.png
+2026-12-15T03:57:58.900Z file screenshots/look/b5-44a+b5-44b+b5-44c.jpg
+2026-12-15T03:58:07.799Z run-log set TC-044 Pass
+2026-12-15T03:58:07.933Z tap 539 1440
+2026-12-15T03:58:09.607Z id mediaPickerStoryboardOK
+2026-12-15T03:58:13.201Z case TC-040
+2026-12-15T03:58:13.334Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:58:15.185Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:58:17.227Z shot b5-40a --settle
+2026-12-15T03:58:24.187Z id reelCreatorPreviewAddCell
+2026-12-15T03:58:24.025Z file screenshots/b5-40a.png
+2026-12-15T03:58:26.501Z shot b5-40b --settle
+2026-12-15T03:58:29.904Z els 
+2026-12-15T03:58:32.859Z shot b5-40b
+2026-12-15T03:58:33.620Z look b5-40a b5-40b
+2026-12-15T03:58:33.460Z file screenshots/b5-40b.png
+2026-12-15T03:58:33.711Z file screenshots/look/b5-40a+b5-40b.jpg
+2026-12-15T03:58:37.416Z tap 198 758
+2026-12-15T03:58:38.850Z tap 539 758
+2026-12-15T03:58:40.710Z id mediaPickerStoryboardOK
+2026-12-15T03:58:44.132Z shot b5-40c --settle
+2026-12-15T03:58:51.184Z els 
+2026-12-15T03:58:51.018Z file screenshots/b5-40c.png
+2026-12-15T03:58:56.797Z run-log set TC-040 Pass
+2026-12-15T03:58:56.929Z case TC-043
+2026-12-15T03:58:57.061Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:58:58.677Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:59:00.409Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:59:02.069Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:59:03.671Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:59:08.265Z shot b5-43a --settle
+2026-12-15T03:59:15.368Z els 
+2026-12-15T03:59:15.196Z file screenshots/b5-43a.png
+2026-12-15T03:59:15.834Z id reelCreatorPreviewMediaDelete
+2026-12-15T03:59:17.353Z shot b5-43b
+2026-12-15T03:59:18.045Z els 
+2026-12-15T03:59:18.510Z look b5-43a b5-43b
+2026-12-15T03:59:17.901Z file screenshots/b5-43b.png
+2026-12-15T03:59:18.628Z file screenshots/look/b5-43a+b5-43b.jpg
+2026-12-15T03:59:24.990Z run-log set TC-043 Fail
+2026-12-15T03:59:25.154Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T03:59:25.155Z case TC-046
+2026-12-15T03:59:25.158Z id reelCreatorPreviewAddCell
+2026-12-15T03:59:25.821Z wait 1
+2026-12-15T03:59:26.857Z tap 880 1100 --on album_area
+2026-12-15T03:59:30.755Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T03:59:30.757Z case TC-046
+2026-12-15T03:59:30.762Z id reelCreatorPreviewAddCell
+2026-12-15T03:59:36.287Z els 
+2026-12-15T03:59:27.954Z file screenshots/do-fail-20261215-115927.png
+2026-12-15T03:59:32.378Z file screenshots/do-fail-20261215-115931.png
+2026-12-15T03:59:40.594Z case TC-046
+2026-12-15T03:59:40.742Z tap 198 758
+2026-12-15T03:59:42.650Z tap 539 758
+2026-12-15T03:59:44.290Z tap 880 758
+2026-12-15T03:59:45.790Z tap 198 1100
+2026-12-15T03:59:47.464Z tap 539 1100
+2026-12-15T03:59:49.021Z tap 880 1100
+2026-12-15T03:59:50.723Z id mediaPickerStoryboardOK
+2026-12-15T03:59:53.748Z shot b5-46a --settle
+2026-12-15T04:00:00.822Z els 
+2026-12-15T04:00:01.253Z id iv_back
+2026-12-15T04:00:03.466Z shot b5-46b --settle
+2026-12-15T04:00:00.644Z file screenshots/b5-46a.png
+2026-12-15T04:00:06.953Z els 
+2026-12-15T04:00:06.795Z file screenshots/b5-46b.png
+2026-12-15T04:00:07.663Z look b5-46a b5-46b
+2026-12-15T04:00:07.787Z file screenshots/look/b5-46a+b5-46b.jpg
+2026-12-15T04:00:14.196Z run-log set TC-046 Pass
+2026-12-15T04:00:14.327Z case TC-030
+2026-12-15T04:00:14.461Z tap 198 758
+2026-12-15T04:00:16.059Z tap 539 758
+2026-12-15T04:00:17.422Z tap 880 758
+2026-12-15T04:00:18.753Z shot b5-30a --settle
+2026-12-15T04:00:22.309Z tap 539 758
+2026-12-15T04:00:24.257Z shot b5-30b --settle
+2026-12-15T04:00:27.534Z els 
+2026-12-15T04:00:22.138Z file screenshots/b5-30a.png
+2026-12-15T04:00:27.371Z file screenshots/b5-30b.png
+2026-12-15T04:00:30.077Z tap 227 1990
+2026-12-15T04:00:32.043Z shot b5-30c --settle
+2026-12-15T04:00:35.238Z els 
+2026-12-15T04:00:36.008Z look b5-30a b5-30b b5-30c
+2026-12-15T04:00:35.070Z file screenshots/b5-30c.png
+2026-12-15T04:00:36.167Z file screenshots/look/b5-30a+b5-30b+b5-30c.jpg
+2026-12-15T04:00:44.947Z run-log set TC-030 Pass
+2026-12-15T04:00:45.077Z case TC-031
+2026-12-15T04:00:45.209Z tap 198 1100
+2026-12-15T04:00:47.013Z tap 539 1100
+2026-12-15T04:00:48.749Z tap 880 1100
+2026-12-15T04:00:50.438Z tap 198 1440
+2026-12-15T04:00:52.174Z tap 539 1440
+2026-12-15T04:00:53.564Z shot b5-31a --settle
+2026-12-15T04:00:57.087Z els 
+2026-12-15T04:00:56.919Z file screenshots/b5-31a.png
+2026-12-15T04:00:58.037Z record start
+2026-12-15T04:00:59.070Z burst 880 1440 1
+2026-12-15T04:00:59.859Z burst 198 758 1
+2026-12-15T04:01:00.230Z burst 539 758 1
+2026-12-15T04:01:00.949Z shot b5-31b
+2026-12-15T04:01:01.530Z file screenshots/b5-31b.png
+2026-12-15T04:01:06.717Z record stop b5-31
+2026-12-15T04:01:13.152Z shot b5-31c
+2026-12-15T04:01:13.917Z els 
+2026-12-15T04:01:13.761Z file screenshots/b5-31c.png
+2026-12-15T04:01:25.037Z run-log set TC-031 Pass
+2026-12-15T04:01:25.169Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T04:01:25.170Z case TC-032
+2026-12-15T04:01:25.173Z id mediaPickerStoryboardOK
+2026-12-15T04:01:26.213Z wait 1
+2026-12-15T04:01:27.239Z shot TC-032-replay-1 --settle
+2026-12-15T04:01:34.037Z shot TC-032-replay-2 --settle
+2026-12-15T04:01:34.037Z file screenshots/TC-032-replay-1.png
+2026-12-15T04:01:41.104Z els 
+2026-12-15T04:01:41.618Z look TC-032-replay-2
+2026-12-15T04:01:40.929Z file screenshots/TC-032-replay-2.png
+2026-12-15T04:01:41.704Z file screenshots/look/TC-032-replay-2.jpg
+2026-12-15T04:02:00.062Z run-log set TC-032 Pass
+2026-12-15T04:02:07.598Z case TC-039
+2026-12-15T04:02:07.741Z shot b5-39a
+2026-12-15T04:02:08.483Z tap 522 909
+2026-12-15T04:02:10.194Z shot b5-39b --settle
+2026-12-15T04:02:08.327Z file screenshots/b5-39a.png
+2026-12-15T04:02:17.437Z record start
+2026-12-15T04:02:18.343Z fingerdrag 522 909 524 911 12 --then 130 1122
+2026-12-15T04:02:17.261Z file screenshots/b5-39b.png
+2026-12-15T04:02:22.518Z drag 522 909 130 1122 2500
+2026-12-15T04:02:26.435Z record stop b5-39
+2026-12-15T04:02:32.700Z shot b5-39c --settle
+2026-12-15T04:02:39.582Z file screenshots/b5-39c.png
+2026-12-15T04:02:39.745Z els 
+2026-12-15T04:02:43.015Z look b5-39a b5-39b b5-39c
+2026-12-15T04:02:43.117Z file screenshots/look/b5-39a+b5-39b+b5-39c.jpg
+2026-12-15T04:02:51.334Z run-log set TC-039 Pass
+2026-12-15T04:02:51.469Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T04:02:51.472Z case TC-129
+2026-12-15T04:02:51.474Z shot TC-129-replay-1 --settle
+2026-12-15T04:02:58.385Z back 
+2026-12-15T04:02:59.423Z wait 1
+2026-12-15T04:03:00.452Z shot TC-129-replay-2 --settle
+2026-12-15T04:03:03.614Z shot TC-129-replay-3 --settle
+2026-12-15T04:02:58.384Z file screenshots/TC-129-replay-1.png
+2026-12-15T04:03:03.614Z file screenshots/TC-129-replay-2.png
+2026-12-15T04:03:06.699Z case TC-036
+2026-12-15T04:03:06.700Z tap 539 758 --on album_area
+2026-12-15T04:03:11.585Z case TC-036
+2026-12-15T04:03:11.719Z tap 198 758
+2026-12-15T04:03:13.048Z tap 539 758
+2026-12-15T04:03:14.691Z shot b5-36a --settle
+2026-12-15T04:03:06.699Z file screenshots/TC-129-replay-3.png
+2026-12-15T04:03:07.764Z file screenshots/do-fail-20261215-120307.png
+2026-12-15T04:03:18.021Z id top_toolbar_back
+2026-12-15T04:03:20.656Z shot b5-36b --settle
+2026-12-15T04:03:17.861Z file screenshots/b5-36a.png
+2026-12-15T04:03:28.365Z texts 
+2026-12-15T04:03:28.688Z lbl Use
+2026-12-15T04:03:30.850Z shot b5-36c --settle
+2026-12-15T04:03:28.199Z file screenshots/b5-36b.png
+2026-12-15T04:03:34.124Z els 
+2026-12-15T04:03:34.920Z look TC-129-replay-1 TC-129-replay-2 b5-36a b5-36b b5-36c
+2026-12-15T04:03:33.963Z file screenshots/b5-36c.png
+2026-12-15T04:03:35.140Z file screenshots/look/TC-129-replay-1+TC-129-replay-2+b5-36a+b5-36b+b5-36c.jpg
+2026-12-15T04:03:41.948Z run-log set TC-129 Pass
+2026-12-15T04:03:42.077Z run-log set TC-036 Pass
+2026-12-15T04:03:42.209Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T04:03:42.211Z case TC-037
+2026-12-15T04:03:42.214Z id btn_camera
+2026-12-15T04:03:42.820Z wait 2
+2026-12-15T04:03:44.847Z shot TC-037-replay-1 --settle
+2026-12-15T04:03:48.016Z back 
+2026-12-15T04:03:49.075Z wait 1
+2026-12-15T04:03:50.097Z shot TC-037-replay-2 --settle
+2026-12-15T04:03:53.109Z id iv_sort_button
+2026-12-15T04:03:54.010Z shot TC-037-replay-3 --settle
+2026-12-15T04:03:48.016Z file screenshots/TC-037-replay-1.png
+2026-12-15T04:03:53.108Z file screenshots/TC-037-replay-2.png
+2026-12-15T04:03:56.102Z back 
+2026-12-15T04:03:56.546Z shot TC-037-replay-4 --settle
+2026-12-15T04:03:56.101Z file screenshots/TC-037-replay-3.png
+2026-12-15T04:03:59.653Z id select_album_area
+2026-12-15T04:04:00.571Z wait 1
+2026-12-15T04:04:01.611Z shot TC-037-replay-5 --settle
+2026-12-15T04:03:59.652Z file screenshots/TC-037-replay-4.png
+2026-12-15T04:04:05.144Z back 
+2026-12-15T04:04:06.083Z wait 1
+2026-12-15T04:04:07.117Z shot TC-037-replay-6 --settle
+2026-12-15T04:04:05.144Z file screenshots/TC-037-replay-5.png
+2026-12-15T04:04:09.761Z shot TC-037-replay-7 --settle
+2026-12-15T04:04:09.761Z file screenshots/TC-037-replay-6.png
+2026-12-15T04:04:14.971Z look TC-037-replay-1 TC-037-replay-2 TC-037-replay-3 TC-037-replay-4 TC-037-replay-5 
+2026-12-15T04:04:13.100Z file screenshots/TC-037-replay-7.png
+2026-12-15T04:04:15.178Z file screenshots/look/TC-037-replay-1+TC-037-replay-2+TC-037-replay-3+TC-037-replay-4+TC-037-replay-5+TC-037-replay-6.jpg
+2026-12-15T04:04:22.569Z run-log set TC-037 Pass
+2026-12-15T04:04:33.619Z case TC-034
+2026-12-15T04:04:33.764Z id top_toolbar_back
+2026-12-15T04:04:35.887Z lbl Use
+2026-12-15T04:04:38.204Z id select_album_area
+2026-12-15T04:04:40.289Z scrollto spec-agent-v2
+2026-12-15T04:04:45.377Z tap 420 1677
+2026-12-15T04:04:47.800Z shot b5-34a --settle
+2026-12-15T04:04:50.464Z file screenshots/b5-34a.png
+2026-12-15T04:04:55.613Z tap 198 758
+2026-12-15T04:04:57.891Z shot b5-341
+2026-12-15T04:04:58.637Z tap 539 758
+2026-12-15T04:05:01.021Z shot b5-342
+2026-12-15T04:05:01.706Z look b5-341 b5-342
+2026-12-15T04:05:06.298Z burst 540 1459 1
+2026-12-15T04:04:58.484Z file screenshots/b5-341.png
+2026-12-15T04:05:01.542Z file screenshots/b5-342.png
+2026-12-15T04:05:01.827Z file screenshots/look/b5-341+b5-342.jpg
+2026-12-15T04:05:07.683Z tap 880 758
+2026-12-15T04:05:09.992Z shot b5-343
+2026-12-15T04:05:10.682Z look b5-343
+2026-12-15T04:05:10.528Z file screenshots/b5-343.png
+2026-12-15T04:05:10.738Z file screenshots/look/b5-343.jpg
+2026-12-15T04:05:14.756Z tap 198 1100
+2026-12-15T04:05:17.001Z shot b5-344
+2026-12-15T04:05:17.538Z file screenshots/b5-344.png
+2026-12-15T04:05:17.720Z look b5-344
+2026-12-15T04:05:17.787Z file screenshots/look/b5-344.jpg
+2026-12-15T04:05:22.114Z burst 540 1459 1
+2026-12-15T04:05:23.545Z tap 539 1100
+2026-12-15T04:05:25.878Z shot b5-345
+2026-12-15T04:05:26.578Z look b5-345
+2026-12-15T04:05:26.425Z file screenshots/b5-345.png
+2026-12-15T04:05:26.639Z file screenshots/look/b5-345.jpg
+2026-12-15T04:05:30.175Z burst 540 1459 1
+2026-12-15T04:05:31.574Z tap 880 1100
+2026-12-15T04:05:33.731Z shot b5-346
+2026-12-15T04:05:34.406Z tap 198 1440
+2026-12-15T04:05:36.698Z shot b5-347
+2026-12-15T04:05:37.405Z look b5-346 b5-347
+2026-12-15T04:05:34.268Z file screenshots/b5-346.png
+2026-12-15T04:05:37.246Z file screenshots/b5-347.png
+2026-12-15T04:05:37.535Z file screenshots/look/b5-346+b5-347.jpg
+2026-12-15T04:05:44.173Z run-log set TC-034 Fail
+2026-12-15T04:05:53.271Z case TC-128
+2026-12-15T04:05:53.404Z back 
+2026-12-15T04:05:55.708Z lbl Use
+2026-12-15T04:05:57.907Z els 
+2026-12-15T04:05:58.626Z tap 198 758
+2026-12-15T04:06:00.400Z tap 539 758
+2026-12-15T04:06:02.097Z shot b5-128a --settle
+2026-12-15T04:06:05.606Z back 
+2026-12-15T04:06:05.465Z file screenshots/b5-128a.png
+2026-12-15T04:06:08.175Z shot b5-128b --settle
+2026-12-15T04:06:15.622Z file screenshots/b5-128b.png
+2026-12-15T04:06:15.772Z look b5-128a b5-128b
+2026-12-15T04:06:15.934Z file screenshots/look/b5-128a+b5-128b.jpg
+2026-12-15T04:06:21.650Z run-log set TC-128 Pass
+2026-12-15T04:06:21.797Z case TC-033
+2026-12-15T04:06:21.935Z fingerdrag 540 600 540 1800
+2026-12-15T04:06:24.569Z fingerdrag 540 600 540 1800
+2026-12-15T04:06:27.187Z fingerdrag 540 600 540 1800
+2026-12-15T04:06:29.901Z fingerdrag 540 600 540 1800
+2026-12-15T04:06:32.771Z texts 
+2026-12-15T04:06:37.976Z shot b5-33s
+2026-12-15T04:06:39.672Z lbl Use
+2026-12-15T04:06:41.883Z shot b5-33a --settle
+2026-12-15T04:06:45.289Z tap 198 758
+2026-12-15T04:06:47.036Z tap 539 758
+2026-12-15T04:06:39.484Z file screenshots/b5-33s.png
+2026-12-15T04:06:45.136Z file screenshots/b5-33a.png
+2026-12-15T04:06:48.523Z id mediaPickerStoryboardOK
+2026-12-15T04:06:50.515Z shot b5-33b
+2026-12-15T04:06:51.262Z tap 880 758
+2026-12-15T04:06:52.694Z burst 198 1100 1
+2026-12-15T04:06:53.558Z shot b5-33c
+2026-12-15T04:06:54.348Z look b5-33a b5-33b b5-33c
+2026-12-15T04:06:51.121Z file screenshots/b5-33b.png
+2026-12-15T04:06:54.195Z file screenshots/b5-33c.png
+2026-12-15T04:06:54.505Z file screenshots/look/b5-33a+b5-33b+b5-33c.jpg
+2026-12-15T04:07:02.409Z run-log set TC-033 Fail
+2026-12-15T04:07:02.574Z case TC-049
+2026-12-15T04:07:02.706Z id mediaPickerStoryboardOK
+2026-12-15T04:07:05.997Z shot b5-49 --settle
+2026-12-15T04:07:12.995Z els 
+2026-12-15T04:07:12.826Z file screenshots/b5-49.png
+2026-12-15T04:07:20.011Z run-log set TC-049 Pass
+2026-12-15T04:07:25.815Z case TC-035
+2026-12-15T04:07:25.961Z launch --lang en-US
+2026-12-15T04:07:26.960Z waitfor Reel Creator --timeout 20
+2026-12-15T04:07:29.515Z shot b5-35a --settle
+2026-12-15T04:07:32.627Z lbl Reel Creator
+2026-12-15T04:07:32.469Z file screenshots/b5-35a.png
+2026-12-15T04:07:34.178Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T04:07:34.179Z case TC-035
+2026-12-15T04:07:34.182Z waitfor Year-End Recap --timeout 10
+2026-12-15T04:07:44.974Z file screenshots/waitfor-timeout-20261215-120744.png
+2026-12-15T04:07:45.385Z file screenshots/do-fail-20261215-120744.png
+2026-12-15T04:07:47.807Z look b5-35a do-fail-20261215-120744
+2026-12-15T04:07:47.975Z file screenshots/look/b5-35a+do-fail-20261215-120744.jpg
+2026-12-15T04:07:51.666Z waitfor Year-End Recap|Cinematic|Trending --timeout 40
+2026-12-15T04:08:20.814Z els 
+2026-12-15T04:08:22.865Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T04:08:22.867Z case TC-035
+2026-12-15T04:08:22.869Z waitfor Year-End Recap --timeout 10
+2026-12-15T04:08:23.012Z shot TC-035-replay-2 --settle
+2026-12-15T04:08:25.931Z tap 930 1400 --on image_template_card
+2026-12-15T04:08:26.073Z wait 1
+2026-12-15T04:08:27.110Z shot TC-035-replay-3 --settle
+2026-12-15T04:08:25.931Z file screenshots/TC-035-replay-2.png
+2026-12-15T04:08:29.711Z lbl Use
+2026-12-15T04:08:30.141Z wait 1
+2026-12-15T04:08:31.183Z shot TC-035-replay-4 --settle
+2026-12-15T04:08:33.208Z lbl Next
+2026-12-15T04:08:33.631Z wait 1
+2026-12-15T04:08:29.711Z file screenshots/TC-035-replay-3.png
+2026-12-15T04:08:33.207Z file screenshots/TC-035-replay-4.png
+2026-12-15T04:08:34.659Z shot TC-035-replay-5 --settle
+2026-12-15T04:08:36.644Z tap 540 1886 --on 允許
+2026-12-15T04:08:36.783Z waitfor 全部允許 --timeout 6
+2026-12-15T04:08:36.831Z shot TC-035-replay-6 --settle
+2026-12-15T04:08:38.770Z tap 540 1886 --on 全部允許
+2026-12-15T04:08:38.925Z wait 1
+2026-12-15T04:08:39.950Z shot TC-035-replay-7 --settle
+2026-12-15T04:08:36.644Z file screenshots/TC-035-replay-5.png
+2026-12-15T04:08:38.770Z file screenshots/TC-035-replay-6.png
+2026-12-15T04:08:43.038Z id photo_switch
+2026-12-15T04:08:43.944Z wait 1
+2026-12-15T04:08:44.985Z tap 198 758 --on album_area
+2026-12-15T04:08:45.641Z shot TC-035-replay-8 --settle
+2026-12-15T04:08:43.038Z file screenshots/TC-035-replay-7.png
+2026-12-15T04:08:48.916Z shot TC-035-replay-9 --settle
+2026-12-15T04:08:48.916Z file screenshots/TC-035-replay-8.png
+2026-12-15T04:08:52.076Z case TC-041
+2026-12-15T04:08:52.077Z tap 880 1770 --on album_area
+2026-12-15T04:08:52.912Z tap 539 758 --on album_area
+2026-12-15T04:08:53.683Z tap 880 758 --on album_area
+2026-12-15T04:08:54.591Z tap 198 1100 --on album_area
+2026-12-15T04:08:55.400Z tap 539 1100 --on album_area
+2026-12-15T04:08:56.184Z tap 880 1100 --on album_area
+2026-12-15T04:08:56.944Z tap 198 1440 --on album_area
+2026-12-15T04:08:57.655Z tap 539 1440 --on album_area
+2026-12-15T04:08:52.075Z file screenshots/TC-035-replay-9.png
+2026-12-15T04:08:58.263Z tap 880 1440 --on album_area
+2026-12-15T04:08:59.067Z tap 198 1770 --on album_area
+2026-12-15T04:08:59.632Z tap 539 1770 --on album_area
+2026-12-15T04:09:00.319Z shot TC-041-replay-1 --settle
+2026-12-15T04:09:03.408Z id mediaPickerStoryboardOK
+2026-12-15T04:09:04.712Z wait 1
+2026-12-15T04:09:05.740Z shot TC-041-replay-2 --settle
+2026-12-15T04:09:03.407Z file screenshots/TC-041-replay-1.png
+2026-12-15T04:09:08.396Z id reelCreatorPreviewMediaDelete
+2026-12-15T04:09:09.173Z wait 1
+2026-12-15T04:09:10.209Z shot TC-041-replay-3 --settle
+2026-12-15T04:09:08.396Z file screenshots/TC-041-replay-2.png
+2026-12-15T04:09:12.713Z shot TC-041-replay-4 --settle
+2026-12-15T04:09:17.225Z look TC-035-replay-3 TC-035-replay-4 TC-035-replay-5 TC-035-replay-6 TC-035-replay-7 
+2026-12-15T04:09:17.608Z look TC-041-replay-1 TC-041-replay-2 TC-041-replay-3
+2026-12-15T04:09:12.713Z file screenshots/TC-041-replay-3.png
+2026-12-15T04:09:15.263Z file screenshots/TC-041-replay-4.png
+2026-12-15T04:09:17.468Z file screenshots/look/TC-035-replay-3+TC-035-replay-4+TC-035-replay-5+TC-035-replay-6+TC-035-replay-7+TC-035-replay-8.jpg
+2026-12-15T04:09:17.716Z file screenshots/look/TC-041-replay-1+TC-041-replay-2+TC-041-replay-3.jpg
+2026-12-15T04:09:25.494Z els 
+2026-12-15T04:09:35.656Z run-log set TC-035 Pass
+2026-12-15T04:09:35.794Z run-log set TC-041 Pass
+2026-12-15T04:09:38.751Z case TC-047
+2026-12-15T04:09:38.888Z id reelCreatorDropdownSelectBox
+2026-12-15T04:09:41.311Z shot b5-47a --settle
+2026-12-15T04:09:43.651Z els 
+2026-12-15T04:09:43.482Z file screenshots/b5-47a.png
+2026-12-15T04:09:45.926Z fingerdrag 700 1780 700 1200
+2026-12-15T04:09:48.184Z els 
+2026-12-15T04:09:48.431Z fingerdrag 700 1780 700 1200
+2026-12-15T04:09:50.600Z els 
+2026-12-15T04:09:50.851Z fingerdrag 700 1780 700 1200
+2026-12-15T04:09:53.050Z els 
+2026-12-15T04:09:53.289Z fingerdrag 700 1780 700 1200
+2026-12-15T04:09:55.524Z els 
+2026-12-15T04:09:58.040Z fingerdrag 700 1780 700 1200
+2026-12-15T04:10:00.218Z fingerdrag 700 1780 700 1200
+2026-12-15T04:10:02.456Z shot b5-47b --settle
+2026-12-15T04:10:04.808Z els 
+2026-12-15T04:10:05.032Z scrollto 中文 (台灣)
+2026-12-15T04:10:04.641Z file screenshots/b5-47b.png
+2026-12-15T04:10:15.902Z els 
+2026-12-15T04:10:16.390Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:18.354Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:19.937Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:21.818Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:23.717Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:25.507Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:27.196Z fingerdrag 700 1200 700 1780
+2026-12-15T04:10:28.732Z els 
+2026-12-15T04:10:31.142Z shot b5-47x --settle
+2026-12-15T04:10:37.820Z els 
+2026-12-15T04:10:37.676Z file screenshots/b5-47x.png
+2026-12-15T04:10:49.000Z id reelCreatorDropdownSelectBox
+2026-12-15T04:10:50.979Z els 
+2026-12-15T04:10:51.341Z lbl 中文 (台灣)
+2026-12-15T04:10:52.907Z shot b5-47c --settle
+2026-12-15T04:10:59.941Z els 
+2026-12-15T04:11:00.406Z id reelCreatorDropdownSelectBox
+2026-12-15T04:11:02.183Z shot b5-47d --settle
+2026-12-15T04:11:04.561Z burst 300 1000 1
+2026-12-15T04:11:06.101Z shot b5-47e --settle
+2026-12-15T04:10:59.777Z file screenshots/b5-47c.png
+2026-12-15T04:11:04.397Z file screenshots/b5-47d.png
+2026-12-15T04:11:13.065Z els 
+2026-12-15T04:11:13.520Z look b5-47a b5-47b b5-47c b5-47d b5-47e
+2026-12-15T04:11:12.916Z file screenshots/b5-47e.png
+2026-12-15T04:11:13.701Z file screenshots/look/b5-47a+b5-47b+b5-47c+b5-47d+b5-47e.jpg
+2026-12-15T04:11:26.208Z run-log set TC-047 Fail
+2026-12-15T04:11:26.519Z do library/pdr/reel-creator-ai-transition/android/runs/2026-12-15-r5-full/replay/R5
+2026-12-15T04:11:26.521Z case TC-130
+2026-12-15T04:11:26.524Z id reelCreatorDropdownSelectBox
+2026-12-15T04:11:27.198Z shot TC-130-replay-1 --settle
+2026-12-15T04:11:29.287Z back 
+2026-12-15T04:11:29.694Z wait 1
+2026-12-15T04:11:30.713Z shot TC-130-replay-2 --settle
+2026-12-15T04:11:37.504Z shot TC-130-replay-3 --settle
+2026-12-15T04:11:29.287Z file screenshots/TC-130-replay-1.png
+2026-12-15T04:11:37.503Z file screenshots/TC-130-replay-2.png
+2026-12-15T04:11:44.526Z els 
+2026-12-15T04:11:45.015Z look TC-130-replay-1 TC-130-replay-2
+2026-12-15T04:11:44.370Z file screenshots/TC-130-replay-3.png
+2026-12-15T04:11:45.125Z file screenshots/look/TC-130-replay-1+TC-130-replay-2.jpg
+2026-12-15T04:11:52.131Z run-log set TC-130 Pass
+2026-12-15T04:11:52.264Z case TC-048
+2026-12-15T04:11:52.397Z id reelCreatorDropdownSelectBox
+2026-12-15T04:11:54.311Z lbl English (United States)
+2026-12-15T04:11:55.941Z els 
+2026-12-15T04:11:56.376Z shot b5-48 --settle
+2026-12-15T04:12:03.106Z file screenshots/b5-48.png
+2026-12-15T04:12:08.096Z run-log set TC-048 Blocked
+2026-12-15T04:12:08.227Z case TC-131
+2026-12-15T04:12:08.355Z run-log set TC-131 Blocked
+2026-12-15T04:12:12.377Z case TC-051
+2026-12-15T04:12:12.511Z launch --lang zh-Hant
+2026-12-15T04:12:20.107Z shot b5-51a --settle
+2026-12-15T04:12:23.798Z els 
+2026-12-15T04:12:23.631Z file screenshots/b5-51a.png
+2026-12-15T04:12:26.303Z lbl 圖片轉短影音
+2026-12-15T04:12:27.683Z waitfor 年度 --timeout 45
+2026-12-15T04:12:42.455Z els 
+2026-12-15T04:12:44.634Z tap 930 1400
+2026-12-15T04:12:47.023Z texts 
+2026-12-15T04:12:47.353Z id btn_use
+2026-12-15T04:12:47.819Z els 
+2026-12-15T04:12:51.258Z id tv_use
+2026-12-15T04:12:53.971Z id photo_switch
+2026-12-15T04:12:56.266Z tap 198 758
+2026-12-15T04:12:57.564Z tap 539 758
+2026-12-15T04:12:58.916Z tap 880 758
+2026-12-15T04:13:00.808Z id mediaPickerStoryboardOK
+2026-12-15T04:13:03.913Z shot b5-51b --settle
+2026-12-15T04:13:07.458Z els 
+2026-12-15T04:13:07.284Z file screenshots/b5-51b.png
+2026-12-15T04:13:09.573Z look b5-51b
+2026-12-15T04:13:09.811Z els 
+2026-12-15T04:13:09.678Z file screenshots/look/b5-51b.jpg
+2026-12-15T04:13:12.849Z lbl 下一步
+2026-12-15T04:13:14.424Z shot b5-51c
+2026-12-15T04:13:15.249Z els 
+2026-12-15T04:13:15.096Z file screenshots/b5-51c.png
+2026-12-15T04:13:20.720Z tap 198 1100
+2026-12-15T04:13:22.384Z tap 539 1100
+2026-12-15T04:13:24.158Z tap 880 1100
+2026-12-15T04:13:26.011Z tap 198 1440
+2026-12-15T04:13:27.703Z tap 539 1440
+2026-12-15T04:13:29.206Z tap 880 1440
+2026-12-15T04:13:30.905Z tap 198 1700
+2026-12-15T04:13:32.690Z els 
+2026-12-15T04:13:33.441Z lbl 下一步
+2026-12-15T04:13:37.313Z shot b5-51d --settle
+2026-12-15T04:13:40.152Z els 
+2026-12-15T04:13:39.987Z file screenshots/b5-51d.png
+2026-12-15T04:13:45.853Z run-log set TC-051 Pass
+2026-12-15T04:13:45.987Z launch --lang en-US
+2026-12-15T04:13:52.502Z lbl Reel Creator
+2026-12-15T04:13:53.563Z waitfor Trending|Year-End Recap --timeout 45
+2026-12-15T04:14:14.483Z shot b5-end --settle
+2026-12-15T04:14:17.556Z els 
+2026-12-15T04:14:17.396Z file screenshots/b5-end.png
+2026-12-15T04:14:19.846Z pull-logs R5-b
+2026-12-15T04:14:20.405Z file logs/R5-b-20261215-121419
+2026-12-15T04:16:13.133Z restart 
+2026-12-15T04:16:20.533Z build 
+2026-12-15T04:16:20.899Z logcat status
+2026-12-15T04:16:21.121Z status 
+2026-12-15T04:16:21.529Z shot c-start
+2026-12-15T04:16:26.832Z id iv_back
+2026-12-15T04:16:22.843Z file screenshots/c-start.png
+2026-12-15T04:16:29.448Z els 
+2026-12-15T04:16:31.331Z lbl Mine
+2026-12-15T04:16:35.706Z texts 
+2026-12-15T04:16:36.272Z shot c-mine
+2026-12-15T04:16:39.107Z lbl Claim Holiday Deal
+2026-12-15T04:16:36.792Z file screenshots/c-mine.png
+2026-12-15T04:16:44.044Z texts 
+2026-12-15T04:16:45.100Z shot c-pro-page
+2026-12-15T04:16:45.918Z file screenshots/c-pro-page.png
+2026-12-15T04:16:50.862Z case TC-052
+2026-12-15T04:16:50.993Z lbl Continue
+2026-12-15T04:16:54.207Z waitfor 訂閱|Subscribe --timeout 25
+2026-12-15T04:16:56.689Z texts 
+2026-12-15T04:16:57.092Z shot c-pro-sheet
+2026-12-15T04:16:59.918Z tap 540 2114 --on 訂閱
+2026-12-15T04:17:00.444Z waitfor 付款成功|Welcome|Pro|Not now|暫時不要|Later --timeout 40
+2026-12-15T04:16:57.662Z file screenshots/c-pro-sheet.png
+2026-12-15T04:17:07.841Z texts 
+2026-12-15T04:17:08.066Z shot c-pro-after
+2026-12-15T04:17:10.261Z els 
+2026-12-15T04:17:11.939Z back 
+2026-12-15T04:17:09.108Z file screenshots/c-pro-after.png
+2026-12-15T04:17:14.585Z texts 
+2026-12-15T04:17:16.440Z lbl Mine
+2026-12-15T04:17:20.854Z texts 
+2026-12-15T04:17:21.337Z shot c-mine-pro
+2026-12-15T04:17:22.554Z file screenshots/c-mine-pro.png
+2026-12-15T04:17:26.079Z tap 970 2110
+2026-12-15T04:17:29.639Z texts 
+2026-12-15T04:17:29.987Z shot c-pro-tab
+2026-12-15T04:17:33.591Z id credit_point_textview
+2026-12-15T04:17:30.610Z file screenshots/c-pro-tab.png
+2026-12-15T04:17:38.625Z texts 
+2026-12-15T04:17:38.916Z els 
+2026-12-15T04:17:40.951Z id btn_buy_more_credit
+2026-12-15T04:17:41.424Z waitfor iap_credit_50_layout --timeout 15
+2026-12-15T04:17:41.935Z els 
+2026-12-15T04:17:46.092Z id iap_credit_500_layout
+2026-12-15T04:17:48.384Z els 
+2026-12-15T04:17:48.937Z shot c-buy500
+2026-12-15T04:17:51.445Z id btn_purchase_credits
+2026-12-15T04:17:52.652Z waitfor 一鍵購買 --timeout 25
+2026-12-15T04:17:55.140Z expect 測試卡片，一律核准
+2026-12-15T04:17:55.482Z expect 這是測試訂單
+2026-12-15T04:17:55.829Z texts 
+2026-12-15T04:17:49.648Z file screenshots/c-buy500.png
+2026-12-15T04:17:58.393Z tap 540 2114 --on 一鍵購買
+2026-12-15T04:17:58.928Z waitfor 付款成功|暫時不要|Not now --timeout 40
+2026-12-15T04:18:03.379Z texts 
+2026-12-15T04:18:03.710Z tapif 暫時不要
+2026-12-15T04:18:06.343Z tapif Not now
+2026-12-15T04:18:06.647Z tapif Later
+2026-12-15T04:18:09.000Z texts 
+2026-12-15T04:18:13.461Z back 
+2026-12-15T04:18:16.475Z lbl Home
+2026-12-15T04:18:19.933Z lbl Reel Creator
+2026-12-15T04:18:24.822Z texts 
+2026-12-15T04:18:27.895Z tap 930 1400
+2026-12-15T04:18:31.309Z expect Memory Quest
+2026-12-15T04:18:31.709Z shot c52tpl
+2026-12-15T04:18:32.907Z tap 916 2064
+2026-12-15T04:18:36.367Z tap 763 343
+2026-12-15T04:18:32.749Z file screenshots/c52tpl.png
+2026-12-15T04:18:39.422Z shot c52am
+2026-12-15T04:18:40.023Z file screenshots/c52am.png
+2026-12-15T04:18:44.414Z tap 115 501
+2026-12-15T04:18:47.518Z texts 
+2026-12-15T04:18:50.387Z lbl Text to Image
+2026-12-15T04:18:54.167Z shot c52tti
+2026-12-15T04:18:55.636Z file screenshots/c52tti.png
+2026-12-15T04:19:01.848Z tap 198 760
+2026-12-15T04:19:02.790Z tap 540 760
+2026-12-15T04:19:03.626Z tap 880 760
+2026-12-15T04:19:04.488Z tap 198 1100
+2026-12-15T04:19:05.231Z tap 540 1100
+2026-12-15T04:19:06.131Z tap 198 1440
+2026-12-15T04:19:06.932Z tap 198 1760
+2026-12-15T04:19:07.783Z tap 540 1760
+2026-12-15T04:19:08.398Z tap 880 1760
+2026-12-15T04:19:09.239Z expect 9/40 files
+2026-12-15T04:19:10.115Z tap 144 501
+2026-12-15T04:19:12.248Z lbl rc-opus
+2026-12-15T04:19:15.631Z shot c52opus
+2026-12-15T04:19:16.259Z file screenshots/c52opus.png
+2026-12-15T04:19:21.054Z tap 144 501
+2026-12-15T04:19:22.996Z lbl Camera
+2026-12-15T04:19:26.732Z shot c52cam
+2026-12-15T04:19:32.572Z tap 198 1100
+2026-12-15T04:19:33.353Z tap 144 501
+2026-12-15T04:19:35.024Z lbl Text to Image
+2026-12-15T04:19:27.662Z file screenshots/c52cam.png
+2026-12-15T04:19:38.696Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T04:19:38.698Z tap 198 760
+2026-12-15T04:19:39.621Z tap 540 760
+2026-12-15T04:19:40.003Z tap 880 760
+2026-12-15T04:19:40.592Z tap 198 1100
+2026-12-15T04:19:41.161Z tap 540 1100
+2026-12-15T04:19:41.885Z tap 198 1440
+2026-12-15T04:19:42.427Z tap 198 1760
+2026-12-15T04:19:43.270Z tap 540 1760
+2026-12-15T04:19:43.771Z tap 880 1760
+2026-12-15T04:19:44.357Z expect 10/40 files
+2026-12-15T04:19:44.988Z shot c52ten
+2026-12-15T04:19:46.433Z file screenshots/c52ten.png
+2026-12-15T04:19:48.150Z id mediaPickerStoryboardOK
+2026-12-15T04:19:53.848Z texts 
+2026-12-15T04:19:54.355Z shot c52ready
+2026-12-15T04:19:55.085Z file screenshots/c52ready.png
+2026-12-15T04:19:58.911Z record start
+2026-12-15T04:19:59.906Z lbl Generate
+2026-12-15T04:20:12.805Z record stop c52open
+2026-12-15T04:20:19.319Z texts 
+2026-12-15T04:20:19.630Z shot c52proc
+2026-12-15T04:20:20.125Z file screenshots/c52proc.png
+2026-12-15T04:20:52.516Z texts 
+2026-12-15T04:20:52.867Z shot c62-m1
+2026-12-15T04:20:53.378Z file screenshots/c62-m1.png
+2026-12-15T04:21:56.192Z texts 
+2026-12-15T04:21:56.554Z shot c62-m1
+2026-12-15T04:22:01.543Z run-log set TC-053 Blocked
+2026-12-15T04:22:01.677Z run-log set TC-055 Blocked
+2026-12-15T04:22:57.250Z texts 
+2026-12-15T04:22:57.566Z shot c62-m2
+2026-12-15T04:22:58.064Z file screenshots/c62-m2.png
+2026-12-15T04:23:58.262Z texts 
+2026-12-15T04:23:58.530Z shot c62-m3
+2026-12-15T04:23:59.025Z file screenshots/c62-m3.png
+2026-12-15T04:24:59.213Z texts 
+2026-12-15T04:24:59.535Z shot c62-m4
+2026-12-15T04:25:00.036Z file screenshots/c62-m4.png
+2026-12-15T04:26:00.225Z texts 
+2026-12-15T04:26:00.485Z shot c62-m5
+2026-12-15T04:27:01.161Z texts 
+2026-12-15T04:27:01.438Z shot c62-m6
+2026-12-15T04:28:02.092Z texts 
+2026-12-15T04:28:02.397Z shot c62-m7
+2026-12-15T04:28:24.337Z wifi status
+2026-12-15T04:28:36.543Z shot c52retry
+2026-12-15T04:28:37.177Z els 
+2026-12-15T04:28:47.188Z id action_pill
+2026-12-15T04:28:52.990Z texts 
+2026-12-15T04:26:00.971Z file screenshots/c62-m5.png
+2026-12-15T04:27:01.926Z file screenshots/c62-m6.png
+2026-12-15T04:28:02.925Z file screenshots/c62-m7.png
+2026-12-15T04:28:37.022Z file screenshots/c52retry.png
+2026-12-15T04:29:03.122Z texts 
+2026-12-15T04:29:03.472Z shot c62-m8
+2026-12-15T04:29:03.998Z file screenshots/c62-m8.png
+2026-12-15T04:29:15.077Z texts 
+2026-12-15T04:30:04.192Z texts 
+2026-12-15T04:30:04.495Z shot c62-m9
+2026-12-15T04:30:05.007Z file screenshots/c62-m9.png
+2026-12-15T04:31:05.206Z texts 
+2026-12-15T04:31:05.467Z shot c62-m10
+2026-12-15T04:31:05.983Z file screenshots/c62-m10.png
+2026-12-15T04:32:06.179Z texts 
+2026-12-15T04:32:06.448Z shot c62-m11
+2026-12-15T04:32:06.979Z file screenshots/c62-m11.png
+2026-12-15T04:32:11.416Z shot c62notice
+2026-12-15T04:32:12.107Z texts 
+2026-12-15T04:32:15.181Z lbl Close
+2026-12-15T04:32:11.949Z file screenshots/c62notice.png
+2026-12-15T04:32:17.892Z texts 
+2026-12-15T04:32:18.176Z shot c62after
+2026-12-15T04:32:21.062Z record start
+2026-12-15T04:32:18.691Z file screenshots/c62after.png
+2026-12-15T04:32:21.888Z id action_pill
+2026-12-15T04:32:22.429Z waitfor View --timeout 60
+2026-12-15T04:32:24.826Z record stop c62dl
+2026-12-15T04:32:31.110Z shot c62view
+2026-12-15T04:32:31.763Z texts 
+2026-12-15T04:32:31.605Z file screenshots/c62view.png
+2026-12-15T04:32:39.237Z case TC-067
+2026-12-15T04:32:39.381Z id action_pill
+2026-12-15T04:32:40.180Z waitfor Save --timeout 15
+2026-12-15T04:32:42.807Z shot c67
+2026-12-15T04:32:43.613Z texts 
+2026-12-15T04:32:43.448Z file screenshots/c67.png
+2026-12-15T04:32:59.742Z run-log set TC-067 Pass
+2026-12-15T04:32:59.891Z case TC-072
+2026-12-15T04:33:00.034Z tap 540 830 --on iv_play
+2026-12-15T04:33:03.543Z shot c72play
+2026-12-15T04:33:04.583Z file screenshots/c72play.png
+2026-12-15T04:34:06.756Z shot c72end
+2026-12-15T04:34:08.032Z texts 
+2026-12-15T04:34:07.837Z file screenshots/c72end.png
+2026-12-15T04:34:17.372Z back 
+2026-12-15T04:34:20.386Z texts 
+2026-12-15T04:34:20.786Z run-log set TC-072 Fail
+2026-12-15T04:34:23.061Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T04:34:23.062Z case TC-073
+2026-12-15T04:34:23.065Z lbl Save
+2026-12-15T04:34:23.939Z shot TC-073-replay-1 --settle
+2026-12-15T04:34:26.257Z shot TC-073-replay-2 --settle
+2026-12-15T04:34:26.257Z file screenshots/TC-073-replay-1.png
+2026-12-15T04:34:28.554Z shot TC-073-replay-3 --settle
+2026-12-15T04:34:30.868Z shot TC-073-replay-4 --settle
+2026-12-15T04:34:33.205Z tap 175 1410 --on 影片拍攝日期：2026年12月14日 17:48
+2026-12-15T04:34:28.553Z file screenshots/TC-073-replay-2.png
+2026-12-15T04:34:30.867Z file screenshots/TC-073-replay-3.png
+2026-12-15T04:34:33.204Z file screenshots/TC-073-replay-4.png
+2026-12-15T04:34:36.294Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T04:34:36.301Z case TC-073
+2026-12-15T04:34:36.304Z lbl Save
+2026-12-15T04:34:33.970Z file screenshots/do-fail-20261215-123433.png
+2026-12-15T04:34:37.040Z shot TC-073-replay-1 --settle
+2026-12-15T04:34:39.283Z shot TC-073-replay-2 --settle
+2026-12-15T04:34:41.558Z shot TC-073-replay-3 --settle
+2026-12-15T04:34:43.920Z shot TC-073-replay-4 --settle
+2026-12-15T04:34:46.231Z tap 175 1410 --on 影片拍攝日期：2026年12月14日 17:48
+2026-12-15T04:34:46.965Z file screenshots/do-fail-20261215-123446.png
+2026-12-15T04:35:04.859Z shot c73g
+2026-12-15T04:35:05.451Z file screenshots/c73g.png
+2026-12-15T04:35:11.642Z shot c73p
+2026-12-15T04:35:12.246Z file screenshots/c73p.png
+2026-12-15T04:35:19.836Z shot c73g
+2026-12-15T04:35:32.522Z shot c73p
+2026-12-15T04:35:42.061Z back 
+2026-12-15T04:35:45.058Z activate 
+2026-12-15T04:35:47.596Z texts 
+2026-12-15T04:35:48.027Z run-log set TC-073 Pass
+2026-12-15T04:35:49.812Z case TC-079
+2026-12-15T04:35:49.949Z id iv_feedback
+2026-12-15T04:35:53.697Z texts 
+2026-12-15T04:35:54.132Z shot c79form
+2026-12-15T04:35:56.486Z scrollto Attach Screenshots (Images)
+2026-12-15T04:35:54.643Z file screenshots/c79form.png
+2026-12-15T04:35:59.628Z shot c79att
+2026-12-15T04:36:00.301Z texts 
+2026-12-15T04:36:00.130Z file screenshots/c79att.png
+2026-12-15T04:36:04.023Z els 
+2026-12-15T04:36:04.366Z tap 95 167
+2026-12-15T04:36:06.932Z texts 
+2026-12-15T04:36:07.235Z shot c79leave
+2026-12-15T04:36:07.726Z file screenshots/c79leave.png
+2026-12-15T04:36:12.597Z lbl Leave
+2026-12-15T04:36:15.258Z texts 
+2026-12-15T04:36:15.554Z shot c79done
+2026-12-15T04:36:16.232Z run-log set TC-079 Fail
+2026-12-15T04:36:16.072Z file screenshots/c79done.png
+2026-12-15T04:36:20.299Z texts 
+2026-12-15T04:36:20.571Z els 
+2026-12-15T04:36:22.718Z id action2Button
+2026-12-15T04:36:25.397Z texts 
+2026-12-15T04:36:25.756Z shot c79done
+2026-12-15T04:36:31.972Z run-log set TC-079 Fail
+2026-12-15T04:36:32.135Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T04:36:32.136Z case TC-135
+2026-12-15T04:36:32.139Z shot TC-135-replay-1 --settle
+2026-12-15T04:36:34.468Z id action2Button
+2026-12-15T04:36:34.468Z file screenshots/TC-135-replay-1.png
+2026-12-15T04:36:35.321Z file screenshots/do-fail-20261215-123634.png
+2026-12-15T04:36:38.288Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T04:36:38.289Z case TC-135
+2026-12-15T04:36:38.292Z id iv_feedback
+2026-12-15T04:36:38.889Z waitfor Warning
+2026-12-15T04:39:00.665Z texts 
+2026-12-15T04:39:06.277Z case TC-135
+2026-12-15T04:39:06.410Z shot c135form
+2026-12-15T04:39:07.047Z back 
+2026-12-15T04:39:06.890Z file screenshots/c135form.png
+2026-12-15T04:39:09.596Z texts 
+2026-12-15T04:39:09.853Z shot c135warn
+2026-12-15T04:39:10.500Z id action2Button
+2026-12-15T04:39:10.335Z file screenshots/c135warn.png
+2026-12-15T04:39:13.164Z texts 
+2026-12-15T04:39:13.540Z shot c135ret
+2026-12-15T04:39:14.121Z file screenshots/c135ret.png
+2026-12-15T04:39:18.286Z run-log set TC-135 Pass
+2026-12-15T04:39:20.071Z case TC-076
+2026-12-15T04:39:20.246Z lbl Shorts
+2026-12-15T04:39:25.155Z shot c76shorts
+2026-12-15T04:39:25.871Z texts 
+2026-12-15T04:39:25.706Z file screenshots/c76shorts.png
+2026-12-15T04:39:30.238Z tap 550 1462
+2026-12-15T04:39:35.782Z shot c76s2
+2026-12-15T04:39:36.236Z file screenshots/c76s2.png
+2026-12-15T04:39:41.625Z back 
+2026-12-15T04:39:44.958Z back 
+2026-12-15T04:39:48.328Z texts 
+2026-12-15T04:39:51.063Z id action_pill
+2026-12-15T04:39:51.549Z waitfor Save --timeout 10
+2026-12-15T04:39:51.831Z lbl YouTube
+2026-12-15T04:39:55.427Z shot c76yt0
+2026-12-15T04:39:56.096Z tap 550 1462
+2026-12-15T04:39:55.956Z file screenshots/c76yt0.png
+2026-12-15T04:40:01.787Z shot c76yt
+2026-12-15T04:40:02.206Z file screenshots/c76yt.png
+2026-12-15T04:40:07.536Z back 
+2026-12-15T04:40:10.795Z texts 
+2026-12-15T04:40:12.892Z lbl TikTok
+2026-12-15T04:40:19.954Z shot c76tik
+2026-12-15T04:40:20.703Z file screenshots/c76tik.png
+2026-12-15T04:40:26.043Z back 
+2026-12-15T04:40:29.208Z texts 
+2026-12-15T04:40:33.855Z shot c76end
+2026-12-15T04:40:34.646Z run-log set TC-076 Fail
+2026-12-15T04:40:34.487Z file screenshots/c76end.png
+2026-12-15T04:40:37.482Z do /Users/ethanhsu/Desktop/pdr-spec-casebook/library/pdr/reel-creator-ai-transition
+2026-12-15T04:40:37.483Z case TC-074
+2026-12-15T04:40:37.486Z lbl Full Edit
+2026-12-15T04:40:38.193Z wait 4
+2026-12-15T04:40:42.215Z shot TC-074-replay-1 --settle
+2026-12-15T04:40:45.377Z back 
+2026-12-15T04:40:45.376Z file screenshots/TC-074-replay-1.png
+2026-12-15T04:40:45.859Z shot TC-074-replay-2 --settle
+2026-12-15T04:40:47.871Z shot TC-074-replay-3 --settle
+2026-12-15T04:40:49.875Z case TC-078
+2026-12-15T04:40:49.876Z lbl View
+2026-12-15T04:40:50.473Z waitfor Save --timeout 10
+2026-12-15T04:40:47.871Z file screenshots/TC-074-replay-2.png
+2026-12-15T04:40:49.874Z file screenshots/TC-074-replay-3.png
+2026-12-15T04:40:52.628Z tap 80 157 --on iv_back
+2026-12-15T04:40:52.778Z shot TC-078-replay-1 --settle
+2026-12-15T04:40:54.868Z shot TC-078-replay-2 --settle
+2026-12-15T04:40:56.845Z shot TC-078-replay-3 --settle
+2026-12-15T04:40:54.868Z file screenshots/TC-078-replay-1.png
+2026-12-15T04:40:56.844Z file screenshots/TC-078-replay-2.png
+2026-12-15T04:40:58.939Z case TC-134
+2026-12-15T04:40:58.940Z tap 916 668 --on View
+2026-12-15T04:40:59.186Z back 
+2026-12-15T04:41:00.275Z shot TC-134-replay-1 --settle
+2026-12-15T04:41:02.299Z shot TC-134-replay-2 --settle
+2026-12-15T04:40:58.939Z file screenshots/TC-078-replay-3.png
+2026-12-15T04:41:02.298Z file screenshots/TC-134-replay-1.png
+2026-12-15T04:41:04.360Z shot TC-134-replay-3 --settle
+2026-12-15T04:41:04.360Z file screenshots/TC-134-replay-2.png
+2026-12-15T04:41:06.362Z file screenshots/TC-134-replay-3.png
+2026-12-15T04:41:14.970Z run-log set TC-074 Pass
+2026-12-15T04:41:15.118Z run-log set TC-078 Pass
+2026-12-15T04:41:15.258Z run-log set TC-134 Pass
+2026-12-15T04:41:18.697Z case TC-052
+2026-12-15T04:41:18.836Z id btnHome
+2026-12-15T04:41:22.438Z tap 970 2110
+2026-12-15T04:41:26.116Z texts 
+2026-12-15T04:41:26.661Z id credit_point_textview
+2026-12-15T04:41:30.379Z id btn_detail
+2026-12-15T04:41:35.086Z shot c52ledger
+2026-12-15T04:41:35.713Z texts 
+2026-12-15T04:41:35.553Z file screenshots/c52ledger.png
+2026-12-15T04:41:38.022Z ledger TC-052
+2026-12-15T04:41:50.161Z run-log set TC-062 Fail
+2026-12-15T04:41:57.204Z back 
+2026-12-15T04:41:59.298Z back 
+2026-12-15T04:42:02.234Z lbl Home
+2026-12-15T04:42:05.557Z lbl Reel Creator
+2026-12-15T04:42:10.429Z case TC-054
+2026-12-15T04:42:10.562Z tap 930 1400
+2026-12-15T04:42:13.998Z expect Memory Quest
+2026-12-15T04:42:14.221Z tap 916 2064
+2026-12-15T04:42:17.679Z tap 763 343
+2026-12-15T04:42:20.191Z tap 115 501
+2026-12-15T04:42:21.612Z lbl Camera
+2026-12-15T04:42:23.980Z tap 198 1100
+2026-12-15T04:42:24.377Z tap 144 501
+2026-12-15T04:42:25.789Z lbl Text to Image
+2026-12-15T04:42:28.170Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T04:42:28.171Z tap 198 760
+2026-12-15T04:42:28.397Z tap 540 760
+2026-12-15T04:42:28.524Z tap 880 760
+2026-12-15T04:42:28.636Z tap 198 1100
+2026-12-15T04:42:28.759Z tap 540 1100
+2026-12-15T04:42:28.891Z tap 198 1440
+2026-12-15T04:42:29.016Z tap 198 1760
+2026-12-15T04:42:29.127Z tap 540 1760
+2026-12-15T04:42:29.237Z tap 880 1760
+2026-12-15T04:42:29.354Z expect 10/40 files
+2026-12-15T04:42:29.987Z shot c54pick
+2026-12-15T04:42:30.630Z id mediaPickerStoryboardOK
+2026-12-15T04:42:29.774Z file screenshots/do-fail-20261215-124229.png
+2026-12-15T04:42:30.475Z file screenshots/c54pick.png
+2026-12-15T04:42:35.026Z texts 
+2026-12-15T04:42:39.157Z waitfor Year-End Recap|Trending|No Internet|Retry --timeout 60
+2026-12-15T04:42:43.570Z texts 
+2026-12-15T04:42:47.409Z tap 930 1400
+2026-12-15T04:42:50.836Z expect Memory Quest
+2026-12-15T04:42:51.134Z tap 916 2064
+2026-12-15T04:42:54.601Z expect Select photos
+2026-12-15T04:42:55.300Z tap 763 343
+2026-12-15T04:42:58.446Z tap 115 501
+2026-12-15T04:43:00.162Z lbl Camera
+2026-12-15T04:43:03.386Z tap 198 1100
+2026-12-15T04:43:04.101Z tap 144 501
+2026-12-15T04:43:05.942Z lbl Text to Image
+2026-12-15T04:43:09.177Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T04:43:09.179Z tap 198 760
+2026-12-15T04:43:09.677Z tap 540 760
+2026-12-15T04:43:10.115Z tap 880 760
+2026-12-15T04:43:10.793Z tap 198 1100
+2026-12-15T04:43:11.476Z tap 540 1100
+2026-12-15T04:43:12.067Z tap 198 1440
+2026-12-15T04:43:12.385Z tap 198 1760
+2026-12-15T04:43:12.915Z tap 540 1760
+2026-12-15T04:43:13.533Z tap 880 1760
+2026-12-15T04:43:14.145Z expect 10/40 files
+2026-12-15T04:43:14.849Z id mediaPickerStoryboardOK
+2026-12-15T04:43:19.852Z texts 
+2026-12-15T04:43:21.781Z lbl English (United States)
+2026-12-15T04:43:24.883Z shot c54lang
+2026-12-15T04:43:25.742Z texts 
+2026-12-15T04:43:27.408Z lbl 中文 (台灣)
+2026-12-15T04:43:25.576Z file screenshots/c54lang.png
+2026-12-15T04:43:30.164Z texts 
+2026-12-15T04:43:30.770Z shot c54ready
+2026-12-15T04:43:33.453Z record start
+2026-12-15T04:43:34.276Z lbl Generate
+2026-12-15T04:43:35.365Z waitfor Processing --timeout 40
+2026-12-15T04:43:31.457Z file screenshots/c54ready.png
+2026-12-15T04:43:48.200Z record stop c54open
+2026-12-15T04:43:55.127Z shot c54proc
+2026-12-15T04:43:55.685Z file screenshots/c54proc.png
+2026-12-15T04:43:59.096Z case TC-133
+2026-12-15T04:43:59.228Z back 
+2026-12-15T04:44:02.840Z shot c133
+2026-12-15T04:44:03.551Z file screenshots/c133.png
+2026-12-15T04:44:03.711Z texts 
+2026-12-15T04:44:07.834Z run-log set TC-133 Pass
+2026-12-15T04:44:07.979Z case TC-069
+2026-12-15T04:44:08.117Z texts 
+2026-12-15T04:44:08.563Z back 
+2026-12-15T04:44:12.160Z texts 
+2026-12-15T04:44:12.832Z back 
+2026-12-15T04:44:16.281Z texts 
+2026-12-15T04:44:16.654Z back 
+2026-12-15T04:44:19.075Z texts 
+2026-12-15T04:44:19.335Z shot c69launcher
+2026-12-15T04:44:22.665Z id iv_back
+2026-12-15T04:44:26.414Z texts 
+2026-12-15T04:44:26.951Z shot c69launcher
+2026-12-15T04:44:20.575Z file screenshots/c69launcher.png
+2026-12-15T04:44:30.863Z waitfor Good news --timeout 1200
+2026-12-15T04:44:42.463Z run-log set TC-052 Fail
+2026-12-15T05:01:13.456Z restart (auto, after: HTTP 500: unknown error 'GET /session/404875ee-2c68-4c7b-b0b)
+2026-12-15T05:02:06.502Z shot c69check
+2026-12-15T05:02:08.028Z texts 
+2026-12-15T05:02:18.025Z lbl Reel Creator
+2026-12-15T05:02:18.943Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:02:19.186Z id iv_history
+2026-12-15T05:02:24.034Z texts 
+2026-12-15T05:02:24.400Z shot c54fail
+2026-12-15T05:02:30.701Z lbl View Details
+2026-12-15T05:02:34.595Z texts 
+2026-12-15T05:02:34.832Z shot c54details
+2026-12-15T05:02:38.461Z lbl Not now
+2026-12-15T05:02:40.189Z id btnHome
+2026-12-15T05:02:43.949Z tap 970 2110
+2026-12-15T05:02:47.969Z texts 
+2026-12-15T05:02:48.450Z id credit_point_textview
+2026-12-15T05:02:52.519Z id btn_detail
+2026-12-15T05:02:57.355Z shot c54ledger
+2026-12-15T05:02:57.999Z texts 
+2026-12-15T05:03:06.249Z back 
+2026-12-15T05:03:08.345Z back 
+2026-12-15T05:03:10.880Z lbl Home
+2026-12-15T05:03:14.749Z lbl Reel Creator
+2026-12-15T05:03:15.663Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:03:15.944Z case TC-054
+2026-12-15T05:03:16.077Z tap 930 1400
+2026-12-15T05:03:19.672Z expect Memory Quest
+2026-12-15T05:03:19.961Z tap 916 2064
+2026-12-15T05:03:23.457Z expect Select photos
+2026-12-15T05:03:24.029Z tap 763 343
+2026-12-15T05:03:27.003Z tap 115 501
+2026-12-15T05:03:29.065Z lbl Camera
+2026-12-15T05:03:32.637Z tap 198 1100
+2026-12-15T05:03:33.657Z tap 144 501
+2026-12-15T05:03:35.179Z lbl Text to Image
+2026-12-15T05:03:39.339Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T05:03:39.340Z tap 198 760
+2026-12-15T05:03:40.237Z tap 540 760
+2026-12-15T05:03:40.674Z tap 880 760
+2026-12-15T05:03:41.183Z tap 198 1100
+2026-12-15T05:03:41.998Z tap 540 1100
+2026-12-15T05:03:42.632Z tap 198 1440
+2026-12-15T05:03:43.228Z tap 198 1760
+2026-12-15T05:03:43.759Z tap 540 1760
+2026-12-15T05:03:44.761Z tap 880 1760
+2026-12-15T05:03:45.350Z expect 10/40 files
+2026-12-15T05:03:46.004Z id mediaPickerStoryboardOK
+2026-12-15T05:03:51.623Z lbl English (United States)
+2026-12-15T05:03:55.159Z lbl 中文 (台灣)
+2026-12-15T05:03:57.651Z texts 
+2026-12-15T05:04:01.276Z shot c54ready2
+2026-12-15T05:04:02.174Z lbl Generate
+2026-12-15T05:04:03.145Z waitfor Processing --timeout 40
+2026-12-15T05:04:05.523Z shot c54proc2
+2026-12-15T05:04:06.280Z case TC-069
+2026-12-15T05:04:06.412Z id btnHome
+2026-12-15T05:04:10.136Z texts 
+2026-12-15T05:04:23.972Z texts 
+2026-12-15T05:04:39.644Z texts 
+2026-12-15T05:04:55.773Z texts 
+2026-12-15T05:05:11.493Z texts 
+2026-12-15T05:05:27.137Z texts 
+2026-12-15T05:05:43.028Z texts 
+2026-12-15T05:05:58.774Z texts 
+2026-12-15T05:06:14.409Z texts 
+2026-12-15T05:06:30.119Z texts 
+2026-12-15T05:06:45.820Z texts 
+2026-12-15T05:07:01.873Z texts 
+2026-12-15T05:07:17.918Z texts 
+2026-12-15T05:07:33.751Z texts 
+2026-12-15T05:07:49.830Z texts 
+2026-12-15T05:08:05.771Z texts 
+2026-12-15T05:08:21.703Z texts 
+2026-12-15T05:08:37.468Z texts 
+2026-12-15T05:08:53.520Z texts 
+2026-12-15T05:09:09.263Z texts 
+2026-12-15T05:09:24.958Z texts 
+2026-12-15T05:09:40.670Z texts 
+2026-12-15T05:09:56.357Z texts 
+2026-12-15T05:10:12.055Z texts 
+2026-12-15T05:10:28.214Z texts 
+2026-12-15T05:10:43.965Z texts 
+2026-12-15T05:10:59.600Z texts 
+2026-12-15T05:11:15.212Z texts 
+2026-12-15T05:11:30.723Z texts 
+2026-12-15T05:11:46.582Z texts 
+2026-12-15T05:12:02.527Z texts 
+2026-12-15T05:12:18.190Z texts 
+2026-12-15T05:12:34.183Z texts 
+2026-12-15T05:12:50.109Z texts 
+2026-12-15T05:13:05.839Z texts 
+2026-12-15T05:13:21.821Z texts 
+2026-12-15T05:13:37.481Z texts 
+2026-12-15T05:13:53.493Z texts 
+2026-12-15T05:14:09.154Z texts 
+2026-12-15T05:14:24.770Z texts 
+2026-12-15T05:14:40.435Z texts 
+2026-12-15T05:14:56.128Z texts 
+2026-12-15T05:15:11.918Z texts 
+2026-12-15T05:15:27.602Z texts 
+2026-12-15T05:15:43.293Z texts 
+2026-12-15T05:15:59.055Z texts 
+2026-12-15T05:16:14.631Z texts 
+2026-12-15T05:16:30.127Z texts 
+2026-12-15T05:16:45.680Z texts 
+2026-12-15T05:17:01.177Z texts 
+2026-12-15T05:17:01.383Z shot notice-131701
+2026-12-15T05:17:14.400Z texts 
+2026-12-15T05:17:14.616Z shot c69notice
+2026-12-15T05:17:20.411Z lbl View
+2026-12-15T05:17:20.896Z waitfor Save --timeout 15
+2026-12-15T05:17:40.690Z shot c69view
+2026-12-15T05:17:45.478Z els 
+2026-12-15T05:17:47.254Z id tv_view
+2026-12-15T05:17:47.766Z waitfor Save --timeout 15
+2026-12-15T05:17:50.057Z shot c69view
+2026-12-15T05:18:04.990Z run-log set TC-069 Pass
+2026-12-15T05:18:05.130Z id iv_home
+2026-12-15T05:18:08.904Z tap 970 2110
+2026-12-15T05:18:12.720Z texts 
+2026-12-15T05:18:13.195Z id credit_point_textview
+2026-12-15T05:18:17.063Z id btn_detail
+2026-12-15T05:18:21.823Z shot c54ledger2
+2026-12-15T05:18:22.490Z texts 
+2026-12-15T05:18:29.505Z run-log set TC-054 Pass
+2026-12-15T05:18:34.400Z back 
+2026-12-15T05:18:36.074Z back 
+2026-12-15T05:18:39.072Z lbl Home
+2026-12-15T05:18:42.441Z lbl Reel Creator
+2026-12-15T05:18:43.272Z waitfor Cinematic --timeout 40
+2026-12-15T05:18:43.546Z case TC-050
+2026-12-15T05:18:43.679Z tap 200 2050
+2026-12-15T05:18:47.173Z texts 
+2026-12-15T05:18:47.565Z shot c50tpl
+2026-12-15T05:18:51.125Z lbl Use
+2026-12-15T05:18:54.839Z tap 763 343
+2026-12-15T05:18:57.755Z tap 115 501
+2026-12-15T05:18:59.705Z lbl Text to Image
+2026-12-15T05:19:02.947Z tap 198 760
+2026-12-15T05:19:05.969Z texts 
+2026-12-15T05:19:06.346Z shot c56pick
+2026-12-15T05:19:12.779Z run-log set TC-057 Blocked
+2026-12-15T05:19:12.909Z case TC-056
+2026-12-15T05:19:13.043Z record start
+2026-12-15T05:19:13.973Z lbl Generate
+2026-12-15T05:19:14.818Z waitfor Processing --timeout 40
+2026-12-15T05:19:36.145Z record stop c56open
+2026-12-15T05:19:43.165Z texts 
+2026-12-15T05:19:43.640Z shot c56proc
+2026-12-15T05:19:53.143Z case TC-065
+2026-12-15T05:19:53.276Z status 
+2026-12-15T05:19:53.786Z wifi off
+2026-12-15T05:19:54.525Z waitfor Retry --timeout 300
+2026-12-15T05:19:57.146Z shot c65retry
+2026-12-15T05:19:57.892Z texts 
+2026-12-15T05:20:00.456Z wifi on
+2026-12-15T05:20:10.125Z wifi status
+2026-12-15T05:20:12.685Z texts 
+2026-12-15T05:20:14.514Z id action_pill
+2026-12-15T05:20:19.422Z texts 
+2026-12-15T05:20:19.839Z shot c65resume
+2026-12-15T05:20:24.777Z texts 
+2026-12-15T05:20:35.347Z texts 
+2026-12-15T05:20:45.929Z texts 
+2026-12-15T05:20:56.478Z texts 
+2026-12-15T05:21:07.046Z texts 
+2026-12-15T05:21:17.509Z texts 
+2026-12-15T05:21:27.981Z texts 
+2026-12-15T05:21:38.475Z texts 
+2026-12-15T05:21:49.021Z texts 
+2026-12-15T05:21:59.562Z texts 
+2026-12-15T05:22:10.069Z texts 
+2026-12-15T05:22:20.619Z texts 
+2026-12-15T05:22:31.159Z texts 
+2026-12-15T05:22:41.594Z texts 
+2026-12-15T05:22:52.053Z texts 
+2026-12-15T05:23:02.493Z texts 
+2026-12-15T05:23:15.174Z texts 
+2026-12-15T05:23:25.614Z texts 
+2026-12-15T05:23:36.193Z texts 
+2026-12-15T05:23:38.773Z shot c65notice
+2026-12-15T05:23:39.849Z id tv_close
+2026-12-15T05:23:42.578Z texts 
+2026-12-15T05:23:45.977Z id action_pill
+2026-12-15T05:23:46.886Z waitfor Save --timeout 15
+2026-12-15T05:23:47.153Z case TC-077
+2026-12-15T05:23:49.316Z shot c77
+2026-12-15T05:23:50.393Z texts 
+2026-12-15T05:24:01.150Z id iv_home
+2026-12-15T05:24:04.931Z tap 970 2110
+2026-12-15T05:24:09.087Z texts 
+2026-12-15T05:24:09.598Z id credit_point_textview
+2026-12-15T05:24:13.470Z id btn_detail
+2026-12-15T05:24:18.195Z shot c56ledger
+2026-12-15T05:24:18.888Z texts 
+2026-12-15T05:24:32.569Z run-log set TC-056 Fail
+2026-12-15T05:24:32.743Z run-log set TC-065 Pass
+2026-12-15T05:24:32.896Z run-log set TC-077 Pass
+2026-12-15T05:24:33.034Z run-log set TC-050 Pass
+2026-12-15T05:24:38.121Z back 
+2026-12-15T05:24:40.187Z back 
+2026-12-15T05:24:43.093Z lbl Home
+2026-12-15T05:24:46.623Z lbl Reel Creator
+2026-12-15T05:24:47.333Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:24:47.856Z case TC-068
+2026-12-15T05:24:47.986Z id iv_history
+2026-12-15T05:24:48.507Z waitfor Select --timeout 8
+2026-12-15T05:24:48.769Z id btnMultiselect
+2026-12-15T05:24:50.249Z shot c68sel
+2026-12-15T05:24:50.998Z els 
+2026-12-15T05:24:53.438Z tap 540 900 --on Memory Quest
+2026-12-15T05:24:55.055Z els 
+2026-12-15T05:24:55.432Z shot c68one
+2026-12-15T05:24:56.157Z id btnCancelMultiselect
+2026-12-15T05:24:58.013Z texts 
+2026-12-15T05:24:58.378Z shot c68exit
+2026-12-15T05:24:59.109Z id btnHome
+2026-12-15T05:25:02.987Z texts 
+2026-12-15T05:25:03.545Z shot c68home
+2026-12-15T05:25:13.022Z run-log set TC-068 Pass
+2026-12-15T05:25:21.805Z lbl Reel Creator
+2026-12-15T05:25:22.681Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:25:22.987Z case TC-080
+2026-12-15T05:25:23.119Z tap 930 1400
+2026-12-15T05:25:26.617Z expect Memory Quest
+2026-12-15T05:25:26.936Z tap 916 2064
+2026-12-15T05:25:30.430Z expect Select photos
+2026-12-15T05:25:31.247Z tap 763 343
+2026-12-15T05:25:33.954Z tap 115 501
+2026-12-15T05:25:36.128Z lbl Camera
+2026-12-15T05:25:39.720Z tap 198 1100
+2026-12-15T05:25:40.490Z tap 144 501
+2026-12-15T05:25:42.165Z lbl Text to Image
+2026-12-15T05:25:45.755Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T05:25:45.757Z tap 198 760
+2026-12-15T05:25:46.697Z tap 540 760
+2026-12-15T05:25:47.299Z tap 880 760
+2026-12-15T05:25:47.927Z tap 198 1100
+2026-12-15T05:25:48.509Z tap 540 1100
+2026-12-15T05:25:49.136Z tap 198 1440
+2026-12-15T05:25:49.788Z tap 198 1760
+2026-12-15T05:25:50.427Z tap 540 1760
+2026-12-15T05:25:50.999Z expect 9/40 files
+2026-12-15T05:25:51.597Z shot c81nine
+2026-12-15T05:25:53.168Z els 
+2026-12-15T05:26:01.645Z tap 880 1760
+2026-12-15T05:26:03.383Z expect 10/40 files
+2026-12-15T05:26:06.236Z id mediaPickerStoryboardOK
+2026-12-15T05:26:11.600Z texts 
+2026-12-15T05:26:12.131Z shot c803ready
+2026-12-15T05:26:12.974Z lbl Generate
+2026-12-15T05:26:14.342Z waitfor Processing --timeout 40
+2026-12-15T05:26:16.900Z shot c803proc
+2026-12-15T05:26:19.642Z case TC-063
+2026-12-15T05:26:19.778Z id btnHome
+2026-12-15T05:26:23.589Z lbl Image to Video
+2026-12-15T05:26:28.630Z shot c63tool
+2026-12-15T05:26:30.017Z texts 
+2026-12-15T05:02:07.839Z file screenshots/c69check.png
+2026-12-15T05:02:24.934Z file screenshots/c54fail.png
+2026-12-15T05:02:35.404Z file screenshots/c54details.png
+2026-12-15T05:02:57.843Z file screenshots/c54ledger.png
+2026-12-15T05:04:02.016Z file screenshots/c54ready2.png
+2026-12-15T05:04:06.122Z file screenshots/c54proc2.png
+2026-12-15T05:17:02.345Z file screenshots/notice-131701.png
+2026-12-15T05:17:15.599Z file screenshots/c69notice.png
+2026-12-15T05:17:38.514Z file screenshots/waitfor-timeout-20261215-131737.png
+2026-12-15T05:17:50.666Z file screenshots/c69view.png
+2026-12-15T05:18:22.329Z file screenshots/c54ledger2.png
+2026-12-15T05:18:49.084Z file screenshots/c50tpl.png
+2026-12-15T05:19:06.930Z file screenshots/c56pick.png
+2026-12-15T05:19:44.185Z file screenshots/c56proc.png
+2026-12-15T05:19:57.736Z file screenshots/c65retry.png
+2026-12-15T05:20:20.485Z file screenshots/c65resume.png
+2026-12-15T05:23:39.428Z file screenshots/c65notice.png
+2026-12-15T05:23:50.238Z file screenshots/c77.png
+2026-12-15T05:24:18.728Z file screenshots/c56ledger.png
+2026-12-15T05:24:50.840Z file screenshots/c68sel.png
+2026-12-15T05:24:56.022Z file screenshots/c68one.png
+2026-12-15T05:24:58.953Z file screenshots/c68exit.png
+2026-12-15T05:25:04.724Z file screenshots/c68home.png
+2026-12-15T05:25:52.982Z file screenshots/c81nine.png
+2026-12-15T05:26:12.813Z file screenshots/c803ready.png
+2026-12-15T05:26:17.517Z file screenshots/c803proc.png
+2026-12-15T05:26:29.827Z file screenshots/c63tool.png
+2026-12-15T05:27:30.302Z back 
+2026-12-15T05:27:32.890Z texts 
+2026-12-15T05:27:33.407Z lbl AI Magic
+2026-12-15T05:27:36.731Z lbl My Artwork
+2026-12-15T05:27:40.371Z shot c63art
+2026-12-15T05:27:41.201Z texts 
+2026-12-15T05:27:43.434Z els 
+2026-12-15T05:27:45.398Z tap 168 1040 --on Processing...
+2026-12-15T05:27:41.045Z file screenshots/c63art.png
+2026-12-15T05:27:49.072Z shot c63ret
+2026-12-15T05:27:49.868Z texts 
+2026-12-15T05:27:49.710Z file screenshots/c63ret.png
+2026-12-15T05:27:56.301Z run-log set TC-063 Pass
+2026-12-15T05:27:56.431Z back 
+2026-12-15T05:27:59.482Z lbl Home
+2026-12-15T05:28:02.430Z texts 
+2026-12-15T05:28:03.007Z case TC-070
+2026-12-15T05:28:03.138Z shot c70home
+2026-12-15T05:28:06.481Z texts 
+2026-12-15T05:28:04.280Z file screenshots/c70home.png
+2026-12-15T05:28:22.398Z texts 
+2026-12-15T05:28:37.976Z texts 
+2026-12-15T05:28:53.565Z texts 
+2026-12-15T05:29:09.203Z texts 
+2026-12-15T05:29:25.118Z texts 
+2026-12-15T05:29:40.758Z texts 
+2026-12-15T05:29:56.525Z texts 
+2026-12-15T05:30:12.277Z texts 
+2026-12-15T05:30:28.003Z texts 
+2026-12-15T05:30:43.891Z texts 
+2026-12-15T05:30:59.562Z texts 
+2026-12-15T05:31:09.620Z run-log set TC-052 Fail
+2026-12-15T05:31:15.349Z texts 
+2026-12-15T05:31:31.147Z texts 
+2026-12-15T05:31:47.126Z texts 
+2026-12-15T05:32:03.144Z texts 
+2026-12-15T05:32:19.112Z texts 
+2026-12-15T05:32:34.849Z texts 
+2026-12-15T05:32:50.779Z texts 
+2026-12-15T05:33:06.491Z texts 
+2026-12-15T05:33:22.541Z texts 
+2026-12-15T05:33:38.124Z texts 
+2026-12-15T05:33:53.746Z texts 
+2026-12-15T05:34:09.660Z texts 
+2026-12-15T05:34:25.389Z texts 
+2026-12-15T05:34:41.179Z texts 
+2026-12-15T05:34:56.876Z texts 
+2026-12-15T05:35:12.561Z texts 
+2026-12-15T05:35:28.295Z texts 
+2026-12-15T05:35:43.982Z texts 
+2026-12-15T05:36:00.034Z texts 
+2026-12-15T05:36:15.767Z texts 
+2026-12-15T05:36:31.509Z texts 
+2026-12-15T05:36:47.189Z texts 
+2026-12-15T05:37:03.098Z texts 
+2026-12-15T05:37:18.810Z texts 
+2026-12-15T05:37:34.496Z texts 
+2026-12-15T05:37:50.193Z texts 
+2026-12-15T05:38:06.106Z texts 
+2026-12-15T05:38:06.365Z shot notice-133806
+2026-12-15T05:38:07.453Z file screenshots/notice-133806.png
+2026-12-15T05:38:11.080Z shot c70notice
+2026-12-15T05:38:12.312Z id tv_close
+2026-12-15T05:38:14.868Z texts 
+2026-12-15T05:38:12.152Z file screenshots/c70notice.png
+2026-12-15T05:38:15.722Z shot c70close
+2026-12-15T05:38:19.008Z lbl Reel Creator
+2026-12-15T05:38:20.144Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:38:20.392Z id iv_history
+2026-12-15T05:38:24.234Z texts 
+2026-12-15T05:38:16.933Z file screenshots/c70close.png
+2026-12-15T05:38:24.677Z shot c70view
+2026-12-15T05:38:28.383Z run-log set TC-070 Pass
+2026-12-15T05:38:25.315Z file screenshots/c70view.png
+2026-12-15T05:38:37.326Z back 
+2026-12-15T05:38:40.219Z case TC-080
+2026-12-15T05:38:40.350Z tap 930 1400
+2026-12-15T05:38:43.768Z expect Memory Quest
+2026-12-15T05:38:44.169Z tap 916 2064
+2026-12-15T05:38:47.764Z expect Select photos
+2026-12-15T05:38:48.672Z tap 763 343
+2026-12-15T05:38:51.680Z tap 115 501
+2026-12-15T05:38:53.641Z lbl Camera
+2026-12-15T05:38:57.035Z tap 198 1100
+2026-12-15T05:38:57.633Z tap 144 501
+2026-12-15T05:38:59.382Z lbl Text to Image
+2026-12-15T05:39:02.588Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T05:39:02.590Z tap 198 760
+2026-12-15T05:39:03.326Z tap 540 760
+2026-12-15T05:39:03.882Z tap 880 760
+2026-12-15T05:39:04.498Z tap 198 1100
+2026-12-15T05:39:04.914Z tap 540 1100
+2026-12-15T05:39:05.463Z tap 198 1440
+2026-12-15T05:39:06.091Z tap 198 1760
+2026-12-15T05:39:06.716Z tap 540 1760
+2026-12-15T05:39:07.432Z tap 880 1760
+2026-12-15T05:39:07.976Z expect 10/40 files
+2026-12-15T05:39:08.477Z id mediaPickerStoryboardOK
+2026-12-15T05:39:13.202Z texts 
+2026-12-15T05:39:13.758Z shot c804ready
+2026-12-15T05:39:14.627Z lbl Generate
+2026-12-15T05:39:15.950Z waitfor Processing --timeout 40
+2026-12-15T05:39:14.471Z file screenshots/c804ready.png
+2026-12-15T05:39:18.458Z shot c804proc
+2026-12-15T05:39:21.618Z case TC-071
+2026-12-15T05:39:19.103Z file screenshots/c804proc.png
+2026-12-15T05:39:21.762Z home 
+2026-12-15T05:39:24.103Z shot c71home
+2026-12-15T05:39:25.828Z file screenshots/c71home.png
+2026-12-15T05:39:38.337Z run-log set TC-081 Fail
+2026-12-15T05:54:11.972Z shot c71status
+2026-12-15T05:54:12.820Z els 
+2026-12-15T05:54:12.667Z file screenshots/c71status.png
+2026-12-15T05:54:18.238Z tap 960 440
+2026-12-15T05:54:21.292Z shot c71group
+2026-12-15T05:54:22.084Z els 
+2026-12-15T05:54:21.924Z file screenshots/c71group.png
+2026-12-15T05:54:25.519Z tap 500 590
+2026-12-15T05:54:32.828Z texts 
+2026-12-15T05:54:33.084Z shot c71after
+2026-12-15T05:54:33.528Z file screenshots/c71after.png
+2026-12-15T05:54:39.825Z shot c804view
+2026-12-15T05:54:40.487Z file screenshots/c804view.png
+2026-12-15T05:54:46.771Z run-log set TC-071 Pass
+2026-12-15T05:54:53.160Z id iv_home
+2026-12-15T05:54:56.638Z lbl Reel Creator
+2026-12-15T05:54:57.396Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:55:01.799Z case TC-080
+2026-12-15T05:55:01.931Z tap 930 1400
+2026-12-15T05:55:05.349Z expect Memory Quest
+2026-12-15T05:55:05.688Z tap 916 2064
+2026-12-15T05:55:09.179Z expect Select photos
+2026-12-15T05:55:10.021Z tap 763 343
+2026-12-15T05:55:12.730Z tap 115 501
+2026-12-15T05:55:14.687Z lbl Camera
+2026-12-15T05:55:18.459Z tap 198 1100
+2026-12-15T05:55:19.152Z tap 144 501
+2026-12-15T05:55:20.842Z lbl Text to Image
+2026-12-15T05:55:24.256Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T05:55:24.258Z tap 198 760
+2026-12-15T05:55:25.130Z tap 540 760
+2026-12-15T05:55:25.722Z tap 880 760
+2026-12-15T05:55:26.346Z tap 198 1100
+2026-12-15T05:55:26.828Z tap 540 1100
+2026-12-15T05:55:27.569Z tap 198 1440
+2026-12-15T05:55:28.261Z tap 198 1760
+2026-12-15T05:55:28.901Z tap 540 1760
+2026-12-15T05:55:29.483Z tap 880 1760
+2026-12-15T05:55:30.132Z expect 10/40 files
+2026-12-15T05:55:30.832Z id mediaPickerStoryboardOK
+2026-12-15T05:55:36.060Z texts 
+2026-12-15T05:55:36.648Z shot c805ready
+2026-12-15T05:55:38.109Z lbl Generate
+2026-12-15T05:55:39.092Z waitfor Processing --timeout 40
+2026-12-15T05:55:41.562Z shot c805proc
+2026-12-15T05:55:37.949Z file screenshots/c805ready.png
+2026-12-15T05:55:42.144Z file screenshots/c805proc.png
+2026-12-15T05:56:10.841Z case TC-064
+2026-12-15T05:56:13.198Z shot c64recents
+2026-12-15T05:56:13.855Z file screenshots/c64recents.png
+2026-12-15T05:56:18.635Z fingerdrag 950 1000 250 1000
+2026-12-15T05:56:21.782Z shot c64recents2
+2026-12-15T05:56:22.449Z file screenshots/c64recents2.png
+2026-12-15T05:56:27.878Z fingerdrag 540 1100 540 150
+2026-12-15T05:56:31.103Z shot c64closed
+2026-12-15T05:56:31.782Z file screenshots/c64closed.png
+2026-12-15T05:58:34.347Z launch --lang en-US
+2026-12-15T05:58:41.417Z texts 
+2026-12-15T05:58:42.226Z shot c64launch
+2026-12-15T05:58:45.556Z lbl Reel Creator
+2026-12-15T05:58:46.532Z waitfor Year-End Recap --timeout 40
+2026-12-15T05:58:47.152Z id iv_history
+2026-12-15T05:58:51.719Z texts 
+2026-12-15T05:58:52.386Z shot c64resume
+2026-12-15T05:58:55.455Z texts 
+2026-12-15T05:59:11.137Z texts 
+2026-12-15T05:59:26.949Z texts 
+2026-12-15T05:59:42.675Z texts 
+2026-12-15T05:59:58.487Z texts 
+2026-12-15T06:00:14.239Z texts 
+2026-12-15T06:00:30.031Z texts 
+2026-12-15T06:00:45.615Z texts 
+2026-12-15T06:01:01.317Z texts 
+2026-12-15T06:01:17.479Z texts 
+2026-12-15T06:01:33.093Z texts 
+2026-12-15T05:58:43.350Z file screenshots/c64launch.png
+2026-12-15T05:58:52.998Z file screenshots/c64resume.png
+2026-12-15T06:01:48.880Z texts 
+2026-12-15T06:02:04.740Z texts 
+2026-12-15T06:02:20.302Z texts 
+2026-12-15T06:02:36.078Z texts 
+2026-12-15T06:02:51.909Z texts 
+2026-12-15T06:03:07.677Z texts 
+2026-12-15T06:03:23.407Z texts 
+2026-12-15T06:03:39.196Z texts 
+2026-12-15T06:03:54.915Z texts 
+2026-12-15T06:04:10.647Z texts 
+2026-12-15T06:04:26.449Z texts 
+2026-12-15T06:04:42.028Z texts 
+2026-12-15T06:04:57.814Z texts 
+2026-12-15T06:05:13.555Z texts 
+2026-12-15T06:05:29.479Z texts 
+2026-12-15T06:05:45.258Z texts 
+2026-12-15T06:06:01.037Z texts 
+2026-12-15T06:06:16.798Z texts 
+2026-12-15T06:06:33.061Z texts 
+2026-12-15T06:06:48.830Z texts 
+2026-12-15T06:07:04.599Z texts 
+2026-12-15T06:07:20.154Z texts 
+2026-12-15T06:07:35.916Z texts 
+2026-12-15T06:07:51.710Z texts 
+2026-12-15T06:08:07.438Z texts 
+2026-12-15T06:08:07.669Z shot notice-140807
+2026-12-15T06:08:20.100Z id tv_close
+2026-12-15T06:08:22.774Z texts 
+2026-12-15T06:08:23.360Z shot c805view
+2026-12-15T06:08:24.141Z id action_pill
+2026-12-15T06:08:25.310Z waitfor Save --timeout 15
+2026-12-15T06:08:25.563Z shot c805result
+2026-12-15T06:08:32.011Z id iv_home
+2026-12-15T06:08:35.894Z tap 970 2110
+2026-12-15T06:08:39.677Z texts 
+2026-12-15T06:08:40.099Z id credit_point_textview
+2026-12-15T06:08:44.038Z id btn_detail
+2026-12-15T06:08:48.686Z shot c80ledger
+2026-12-15T06:08:49.334Z texts 
+2026-12-15T06:08:59.855Z run-log set TC-064 Pass
+2026-12-15T06:08:59.990Z run-log set TC-080 Fail
+2026-12-15T06:09:07.795Z back 
+2026-12-15T06:09:09.603Z back 
+2026-12-15T06:09:12.449Z lbl Home
+2026-12-15T06:09:16.038Z lbl Reel Creator
+2026-12-15T06:09:17.776Z waitfor Cinematic --timeout 40
+2026-12-15T06:09:18.072Z case TC-059
+2026-12-15T06:09:18.205Z tap 200 2050
+2026-12-15T06:09:21.631Z fingerdrag 540 1500 540 400
+2026-12-15T06:09:25.740Z fingerdrag 540 1500 540 400
+2026-12-15T06:09:29.757Z texts 
+2026-12-15T06:09:32.068Z lbl Use
+2026-12-15T06:09:35.700Z tap 763 343
+2026-12-15T06:09:38.674Z tap 115 501
+2026-12-15T06:09:40.544Z lbl Text to Image
+2026-12-15T06:09:43.915Z tap 540 760
+2026-12-15T06:09:47.854Z texts 
+2026-12-15T06:09:50.042Z lbl Generate
+2026-12-15T06:09:50.710Z waitfor Processing|Retry --timeout 40
+2026-12-15T06:09:53.116Z shot c59spend1
+2026-12-15T06:09:53.905Z texts 
+2026-12-15T06:09:57.676Z id btnHome
+2026-12-15T06:10:01.702Z lbl Reel Creator
+2026-12-15T06:10:02.792Z waitfor Cinematic --timeout 40
+2026-12-15T06:10:03.404Z fingerdrag 540 1800 540 600
+2026-12-15T06:10:06.669Z els 
+2026-12-15T06:10:06.922Z shot c59home
+2026-12-15T06:10:10.526Z tap 200 1700
+2026-12-15T06:10:13.949Z texts 
+2026-12-15T06:10:14.371Z texts 
+2026-12-15T06:10:14.675Z fingerdrag 540 1500 540 400
+2026-12-15T06:10:18.995Z texts 
+2026-12-15T06:10:22.161Z texts 
+2026-12-15T06:10:22.571Z lbl Use
+2026-12-15T06:10:26.311Z tap 763 343
+2026-12-15T06:10:29.281Z tap 115 501
+2026-12-15T06:10:31.267Z lbl Text to Image
+2026-12-15T06:10:34.804Z tap 540 760
+2026-12-15T06:10:35.804Z tap 880 760
+2026-12-15T06:10:36.715Z tap 198 1100
+2026-12-15T06:10:40.544Z texts 
+2026-12-15T06:10:42.536Z lbl Next
+2026-12-15T06:10:46.911Z texts 
+2026-12-15T06:10:48.852Z lbl Generate
+2026-12-15T06:10:49.879Z waitfor Processing|Retry --timeout 40
+2026-12-15T06:10:52.390Z shot c59spend2
+2026-12-15T06:10:53.165Z texts 
+2026-12-15T06:11:07.546Z texts 
+2026-12-15T06:11:07.954Z id btnHome
+2026-12-15T06:11:11.732Z lbl Reel Creator
+2026-12-15T06:11:12.870Z waitfor Year-End Recap --timeout 40
+2026-12-15T06:11:13.433Z tap 930 1400
+2026-12-15T06:11:16.860Z expect Memory Quest
+2026-12-15T06:11:17.274Z tap 916 2064
+2026-12-15T06:11:20.765Z expect Select photos
+2026-12-15T06:11:21.622Z tap 763 343
+2026-12-15T06:11:24.570Z tap 115 501
+2026-12-15T06:11:26.589Z lbl Camera
+2026-12-15T06:11:30.474Z tap 198 1100
+2026-12-15T06:11:31.300Z tap 144 501
+2026-12-15T06:11:32.988Z lbl Text to Image
+2026-12-15T06:11:36.479Z do tap 198 760 ;; tap 540 760 ;; tap 880 760 ;; tap 198 1100 ;; tap 540 1100 ;; tap
+2026-12-15T06:11:36.481Z tap 198 760
+2026-12-15T06:11:37.220Z tap 540 760
+2026-12-15T06:11:37.855Z tap 880 760
+2026-12-15T06:11:38.514Z tap 198 1100
+2026-12-15T06:11:39.139Z tap 540 1100
+2026-12-15T06:11:39.771Z tap 198 1440
+2026-12-15T06:11:40.453Z tap 198 1760
+2026-12-15T06:11:41.118Z tap 540 1760
+2026-12-15T06:11:41.828Z tap 880 1760
+2026-12-15T06:11:42.567Z expect 10/40 files
+2026-12-15T06:11:43.432Z id mediaPickerStoryboardOK
+2026-12-15T06:11:48.655Z lbl English (United States)
+2026-12-15T06:11:51.717Z lbl 中文 (台灣)
+2026-12-15T06:11:54.330Z texts 
+2026-12-15T06:11:54.945Z shot c59ready
+2026-12-15T06:11:57.498Z lbl Generate
+2026-12-15T06:12:03.640Z shot c59live
+2026-12-15T06:12:04.437Z texts 
+2026-12-15T06:12:09.440Z case TC-061
+2026-12-15T06:12:12.633Z els 
+2026-12-15T06:12:13.095Z id btn_back
+2026-12-15T06:12:17.043Z texts 
+2026-12-15T06:12:17.586Z shot c61return
+2026-12-15T06:12:20.571Z case TC-132
+2026-12-15T06:12:20.703Z lbl Generate
+2026-12-15T06:12:22.024Z waitfor Christmas Special|Buy More --timeout 15
+2026-12-15T06:12:26.630Z shot c132packs
+2026-12-15T06:12:27.394Z back 
+2026-12-15T06:12:31.193Z texts 
+2026-12-15T06:12:31.690Z shot c132ret
+2026-12-15T06:12:34.933Z id iv_history
+2026-12-15T06:12:38.880Z texts 
+2026-12-15T06:12:39.488Z shot c59history
+2026-12-15T06:12:40.251Z back 
+2026-12-15T06:12:43.534Z texts 
+2026-12-15T06:12:51.953Z run-log set TC-059 Pass
+2026-12-15T06:12:52.088Z run-log set TC-061 Pass
+2026-12-15T06:12:52.218Z run-log set TC-132 Pass
+2026-12-15T06:12:54.406Z case TC-060
+2026-12-15T06:12:54.545Z shot c60pre
+2026-12-15T06:12:55.448Z lbl Generate
+2026-12-15T06:12:56.435Z waitfor Christmas Special --timeout 15
+2026-12-15T06:13:01.027Z id iap_credit_50_layout
+2026-12-15T06:13:03.129Z els 
+2026-12-15T06:13:03.647Z shot c60tile
+2026-12-15T06:13:06.608Z id btn_purchase_credits
+2026-12-15T06:13:07.812Z waitfor 一鍵購買 --timeout 25
+2026-12-15T06:13:10.265Z expect 測試卡片，一律核准
+2026-12-15T06:13:10.675Z expect 這是測試訂單
+2026-12-15T06:13:11.104Z shot c60play
+2026-12-15T06:13:11.863Z tap 540 2114 --on 一鍵購買
+2026-12-15T06:13:12.474Z waitfor 付款成功|暫時不要|Not now --timeout 40
+2026-12-15T06:13:16.935Z texts 
+2026-12-15T06:13:17.256Z shot c60offer
+2026-12-15T06:13:19.446Z tapif 暫時不要
+2026-12-15T06:13:23.907Z tapif Later
+2026-12-15T06:13:24.198Z texts 
+2026-12-15T06:13:24.412Z shot c60after
+2026-12-15T06:13:29.766Z texts 
+2026-12-15T06:13:30.221Z shot c60after
+2026-12-15T06:13:36.484Z run-log set TC-060 Pass
+2026-12-15T06:13:41.641Z id iv_history
+2026-12-15T06:13:45.317Z texts 
+2026-12-15T06:13:55.676Z texts 
+2026-12-15T06:14:06.206Z texts 
+2026-12-15T06:14:16.907Z texts 
+2026-12-15T06:14:27.375Z texts 
+2026-12-15T06:14:37.840Z texts 
+2026-12-15T06:14:48.174Z texts 
+2026-12-15T06:08:08.248Z file screenshots/notice-140807.png
+2026-12-15T06:08:23.982Z file screenshots/c805view.png
+2026-12-15T06:08:26.213Z file screenshots/c805result.png
+2026-12-15T06:08:49.190Z file screenshots/c80ledger.png
+2026-12-15T06:09:53.767Z file screenshots/c59spend1.png
+2026-12-15T06:10:08.036Z file screenshots/c59home.png
+2026-12-15T06:10:53.010Z file screenshots/c59spend2.png
+2026-12-15T06:11:55.669Z file screenshots/c59ready.png
+2026-12-15T06:12:04.280Z file screenshots/c59live.png
+2026-12-15T06:12:18.312Z file screenshots/c61return.png
+2026-12-15T06:12:27.236Z file screenshots/c132packs.png
+2026-12-15T06:12:32.432Z file screenshots/c132ret.png
+2026-12-15T06:12:40.092Z file screenshots/c59history.png
+2026-12-15T06:12:55.294Z file screenshots/c60pre.png
+2026-12-15T06:13:04.222Z file screenshots/c60tile.png
+2026-12-15T06:13:11.705Z file screenshots/c60play.png
+2026-12-15T06:13:17.862Z file screenshots/c60offer.png
+2026-12-15T06:13:30.968Z file screenshots/c60after.png
+2026-12-15T06:14:58.666Z texts 
+2026-12-15T06:15:09.111Z texts 
+2026-12-15T06:15:19.455Z texts 
+2026-12-15T06:15:29.778Z texts 
+2026-12-15T06:15:40.259Z texts 
+2026-12-15T06:15:50.699Z texts 
+2026-12-15T06:16:01.030Z texts 
+2026-12-15T06:16:11.337Z texts 
+2026-12-15T06:16:21.741Z tapif Close
+2026-12-15T06:16:24.841Z texts 
+2026-12-15T06:16:28.005Z els 
+2026-12-15T06:16:28.614Z shot c59spend-done
+2026-12-15T06:16:29.255Z file screenshots/c59spend-done.png
+2026-12-15T06:16:32.886Z id btnHome
+2026-12-15T06:16:35.720Z pull-logs R5-c
+2026-12-15T06:16:36.298Z file logs/R5-c-20261215-141635
+2026-12-15T06:16:58.998Z run-log set TC-052 Fail
+2026-12-15T06:16:59.156Z run-log set TC-056 Fail
+2026-12-15T06:16:59.312Z run-log set TC-062 Fail
+2026-12-15T06:16:59.464Z run-log set TC-072 Fail
+2026-12-15T06:16:59.614Z run-log set TC-076 Fail
+2026-12-15T06:16:59.763Z run-log set TC-079 Fail
+2026-12-15T06:16:59.913Z run-log set TC-080 Fail
+2026-12-15T06:17:00.074Z run-log set TC-081 Fail
+2026-12-15T06:17:03.082Z wifi status
+2026-12-15T06:17:03.461Z logcat status
+2026-12-15T06:18:03.990Z restart 
+2026-12-15T06:18:11.497Z build 
+2026-12-15T06:18:11.762Z logcat status
+2026-12-15T06:18:15.478Z shot dstart
+2026-12-15T06:18:16.823Z texts 
+2026-12-15T06:18:16.668Z file screenshots/dstart.png
+2026-12-15T06:18:26.198Z case TC-082
+2026-12-15T06:18:26.329Z lbl AI Magic
+2026-12-15T06:18:29.862Z shot d82magic
+2026-12-15T06:18:31.029Z els 
+2026-12-15T06:18:30.842Z file screenshots/d82magic.png
+2026-12-15T06:18:35.141Z tap 292 1260
+2026-12-15T06:18:38.862Z shot d82home
+2026-12-15T06:18:40.324Z texts 
+2026-12-15T06:18:40.138Z file screenshots/d82home.png
+2026-12-15T06:18:44.299Z id iv_back
+2026-12-15T06:18:47.029Z shot d82back
+2026-12-15T06:18:48.283Z texts 
+2026-12-15T06:18:52.566Z run-log set TC-082 Fail
+2026-12-15T06:18:48.095Z file screenshots/d82back.png
+2026-12-15T06:18:56.241Z case TC-083
+2026-12-15T06:18:56.370Z tap 292 1260
+2026-12-15T06:19:00.153Z shot d83home
+2026-12-15T06:19:01.601Z id iv_tutorial
+2026-12-15T06:19:03.419Z expect What is Reel Creator
+2026-12-15T06:19:03.727Z shot d83help
+2026-12-15T06:19:05.376Z id iv_close
+2026-12-15T06:19:07.560Z tap 201 1380
+2026-12-15T06:19:01.416Z file screenshots/d83home.png
+2026-12-15T06:19:05.192Z file screenshots/d83help.png
+2026-12-15T06:19:10.982Z shot d83tmpl
+2026-12-15T06:19:12.169Z texts 
+2026-12-15T06:19:11.987Z file screenshots/d83tmpl.png
+2026-12-15T06:19:17.789Z tap 518 926
+2026-12-15T06:19:18.283Z shot d83pause
+2026-12-15T06:19:20.095Z tap 520 926
+2026-12-15T06:19:19.918Z file screenshots/d83pause.png
+2026-12-15T06:19:21.616Z shot d83resume
+2026-12-15T06:19:22.351Z fingerdrag 100 2143 800 2143 12
+2026-12-15T06:19:23.512Z shot d83drag
+2026-12-15T06:19:24.738Z tap 959 1843
+2026-12-15T06:19:25.166Z shot d83mute
+2026-12-15T06:19:26.403Z tap 959 1843
+2026-12-15T06:19:26.828Z shot d83sound
+2026-12-15T06:19:22.196Z file screenshots/d83resume.png
+2026-12-15T06:19:24.554Z file screenshots/d83drag.png
+2026-12-15T06:19:26.218Z file screenshots/d83mute.png
+2026-12-15T06:19:33.462Z look d83pause d83resume d83drag d83mute d83sound
+2026-12-15T06:19:27.883Z file screenshots/d83sound.png
+2026-12-15T06:19:33.743Z file screenshots/look/d83pause+d83resume+d83drag+d83mute+d83sound.jpg
+2026-12-15T06:19:38.708Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-controls.step
+2026-12-15T06:19:38.711Z tap 916 2064
+2026-12-15T06:19:39.083Z wait 3
+2026-12-15T06:19:42.122Z tap 763 343
+2026-12-15T06:19:42.568Z wait 2
+2026-12-15T06:19:44.627Z tap 198 760
+2026-12-15T06:19:45.368Z tap 540 760
+2026-12-15T06:19:45.921Z expect 2/40 files
+2026-12-15T06:19:46.396Z id mediaPickerStoryboardOK
+2026-12-15T06:19:47.101Z shot d83-4toast
+2026-12-15T06:19:47.671Z tap 880 760
+2026-12-15T06:19:48.378Z tap 198 1100
+2026-12-15T06:19:49.037Z tap 540 1100
+2026-12-15T06:19:49.623Z tap 880 1100
+2026-12-15T06:19:47.667Z file screenshots/d83-4toast.png
+2026-12-15T06:19:50.361Z tap 198 1440
+2026-12-15T06:19:51.050Z tap 540 1440
+2026-12-15T06:19:51.569Z tap 880 1440
+2026-12-15T06:19:52.193Z tap 198 1700
+2026-12-15T06:19:52.790Z expect 10/40 files
+2026-12-15T06:19:53.331Z id mediaPickerStoryboardOK
+2026-12-15T06:19:54.239Z wait 3
+2026-12-15T06:19:57.277Z expect 10/40
+2026-12-15T06:19:57.546Z tap 129 913
+2026-12-15T06:19:57.808Z wait 3
+2026-12-15T06:20:00.849Z expect 10/40 files
+2026-12-15T06:20:01.281Z tap 763 343
+2026-12-15T06:20:01.800Z wait 2
+2026-12-15T06:20:03.830Z tap 540 1700
+2026-12-15T06:20:04.711Z expect 11/40 files
+2026-12-15T06:20:05.514Z id mediaPickerStoryboardOK
+2026-12-15T06:20:06.830Z wait 3
+2026-12-15T06:20:09.868Z expect 11/40
+2026-12-15T06:20:10.178Z tap 395 842
+2026-12-15T06:20:10.511Z wait 2
+2026-12-15T06:20:12.533Z expect 10/40
+2026-12-15T06:20:12.828Z id reelCreatorDropdownSelectBox
+2026-12-15T06:20:13.667Z wait 1
+2026-12-15T06:20:14.703Z lbl 日本語 (日本)
+2026-12-15T06:20:15.058Z wait 1
+2026-12-15T06:20:16.090Z expect 日本語 (日本)
+2026-12-15T06:20:16.383Z shot d83-6ja
+2026-12-15T06:20:16.914Z id reelCreatorDropdownSelectBox
+2026-12-15T06:20:17.530Z wait 1
+2026-12-15T06:20:16.914Z file screenshots/d83-6ja.png
+2026-12-15T06:20:18.569Z lbl English (United States)
+2026-12-15T06:20:18.913Z wait 1
+2026-12-15T06:20:19.951Z expect English (United States)
+2026-12-15T06:20:20.433Z shot d83end
+2026-12-15T06:20:22.683Z look d83-4toast d83-6ja d83end
+2026-12-15T06:20:21.050Z file screenshots/d83end.png
+2026-12-15T06:20:22.830Z file screenshots/look/d83-4toast+d83-6ja+d83end.jpg
+2026-12-15T06:20:30.694Z run-log set TC-083 Pass
+2026-12-15T06:20:36.267Z case TC-084
+2026-12-15T06:20:36.400Z do library/pdr/reel-creator-ai-transition/android/recipes/travel-recap-three.steps 
+2026-12-15T06:20:36.402Z expect 10/40
+2026-12-15T06:20:36.778Z back 
+2026-12-15T06:20:37.746Z back 
+2026-12-15T06:20:38.082Z back 
+2026-12-15T06:20:38.529Z wait 1
+2026-12-15T06:20:39.563Z drag 536 1920 536 595 800
+2026-12-15T06:20:40.568Z wait 1
+2026-12-15T06:20:41.602Z expect Transitions
+2026-12-15T06:20:41.697Z shot d84trans
+2026-12-15T06:20:42.894Z tap 553 1200
+2026-12-15T06:20:43.013Z wait 2
+2026-12-15T06:20:45.031Z expect Travel Recap
+2026-12-15T06:20:45.154Z tap 915 2064
+2026-12-15T06:20:45.307Z wait 2
+2026-12-15T06:20:42.892Z file screenshots/d84trans.png
+2026-12-15T06:20:47.342Z tap 763 343
+2026-12-15T06:20:48.050Z wait 2
+2026-12-15T06:20:50.088Z tap 198 760
+2026-12-15T06:20:50.665Z tap 540 760
+2026-12-15T06:20:51.342Z tap 880 760
+2026-12-15T06:20:52.111Z wait 2
+2026-12-15T06:20:54.141Z expect 3 clips selected
+2026-12-15T06:20:54.756Z id mediaPickerStoryboardOK
+2026-12-15T06:20:55.612Z wait 2
+2026-12-15T06:20:57.654Z expect 3/3
+2026-12-15T06:20:57.911Z expect 90
+2026-12-15T06:20:58.074Z shot d84gen
+2026-12-15T06:20:58.564Z file screenshots/d84gen.png
+2026-12-15T06:21:00.630Z tap 730 157
+2026-12-15T06:21:04.259Z shot d84credit
+2026-12-15T06:21:05.248Z texts 
+2026-12-15T06:21:05.097Z file screenshots/d84credit.png
+2026-12-15T06:21:07.472Z lbl Buy More
+2026-12-15T06:21:11.394Z shot d84buy
+2026-12-15T06:21:12.201Z texts 
+2026-12-15T06:21:12.043Z file screenshots/d84buy.png
+2026-12-15T06:21:17.298Z tap 213 1300
+2026-12-15T06:21:21.982Z shot d84sheet
+2026-12-15T06:21:22.564Z file screenshots/d84sheet.png
+2026-12-15T06:21:26.651Z lbl Get 500 Credits for $1190
+2026-12-15T06:21:32.697Z shot d84play
+2026-12-15T06:21:33.294Z file screenshots/d84play.png
+2026-12-15T06:21:37.642Z tap 540 2115
+2026-12-15T06:21:46.293Z shot d84bought
+2026-12-15T06:21:47.043Z texts 
+2026-12-15T06:21:46.887Z file screenshots/d84bought.png
+2026-12-15T06:21:49.350Z lbl 暫時不要
+2026-12-15T06:21:54.219Z shot d84after
+2026-12-15T06:21:55.242Z texts 
+2026-12-15T06:21:57.417Z back 
+2026-12-15T06:21:55.090Z file screenshots/d84after.png
+2026-12-15T06:21:59.960Z texts 
+2026-12-15T06:22:00.418Z shot d84pre
+2026-12-15T06:22:00.945Z file screenshots/d84pre.png
+2026-12-15T06:22:05.343Z lbl Generate
+2026-12-15T06:22:10.220Z shot d84task
+2026-12-15T06:22:11.036Z texts 
+2026-12-15T06:22:13.516Z texts 
+2026-12-15T06:22:14.072Z shot taskend-142213
+2026-12-15T06:22:10.876Z file screenshots/d84task.png
+2026-12-15T06:22:14.683Z file screenshots/taskend-142213.png
+2026-12-15T06:22:18.586Z texts 
+2026-12-15T06:22:39.042Z texts 
+2026-12-15T06:22:59.516Z texts 
+2026-12-15T06:23:20.074Z texts 
+2026-12-15T06:23:40.681Z texts 
+2026-12-15T06:24:01.134Z texts 
+2026-12-15T06:24:21.621Z texts 
+2026-12-15T06:24:42.222Z texts 
+2026-12-15T06:25:02.699Z texts 
+2026-12-15T06:25:23.172Z texts 
+2026-12-15T06:25:43.636Z texts 
+2026-12-15T06:26:04.124Z texts 
+2026-12-15T06:26:04.384Z shot d84ready
+2026-12-15T06:26:05.093Z file screenshots/d84ready.png
+2026-12-15T06:26:11.974Z lbl View
+2026-12-15T06:26:16.711Z shot d84view
+2026-12-15T06:26:17.560Z texts 
+2026-12-15T06:26:17.406Z file screenshots/d84view.png
+2026-12-15T06:26:20.835Z shot d84play2
+2026-12-15T06:26:23.431Z look d84ready d84view d84play2
+2026-12-15T06:26:21.531Z file screenshots/d84play2.png
+2026-12-15T06:26:23.607Z file screenshots/look/d84ready+d84view+d84play2.jpg
+2026-12-15T06:26:28.318Z tap 914 405
+2026-12-15T06:26:32.769Z shot d84view
+2026-12-15T06:26:33.788Z texts 
+2026-12-15T06:26:35.655Z els 
+2026-12-15T06:26:38.017Z id iv_play
+2026-12-15T06:26:41.808Z shot d84p1
+2026-12-15T06:26:43.140Z file screenshots/d84p1.png
+2026-12-15T06:26:46.383Z shot d84p2
+2026-12-15T06:26:48.043Z look d84view d84p1 d84p2
+2026-12-15T06:26:47.867Z file screenshots/d84p2.png
+2026-12-15T06:26:48.230Z file screenshots/look/d84view+d84p1+d84p2.jpg
+2026-12-15T06:26:52.748Z back 
+2026-12-15T06:26:55.767Z id iv_back
+2026-12-15T06:26:58.625Z texts 
+2026-12-15T06:26:59.104Z tapif Close
+2026-12-15T06:26:59.787Z els 
+2026-12-15T06:27:02.411Z id btnBack
+2026-12-15T06:27:05.365Z texts 
+2026-12-15T06:27:05.931Z id iv_back
+2026-12-15T06:27:08.932Z texts 
+2026-12-15T06:27:09.406Z shot d84back
+2026-12-15T06:27:10.502Z file screenshots/d84back.png
+2026-12-15T06:27:20.725Z lbl AI Magic
+2026-12-15T06:27:23.942Z tap 292 1260
+2026-12-15T06:27:27.583Z els 
+2026-12-15T06:27:30.384Z id iv_history
+2026-12-15T06:27:33.917Z shot d84recent
+2026-12-15T06:27:34.729Z tap 914 512
+2026-12-15T06:27:34.577Z file screenshots/d84recent.png
+2026-12-15T06:27:38.367Z texts 
+2026-12-15T06:27:38.722Z id iv_back
+2026-12-15T06:27:41.363Z id btnBack
+2026-12-15T06:27:44.368Z texts 
+2026-12-15T06:27:44.663Z id iv_back
+2026-12-15T06:27:47.202Z texts 
+2026-12-15T06:27:47.740Z shot d84back2
+2026-12-15T06:27:48.730Z file screenshots/d84back2.png
+2026-12-15T06:28:08.256Z tap 292 1260
+2026-12-15T06:28:11.974Z drag 536 1920 536 595 800
+2026-12-15T06:28:14.193Z expect Transitions
+2026-12-15T06:28:14.496Z tap 553 1200
+2026-12-15T06:28:16.923Z expect Travel Recap
+2026-12-15T06:28:17.227Z tap 915 2064
+2026-12-15T06:28:19.693Z tap 763 343
+2026-12-15T06:28:22.630Z tap 198 760
+2026-12-15T06:28:23.582Z tap 540 760
+2026-12-15T06:28:24.613Z tap 880 760
+2026-12-15T06:28:27.320Z expect 3 clips selected
+2026-12-15T06:28:28.100Z id mediaPickerStoryboardOK
+2026-12-15T06:28:31.884Z expect 3/3
+2026-12-15T06:28:32.361Z shot d84rgen
+2026-12-15T06:28:33.075Z lbl Generate
+2026-12-15T06:28:32.914Z file screenshots/d84rgen.png
+2026-12-15T06:28:38.209Z shot d84rtask
+2026-12-15T06:28:39.028Z texts 
+2026-12-15T06:28:38.875Z file screenshots/d84rtask.png
+2026-12-15T06:28:42.143Z shot d84rretry
+2026-12-15T06:28:42.790Z file screenshots/d84rretry.png
+2026-12-15T06:28:56.567Z texts 
+2026-12-15T06:29:06.990Z texts 
+2026-12-15T06:29:17.587Z texts 
+2026-12-15T06:29:28.246Z texts 
+2026-12-15T06:29:38.679Z texts 
+2026-12-15T06:29:49.271Z texts 
+2026-12-15T06:29:53.652Z texts 
+2026-12-15T06:30:09.131Z texts 
+2026-12-15T06:30:24.590Z texts 
+2026-12-15T06:30:40.026Z texts 
+2026-12-15T06:30:55.458Z texts 
+2026-12-15T06:31:10.893Z texts 
+2026-12-15T06:31:26.464Z texts 
+2026-12-15T06:31:42.057Z texts 
+2026-12-15T06:31:58.075Z texts 
+2026-12-15T06:31:58.380Z shot d84rready
+2026-12-15T06:32:01.759Z tapif Close
+2026-12-15T06:32:03.217Z els 
+2026-12-15T06:32:06.152Z shot d84rlist
+2026-12-15T06:32:06.998Z tap 916 669 --on View
+2026-12-15T06:32:10.753Z id iv_play
+2026-12-15T06:32:15.535Z shot d84rplay
+2026-12-15T06:32:17.350Z back 
+2026-12-15T06:32:20.195Z texts 
+2026-12-15T06:32:20.583Z id iv_back
+2026-12-15T06:32:23.418Z texts 
+2026-12-15T06:32:23.817Z id btnBack
+2026-12-15T06:32:26.615Z texts 
+2026-12-15T06:32:27.132Z shot d84rback1
+2026-12-15T06:32:31.813Z els 
+2026-12-15T06:32:32.287Z texts 
+2026-12-15T06:32:32.741Z id iv_back
+2026-12-15T06:32:35.532Z els 
+2026-12-15T06:32:36.324Z texts 
+2026-12-15T06:32:37.088Z id iv_back
+2026-12-15T06:32:38.254Z back 
+2026-12-15T06:32:41.629Z els 
+2026-12-15T06:32:41.919Z texts 
+2026-12-15T06:32:42.251Z id iv_back
+2026-12-15T06:32:44.863Z els 
+2026-12-15T06:32:45.153Z texts 
+2026-12-15T06:32:45.419Z id iv_back
+2026-12-15T06:32:47.979Z shot d84rback2
+2026-12-15T06:32:51.081Z texts 
+2026-12-15T06:32:51.498Z lbl My Artwork
+2026-12-15T06:32:55.258Z shot d84art
+2026-12-15T06:32:56.230Z texts 
+2026-12-15T06:32:58.418Z look d84rlist d84rplay d84art
+2026-12-15T06:33:13.693Z run-log set TC-084 Pass
+2026-12-15T06:33:18.971Z run-log set TC-084 Pass
+2026-12-15T06:33:22.109Z case TC-085
+2026-12-15T06:33:22.240Z lbl AI Magic
+2026-12-15T06:33:24.156Z lbl My Artwork
+2026-12-15T06:33:26.932Z shot d85art
+2026-12-15T06:33:27.902Z els 
+2026-12-15T06:33:30.896Z tap 540 1000
+2026-12-15T06:33:34.652Z shot d85recent
+2026-12-15T06:33:35.490Z texts 
+2026-12-15T06:33:35.868Z tap 916 669 --on View
+2026-12-15T06:33:39.500Z shot d85result
+2026-12-15T06:33:40.437Z texts 
+2026-12-15T06:33:40.816Z id iv_back
+2026-12-15T06:33:43.472Z texts 
+2026-12-15T06:33:43.980Z els 
+2026-12-15T06:33:44.453Z id btnBack
+2026-12-15T06:33:47.319Z texts 
+2026-12-15T06:33:47.817Z shot d85return
+2026-12-15T06:33:50.443Z look d85art d85recent d85result d85return
+2026-12-15T06:33:56.534Z run-log set TC-085 Pass
+2026-12-15T06:34:02.536Z case TC-086
+2026-12-15T06:34:02.670Z tap 757 2135
+2026-12-15T06:34:06.406Z shot d86projects
+2026-12-15T06:34:07.072Z texts 
+2026-12-15T06:34:12.113Z lbl New Project
+2026-12-15T06:34:16.171Z tapif Photo
+2026-12-15T06:31:59.096Z file screenshots/d84rready.png
+2026-12-15T06:32:06.843Z file screenshots/d84rlist.png
+2026-12-15T06:32:17.173Z file screenshots/d84rplay.png
+2026-12-15T06:32:27.692Z file screenshots/d84rback1.png
+2026-12-15T06:32:49.123Z file screenshots/d84rback2.png
+2026-12-15T06:32:56.074Z file screenshots/d84art.png
+2026-12-15T06:32:58.631Z file screenshots/look/d84rlist+d84rplay+d84art.jpg
+2026-12-15T06:33:27.750Z file screenshots/d85art.png
+2026-12-15T06:33:35.323Z file screenshots/d85recent.png
+2026-12-15T06:33:40.278Z file screenshots/d85result.png
+2026-12-15T06:33:48.615Z file screenshots/d85return.png
+2026-12-15T06:33:50.665Z file screenshots/look/d85art+d85recent+d85result+d85return.jpg
+2026-12-15T06:34:06.916Z file screenshots/d86projects.png
+2026-12-15T06:34:19.410Z shot d86pick
+2026-12-15T06:34:20.858Z texts 
+2026-12-15T06:34:24.395Z tap 188 760
+2026-12-15T06:34:27.351Z shot d86pick2
+2026-12-15T06:34:28.111Z lbl Next
+2026-12-15T06:34:33.710Z shot d86ed
+2026-12-15T06:34:34.388Z texts 
+2026-12-15T06:34:37.301Z lbl Overlay
+2026-12-15T06:34:41.216Z shot d86ov
+2026-12-15T06:34:41.944Z texts 
+2026-12-15T06:34:44.678Z lbl Photo
+2026-12-15T06:34:49.167Z texts 
+2026-12-15T06:34:50.185Z tap 546 761
+2026-12-15T06:34:55.450Z shot d86ov2
+2026-12-15T06:34:56.423Z texts 
+2026-12-15T06:34:59.457Z tap 535 744
+2026-12-15T06:35:02.088Z tap 86 2100
+2026-12-15T06:35:05.520Z shot d86base
+2026-12-15T06:35:06.199Z texts 
+2026-12-15T06:35:21.859Z drag 944 2190 182 2190 680
+2026-12-15T06:35:24.169Z lbl AI Magic
+2026-12-15T06:35:28.148Z shot d86sheet
+2026-12-15T06:35:28.878Z texts 
+2026-12-15T06:35:32.461Z lbl Reel Creator
+2026-12-15T06:35:36.384Z shot d86home
+2026-12-15T06:35:37.853Z texts 
+2026-12-15T06:35:38.120Z id iv_back
+2026-12-15T06:35:41.893Z shot d86return
+2026-12-15T06:35:42.569Z texts 
+2026-12-15T06:35:45.909Z look d86sheet d86home d86return
+2026-12-15T06:35:53.956Z run-log set TC-086 Pass
+2026-12-15T06:35:57.916Z case TC-087
+2026-12-15T06:35:58.045Z lbl AI Magic
+2026-12-15T06:36:01.727Z lbl Reel Creator
+2026-12-15T06:36:05.627Z shot d87home
+2026-12-15T06:36:07.140Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-player.steps 
+2026-12-15T06:36:07.143Z id iv_tutorial
+2026-12-15T06:36:07.628Z wait 1
+2026-12-15T06:36:08.661Z expect What is Reel Creator
+2026-12-15T06:36:08.757Z shot d87help
+2026-12-15T06:36:10.262Z id iv_close
+2026-12-15T06:36:10.560Z wait 1
+2026-12-15T06:36:11.591Z tap 201 1380
+2026-12-15T06:36:11.750Z wait 3
+2026-12-15T06:36:14.768Z expect Cover Story
+2026-12-15T06:36:14.977Z tap 518 926
+2026-12-15T06:36:15.176Z shot d87pause
+2026-12-15T06:36:16.159Z tap 520 926
+2026-12-15T06:36:16.462Z wait 1
+2026-12-15T06:36:17.481Z shot d87resume
+2026-12-15T06:36:18.192Z fingerdrag 100 2143 800 2143 12
+2026-12-15T06:36:19.553Z tap 959 1843
+2026-12-15T06:36:19.711Z shot d87mute
+2026-12-15T06:36:20.285Z tap 959 1843
+2026-12-15T06:36:20.601Z shot d87sound
+2026-12-15T06:36:21.363Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-controls.step
+2026-12-15T06:36:21.365Z tap 916 2064
+2026-12-15T06:36:21.642Z wait 3
+2026-12-15T06:36:24.674Z tap 763 343
+2026-12-15T06:36:25.549Z wait 2
+2026-12-15T06:36:27.575Z tap 198 760
+2026-12-15T06:36:28.309Z tap 540 760
+2026-12-15T06:36:28.914Z expect 2/40 files
+2026-12-15T06:36:29.489Z id mediaPickerStoryboardOK
+2026-12-15T06:36:30.337Z shot d87-4toast
+2026-12-15T06:36:30.895Z tap 880 760
+2026-12-15T06:36:31.221Z tap 198 1100
+2026-12-15T06:36:31.907Z tap 540 1100
+2026-12-15T06:36:32.457Z tap 880 1100
+2026-12-15T06:36:33.042Z tap 198 1440
+2026-12-15T06:36:33.699Z tap 540 1440
+2026-12-15T06:36:34.258Z tap 880 1440
+2026-12-15T06:36:34.947Z tap 198 1700
+2026-12-15T06:36:35.656Z expect 10/40 files
+2026-12-15T06:36:36.341Z id mediaPickerStoryboardOK
+2026-12-15T06:36:37.258Z wait 3
+2026-12-15T06:36:40.295Z expect 10/40
+2026-12-15T06:36:40.606Z tap 129 913
+2026-12-15T06:36:40.976Z wait 3
+2026-12-15T06:36:44.007Z expect 10/40 files
+2026-12-15T06:36:44.717Z tap 763 343
+2026-12-15T06:36:45.464Z wait 2
+2026-12-15T06:36:47.492Z tap 540 1700
+2026-12-15T06:36:47.989Z expect 11/40 files
+2026-12-15T06:36:48.610Z id mediaPickerStoryboardOK
+2026-12-15T06:36:49.462Z wait 3
+2026-12-15T06:36:52.494Z expect 11/40
+2026-12-15T06:36:52.805Z tap 395 842
+2026-12-15T06:36:53.173Z wait 2
+2026-12-15T06:36:55.197Z expect 10/40
+2026-12-15T06:36:55.486Z id reelCreatorDropdownSelectBox
+2026-12-15T06:36:56.218Z wait 1
+2026-12-15T06:36:57.251Z lbl 日本語 (日本)
+2026-12-15T06:36:57.597Z wait 1
+2026-12-15T06:36:58.625Z expect 日本語 (日本)
+2026-12-15T06:36:58.925Z shot d87-6ja
+2026-12-15T06:36:59.451Z id reelCreatorDropdownSelectBox
+2026-12-15T06:37:00.191Z wait 1
+2026-12-15T06:37:01.221Z lbl English (United States)
+2026-12-15T06:37:01.567Z wait 1
+2026-12-15T06:37:02.601Z expect English (United States)
+2026-12-15T06:37:03.121Z shot d87end
+2026-12-15T06:37:05.748Z look d87home d87help d87pause d87resume d87mute d87sound d87-4toast d87-6ja d87end
+2026-12-15T06:37:15.130Z run-log set TC-087 Pass
+2026-12-15T06:37:15.266Z case TC-088
+2026-12-15T06:37:15.397Z do library/pdr/reel-creator-ai-transition/android/recipes/travel-recap-three.steps 
+2026-12-15T06:37:15.399Z expect 10/40
+2026-12-15T06:37:15.769Z back 
+2026-12-15T06:34:20.386Z file screenshots/d86pick.png
+2026-12-15T06:34:27.954Z file screenshots/d86pick2.png
+2026-12-15T06:34:34.230Z file screenshots/d86ed.png
+2026-12-15T06:34:41.684Z file screenshots/d86ov.png
+2026-12-15T06:34:56.104Z file screenshots/d86ov2.png
+2026-12-15T06:35:06.020Z file screenshots/d86base.png
+2026-12-15T06:35:28.693Z file screenshots/d86sheet.png
+2026-12-15T06:35:37.666Z file screenshots/d86home.png
+2026-12-15T06:35:42.398Z file screenshots/d86return.png
+2026-12-15T06:35:46.168Z file screenshots/look/d86sheet+d86home+d86return.jpg
+2026-12-15T06:36:06.940Z file screenshots/d87home.png
+2026-12-15T06:36:10.261Z file screenshots/d87help.png
+2026-12-15T06:36:16.158Z file screenshots/d87pause.png
+2026-12-15T06:36:18.192Z file screenshots/d87resume.png
+2026-12-15T06:36:20.284Z file screenshots/d87mute.png
+2026-12-15T06:36:21.192Z file screenshots/d87sound.png
+2026-12-15T06:36:30.891Z file screenshots/d87-4toast.png
+2026-12-15T06:36:59.450Z file screenshots/d87-6ja.png
+2026-12-15T06:37:03.682Z file screenshots/d87end.png
+2026-12-15T06:37:06.129Z file screenshots/look/d87home+d87help+d87pause+d87resume+d87mute+d87sound+d87-4toast+d87-6ja+d87end.jpg
+2026-12-15T06:37:16.809Z back 
+2026-12-15T06:37:17.437Z back 
+2026-12-15T06:37:17.659Z wait 1
+2026-12-15T06:37:18.699Z drag 536 1920 536 595 800
+2026-12-15T06:37:19.706Z wait 1
+2026-12-15T06:37:20.733Z expect Transitions
+2026-12-15T06:37:20.850Z shot d88trans
+2026-12-15T06:37:22.065Z tap 553 1200
+2026-12-15T06:37:22.193Z wait 2
+2026-12-15T06:37:24.207Z expect Travel Recap
+2026-12-15T06:37:24.349Z tap 915 2064
+2026-12-15T06:37:24.501Z wait 2
+2026-12-15T06:37:22.062Z file screenshots/d88trans.png
+2026-12-15T06:37:26.524Z tap 763 343
+2026-12-15T06:37:27.350Z wait 2
+2026-12-15T06:37:29.389Z tap 198 760
+2026-12-15T06:37:30.104Z tap 540 760
+2026-12-15T06:37:30.797Z tap 880 760
+2026-12-15T06:37:31.391Z wait 2
+2026-12-15T06:37:33.417Z expect 3 clips selected
+2026-12-15T06:37:34.106Z id mediaPickerStoryboardOK
+2026-12-15T06:37:35.230Z wait 2
+2026-12-15T06:37:37.265Z expect 3/3
+2026-12-15T06:37:37.541Z expect 90
+2026-12-15T06:37:37.682Z shot d88gen
+2026-12-15T06:37:38.419Z texts 
+2026-12-15T06:37:38.911Z lbl Generate
+2026-12-15T06:37:38.169Z file screenshots/d88gen.png
+2026-12-15T06:37:43.870Z shot d88task
+2026-12-15T06:37:44.712Z texts 
+2026-12-15T06:37:44.553Z file screenshots/d88task.png
+2026-12-15T06:37:48.196Z texts 
+2026-12-15T06:38:03.664Z texts 
+2026-12-15T06:38:19.208Z texts 
+2026-12-15T06:38:34.695Z texts 
+2026-12-15T06:38:50.406Z texts 
+2026-12-15T06:39:05.872Z texts 
+2026-12-15T06:39:21.331Z texts 
+2026-12-15T06:39:37.022Z texts 
+2026-12-15T06:39:52.698Z texts 
+2026-12-15T06:40:08.186Z texts 
+2026-12-15T06:40:23.674Z texts 
+2026-12-15T06:40:39.314Z texts 
+2026-12-15T06:40:54.725Z texts 
+2026-12-15T06:41:10.251Z texts 
+2026-12-15T06:41:10.485Z shot d88ready
+2026-12-15T06:41:24.535Z tapif Close
+2026-12-15T06:41:25.986Z shot d88list
+2026-12-15T06:41:26.849Z tap 916 669 --on View
+2026-12-15T06:41:30.427Z id iv_play
+2026-12-15T06:41:35.234Z shot d88play
+2026-12-15T06:41:39.154Z shot d88move
+2026-12-15T06:41:40.828Z back 
+2026-12-15T06:41:43.746Z texts 
+2026-12-15T06:41:44.140Z els 
+2026-12-15T06:41:44.489Z id iv_back
+2026-12-15T06:41:47.355Z texts 
+2026-12-15T06:41:47.939Z els 
+2026-12-15T06:41:48.395Z id btnBack
+2026-12-15T06:41:51.351Z texts 
+2026-12-15T06:41:51.835Z els 
+2026-12-15T06:41:52.296Z id iv_back
+2026-12-15T06:41:55.072Z texts 
+2026-12-15T06:41:55.850Z els 
+2026-12-15T06:41:56.747Z id iv_back
+2026-12-15T06:41:58.204Z back 
+2026-12-15T06:42:01.162Z texts 
+2026-12-15T06:42:01.487Z els 
+2026-12-15T06:42:01.841Z id iv_back
+2026-12-15T06:42:04.478Z texts 
+2026-12-15T06:42:04.757Z els 
+2026-12-15T06:42:05.025Z id iv_back
+2026-12-15T06:42:07.554Z texts 
+2026-12-15T06:42:08.221Z shot d88return
+2026-12-15T06:42:10.609Z look d88list d88play d88move d88return
+2026-12-15T06:42:17.998Z run-log set TC-088 Pass
+2026-12-15T06:42:21.519Z case TC-089
+2026-12-15T06:42:21.655Z drag 149 1580 934 1580 730
+2026-12-15T06:42:23.835Z tap 666 1585
+2026-12-15T06:42:26.956Z shot d89base
+2026-12-15T06:42:27.598Z texts 
+2026-12-15T06:42:30.675Z texts 
+2026-12-15T06:42:31.692Z lbl Effects
+2026-12-15T06:42:35.556Z shot d89fx
+2026-12-15T06:42:36.222Z texts 
+2026-12-15T06:42:39.598Z look d89base d89fx
+2026-12-15T06:42:44.818Z drag 970 2160 520 2160 650
+2026-12-15T06:42:46.860Z shot d89tb
+2026-12-15T06:42:47.498Z els 
+2026-12-15T06:42:50.570Z tap 504 2225
+2026-12-15T06:42:53.812Z shot d89fx
+2026-12-15T06:42:54.485Z els 
+2026-12-15T06:42:59.054Z tap 504 2225
+2026-12-15T06:43:00.566Z drag 339 2173 1014 2173 620
+2026-12-15T06:43:02.599Z lbl Reel Creator
+2026-12-15T06:43:07.436Z shot d89home
+2026-12-15T06:43:08.840Z texts 
+2026-12-15T06:43:09.102Z id iv_back
+2026-12-15T06:43:12.669Z shot d89return
+2026-12-15T06:43:13.332Z texts 
+2026-12-15T06:43:20.771Z run-log set TC-089 Fail
+2026-12-15T06:43:24.009Z case TC-090
+2026-12-15T06:43:24.141Z lbl Reel Creator
+2026-12-15T06:43:29.448Z shot d90home
+2026-12-15T06:43:31.216Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-player.steps 
+2026-12-15T06:41:11.208Z file screenshots/d88ready.png
+2026-12-15T06:41:26.698Z file screenshots/d88list.png
+2026-12-15T06:41:36.916Z file screenshots/d88play.png
+2026-12-15T06:41:40.642Z file screenshots/d88move.png
+2026-12-15T06:42:08.658Z file screenshots/d88return.png
+2026-12-15T06:42:10.857Z file screenshots/look/d88list+d88play+d88move+d88return.jpg
+2026-12-15T06:42:27.442Z file screenshots/d89base.png
+2026-12-15T06:42:39.715Z file screenshots/look/d89base+d89fx.jpg
+2026-12-15T06:42:47.361Z file screenshots/d89tb.png
+2026-12-15T06:42:54.328Z file screenshots/d89fx.png
+2026-12-15T06:43:08.668Z file screenshots/d89home.png
+2026-12-15T06:43:13.176Z file screenshots/d89return.png
+2026-12-15T06:43:30.685Z file screenshots/d90home.png
+2026-12-15T06:43:31.218Z id iv_tutorial
+2026-12-15T06:43:32.011Z wait 1
+2026-12-15T06:43:33.058Z expect What is Reel Creator
+2026-12-15T06:43:33.182Z shot d90help
+2026-12-15T06:43:34.673Z id iv_close
+2026-12-15T06:43:34.941Z wait 1
+2026-12-15T06:43:35.962Z tap 201 1380
+2026-12-15T06:43:36.115Z wait 3
+2026-12-15T06:43:34.673Z file screenshots/d90help.png
+2026-12-15T06:43:39.129Z expect Cover Story
+2026-12-15T06:43:39.366Z tap 518 926
+2026-12-15T06:43:39.516Z shot d90pause
+2026-12-15T06:43:40.455Z tap 520 926
+2026-12-15T06:43:40.760Z wait 1
+2026-12-15T06:43:41.773Z shot d90resume
+2026-12-15T06:43:42.446Z fingerdrag 100 2143 800 2143 12
+2026-12-15T06:43:43.948Z tap 959 1843
+2026-12-15T06:43:44.098Z shot d90mute
+2026-12-15T06:43:44.709Z tap 959 1843
+2026-12-15T06:43:45.033Z shot d90sound
+2026-12-15T06:43:45.799Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-controls.step
+2026-12-15T06:43:45.801Z tap 916 2064
+2026-12-15T06:43:46.060Z wait 3
+2026-12-15T06:43:40.455Z file screenshots/d90pause.png
+2026-12-15T06:43:42.446Z file screenshots/d90resume.png
+2026-12-15T06:43:44.708Z file screenshots/d90mute.png
+2026-12-15T06:43:45.638Z file screenshots/d90sound.png
+2026-12-15T06:43:49.095Z tap 763 343
+2026-12-15T06:43:49.823Z wait 2
+2026-12-15T06:43:51.854Z tap 198 760
+2026-12-15T06:43:52.578Z tap 540 760
+2026-12-15T06:43:53.236Z expect 2/40 files
+2026-12-15T06:43:53.834Z id mediaPickerStoryboardOK
+2026-12-15T06:43:55.067Z shot d90-4toast
+2026-12-15T06:43:55.657Z tap 880 760
+2026-12-15T06:43:56.269Z tap 198 1100
+2026-12-15T06:43:56.860Z tap 540 1100
+2026-12-15T06:43:57.482Z tap 880 1100
+2026-12-15T06:43:55.654Z file screenshots/d90-4toast.png
+2026-12-15T06:43:58.075Z tap 198 1440
+2026-12-15T06:43:58.712Z tap 540 1440
+2026-12-15T06:43:59.369Z tap 880 1440
+2026-12-15T06:43:59.893Z tap 198 1700
+2026-12-15T06:44:00.571Z expect 10/40 files
+2026-12-15T06:44:01.079Z id mediaPickerStoryboardOK
+2026-12-15T06:44:02.034Z wait 3
+2026-12-15T06:44:05.066Z expect 10/40
+2026-12-15T06:44:05.360Z tap 129 913
+2026-12-15T06:44:05.693Z wait 3
+2026-12-15T06:44:08.719Z expect 10/40 files
+2026-12-15T06:44:09.207Z tap 763 343
+2026-12-15T06:44:09.520Z wait 2
+2026-12-15T06:44:11.552Z tap 540 1700
+2026-12-15T06:44:12.700Z expect 11/40 files
+2026-12-15T06:44:13.383Z id mediaPickerStoryboardOK
+2026-12-15T06:44:14.307Z wait 3
+2026-12-15T06:44:17.347Z expect 11/40
+2026-12-15T06:44:17.641Z tap 395 842
+2026-12-15T06:44:17.969Z wait 2
+2026-12-15T06:44:19.984Z expect 10/40
+2026-12-15T06:44:20.261Z id reelCreatorDropdownSelectBox
+2026-12-15T06:44:20.897Z wait 1
+2026-12-15T06:44:21.926Z lbl 日本語 (日本)
+2026-12-15T06:44:22.279Z wait 1
+2026-12-15T06:44:23.308Z expect 日本語 (日本)
+2026-12-15T06:44:23.623Z shot d90-6ja
+2026-12-15T06:44:24.127Z id reelCreatorDropdownSelectBox
+2026-12-15T06:44:25.158Z wait 1
+2026-12-15T06:44:26.191Z lbl English (United States)
+2026-12-15T06:44:26.606Z wait 1
+2026-12-15T06:44:27.630Z expect English (United States)
+2026-12-15T06:44:24.127Z file screenshots/d90-6ja.png
+2026-12-15T06:44:28.205Z shot d90end
+2026-12-15T06:44:29.341Z look d90home d90help d90pause d90resume d90mute d90sound d90-4toast d90-6ja d90end
+2026-12-15T06:44:28.811Z file screenshots/d90end.png
+2026-12-15T06:44:29.847Z file screenshots/look/d90home+d90help+d90pause+d90resume+d90mute+d90sound+d90-4toast+d90-6ja+d90end.jpg
+2026-12-15T06:44:37.877Z run-log set TC-090 Pass
+2026-12-15T06:44:38.035Z case TC-091
+2026-12-15T06:44:38.180Z do library/pdr/reel-creator-ai-transition/android/recipes/travel-recap-three.steps 
+2026-12-15T06:44:38.182Z expect 10/40
+2026-12-15T06:44:38.544Z back 
+2026-12-15T06:44:39.495Z back 
+2026-12-15T06:44:39.889Z back 
+2026-12-15T06:44:40.366Z wait 1
+2026-12-15T06:44:41.396Z drag 536 1920 536 595 800
+2026-12-15T06:44:42.387Z wait 1
+2026-12-15T06:44:43.416Z expect Transitions
+2026-12-15T06:44:43.519Z shot d91trans
+2026-12-15T06:44:44.823Z tap 553 1200
+2026-12-15T06:44:44.913Z wait 2
+2026-12-15T06:44:46.934Z expect Travel Recap
+2026-12-15T06:44:47.093Z tap 915 2064
+2026-12-15T06:44:47.252Z wait 2
+2026-12-15T06:44:44.820Z file screenshots/d91trans.png
+2026-12-15T06:44:49.280Z tap 763 343
+2026-12-15T06:44:49.903Z wait 2
+2026-12-15T06:44:51.933Z tap 198 760
+2026-12-15T06:44:52.537Z tap 540 760
+2026-12-15T06:44:52.994Z tap 880 760
+2026-12-15T06:44:53.604Z wait 2
+2026-12-15T06:44:55.633Z expect 3 clips selected
+2026-12-15T06:44:56.263Z id mediaPickerStoryboardOK
+2026-12-15T06:44:57.115Z wait 2
+2026-12-15T06:44:59.149Z expect 3/3
+2026-12-15T06:44:59.398Z expect 90
+2026-12-15T06:44:59.598Z shot d91gen
+2026-12-15T06:45:00.381Z lbl Generate
+2026-12-15T06:45:00.085Z file screenshots/d91gen.png
+2026-12-15T06:45:05.389Z shot d91task
+2026-12-15T06:45:06.186Z texts 
+2026-12-15T06:45:06.053Z file screenshots/d91task.png
+2026-12-15T06:45:09.796Z texts 
+2026-12-15T06:45:25.439Z texts 
+2026-12-15T06:45:40.936Z texts 
+2026-12-15T06:45:56.473Z texts 
+2026-12-15T06:46:11.927Z texts 
+2026-12-15T06:46:27.377Z texts 
+2026-12-15T06:46:42.784Z texts 
+2026-12-15T06:46:58.405Z texts 
+2026-12-15T06:47:13.881Z texts 
+2026-12-15T06:47:29.387Z texts 
+2026-12-15T06:47:44.846Z texts 
+2026-12-15T06:48:00.297Z texts 
+2026-12-15T06:48:15.900Z texts 
+2026-12-15T06:48:31.697Z texts 
+2026-12-15T06:48:31.978Z shot d91ready
+2026-12-15T06:48:32.715Z file screenshots/d91ready.png
+2026-12-15T06:48:36.718Z tapif Close
+2026-12-15T06:48:38.129Z shot d91list
+2026-12-15T06:48:39.001Z tap 916 669 --on View
+2026-12-15T06:48:38.832Z file screenshots/d91list.png
+2026-12-15T06:48:42.792Z id iv_play
+2026-12-15T06:48:47.539Z shot d91play
+2026-12-15T06:48:49.290Z file screenshots/d91play.png
+2026-12-15T06:48:51.486Z shot d91move
+2026-12-15T06:48:53.246Z back 
+2026-12-15T06:48:56.155Z texts 
+2026-12-15T06:48:56.532Z els 
+2026-12-15T06:48:56.926Z id iv_back
+2026-12-15T06:48:53.058Z file screenshots/d91move.png
+2026-12-15T06:48:59.785Z texts 
+2026-12-15T06:49:00.235Z els 
+2026-12-15T06:49:00.623Z id btnBack
+2026-12-15T06:49:03.464Z texts 
+2026-12-15T06:49:03.911Z els 
+2026-12-15T06:49:04.376Z id iv_back
+2026-12-15T06:49:07.137Z texts 
+2026-12-15T06:49:07.875Z els 
+2026-12-15T06:49:08.422Z id iv_back
+2026-12-15T06:49:09.133Z back 
+2026-12-15T06:49:12.163Z texts 
+2026-12-15T06:49:12.521Z els 
+2026-12-15T06:49:12.820Z id iv_back
+2026-12-15T06:49:15.419Z texts 
+2026-12-15T06:49:15.713Z els 
+2026-12-15T06:49:15.970Z id iv_back
+2026-12-15T06:49:18.528Z texts 
+2026-12-15T06:49:19.411Z shot d91return
+2026-12-15T06:49:20.040Z look d91list d91play d91move d91return
+2026-12-15T06:49:19.884Z file screenshots/d91return.png
+2026-12-15T06:49:20.316Z file screenshots/look/d91list+d91play+d91move+d91return.jpg
+2026-12-15T06:49:26.903Z run-log set TC-091 Pass
+2026-12-15T06:49:30.353Z case TC-092
+2026-12-15T06:49:30.482Z tap 86 2100
+2026-12-15T06:49:32.823Z drag 149 1494 934 1494 730
+2026-12-15T06:49:34.964Z tap 661 1723
+2026-12-15T06:49:38.027Z shot d92base
+2026-12-15T06:49:38.672Z texts 
+2026-12-15T06:49:39.684Z drag 970 2160 520 2160 650
+2026-12-15T06:49:41.747Z els 
+2026-12-15T06:49:38.518Z file screenshots/d92base.png
+2026-12-15T06:49:45.699Z tap 512 2225
+2026-12-15T06:49:49.150Z shot d92fx
+2026-12-15T06:49:49.795Z els 
+2026-12-15T06:49:50.070Z tap 512 2225
+2026-12-15T06:49:49.638Z file screenshots/d92fx.png
+2026-12-15T06:49:51.601Z drag 339 2173 1014 2173 620
+2026-12-15T06:49:53.640Z lbl Reel Creator
+2026-12-15T06:49:58.800Z shot d92home
+2026-12-15T06:50:00.260Z texts 
+2026-12-15T06:50:00.538Z id iv_back
+2026-12-15T06:50:00.076Z file screenshots/d92home.png
+2026-12-15T06:50:04.164Z shot d92return
+2026-12-15T06:50:04.840Z look d92base d92fx d92home d92return
+2026-12-15T06:50:04.680Z file screenshots/d92return.png
+2026-12-15T06:50:05.032Z file screenshots/look/d92base+d92fx+d92home+d92return.jpg
+2026-12-15T06:50:12.740Z run-log set TC-092 Fail
+2026-12-15T06:50:12.893Z case TC-093
+2026-12-15T06:50:13.024Z lbl Reel Creator
+2026-12-15T06:50:18.116Z shot d93home
+2026-12-15T06:50:19.515Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-player.steps 
+2026-12-15T06:50:19.517Z id iv_tutorial
+2026-12-15T06:50:19.933Z wait 1
+2026-12-15T06:50:19.329Z file screenshots/d93home.png
+2026-12-15T06:50:20.970Z expect What is Reel Creator
+2026-12-15T06:50:21.069Z shot d93help
+2026-12-15T06:50:22.485Z id iv_close
+2026-12-15T06:50:22.788Z wait 1
+2026-12-15T06:50:23.817Z tap 201 1380
+2026-12-15T06:50:23.999Z wait 3
+2026-12-15T06:50:27.016Z expect Cover Story
+2026-12-15T06:50:27.241Z tap 518 926
+2026-12-15T06:50:27.416Z shot d93pause
+2026-12-15T06:50:22.485Z file screenshots/d93help.png
+2026-12-15T06:50:28.353Z tap 520 926
+2026-12-15T06:50:28.596Z wait 1
+2026-12-15T06:50:29.698Z shot d93resume
+2026-12-15T06:50:30.486Z fingerdrag 100 2143 800 2143 12
+2026-12-15T06:50:32.145Z tap 959 1843
+2026-12-15T06:50:32.346Z shot d93mute
+2026-12-15T06:50:33.209Z tap 959 1843
+2026-12-15T06:50:28.352Z file screenshots/d93pause.png
+2026-12-15T06:50:30.486Z file screenshots/d93resume.png
+2026-12-15T06:50:33.207Z file screenshots/d93mute.png
+2026-12-15T06:50:33.537Z shot d93sound
+2026-12-15T06:50:34.446Z do library/pdr/reel-creator-ai-transition/android/recipes/cover-story-controls.step
+2026-12-15T06:50:34.450Z tap 916 2064
+2026-12-15T06:50:34.730Z wait 3
+2026-12-15T06:50:34.121Z file screenshots/d93sound.png
+2026-12-15T06:50:37.761Z tap 763 343
+2026-12-15T06:50:38.523Z wait 2
+2026-12-15T06:50:40.563Z tap 198 760
+2026-12-15T06:50:41.134Z tap 540 760
+2026-12-15T06:50:41.785Z expect 2/40 files
+2026-12-15T06:50:42.259Z id mediaPickerStoryboardOK
+2026-12-15T06:50:42.995Z shot d93-4toast
+2026-12-15T06:50:43.582Z tap 880 760
+2026-12-15T06:50:44.289Z tap 198 1100
+2026-12-15T06:50:44.914Z tap 540 1100
+2026-12-15T06:50:45.514Z tap 880 1100
+2026-12-15T06:50:46.139Z tap 198 1440
+2026-12-15T06:50:46.865Z tap 540 1440
+2026-12-15T06:50:47.566Z tap 880 1440
+2026-12-15T06:50:43.574Z file screenshots/d93-4toast.png
+2026-12-15T06:50:48.218Z tap 198 1700
+2026-12-15T06:50:48.791Z expect 10/40 files
+2026-12-15T06:50:49.314Z id mediaPickerStoryboardOK
+2026-12-15T06:50:50.264Z wait 3
+2026-12-15T06:50:53.297Z expect 10/40
+2026-12-15T06:50:53.803Z tap 129 913
+2026-12-15T06:50:54.969Z wait 3
+2026-12-15T06:50:58.007Z expect 10/40 files
+2026-12-15T06:50:58.635Z tap 763 343
+2026-12-15T06:50:59.230Z wait 2
+2026-12-15T06:51:01.256Z tap 540 1700
+2026-12-15T06:51:02.115Z expect 11/40 files
+2026-12-15T06:51:02.711Z id mediaPickerStoryboardOK
+2026-12-15T06:51:03.768Z wait 3
+2026-12-15T06:51:06.798Z expect 11/40
+2026-12-15T06:51:07.080Z tap 395 842
+2026-12-15T06:51:07.327Z wait 2
+2026-12-15T06:51:09.344Z expect 10/40
+2026-12-15T06:51:09.622Z id reelCreatorDropdownSelectBox
+2026-12-15T06:51:10.446Z wait 1
+2026-12-15T06:51:11.480Z lbl 日本語 (日本)
+2026-12-15T06:51:11.886Z wait 1
+2026-12-15T06:51:12.914Z expect 日本語 (日本)
+2026-12-15T06:51:13.272Z shot d93-6ja
+2026-12-15T06:51:13.790Z id reelCreatorDropdownSelectBox
+2026-12-15T06:51:14.484Z wait 1
+2026-12-15T06:51:15.511Z lbl English (United States)
+2026-12-15T06:51:15.899Z wait 1
+2026-12-15T06:51:16.931Z expect English (United States)
+2026-12-15T06:51:17.533Z shot d93end
+2026-12-15T06:51:13.789Z file screenshots/d93-6ja.png
+2026-12-15T06:51:18.362Z look d93home d93help d93pause d93resume d93mute d93sound d93-4toast d93-6ja d93end
+2026-12-15T06:51:18.204Z file screenshots/d93end.png
+2026-12-15T06:51:18.758Z file screenshots/look/d93home+d93help+d93pause+d93resume+d93mute+d93sound+d93-4toast+d93-6ja+d93end.jpg
+2026-12-15T06:51:28.088Z run-log set TC-092 Fail
+2026-12-15T06:51:28.240Z run-log set TC-093 Pass
+2026-12-15T06:51:28.367Z case TC-094
+2026-12-15T06:51:28.498Z do library/pdr/reel-creator-ai-transition/android/recipes/travel-recap-three.steps 
+2026-12-15T06:51:28.500Z expect 10/40
+2026-12-15T06:51:28.834Z back 
+2026-12-15T06:51:29.771Z back 
+2026-12-15T06:51:30.035Z back 
+2026-12-15T06:51:30.537Z wait 1
+2026-12-15T06:51:31.562Z drag 536 1920 536 595 800
+2026-12-15T06:51:32.553Z wait 1
+2026-12-15T06:51:33.578Z expect Transitions
+2026-12-15T06:51:33.680Z shot d94trans
+2026-12-15T06:51:34.914Z tap 553 1200
+2026-12-15T06:51:35.045Z wait 2
+2026-12-15T06:51:37.060Z expect Travel Recap
+2026-12-15T06:51:34.911Z file screenshots/d94trans.png
+2026-12-15T06:51:37.207Z tap 915 2064
+2026-12-15T06:51:37.352Z wait 2
+2026-12-15T06:51:39.388Z tap 763 343
+2026-12-15T06:51:40.201Z wait 2
+2026-12-15T06:51:42.234Z tap 198 760
+2026-12-15T06:51:42.839Z tap 540 760
+2026-12-15T06:51:43.551Z tap 880 760
+2026-12-15T06:51:43.925Z wait 2
+2026-12-15T06:51:45.951Z expect 3 clips selected
+2026-12-15T06:51:46.591Z id mediaPickerStoryboardOK
+2026-12-15T06:51:47.211Z wait 2
+2026-12-15T06:51:49.245Z expect 3/3
+2026-12-15T06:51:49.472Z expect 90
+2026-12-15T06:51:49.610Z shot d94gen
+2026-12-15T06:51:50.290Z lbl Generate
+2026-12-15T06:51:50.089Z file screenshots/d94gen.png
+2026-12-15T06:51:55.199Z shot d94task
+2026-12-15T06:51:56.014Z texts 
+2026-12-15T06:51:55.860Z file screenshots/d94task.png
+2026-12-15T06:52:18.546Z texts 
+2026-12-15T06:52:18.992Z shot d94task2
+2026-12-15T06:52:19.651Z file screenshots/d94task2.png
+2026-12-15T06:52:22.506Z texts 
+2026-12-15T06:52:38.052Z texts 
+2026-12-15T06:52:53.649Z texts 
+2026-12-15T06:53:09.551Z texts 
+2026-12-15T06:53:25.531Z texts 
+2026-12-15T06:53:41.141Z texts 
+2026-12-15T06:53:56.739Z texts 
+2026-12-15T06:54:12.270Z texts 
+2026-12-15T06:54:28.381Z texts 
+2026-12-15T06:54:44.029Z texts 
+2026-12-15T06:54:59.866Z texts 
+2026-12-15T06:55:15.325Z texts 
+2026-12-15T06:55:30.798Z texts 
+2026-12-15T06:55:31.033Z shot d94ready
+2026-12-15T06:55:42.685Z tapif Close
+2026-12-15T06:55:44.105Z shot d94list
+2026-12-15T06:55:44.962Z tap 916 669 --on View
+2026-12-15T06:55:48.767Z id iv_play
+2026-12-15T06:55:53.517Z shot d94play
+2026-12-15T06:55:57.394Z shot d94move
+2026-12-15T06:55:59.118Z back 
+2026-12-15T06:56:01.977Z texts 
+2026-12-15T06:56:02.359Z els 
+2026-12-15T06:56:02.673Z id iv_back
+2026-12-15T06:56:05.472Z texts 
+2026-12-15T06:56:05.974Z els 
+2026-12-15T06:56:06.371Z id btnBack
+2026-12-15T06:56:09.218Z texts 
+2026-12-15T06:56:09.726Z els 
+2026-12-15T06:56:10.181Z id iv_back
+2026-12-15T06:56:12.887Z texts 
+2026-12-15T06:56:13.731Z els 
+2026-12-15T06:56:14.531Z id iv_back
+2026-12-15T06:56:15.734Z back 
+2026-12-15T06:56:18.815Z texts 
+2026-12-15T06:56:19.136Z els 
+2026-12-15T06:56:19.493Z id iv_back
+2026-12-15T06:56:22.021Z texts 
+2026-12-15T06:56:22.302Z els 
+2026-12-15T06:56:22.569Z id iv_back
+2026-12-15T06:56:25.099Z texts 
+2026-12-15T06:56:26.076Z shot d94return
+2026-12-15T06:56:26.728Z look d94list d94play d94move d94return
+2026-12-15T06:56:32.525Z lbl [AID]TimeLine_Home
+2026-12-15T06:56:37.878Z texts 
+2026-12-15T06:56:38.478Z lbl AI Magic
+2026-12-15T06:56:41.865Z lbl My Artwork
+2026-12-15T06:56:45.698Z shot d94art
+2026-12-15T06:56:46.709Z tap 540 1000
+2026-12-15T06:56:50.354Z shot d94recent
+2026-12-15T06:56:51.196Z texts 
+2026-12-15T06:56:51.583Z id btnBack
+2026-12-15T06:56:56.545Z els 
+2026-12-15T06:56:57.057Z tap 946 216
+2026-12-15T06:57:00.761Z lbl Details
+2026-12-15T06:57:05.558Z shot d94ledger
+2026-12-15T06:57:06.175Z ledger TC-094
+2026-12-15T06:57:10.150Z look d94art d94recent
+2026-12-15T06:57:18.479Z run-log set TC-094 Pass
+2026-12-15T06:57:21.254Z back 
+2026-12-15T06:57:22.970Z back 
+2026-12-15T06:57:24.943Z lbl Home
+2026-12-15T06:57:26.946Z pull-logs R5-d --end
+2026-12-15T06:57:32.110Z logcat status
+2026-12-15T06:57:41.455Z run-log set TC-082 Fail
+2026-12-15T06:57:41.661Z run-log set TC-089 Fail
+2026-12-15T06:57:41.861Z run-log set TC-092 Fail
+2026-12-15T06:57:45.765Z locale reset
+2026-12-15T06:57:46.175Z locale status
+2026-12-15T06:57:50.428Z texts 
+2026-12-15T06:57:51.095Z shot dend
+2026-12-15T06:55:31.737Z file screenshots/d94ready.png
+2026-12-15T06:55:44.822Z file screenshots/d94list.png
+2026-12-15T06:55:55.166Z file screenshots/d94play.png
+2026-12-15T06:55:58.942Z file screenshots/d94move.png
+2026-12-15T06:56:26.573Z file screenshots/d94return.png
+2026-12-15T06:56:26.955Z file screenshots/look/d94list+d94play+d94move+d94return.jpg
+2026-12-15T06:56:46.556Z file screenshots/d94art.png
+2026-12-15T06:56:51.039Z file screenshots/d94recent.png
+2026-12-15T06:57:06.016Z file screenshots/d94ledger.png
+2026-12-15T06:57:10.297Z file screenshots/look/d94art+d94recent.jpg
+2026-12-15T06:57:35.110Z file logs/R5-d-20261215-145726
+2026-12-15T06:57:52.029Z file screenshots/dend.png
+2026-12-15T08:04:26.262Z look c-start --h 900
+2026-12-15T08:04:26.552Z file screenshots/look/c-start.jpg

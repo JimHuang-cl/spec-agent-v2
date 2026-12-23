@@ -1,0 +1,2 @@
+2026-12-16 18:34:02.152 23457 23457 I Glide   : java.io.FileNotFoundException: /storage/emulated/0/Pictures/RC-R6-ratio/ratio1000004608.jpg: open failed: ENOENT (No such file or directory)
+2026-12-16 18:34:02.175 23457 23457 I Glide   : java.io.FileNotFoundException: /storage/emulated/0/Pictures/RC-R6-ratio/ratio1000004501.jpg: open failed: ENOENT (No such file or directory)

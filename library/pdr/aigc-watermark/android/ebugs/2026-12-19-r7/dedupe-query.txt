@@ -1,0 +1,40 @@
+
+2 of 7 entries have a possible duplicate (overlap >= 34%, or a shared quoted label / rare phrase, marked !). Judge each one yourself — wording varies, so this ranks candidates, it does not decide.
+1 candidate(s) were declined (NAB / Won't Fix / Not Reproducible). Resolve each before filing.
+
+[AIGC-Watermark-R7-01] PDR-A 17.0.0 - [AIAgent] Talking Avatar (Audio clip): Voice Changer sheet opens empty with no loading indicator
+      feature='Talking Avatar (Audio clip)'  terms=['Talking Avatar (Audio clip)']  searched 0 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R7-02] PDR-A 17.0.0 - [AIAgent] AI Voice Changer: Professional voice file carries no C2PA manifest; sheet says CyberLink-signed
+      feature='AI Voice Changer'  terms=['AI Voice Changer', 'Voice Changer']  searched 161 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R7-03] PDR-A 17.0.0 - [AIAgent] My AI Music: Several rows show the playing state at once after another song is played
+      feature='My AI Music'  terms=['My AI Music']  searched 3 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R7-04] PDR-A 17.0.0 - [AIAgent][UX] Timeline (Video/PIP Video): Video Edit by Chat is on the first layer, not under Effects
+      feature='Timeline (Video/PIP Video)'  terms=['Timeline (Video/PIP Video)']  searched 0 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R7-05] PDR-A 17.0.0 - [AIAgent] AI Music Generator: Generated songs carry no C2PA manifest (Content Credentials)
+      feature='AI Music Generator'  terms=['AI Music Generator', 'Music Generator']  searched 87 candidate(s)
+    ! 14%  REJECTED  DRA262607-0285  PDR-A 16.6.0 -  [AIFound][UX] AI Music Generator(Favorite): The "Favorite" tab displays 
+              shares label "generated"
+              ⚠ QA Propose Wont Fix — RD/PM already declined this. Filing again re-raises that decision: read its status log, and only refile with new grounds (e.g. a newer spec) cited against DRA262607-0285.
+    ! 14%  OPEN      DRA252502-0112  PDR-A 14.9.0 - [UX] AI Music Generator: The music file name generated at different times
+              shares label "generated"
+
+[AIGC-Watermark-R7-06] PDR-A 17.0.0 - [AIAgent] Pro tab: My Artwork shows blank Text to Image thumbnails
+      feature='Pro tab'  terms=['Pro tab']  searched 1 candidate(s)
+      no likely duplicate
+
+[AIGC-Watermark-R7-07] PDR-A 17.0.0 - [AIAgent] Video Edit by Chat: Result page opened from the task list has no Save
+      feature='Video Edit by Chat'  terms=['Video Edit by Chat']  searched 77 candidate(s)
+    ! 33%  OPEN      DRA262611P0203  PDR-A 16.9.0 - [AIFound][UI] Template V2V: Task list titled “Video Edit by Chat” and tas
+              shares phrase "task list"
+    ! 33%  OPEN      DRA262607-0259  PDR-A 16.6.0 - [AIFound][UX] Video Edit by Chat: The result page only shows a single vid
+              shares phrase "result page"
+
+== Open in the pool on 17.0.0: 0 ticket(s) of 326 searched. Judge every entry against each one; the ranking above misses rewordings.

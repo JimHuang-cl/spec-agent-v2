@@ -1,0 +1,9 @@
+# logcat, PowerDirector 17.0.0 (2612161), Samsung SM-A5560, 2026-12-19 04:09-04:19 (R7-k, TC-252)
+# Talking Avatar opened from an audio clip; Voice Changer sheet opened 04:10, 04:12 (empty), app relaunched 04:16, opened 04:17:21 (empty at +15 s, filled by +45 s).
+# No error, exception or failed request for the voice list in the window; the only voice-list lines:
+2026-12-19 04:11:03.511 27666 27781 D GetVoiceTask: Voice pagination finished with count: accumulated=183
+2026-12-19 04:12:37.313 27666 27781 D GetVoiceTask: Voice pagination finished with count: accumulated=183
+2026-12-19 04:13:29.938 27666 27781 D GetVoiceTask: Voice pagination finished with count: accumulated=183
+2026-12-19 04:14:14.593 27666 27781 D GetVoiceTask: Voice pagination finished with count: accumulated=183
+2026-12-19 04:16:42.736 25669 25814 D GetVoiceTask: Voice pagination finished with count: accumulated=183
+2026-12-19 04:17:35.516 25669 25814 D GetVoiceTask: Voice pagination finished with count: accumulated=183

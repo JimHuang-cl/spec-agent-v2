@@ -1,0 +1,15 @@
+# ttv-generate-save.steps — Text to Video: Generate on a filled form, wait in place for the newest task, open it and Save.
+# Starts on the filled Text to Video form (model and prompt set); ends on the result page showing 「Save Successful!」.
+# A finished task shows 「Downloading..」 before its View (R4-e TC-100): both are waited out.
+# $1 = screenshot prefix (e.g. TC-098). The newest task is the first card of the task list (its View at 355,258: no id per card).
+id textToVideoEditpageVC.UIButton.generateBtn
+waitfor GenVideoTaskList.UILabel.titleLabel --timeout 30
+shot $1-gen
+waitfor Processing... --gone --timeout 600 --every 10
+waitfor Downloading.. --gone --timeout 120 --every 3
+shot $1-done
+tap 355 258
+waitfor genVideoProduceAndShare.UIButton.save --timeout 30
+id genVideoProduceAndShare.UIButton.save
+waitfor Save Successful! --timeout 60
+shot $1-saved

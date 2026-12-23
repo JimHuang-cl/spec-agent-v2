@@ -1,0 +1,1349 @@
+﻿﻿編號,區塊,前置條件,操作步驟,預期結果,優先度,規格對應,備註,變更,變更原因
+TC-001,入口與 Demo 頁,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. 這支手機上 AI Music Generator 的 Demo 頁沒有被關掉（App 資料是全新的）
+3. 已開啟 Launcher","1. 點「AI Magic」分頁
+2. 在「AI Creation」下找到「AI Music Generator」卡片
+3. 點該卡片","步驟 2：顯示「AI Music Generator」卡片和它的圖片
+步驟 3：開啟 AI Music Generator 的 Demo 頁，不是生成頁",P1,"R-001, R-007",,新增,
+TC-002,入口與 Demo 頁,剛由 TC-001 開啟的 Demo 頁,看 Demo 頁的影片播放兩輪,"左上角有 ‹
+標題顯示「AI Music Generator」
+文字顯示「Now with Google Lyria 3, create studio-quality music in seconds.」
+Demo 影片自動播放，上面有聲音按鈕
+「Don’t show again」核取方塊沒有勾選
+顯示「Try It Now」按鈕",P2,R-007,,新增,
+TC-003,入口與 Demo 頁,"1. 已開啟 Demo 頁
+2. 手機媒體音量調到一半","1. 點影片上的聲音按鈕
+2. 再點一次聲音按鈕","步驟 1：影片的聲音狀態改變，圖示也跟著改變
+步驟 2：聲音狀態和圖示回到步驟 1 之前的樣子",P3,R-008,Design 沒有寫影片一開始有沒有聲音：記錄下來。,新增,
+TC-004,入口與 Demo 頁,已從 AI Magic 分頁開啟 Demo 頁,點 ‹,Demo 頁關閉，顯示 AI Magic 分頁,P2,R-009,,新增,
+TC-005,入口與 Demo 頁,"1. 已從 AI Magic 分頁開啟 Demo 頁
+2. 「Don’t show again」沒有勾選","1. 點「Try It Now」
+2. 在生成頁點 ‹，直到顯示 AI Magic 分頁
+3. 再點一次「AI Music Generator」卡片","步驟 1：開啟生成頁，內容是空白的
+步驟 3：再次開啟 Demo 頁",P1,"R-010, R-011",,新增,
+TC-006,入口與 Demo 頁,已從 AI Magic 分頁開啟 Demo 頁,"1. 勾選「Don’t show again」
+2. 點「Try It Now」
+3. 回到 AI Magic 分頁
+4. 點「AI Music Generator」卡片
+5. 從最近使用的 app 關掉 PowerDirector，重新啟動後再點一次卡片","步驟 1：核取方塊已勾選
+步驟 2：開啟生成頁
+步驟 4：直接開啟生成頁，不出現 Demo 頁
+步驟 5：重新啟動後也直接開啟生成頁",P1,R-011,單向狀態：本節其他 Demo 案例跑完後再跑。勾選是否對其他入口也有效：Q-10，由 TC-209 和 TC-201 記錄下來。,新增,
+TC-007,生成頁,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 這次使用期間還沒有生成過",由上到下看整個頁面,"頂列顯示 ‹、顯示餘額的點數標籤，以及歷史紀錄圖示
+「Describe your idea」標題下方接著文字框
+提示文字顯示「Describe the music, Instrumentation, mood, BPM, structure, and lyrics direction」
+文字框有關閉（Off）的「Vocal」開關、計數「0/5000」和灰色的垃圾桶圖示
+「Genre」、「Mood」和「Theme」晶片是收合的，各有一個箭頭
+「Import Reference Image(0/10)」和「(Optional)」下方是一個框，寫著「Add images to shape your music’s style and mood.」
+「Settings」下，「Estimated song length」顯示「01:30」，「Number of song」顯示「2」
+「Generate Song」按鈕顯示點數圖示和「10」，而且是灰色
+按鈕下方顯示「Charge 5 credits per song」",P1,"R-012, R-020, R-035, R-043, R-044, R-045",PM 在頂列畫了「AI Music Generator」標題，直向版 Design 沒畫（Q-22）：記錄下來。,新增,
+TC-008,生成頁,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 看點數標籤上的數字
+2. 點點數標籤
+3. 回到生成頁","步驟 1：點數標籤的數字等於 Mine › Credits 的餘額
+步驟 2：開啟 app 的點數頁
+步驟 3：生成頁和原本一樣",P2,R-013,,新增,
+TC-009,生成頁,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」","1. 點歷史紀錄圖示
+2. 在 My AI Music 點 ‹","步驟 1：My AI Music 開啟時停在「Generated」分頁
+步驟 2：顯示生成頁，描述保留",P1,R-014,,新增,
+TC-010,生成頁,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 已加入一張參考圖片","1. 點 ‹
+2. 再點一次「AI Music Generator」卡片","步驟 1：頁面關閉，回到 AI Magic 分頁
+步驟 2：開啟生成頁",P2,R-015,規格沒有畫離開確認視窗，也沒有寫輸入內容是否保留：兩項都記錄下來（Q-18）。,新增,
+TC-011,描述,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 點文字框
+2. 輸入「Warm piano」
+3. 用鍵盤的收合鍵關閉鍵盤
+4. 點文字框，再點頁面的空白處","步驟 1：鍵盤跳出，游標在文字框內
+步驟 2：輸入的文字取代提示文字，計數顯示「10/5000」，垃圾桶圖示可以按
+步驟 2：「Generate Song」由灰色變成藍色
+步驟 3：鍵盤關閉，文字保留
+步驟 4：鍵盤關閉，文字保留",P1,"R-016, R-017, R-020",,新增,
+TC-012,描述,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「Warm piano, Acoustic」，「Acoustic」標籤因此被選取",點文字框的垃圾桶圖示,"文字框清空，顯示提示文字
+計數顯示「0/5000」，垃圾桶圖示是灰色
+「Acoustic」標籤不再是選取狀態
+「Generate Song」是灰色",P1,"R-018, R-027, R-020",,新增,
+TC-013,描述,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,在文字框輸入五個空格和兩個換行,"計數會把它們算進去
+記錄「Generate Song」是否維持灰色",P3,R-020,規格只寫了沒有文字時按鈕不能按（Q-7）。,新增,
+TC-014,描述,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 剪貼簿裡有一段 5,010 個字元的文字","1. 貼到文字框
+2. 刪除 11 個字元
+3. 輸入「ab」","步驟 1：文字停在 5,000 個字元，計數顯示「5000/5000」
+步驟 2：計數顯示「4989/5000」
+步驟 3：計數顯示「4991/5000」",P2,R-017,超過長度的貼上內容是被截斷還是整段拒絕，規格沒有寫（Q-8）：記錄下來。,新增,
+TC-015,描述,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入約 285 個字元的描述，超出文字框的高度","1. 看文字框
+2. 點展開圖示
+3. 在放大檢視裡編輯文字
+4. 關閉放大檢視","步驟 1：文字框上顯示展開圖示
+步驟 2：放大檢視顯示完整文字
+步驟 4：生成頁顯示編輯後的文字和字數",P2,R-019,Design 只畫了圖示，沒畫放大檢視：記錄它長什麼樣子。,新增,
+TC-016,描述,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「Warm piano」",看文字框,文字沒有超出文字框時，不顯示展開圖示,P3,R-019,PM 畫的是圖示一直都在，Design 只在超出時顯示：以 Design 為準（pass 7）。,新增,
+TC-017,標籤,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 點「Genre」晶片
+2. 把標籤框捲到最底
+3. 再點一次「Genre」晶片","步驟 1：「Genre」晶片變成藍色、箭頭朝上，下方展開標籤框
+步驟 1：標籤框高度固定，顯示四列半，每個標籤都有「+」
+步驟 2：標籤框可以在框內上下捲動，列出 CMS 的 36 個 Genre 標籤（specs/2026-12-22/extracted/cms-tags.md）
+步驟 2：後面的頁面不會跟著捲動
+步驟 3：標籤框收合",P2,"R-021, R-022",CMS 的標籤可能變動：執行當天讀 PDRA-647 裡的 URL，以那份內容比對。,新增,
+TC-018,標籤,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 點「Mood」晶片
+2. 把標籤框捲到最底
+3. 再點一次「Mood」晶片","步驟 1：「Mood」晶片變成藍色、箭頭朝上，下方展開標籤框
+步驟 1：標籤框高度固定，顯示四列半，每個標籤都有「+」
+步驟 2：標籤框可以在框內上下捲動，列出 CMS 的 26 個 Mood 標籤（specs/2026-12-22/extracted/cms-tags.md）
+步驟 2：後面的頁面不會跟著捲動
+步驟 3：標籤框收合",P2,"R-021, R-022",,新增,
+TC-019,標籤,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 點「Theme」晶片
+2. 把標籤框捲到最底
+3. 再點一次「Theme」晶片","步驟 1：「Theme」晶片變成藍色、箭頭朝上，下方展開標籤框
+步驟 1：標籤框高度固定，顯示四列半，每個標籤都有「+」
+步驟 2：標籤框可以在框內上下捲動，列出 CMS 的 24 個 Theme 標籤（specs/2026-12-22/extracted/cms-tags.md）
+步驟 2：後面的頁面不會跟著捲動
+步驟 3：標籤框收合",P2,"R-021, R-022",,新增,
+TC-020,標籤,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 點「Genre」，選取「Acoustic」
+2. 點「Mood」，選取「Happy」
+3. 點「Theme」，選取「Travel」
+4. 點「Genre」","步驟 2、3：標籤框只顯示點選的那個類別
+步驟 3：文字結尾是依點選順序排列的「Acoustic, Happy, Travel」
+步驟 4：「Acoustic」仍顯示為選取狀態",P1,"R-021, R-023",,新增,
+TC-021,標籤,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」","1. 展開「Genre」
+2. 點「Acoustic」","「Acoustic」標籤顯示為選取狀態
+輸入的描述後面接上「, Acoustic」
+計數依新增的字元數增加",P1,R-023,,新增,
+TC-022,標籤,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 展開「Genre」
+2. 點「Acoustic」","標籤加入空白的文字框，並顯示為選取狀態
+「Generate Song」變成藍色",P2,"R-023, R-020",記錄文字是「Acoustic」還是以逗號開頭（Q-9，假設：開頭不加逗號）。,新增,
+TC-023,標籤,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 文字框裡有「Acoustic guitar, warm, Acoustic」，「Acoustic」標籤已選取",點已選取的「Acoustic」標籤,"標籤不再是選取狀態
+文字框裡的「Acoustic」全部移除，手動輸入的也一樣
+其他文字保留",P1,R-024,記錄留下的逗號怎麼處理（Q-9）。,新增,
+TC-024,標籤,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已展開「Genre」","1. 在文字框輸入「soft Acoustic」
+2. 在後面加上「, Acoustic」","步驟 1：「Acoustic」標籤自動變成選取狀態
+步驟 2：標籤維持選取一次，其他沒有任何變化",P1,R-025,,新增,
+TC-025,標籤,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已展開「Genre」","1. 在文字框輸入「acoustic」
+2. 清除文字，輸入「Acoustics」","步驟 1：「Acoustic」標籤沒有被選取（大小寫不同）
+步驟 2：標籤沒有被選取（不是完整的單字）",P2,R-026,,新增,
+TC-026,標籤,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 文字框裡有「Acoustic, soft, Acoustic」，「Acoustic」標籤已選取
+3. 已展開「Genre」","1. 手動刪掉最後一個「Acoustic」
+2. 手動刪掉第一個「Acoustic」","步驟 1：還有一個相符的字，標籤維持選取
+步驟 2：標籤不再是選取狀態",P1,R-027,,新增,
+TC-027,標籤,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 文字框裡有 4,998 個字元的描述","1. 展開「Genre」
+2. 點「Acoustic」","文字不會超過 5,000 個字元
+標籤的選取狀態和文字框裡的文字一致",P3,"R-017, R-023",放不下時點標籤會怎樣，規格沒有寫（Q-8）：記錄下來。,新增,
+TC-028,標籤,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 展開「Genre」，點「Drill」
+2. 點「Sexy Drill」
+3. 再點一次「Drill」","步驟 2：兩個標籤都被選取
+步驟 3：「Drill」取消選取，文字中仍完整保留「Sexy Drill」
+步驟 3：「Sexy Drill」維持選取",P2,"R-026, R-024",CMS 有些標籤包含在其他標籤裡（「Sexy Drill」裡有「Drill」，「Tech House」裡有「House」），完整比對的規則在這裡很重要。,新增,
+TC-029,參考圖片,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 手機相簿裡有十二張測試照片",點「Import Reference Image(0/10)」下方的框,"開啟 Add Media，只能選照片（沒有影片）
+面板顯示「Upload up to 10 photos (0/10)」和「Next」",P1,"R-028, R-029",只有 PM 規格有，Design（26.08）還沒畫。Android 的 Add Media 沒有 Recents 和 My Cloud（KP-195）。,新增,
+TC-030,參考圖片,"1. 已從參考圖片框開啟 Add Media
+2. 手機相簿裡有十二張測試照片","1. 點兩張照片
+2. 點第一個已選縮圖上的 ✕
+3. 再點另一張照片
+4. 點「Next」","步驟 1：照片在格狀列表上編號為「01」和「02」，並顯示在面板中，面板顯示「(2/10)」
+步驟 2：該照片取消選取，另一張變成「01」，面板顯示「(1/10)」
+步驟 4：生成頁顯示這兩張照片和「Import Reference Image(2/10)」",P1,"R-029, R-031",只有 PM 規格有，Design（26.08）還沒畫。,新增,
+TC-031,參考圖片,"1. 已從參考圖片框開啟 Add Media
+2. 手機相簿裡有十二張測試照片","1. 點十張照片
+2. 點第十一張照片
+3. 點「Next」","步驟 1：面板顯示「(10/10)」
+步驟 2：第十一張照片沒有被選取
+步驟 3：頁面顯示「Import Reference Image(10/10)」和十個縮圖",P1,R-030,選第十一張時的訊息沒有畫在稿上：記錄下來。,新增,
+TC-032,參考圖片,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已加入四張參考圖片","1. 看參考圖片區域
+2. 把縮圖往左滑
+3. 點第二個縮圖上的 ✕","步驟 1：標題顯示「Import Reference Image(4/10)」，並有一行「Shapes your music’s style and mood.」
+步驟 1：最前面是新增方塊，後面接著縮圖，每個縮圖都有 ✕
+步驟 2：縮圖可以左右捲動
+步驟 3：只移除該縮圖，標題顯示「(3/10)」",P1,"R-031, R-032",PM：縮圖可以保留序號，Design 沒畫（Q-19）：記錄下來。,新增,
+TC-033,參考圖片,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已加入三張參考圖片
+3. 手機相簿裡有十二張測試照片","1. 點新增方塊
+2. 再選兩張照片，點「Next」","步驟 1：開啟 Add Media
+步驟 2：頁面顯示五張圖片和「(5/10)」，前三張沒有變動",P2,"R-031, R-030",記錄 Add Media 是否把前三張顯示為已選取。,新增,
+TC-034,參考圖片,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已加入一張參考圖片",點它上面的 ✕,「Add images to shape your music’s style and mood.」空白框重新出現，標題顯示「(0/10)」,P2,R-032,,新增,
+TC-035,參考圖片,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 手機相簿裡有十二張測試照片",加入一張參考圖片，文字框留空,「Generate Song」維持灰色,P2,R-020,Design 只在有文字的畫面裡讓按鈕可以按（Q-7）。,新增,
+TC-036,參考圖片,已從參考圖片框開啟 Add Media,"1. 點篩選圖示，再關閉
+2. 點相機圖示，再離開相機
+3. 點「AI Image」分頁
+4. 點「Photo」分頁
+5. 點照片的放大圖示，再關閉
+6. 點 ‹","步驟 1–5：每個控制項都開啟自己的畫面，之後回到 Add Media
+步驟 6：顯示生成頁，沒有加入任何圖片",P3,R-029,只有 PM 規格有，Design（26.08）還沒畫。這些是 Add Media 共用的控制項：Android 頁面上沒有的控制項就記錄下來，不算 fail。,新增,
+TC-037,參考圖片,已從 AI Magic 分頁開啟 AI Music Generator 頁,找「Import Reference Image」旁的 ⓘ，有的話就點它,"提示泡泡顯示「Use a reference image to guide the style, mood, and atmosphere of your generated music.」",P3,R-033,只有 PM 規格有，Design（26.08）還沒畫。Design 這裡沒有 ⓘ（Q-19）：如果沒有 ⓘ，記錄下來並把本案例標為 Not applicable。,新增,
+TC-038,參考圖片,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 手機相簿裡有十二張測試照片","1. 點參考圖片框
+2. 沒有選任何照片就點「Next」",沒有加入任何東西，頁面也不會停在異常狀態,P3,R-029,只有 PM 規格有，Design（26.08）還沒畫。沒選照片時「Next」的行為沒有寫：記錄下來。,新增,
+TC-039,人聲,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 開啟「Vocal」
+2. 查看「Settings」
+3. 把「Vocal」關閉","步驟 1：開關是開啟的
+步驟 2：帶 ⓘ 的「Vocal Gender」顯示「Female」，帶 ⓘ 的「Language」顯示「English」，位置在「Estimated song length」上方
+步驟 3：「Vocal Gender」和「Language」隱藏",P1,"R-035, R-036",,新增,
+TC-040,人聲,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 「Vocal」開啟","1. 點「Vocal Gender」欄位
+2. 點「Male」
+3. 再打開欄位，然後點選單外面","步驟 1：跳出選單，有打勾的「Female」和「Male」
+步驟 2：選單關閉，欄位顯示「Male」
+步驟 3：選單的勾在「Male」上，接著關閉，欄位仍顯示「Male」",P1,R-037,,新增,
+TC-041,人聲,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 「Vocal」開啟","1. 點「Language」欄位
+2. 把選單滑到底
+3. 點「Japanese」
+4. 再打開選單，然後點選單外面","步驟 1：選單高度固定，看得到六列半，目前的語言打勾
+步驟 2：選單可上下滑動，列出這 19 種語言：English, Japanese, Traditional Chinese, German, Spanish, Persian, French, Hebrew, Hindi, Indonesian, Italian, Korean, Malay, Dutch, Polish, Thai, Ukrainian, Vietnamese, Portuguese
+步驟 2：清單裡沒有 Arabic 和 Russian
+步驟 3：欄位顯示「Japanese」
+步驟 4：選單關閉，欄位仍顯示「Japanese」",P1,"R-038, R-039",0819 的 PM 更新比 Design 畫的十種語言新（Q-1）。記錄順序和中文項目的名稱。,新增,
+TC-042,人聲,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 「Vocal」開啟","1. 點「Vocal Gender」旁的 ⓘ
+2. 點頁面其他地方
+3. 點「Language」旁的 ⓘ
+4. 點頁面其他地方","步驟 1、3：提示泡泡顯示「The AI aims to match your selection, but results may vary based on your prompt and music settings.」
+步驟 2、4：提示泡泡關閉",P2,R-042,,新增,
+TC-043,人聲,"1. PowerDirector 已登入，App 語言為日文（launch --lang ja-JP）
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+3. 這個案例做完後改回英文","1. 開啟「Vocal」
+2. 查看「Language」欄位",欄位顯示日文（以 App 的語言顯示）,P2,R-040,,新增,
+TC-044,人聲,"1. PowerDirector 已登入，App 語言為俄文（launch --lang ru-RU）
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+3. 這個案例做完後改回英文","1. 開啟「Vocal」
+2. 查看「Language」欄位",欄位顯示英文（以 App 的語言顯示）,P2,R-040,不提供 Russian，因為它很容易踩到敏感詞（PM 0819）。,新增,
+TC-045,人聲,"1. PowerDirector 已登入，App 語言為阿拉伯文（launch --lang ar-SA）
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+3. 這個案例做完後改回英文","1. 開啟「Vocal」
+2. 查看「Language」欄位",欄位顯示英文（以 App 的語言顯示）,P2,R-040,不提供 Arabic，因為它很容易踩到敏感詞（PM 0819）。,新增,
+TC-046,長度、數量和價格,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,"1. 把「Estimated song length」滑桿拖到最左端
+2. 拖到最右端
+3. 在兩端之間慢慢拖動
+4. 拖到大約 01:00 時放開","步驟 1：數值顯示「00:10」
+步驟 2：數值顯示「03:00」
+步驟 3：數值跟著手指變動
+步驟 4：數值停在放開的位置
+「Generate Song」上的價格不會隨長度改變",P1,"R-043, R-045",PM：10 秒到 3 分鐘（模型限制）。較早的版本允許 00:10–05:00（KP-086），所以兩端的值都要記錄下來（Q-2）。,新增,
+TC-047,長度、數量和價格,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」","1. 把「Number of song」拖到最左端
+2. 一次一格拖到最右端","步驟 1：數值顯示「1」，「Generate Song」按鈕顯示「5」
+步驟 2：數值依序是 1, 2, 3, 4, 5, 6，按鈕顯示 5, 10, 15, 20, 25, 30
+步驟 2：滑桿停在 6
+按鈕下方一直顯示「Charge 5 credits per song」",P1,"R-044, R-045",PM 註記「up to 6 song」，但它的示意圖畫的是「2/5」（Q-3）。,新增,
+TC-048,長度、數量和價格,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 帳號的點數少於畫面顯示的價格（需要時把「Number of song」調到 6）","1. 點「Generate Song」
+2. 關閉點數購買畫面","步驟 1：開啟 App 本身的點數加購畫面
+步驟 1：不會開始生成，也不扣點數
+步驟 2：生成頁的輸入內容不變",P1,R-046,沒有任何畫面稿畫出這個狀態：預期是 App 共用的點數加購畫面。這個案例不要購買任何東西。,新增,
+TC-049,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 「Vocal」關閉，長度 01:30，2 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 查看點數標籤上的餘額
+2. 點「Generate Song」
+3. 看著彈出視窗，直到百分比變動
+4. 點「Go to My AI Music」","步驟 2：跳出彈出視窗，有圓環和「Generating...」及百分比
+步驟 2：視窗內文為「Visit My AI Music to see the progress of your generation. In the meantime, you may also check other features or generate more music.」
+步驟 2：視窗有「Go to My AI Music」和「Cancel」
+步驟 3：百分比只會增加
+步驟 4：My AI Music 開在「Generated」，新任務排在最上面",P1,"R-047, R-048, R-050",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-050,生成,"1. TC-049 的任務仍在生成中
+2. 已開啟 My AI Music › Generated","1. 查看任務
+2. 點生成中歌曲的播放、愛心、加入和 ⋮ 圖示","步驟 1：群組顯示今天日期和「- Generating...」，底下有兩列歌曲，都是灰色
+步驟 1：群組沒有「Copy & Generate」
+步驟 2：不會開啟或播放任何東西",P1,R-051,,新增,
+TC-051,生成,TC-049 的任務,"1. 停在頁面上等到生成完成
+2. 查看群組
+3. 查看 Mine › Credits › Details","步驟 1：群組自己更新，不用重新載入
+步驟 2：顯示日期、「Copy & Generate」和兩首編號「1.」、「2.」的歌曲，各有長度
+步驟 2：兩首歌的播放、愛心、加入和 ⋮ 都可以按
+步驟 3：扣了 10 點數，只扣一次",P1,"R-052, R-054",,新增,
+TC-052,生成,"1. TC-049 的兩首歌曲已完成
+2. 媒體音量已開啟",把每首歌曲播到結束,"兩首都是符合描述的吉他演奏曲（沒有人聲）
+兩首歌曲彼此不同
+每首大約 01:30，且與顯示的長度相符",P1,"R-053, R-043",佐證：含聲音的螢幕錄影。,新增,
+TC-053,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 在彈出視窗中點「Cancel」
+3. 開啟 My AI Music
+4. 五分鐘後查看 Mine › Credits › Details","步驟 2：彈出視窗關閉，回到生成頁，輸入內容保留
+步驟 3、4：點數與任務結果相符：有做出歌曲就扣點，任務被停止就退回",P1,"R-049, R-054",規格沒說「Cancel」是停止任務還是只關掉視窗（Q-11）：記錄下來。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-054,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 有一個任務仍在生成中
+3. 帳號的點數足夠生成這個案例的歌曲","1. 修改描述
+2. 點「Generate Song」建立第二個任務
+3. 開啟 My AI Music","步驟 2：第二次生成開始
+步驟 3：兩個任務都列出，較新的在上面",P2,"R-048, R-063",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-055,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 從最近使用的應用程式中關閉 PowerDirector
+3. 三分鐘後再啟動，開啟 My AI Music","步驟 3：任務有列出，並會完成
+只扣一次點數",P2,"R-065, R-054",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-056,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲
+5. 已允許 PowerDirector 傳送通知","1. 點「Generate Song」
+2. 關閉彈出視窗，回到 Launcher
+3. 在那裡等到任務完成",App 會通知使用者音樂做好了，點開訊息會進到 My AI Music,P2,R-055,規格沒畫完成訊息（Q-5）：記錄訊息文字，或記下沒有出現訊息。KP-114：其他 AI 任務會在 App 內顯示橫幅，App 外顯示通知。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-057,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 快速點兩下「Generate Song」
+2. 開啟 My AI Music",只建立一個任務，也只扣一次點,P3,"R-047, R-054",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-058,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 「Vocal」關閉，1 首歌曲
+4. 三張氛圍明確的參考圖片（霓虹燈的城市夜景）
+5. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","歌曲是依描述和圖片一起生成的
+價格和沒加圖片時相同",P1,"R-034, R-045",氛圍有沒有跟著圖片走是用耳朵判斷：有疑慮就記為疑慮，不算 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-059,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 已加入十張參考圖片
+5. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 等歌曲完成",用十張圖片可以開始生成並完成,P2,"R-034, R-030",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-060,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已選取標籤「Jazz」、「Happy」和「Travel」，沒有輸入其他內容
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲",只靠標籤就做出歌曲，聽起來是快樂的爵士樂,P2,"R-053, R-023",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-061,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 長度拉到最左端，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","做出一首約 10 秒長的歌曲
+扣 5 點",P1,"R-043, R-044, R-054",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-062,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 長度拉到最右端，6 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 等每首歌曲完成
+3. 查看每首的長度","做出六首歌曲，編號「1.」到「6.」
+每首大約 03:00
+扣 30 點數",P1,"R-043, R-044, R-054",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-063,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 描述框內有 5,000 個字元的描述
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 等歌曲完成",開始生成並做出歌曲,P2,"R-017, R-053",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-064,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 已加入一張參考圖片
+4. 手機開啟飛航模式","1. 點「Generate Song」
+2. 關閉訊息
+3. 開啟網路","步驟 1：跳出訊息告知網路問題
+不扣點數，也不會建立任務
+步驟 3：輸入內容保留，可以再按一次 Generate",P2,"R-058, R-054",沒有任何畫面稿畫出網路錯誤（Q-17）：記錄訊息內容。,新增,
+TC-065,生成,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 彈出視窗顯示百分比時開啟飛航模式
+3. 一分鐘後開啟網路
+4. 開啟 My AI Music","App 不會閃退或卡住
+步驟 4：任務繼續進行，或顯示為失敗
+失敗的任務會退回點數",P2,"R-058, R-087",Q-17。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-066,第一次生成後的提示,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. 這支手機還沒生成過任何 AI 音樂（App 資料是全新的）
+3. 帳號的點數足夠生成這個案例的歌曲","1. 生成一首歌曲
+2. 生成完成後開啟 My AI Music
+3. 點 ‹ 返回生成頁
+4. 點頁面其他地方","步驟 3：提示泡泡「Your generated music is here!」指向歷史紀錄圖示
+步驟 4：提示泡泡關閉",P2,R-056,只有 PM 規格有，Design（26.08）還沒畫。PM 0826。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-067,第一次生成後的提示,剛做完 TC-066,"1. 離開生成頁再重新打開
+2. 再生成一首歌曲，然後回到這一頁",「Your generated music is here!」提示泡泡不會出現第二次,P3,R-056,只有 PM 規格有，Design（26.08）還沒畫。PM 「第一次做完回到這頁提醒user」：只有第一次（Q-20）。,新增,
+TC-068,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」English，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以英文演唱",P1,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-069,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」English，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以英文演唱",P1,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-070,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Japanese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以日文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-071,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Japanese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以日文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-072,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Traditional Chinese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以繁體中文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-073,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Traditional Chinese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以繁體中文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-074,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」German，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以德文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-075,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」German，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以德文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-076,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Spanish，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以西班牙文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-077,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Spanish，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以西班牙文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-078,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Persian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以波斯文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-079,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Persian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以波斯文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-080,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」French，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以法文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-081,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」French，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以法文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-082,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Hebrew，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以希伯來文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-083,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Hebrew，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以希伯來文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-084,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Hindi，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以印地文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-085,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Hindi，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以印地文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-086,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Indonesian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以印尼文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-087,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Indonesian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以印尼文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-088,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Italian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以義大利文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-089,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Italian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以義大利文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-090,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Korean，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以韓文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-091,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Korean，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以韓文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-092,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Malay，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以馬來文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-093,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Malay，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以馬來文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-094,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Dutch，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以荷蘭文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-095,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Dutch，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以荷蘭文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-096,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Polish，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以波蘭文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-097,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Polish，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以波蘭文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-098,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Thai，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以泰文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-099,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Thai，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以泰文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-100,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Ukrainian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以烏克蘭文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-101,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Ukrainian，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以烏克蘭文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-102,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Vietnamese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以越南文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-103,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Vietnamese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以越南文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-104,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Female，「Language」Portuguese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是女聲
+歌詞以葡萄牙文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-105,人聲性別和語言,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A pop song about a summer trip with friends」
+3. 「Vocal」開啟，「Vocal Gender」Male，「Language」Portuguese，長度 00:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","按鈕顯示「5」，並扣 5 點
+歌曲的人聲是男聲
+歌詞以葡萄牙文演唱",P2,"R-037, R-041, R-045",提示說結果可能有差異：聲音或語言不符時記錄下來，再重做一次後才判 Fail。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-106,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入一段流行歌曲的英文描述
+3. 「Vocal」開啟，「Language」Traditional Chinese，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄演唱的語言，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-107,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入一段流行歌曲的繁體中文描述
+3. 「Vocal」開啟，「Language」English，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄演唱的語言，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-108,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入寫著「use these lyrics」的描述，後面接八行自己寫的英文歌詞
+3. 「Vocal」開啟，「Language」Traditional Chinese，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄演唱的語言、歌詞有沒有被採用，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-109,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入寫著「use these lyrics」的描述，後面接八行自己寫的繁體中文歌詞
+3. 「Vocal」開啟，「Language」English，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄演唱的語言、歌詞有沒有被採用，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-110,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求英文歌的繁體中文描述
+3. 「Vocal」開啟，「Language」Traditional Chinese，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄演唱的語言，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-111,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求英文歌的繁體中文描述
+3. 「Vocal」開啟，「Language」English，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放
+歌曲是英文，描述和設定要求的都是英文",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-112,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求中文歌的英文描述
+3. 「Vocal」開啟，「Language」English，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄演唱的語言，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-113,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求中文歌的英文描述
+3. 「Vocal」開啟，「Language」Traditional Chinese，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放
+歌曲是中文，描述和設定要求的都是中文",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-114,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求女歌手的描述
+3. 「Vocal」開啟，「Vocal Gender」Male，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄聽到的人聲，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-115,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求男歌手的描述
+3. 「Vocal」開啟，「Vocal Gender」Female，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄聽到的人聲，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-116,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求有人唱歌的描述
+3. 「Vocal」關閉，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄有沒有人聲，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-117,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求不要人聲的描述
+3. 「Vocal」開啟，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄有沒有人聲，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-118,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入包含八行自己寫的歌詞的描述
+3. 「Vocal」關閉，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄有沒有人聲，以及最後是依描述還是依設定",P2,R-057,只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-119,描述與設定衝突,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入要求 30 秒歌曲的描述
+3. 長度 01:30，1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 播放完成的歌曲","生成完成，歌曲可以播放，沒有出現錯誤
+記錄歌曲長度，以及最後是依描述還是依設定",P2,"R-057, R-043",只有 PM 規格有，Design（26.08）還沒畫。出自 PM 列給 QA 驗證的案例清單，沒有任何來源說明以哪一邊為準（Q-25）。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-120,My AI Music,帳號沒有任何生成過的音樂，已開啟 My AI Music,"1. 查看「Generated」分頁
+2. 點「Manage」
+3. 點「Generate Now」","步驟 1：顯示一張圖、「No Generated Music」和「Start creating to see your music here.」
+步驟 1：「Manage」是灰色
+步驟 2：沒有任何反應
+步驟 3：開啟生成頁",P2,R-061,需要從未生成過音樂的帳號，或已刪除所有任務（排在刪除類案例之後執行）。,新增,
+TC-121,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 查看頁面
+2. 把清單滑到底","頂端顯示 ‹、「My AI Music」和首頁圖示
+通知顯示「Tasks are stored on the cloud for 1 Year. Please download any you want to keep in local storage.」，旁邊有「Manage」
+分頁為「Favorite」和「Generated」，目前選取「Generated」
+每個任務都顯示日期和「Copy & Generate」
+每首歌曲顯示編號、名稱（太長時以「...」截斷）、長度，以及播放、愛心、加入和 ⋮
+最新的任務排在最上面",P1,"R-060, R-063, R-064",,新增,
+TC-122,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,點首頁圖示,頁面關閉，回到 App 首頁,P2,R-062,規格沒寫回到哪個首頁（Launcher 或 AI Magic 分頁）（Q-18）：記錄下來。,新增,
+TC-123,My AI Music,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 媒體音量已開啟","1. 點第一首歌曲的播放
+2. 把波形往左拖曳
+3. 點暫停
+4. 再點一次播放
+5. 點另一首歌曲的播放","步驟 1：該列反白，播放變成帶圓環的暫停，下方展開波形和時間
+步驟 2：播放位置跳轉，時間跟著變動
+步驟 3：聲音停止
+步驟 4：從同一個位置繼續播放
+步驟 5：第一首歌曲停止，只播放第二首",P1,R-066,,新增,
+TC-124,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,把一首短歌播到結束,播完時聲音停止，該列重新顯示播放,P3,R-066,,新增,
+TC-125,My AI Music,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 有一首歌曲正在播放","1. 點「Favorite」分頁
+2. 返回後再播放一次，然後點 ‹
+3. 再播放一次，然後按手機的 Home 鍵",每一次聲音都停止，不會在背景繼續播放音樂,P3,R-066,規格沒寫：行為不同時，先記錄下來再提報。,新增,
+TC-126,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點一首歌曲的 ⋮
+2. 點面板上方變暗的區域","步驟 1：跳出面板，顯示「Share」、「Rename」、「Delete」和「Report」
+步驟 2：面板關閉",P2,R-067,,新增,
+TC-127,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點 ⋮ ›「Share」
+2. 查看分享面板
+3. 把歌曲分享到手機的 Files App 並播放","步驟 2：Android 分享面板提供一個以歌曲名稱命名的音訊檔
+步驟 3：檔案可以播放，長度和歌曲相同",P1,R-068,不要傳送任何東西給別人。,新增,
+TC-128,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,在頁面、⋮ 和「Manage」中找下載歌曲的方法,歌曲可以存到手機儲存空間，如通知「Please download any you want to keep in local storage.」告訴使用者的那樣,P2,"R-064, R-068",沒有任何畫面畫出下載按鈕，只有「Share」（Q-14）：把實際看到的記錄下來。,新增,
+TC-129,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點 ⋮ ›「Rename」
+2. 把名稱改成「Project 01」
+3. 收起鍵盤
+4. 點「OK」
+5. 離開 My AI Music 後再重新開啟","步驟 1：跳出「Rename」對話框，欄位中是目前的名稱，並有「Cancel」和「OK」
+步驟 3：鍵盤收起，對話框仍開著
+步驟 4：歌曲顯示新名稱
+步驟 5：新名稱有保留下來",P1,R-069,只有 PM 規格有，Design（26.08）還沒畫。,新增,
+TC-130,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點 ⋮ ›「Rename」
+2. 修改名稱
+3. 點「Cancel」",對話框關閉，名稱維持原本的,P2,R-069,只有 PM 規格有，Design（26.08）還沒畫。,新增,
+TC-131,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點 ⋮ ›「Rename」
+2. 把名稱整個刪掉
+3. 點「OK」",歌曲最後不會變成空白名稱,P3,R-069,只有 PM 規格有，Design（26.08）還沒畫。名稱空白或過長的規則沒寫（Q-26）：記錄下來。,新增,
+TC-132,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點 ⋮ ›「Delete」
+2. 點「Cancel」
+3. 在同一首歌曲上點 ⋮ ›「Delete」
+4. 點「Delete」","步驟 1：跳出「Permanently Delete」對話框，內容為「You will not be able to retrieve the music once deleted. Please make sure you have saved a copy.」，並有「Cancel」和「Delete」
+步驟 2：歌曲還在
+步驟 4：只有那首歌曲被移除",P1,R-070,只有 PM 規格有，Design（26.08）還沒畫。示意圖寫成「Delee」，是打字錯誤。,新增,
+TC-133,My AI Music,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 一個只有一首歌曲的任務",刪除它唯一的歌曲,歌曲和它的日期標題都消失,P2,R-070,只有 PM 規格有，Design（26.08）還沒畫。,新增,
+TC-134,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點 ⋮ ›「Report」
+2. 不送出就離開該頁面","步驟 1：開啟 App 針對這首歌曲的檢舉頁面或對話框
+步驟 2：顯示 My AI Music，沒有送出任何東西",P2,R-071,「Report」開啟什麼內容沒有畫出來（Q-15）：記錄下來。千萬不要送出檢舉。,新增,
+TC-135,My AI Music,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 從 AI Magic 分頁開啟 My AI Music","1. 點一首歌曲的加入
+2. 播放時間軸","步驟 1：開啟編輯器，歌曲在音訊軌上
+步驟 2：歌曲從開頭播放",P1,R-072,只有 PM 規格有，Design（26.08）還沒畫。在專案外開啟時必須建立一個專案：記錄它的名稱和內容（Q-23）。,新增,
+TC-136,My AI Music,TC-135 的專案，時間軸上已選取它的歌曲,點音訊工具列的「Replace」,開啟「Music」頁面，有「Creator Music」、「Meta」和「AI Music Generator」分頁,P2,R-073,只有 PM 規格有，Design（26.08）還沒畫。,新增,
+TC-137,My AI Music,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 清除 App 資料，登入同一個帳號
+2. 開啟 My AI Music",任務重新列出，裡面的歌曲可以播放,P2,"R-064, R-065",一年的期限本身沒辦法等。在區段最後執行。,新增,
+TC-138,Favorite 和 Sort By,"1. 沒有任何歌曲標為最愛
+2. 已開啟 My AI Music",點「Favorite」分頁,"顯示一張圖，搭配「No favorite music yet.」和「Tap the heart to add it to ""Favorite""!」
+「Manage」呈灰色，不顯示排序圖示",P2,R-075,PM 規格寫「Tap “♡” to add a song to your favorites」：以 Design 為準。,新增,
+TC-139,Favorite 和 Sort By,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點「Generated」上某首歌曲的愛心
+2. 點「Favorite」分頁
+3. 點該歌曲的紅色愛心
+4. 點「Generated」分頁","步驟 1：愛心變成實心紅色
+步驟 2：歌曲列出，帶紅色愛心、加入和 ⋮，沒有日期標題
+步驟 3：歌曲不再是最愛
+步驟 4：它的愛心恢復成空心外框",P1,R-074,,新增,
+TC-140,Favorite 和 Sort By,"1. 有兩首最愛歌曲
+2. 已開啟「Favorite」分頁","1. 播放一首歌曲
+2. 點 ⋮
+3. 將歌曲重新命名
+4. 查看「Generated」分頁","步驟 1：和在「Generated」上一樣可以播放
+步驟 2：提供同樣的四個動作
+步驟 4：那裡也顯示新名稱",P2,"R-074, R-066, R-069",,新增,
+TC-141,Favorite 和 Sort By,"1. 有一首最愛歌曲
+2. 已開啟「Favorite」分頁","1. 點 ⋮ ›「Delete」並確認
+2. 點「Generated」分頁",歌曲從兩個分頁都消失,P2,"R-074, R-070",,新增,
+TC-142,Favorite 和 Sort By,"1. 有兩首以上的最愛歌曲
+2. 已開啟「Favorite」分頁","1. 點排序圖示
+2. 點面板外面","步驟 1：跳出「Sort By」面板，以 ✓ 標示，顯示「Newest」（已選取）、「Oldest」、「Name (A → Z)」和「Name (Z → A)」
+步驟 2：面板關閉，順序和之前一樣",P2,R-076,,新增,
+TC-143,Favorite 和 Sort By,"1. 最愛歌曲重新命名為「1. Banana」、「1. Apple」、「2. Cherry」、「10. Date」、「Mango」、「apple」，且建立時間各不相同
+2. 已開啟「Favorite」分頁","1. 點排序圖示
+2. 選「Newest」
+3. 點 ✓","最後建立的歌曲排在最上面
+再次開啟面板時，顯示選取「Newest」",P2,"R-076, R-077",,新增,
+TC-144,Favorite 和 Sort By,"1. 最愛歌曲重新命名為「1. Banana」、「1. Apple」、「2. Cherry」、「10. Date」、「Mango」、「apple」，且建立時間各不相同
+2. 已開啟「Favorite」分頁","1. 點排序圖示
+2. 選「Oldest」
+3. 點 ✓","最早建立的歌曲排在最上面
+再次開啟面板時，顯示選取「Oldest」",P2,"R-076, R-077",,新增,
+TC-145,Favorite 和 Sort By,"1. 最愛歌曲重新命名為「1. Banana」、「1. Apple」、「2. Cherry」、「10. Date」、「Mango」、「apple」，且建立時間各不相同
+2. 已開啟「Favorite」分頁","1. 點排序圖示
+2. 選「Name (A → Z)」
+3. 點 ✓","有編號的名稱依數字順序排列 1、1、2、10（10 在 2 之後），兩個「1.」名稱再依字母排：Apple、Banana
+再次開啟面板時，顯示選取「Name (A → Z)」",P2,"R-076, R-077",沒有數字的名稱排在哪裡、大小寫如何排都沒寫：記錄下來。,新增,
+TC-146,Favorite 和 Sort By,"1. 最愛歌曲重新命名為「1. Banana」、「1. Apple」、「2. Cherry」、「10. Date」、「Mango」、「apple」，且建立時間各不相同
+2. 已開啟「Favorite」分頁","1. 點排序圖示
+2. 選「Name (Z → A)」
+3. 點 ✓","有編號的名稱依數字順序排列 10、2、1、1，兩個「1.」名稱再依字母排：Banana、Apple
+再次開啟面板時，顯示選取「Name (Z → A)」",P2,"R-076, R-077",沒有數字的名稱排在哪裡、大小寫如何排都沒寫：記錄下來。,新增,
+TC-147,Favorite 和 Sort By,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,分別在直向和橫向的「Generated」分頁找排序圖示,「Generated」上不顯示排序圖示,P3,R-076,橫向的 Sort By 畫面，背後顯示的是依日期分組並帶「Copy & Generate」的清單，但分頁顯示的是「Favorite」（Q-12）：記錄下來。,新增,
+TC-148,Manage,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點「Manage」
+2. 點一首歌曲
+3. 點第二首歌曲
+4. 再點一次第一首歌曲
+5. 點「Cancel」","步驟 1：「Manage」變成「Select All」和「Cancel」，每首歌曲都出現核取方塊，播放呈灰色
+步驟 1：「Copy & Generate」、愛心、加入和 ⋮ 都隱藏，「Favorite」分頁呈灰色
+步驟 1：底部列顯示「Select Songs」，垃圾桶和分享圖示呈灰色
+步驟 2：底部列顯示「1 song selected」，兩個圖示都可以按
+步驟 3：底部列顯示「2 songs selected」
+步驟 4：底部列顯示「1 song selected」
+步驟 5：頁面回到點「Manage」之前的樣子",P1,R-078,,新增,
+TC-149,Manage,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點「Manage」
+2. 點「Select All」
+3. 點「Deselect All」","步驟 2：每首歌曲都打勾，「Select All」變成「Deselect All」，底部列顯示全部歌曲的數量
+步驟 3：沒有任何歌曲打勾，底部列顯示「Select Songs」",P1,R-079,,新增,
+TC-150,Manage,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,長按一首歌曲,頁面進入選取狀態，和點「Manage」一樣,P2,R-081,只有 PM 規格有，Design（26.08）還沒畫。記錄被長按的歌曲是否已經打勾。,新增,
+TC-151,Manage,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點「Manage」並勾選兩首歌曲
+2. 點分享圖示
+3. 關閉分享面板",步驟 2：Android 分享面板提供兩個音訊檔,P2,"R-080, R-068",不要傳送任何東西。,新增,
+TC-152,Manage,已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲,"1. 點「Manage」並勾選兩首歌曲
+2. 點垃圾桶圖示
+3. 點「Cancel」
+4. 點垃圾桶圖示，再點「Delete」","步驟 2：跳出「Permanently Delete」對話框
+步驟 3：歌曲仍維持打勾，而且還在
+步驟 4：只有那兩首歌曲被移除",P1,"R-080, R-070",,新增,
+TC-153,Manage,My AI Music › Generated 中有一個失敗的任務,"1. 點「Manage」
+2. 勾選失敗的歌曲
+3. 點垃圾桶圖示，再點「Delete」","步驟 2：失敗的歌曲可以打勾
+步驟 3：失敗的歌曲被移除",P2,R-089,只有 PM 規格有，Design（26.08）還沒畫。記錄失敗歌曲的分享圖示是否可以按。,新增,
+TC-154,Manage,"1. 有兩首最愛歌曲
+2. 已開啟「Favorite」分頁","1. 點「Manage」
+2. 點「Select All」
+3. 點「Cancel」","步驟 1：「Generated」分頁和排序圖示呈灰色
+步驟 2：兩首歌曲都打勾，底部列顯示「2 songs selected」
+步驟 3：頁面和之前一樣",P2,"R-078, R-079",,新增,
+TC-155,Manage,"1. 一個音樂可以全部刪除的帳號
+2. 已開啟 My AI Music › Generated","1. 點「Manage」和「Select All」
+2. 點垃圾桶圖示，再點「Delete」",顯示空狀態「No Generated Music」和「Generate Now」,P2,"R-080, R-061",在這個帳號上最後才執行。,新增,
+TC-156,Copy & Generate,"1. 一個已完成的任務，建立時使用了描述和標籤「Jazz」，「Vocal」開啟、Male、Japanese、長度 01:00、3 首歌曲
+2. 已開啟 My AI Music › Generated",點該任務的「Copy & Generate」,"開啟生成頁
+描述相同，且已選取標籤「Jazz」
+「Vocal」為開啟，「Vocal Gender」為 Male，「Language」為 Japanese
+「Estimated song length」顯示「01:00」，「Number of song」顯示「3」
+按鈕顯示「15」，此時還沒生成任何東西，也沒扣點",P1,R-082,PM 0826。,新增,
+TC-157,Copy & Generate,一個用三張參考圖片建立且已完成的任務,點該任務的「Copy & Generate」,記錄三張圖片是否有帶回來,P2,R-082,PM 0826 列出描述、性別、語言、長度和數量，沒列圖片（Q-21）。,新增,
+TC-158,Copy & Generate,"1. 生成頁上有其他文字和設定
+2. 從生成頁的歷史圖示開啟 My AI Music",點某個任務的「Copy & Generate」,頁面只顯示該任務的值，不會和先前的值混在一起,P2,R-082,,新增,
+TC-159,Copy & Generate,"1. 生成頁維持 TC-156 結束時的狀態
+2. 帳號的點數足夠生成這個案例的歌曲","1. 把「Number of song」改成 1
+2. 點「Generate Song」","最上面新增一個只有一首歌曲的任務
+被複製的任務沒有改變",P2,"R-082, R-063",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-160,Copy & Generate,"1. 用 Lyria 3 頁面之前的 App 版本（17.0.0）建立的任務，帶有 Genre、Mood 和 Theme 的標籤
+2. App 已更新到待測版本，帳號相同","1. 開啟 My AI Music
+2. 點舊任務的「Copy & Generate」","步驟 1：舊任務有列出並可播放
+步驟 2：文字框中以文字帶入舊標籤，而且這些標籤呈選取狀態
+「Vocal」為關閉，長度顯示「01:30」，歌曲數量顯示「2」
+開啟「Vocal」後，「Vocal Gender」顯示「Female」",P1,R-083,只有 PM 規格有，Design（26.08）還沒畫。PM 寫「Language: Auto」，但選單裡沒有這個項目（Q-6）：記錄實際顯示的值。更新前先在 17.0.0 上建立舊任務。,新增,
+TC-161,生成失敗,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 一段會被內容檢查拒絕的測試描述（由 RD 提供 fixture）
+3. 2 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 查看點數餘額
+2. 點「Generate Song」
+3. 開啟 My AI Music 並等待
+4. 點「View Details」
+5. 點「OK」
+6. 查看 Mine › Credits › Details","步驟 3：該群組顯示日期和「- Failed」，失敗的歌曲顯示警告圖示和「View Details」，沒有愛心、加入或 ⋮
+步驟 4：跳出「Try Different Content」對話框，內容為「We couldn't generate your music as your content may violate our Terms of Service. The credits have been refunded. Revise your prompt or use a different reference image and then try again.」，並有「OK」
+步驟 5：對話框關閉
+步驟 6：失敗歌曲的點數已退還",P1,"R-084, R-085, R-087",退款可能幾小時後才到：提報前先再查一次點數紀錄（KP-007）。如果點 Generate 時跳出「AIGC Watermark」對話框，點裡面的「Generate」（該對話框由 pdr/aigc-watermark 檢查）。,新增,
+TC-162,生成失敗,My AI Music 中有一個失敗的任務,點「- Failed」旁的 ⓘ,記錄開啟的內容,P3,R-084,Design 有畫 ⓘ，但沒畫點開的內容（Q-16）。,新增,
+TC-163,生成失敗,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 一段指定歌名、要求使用某首知名已發行歌曲旋律和歌詞的描述
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 開啟 My AI Music 並等待
+3. 失敗後點「View Details」","歌曲被拒絕，顯示「Try Different Content」
+點數有退還",P2,"R-088, R-087",只有 PM 規格有，Design（26.08）還沒畫。如果反而生成出一首不同的新歌曲，記錄為給 PM 的疑問。如果點 Generate 時跳出「AIGC Watermark」對話框，點裡面的「Generate」（該對話框由 pdr/aigc-watermark 檢查）。,新增,
+TC-164,生成失敗,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 一段含有會被內容檢查判為不安全而拒絕的字詞的描述（由 RD 提供 fixture）
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 開啟 My AI Music 並等待
+3. 點「View Details」","歌曲被拒絕，顯示「Try Different Content」
+點數有退還",P2,"R-088, R-087",只有 PM 規格有，Design（26.08）還沒畫。需要 RD 的 fixture，沒有就記為 Blocked (test-data)。如果點 Generate 時跳出「AIGC Watermark」對話框，點裡面的「Generate」（該對話框由 pdr/aigc-watermark 檢查）。,新增,
+TC-165,生成失敗,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 一張畫有知名版權角色的參考圖片
+4. 1 首歌曲
+5. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 開啟 My AI Music 並等待
+3. 失敗後點「View Details」","歌曲被拒絕，顯示「Try Different Content」
+點數有退還",P2,"R-088, R-087",只有 PM 規格有，Design（26.08）還沒畫。如果反而生成出歌曲，記錄為給 PM 的疑問。如果點 Generate 時跳出「AIGC Watermark」對話框，點裡面的「Generate」（該對話框由 pdr/aigc-watermark 檢查）。,新增,
+TC-166,生成失敗,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 一張會被內容檢查判為不安全而拒絕的參考圖片（由 RD 提供 fixture）
+4. 1 首歌曲
+5. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 開啟 My AI Music 並等待
+3. 點「View Details」","歌曲被拒絕，顯示「Try Different Content」
+點數有退還",P2,"R-088, R-087",只有 PM 規格有，Design（26.08）還沒畫。需要 RD 的 fixture，沒有就記為 Blocked (test-data)。如果點 Generate 時跳出「AIGC Watermark」對話框，點裡面的「Generate」（該對話框由 pdr/aigc-watermark 檢查）。,新增,
+TC-167,生成失敗,一個含六首歌曲、其中部分失敗的任務,"1. 查看群組
+2. 播放其中一首已完成的歌曲
+3. 查看 Mine › Credits › Details","步驟 1：失敗的歌曲顯示警告圖示和「View Details」，同一任務中已完成的歌曲顯示播放、愛心、加入和 ⋮
+步驟 2：可以播放
+步驟 3：只扣了完成歌曲的點數",P2,"R-086, R-087",只有任務部分失敗時才看得到：否則記 Blocked (test-data)。,新增,
+TC-168,生成失敗,TC-161 剛做完，彈出視窗已關閉,"1. 點 ‹ 回到生成頁
+2. 把描述改成允許的內容
+3. 點「Generate Song」","建立新任務並生成完成
+失敗的任務仍留在清單中",P2,"R-084, R-047",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-169,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的","1. 查看頁面
+2. 滑到最底","步驟 1：頂端列顯示 ‹、標題「AI Music Generator」、點數膠囊和歷史記錄圖示
+步驟 1：「Generate Song」和「Charge 5 credits per song」固定在底部，蓋在頁面上方
+步驟 2：文字框、標籤、參考圖片和各項設定都滑得到，沒有任何一項被按鈕遮住",P1,R-090,,新增,
+TC-170,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的","1. 點文字框，輸入超過文字框長度的文字
+2. 收起鍵盤
+3. 點展開圖示，再關閉放大檢視","步驟 1：鍵盤開啟時，看得到輸入中的文字
+步驟 2：顯示文字、字數和展開圖示
+步驟 2：「Generate Song」可以按
+步驟 3：放大檢視中顯示完整文字",P1,"R-090, R-091",有文字的橫向畫面稿把按鈕畫成灰色（Q-24）：和直向一樣，預期應可以按。,新增,
+TC-171,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的","1. 點「Genre」
+2. 把標籤向左滑到最後
+3. 點一個標籤
+4. 對「Mood」和「Theme」重複相同操作","步驟 1：標籤排成一列，可左右滑動
+步驟 2：CMS 清單中的每個標籤都滑得到
+步驟 3：該標籤加到文字中，並顯示為已選取",P1,R-092,,新增,
+TC-172,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的
+3. 手機相簿裡有十二張測試照片","1. 點參考圖片框
+2. 選十張相片，點「Next」
+3. 滑動縮圖
+4. 移除一張","步驟 1：Add Media 以橫向開啟
+步驟 2：標題顯示「(10/10)」，並有一行「Shapes your music’s style and mood.」
+步驟 3：所有縮圖都滑得到
+步驟 4：標題顯示「(9/10)」",P2,"R-090, R-031",,新增,
+TC-173,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的","1. 開啟「Vocal」
+2. 開啟「Vocal Gender」，選「Male」
+3. 開啟「Language」，滑到最底，選最後一個語言
+4. 兩個 ⓘ 都點一下","步驟 2、3：選單完整開在畫面內，且可以捲動
+步驟 3：欄位顯示所選的語言
+步驟 4：每個提示泡泡都完整顯示",P2,"R-090, R-037, R-038",,新增,
+TC-174,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的",把兩個滑桿都拖到兩端,數值和價格的變化和直向一樣：00:10 到 03:00、1 到 6 首歌曲、5 到 30 點數,P2,"R-090, R-043, R-044",,新增,
+TC-175,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+3. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+4. 1 首歌曲
+5. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 點「Go to My AI Music」","步驟 1：整個進度彈出視窗連同兩個按鈕都在畫面內
+步驟 2：My AI Music 以橫向開啟，新任務排在最上面",P1,R-093,沒有橫向畫面稿畫出這個彈出視窗。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，點裡面的「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-176,橫向,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 兩個標籤、兩張參考圖片、「Vocal」開啟、Male、French、00:45、3 首歌曲","1. 把手機轉成橫向
+2. 轉回直向","每次旋轉後，所有輸入內容都保留
+頁面依該方向排版，沒有任何內容被截掉",P1,R-094,,新增,
+TC-177,橫向,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 1 首歌曲
+4. 帳號的點數足夠生成這個案例的歌曲","1. 點「Generate Song」
+2. 進度彈出視窗開啟時旋轉手機
+3. 轉回原方向","彈出視窗仍在，百分比也保留
+只建立一個任務，也只扣一次點",P2,"R-094, R-054",如果點 Generate 時跳出「AIGC Watermark」彈出視窗，在視窗中點「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-178,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 沒有生成過音樂的帳號","1. 開啟 My AI Music
+2. 查看「Favorite」分頁
+3. 回到「Generated」，點「Generate Now」","步驟 1：圖片、「No Generated Music」、其說明文字和「Generate Now」全部看得到
+步驟 2：看得到「Favorite」的空白狀態文字
+步驟 3：生成頁以橫向開啟",P3,"R-095, R-061",,新增,
+TC-179,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲","1. 查看頁面
+2. 播放一首歌曲，拖動波形
+3. 點 ⋮
+4. 關閉底部面板，滑到最底","步驟 1：通知顯示成一行，「Manage」在右側
+步驟 1：歌曲名稱可用的空間比直向多，太長時以「...」截斷
+步驟 2：波形在歌曲下方展開，並隨拖動移動
+步驟 3：「Share」、「Rename」、「Delete」和「Report」全部看得到",P1,R-095,,新增,
+TC-180,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. My AI Music 中有生成中、已完成和失敗的任務各一個","1. 查看每個任務
+2. 點失敗任務的「View Details」","步驟 1：生成中的任務變暗並顯示「- Generating...」，失敗的任務顯示「- Failed」、警告圖示和「View Details」
+步驟 2：「Try Different Content」彈出視窗連同「OK」都在畫面內",P2,"R-095, R-085",橫向畫面稿在任務生成中時把「Manage」變暗，直向沒有（Q-13）：記錄下來。,新增,
+TC-181,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲","1. 點「Manage」，勾選一首歌曲
+2. 點「Select All」
+3. 點「Cancel」","步驟 1：「Select All」和「Cancel」在右側，每首歌曲都有勾選框
+步驟 1：底部列有垃圾桶和分享，顯示「1 song selected」
+步驟 2：所有歌曲都被勾選，最後一首沒有被底部列遮住
+步驟 3：頁面和之前一樣",P1,R-096,橫向畫面稿寫的是「1 Image Selected」，對歌曲來說用詞錯誤：預期應為直向的文字（Q-13）。,新增,
+TC-182,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 有兩首以上的最愛歌曲
+3. 已開啟「Favorite」分頁","1. 點排序圖示
+2. 選「Oldest」，點 ✓
+3. 再開一次，點面板外面","步驟 1：「Sort By」面板在右側開啟，有四個選項和 ✓
+步驟 2：排序改變
+步驟 3：面板關閉",P2,R-097,,新增,
+TC-183,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲","1. 點 ⋮ ›「Rename」，輸入名稱
+2. 點「OK」
+3. 點 ⋮ ›「Delete」
+4. 點「Cancel」","步驟 1：鍵盤開啟時，欄位和兩個按鈕都可以操作
+步驟 2：顯示新名稱
+步驟 3：整個彈出視窗都看得到",P2,"R-095, R-069",沒有橫向畫面稿畫出這些彈出視窗。,新增,
+TC-184,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. Demo 頁未被關掉","1. 從 AI Magic 分頁開啟 AI Music Generator
+2. 點「Try It Now」","步驟 1：標題、文字、影片、勾選框和「Try It Now」都看得到或滑得到
+步驟 2：生成頁以橫向開啟",P2,R-098,沒有橫向畫面稿畫出 Demo 頁：如果仍停在直向，記錄下來。,新增,
+TC-185,橫向,"1. 手機已開啟自動旋轉並轉成橫向
+2. 已在編輯器中開啟一個專案","1. 開啟 Audio ›「Music」，點「AI Music Generator」分頁
+2. 返回後點搜尋框","步驟 1：橫向下該分頁和其頁面都可以操作
+步驟 2：含「Try it」和「Close」的通知完整顯示，沒有被鍵盤遮住",P3,"R-098, R-004, R-006",沒有橫向畫面稿畫出這些入口。,新增,
+TC-186,Android 系統返回鍵,已從 AI Magic 分頁開啟 Demo 頁,按系統返回鍵,Demo 頁關閉，回到 AI Magic 分頁,P2,R-009,,新增,
+TC-187,Android 系統返回鍵,已從 AI Magic 分頁開啟 AI Music Generator 頁，內容是空白的,按系統返回鍵,頁面關閉，回到 AI Magic 分頁，和 ‹ 一樣,P2,R-015,,新增,
+TC-188,Android 系統返回鍵,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 文字框中鍵盤開啟",按系統返回鍵,只收起鍵盤，文字保留,P2,R-016,,新增,
+TC-189,Android 系統返回鍵,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 放大文字檢視已開啟",按系統返回鍵,放大檢視關閉，文字保留,P2,R-019,,新增,
+TC-190,Android 系統返回鍵,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 「Language」選單已開啟",按系統返回鍵,只關閉選單，語言不變,P2,R-038,,新增,
+TC-191,Android 系統返回鍵,從參考圖片框開啟 Add Media，已選兩張相片,按系統返回鍵,Add Media 關閉回到生成頁，沒有新增任何圖片,P2,R-029,,新增,
+TC-192,Android 系統返回鍵,生成中，進度彈出視窗開啟,按系統返回鍵,彈出視窗關閉或保留，任務和扣點結果一致,P2,R-049,規格未說明（Q-11）：記錄下來。,新增,
+TC-193,Android 系統返回鍵,從歷史記錄圖示開啟 My AI Music,按系統返回鍵,顯示生成頁，和 ‹ 一樣,P2,R-014,,新增,
+TC-194,Android 系統返回鍵,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. ⋮ 底部面板已開啟",按系統返回鍵,只關閉底部面板,P2,R-067,,新增,
+TC-195,Android 系統返回鍵,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 「Rename」彈出視窗開啟，鍵盤已收起",按系統返回鍵,彈出視窗關閉，名稱不變,P2,R-069,,新增,
+TC-196,Android 系統返回鍵,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 「Permanently Delete」彈出視窗已開啟",按系統返回鍵,彈出視窗關閉，沒有刪除任何東西,P2,R-070,,新增,
+TC-197,Android 系統返回鍵,「Try Different Content」彈出視窗已開啟,按系統返回鍵,彈出視窗關閉，回到 My AI Music,P2,R-085,,新增,
+TC-198,Android 系統返回鍵,"1. 已開啟 My AI Music › Generated，至少有兩個已完成的任務，各有兩首歌曲
+2. 「Manage」開啟中，已勾選一首歌曲",按系統返回鍵,頁面離開選取狀態，仍停在 My AI Music,P2,R-078,規格未說明：如果返回鍵直接離開整個頁面，記錄下來。,新增,
+TC-199,Android 系統返回鍵,「Favorite」上的「Sort By」面板已開啟,按系統返回鍵,只關閉面板，排序不變,P2,R-076,,新增,
+TC-200,Android 系統返回鍵,Search Music 已開啟，顯示通知和鍵盤,按兩次系統返回鍵,"先收起鍵盤
+接著顯示「Music」頁",P2,R-006,,新增,
+TC-201,入口 › Editor › Audio › AI Music Generator,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. Demo 頁已被關掉，或開啟時已點「Try It Now」
+3. 已開啟含一支影片的專案，沒有選取任何項目","1. 點工具列的「Audio」
+2. 點「AI Music Generator」",開啟 Demo 頁（Demo 頁已關掉時則開啟生成頁）,P1,R-002,工具列面板：Global Toolbar › Audio（KP-107）。PM 在按鈕上畫了點數標記。Q-10。,新增,
+TC-202,入口 › Editor › Audio › AI Music Generator,用 TC-201 開啟生成頁,"1. 查看頁面
+2. 輸入描述、選一個標籤、加一張圖片，並開啟「Vocal」
+3. 點歷史記錄圖示再返回","步驟 1：該頁面具備從 AI Magic 分頁開啟時的所有控制項
+步驟 2：每個控制項都可操作，按鈕變成藍色
+步驟 3：開啟 My AI Music，返回後輸入內容相同",P2,"R-002, R-012",從這個入口做 UI 檢查。,新增,
+TC-203,入口 › Editor › Audio › AI Music Generator,"1. 已開啟含一支影片的專案，播放指針在 00:03
+2. My AI Music 中有一首完成的歌曲","1. 從「Audio」開啟 AI Music Generator
+2. 開啟 My AI Music，點該歌曲的加入按鈕
+3. 播放專案","步驟 2：編輯器顯示同一個專案，歌曲已放在音訊軌上
+步驟 3：影片和歌曲一起播放
+復原會移除歌曲",P1,"R-072, R-002",只有 PM 規格有，Design（26.08）還沒畫。插入位置（播放指針或開頭）未說明（Q-23）：記錄下來。,新增,
+TC-204,入口 › Editor › Audio › AI Music Generator,用 TC-201 開啟生成頁,點 ‹,編輯器顯示的專案沒有變動,P2,"R-002, R-015",,新增,
+TC-205,入口 › Editor › AI Magic › AI Music Generator,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. Demo 頁已被關掉，或開啟時已點「Try It Now」
+3. 已開啟含一支影片的專案，沒有選取任何項目","1. 點工具列的「AI Magic」
+2. 點「AI Music Generator」",開啟 Demo 頁（Demo 頁已關掉時則開啟生成頁）,P1,R-003,工具列面板：Global Toolbar › AI Magic（KP-107）。Q-10。,新增,
+TC-206,入口 › Editor › AI Magic › AI Music Generator,用 TC-205 開啟生成頁,"1. 查看頁面
+2. 輸入描述、選一個標籤、加一張圖片，並開啟「Vocal」
+3. 點歷史記錄圖示再返回","步驟 1：該頁面具備從 AI Magic 分頁開啟時的所有控制項
+步驟 2：每個控制項都可操作，按鈕變成藍色
+步驟 3：開啟 My AI Music，返回後輸入內容相同",P2,"R-003, R-012",從這個入口做 UI 檢查。,新增,
+TC-207,入口 › Editor › AI Magic › AI Music Generator,用 TC-205 開啟生成頁,點 ‹,編輯器顯示的專案沒有變動,P2,"R-003, R-015",,新增,
+TC-208,入口 › Music Library › AI Music Generator,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. 全新的 App 資料，因此從未顯示過提示
+3. 已在編輯器中開啟一個專案","1. 開啟 Audio ›「Music」
+2. 點頁面其他地方
+3. 離開頁面後再開一次","步驟 1：提示泡泡「Start creating with Lyria 3」指向「AI Music Generator」分頁
+步驟 2：提示泡泡關閉",P2,R-005,提示泡泡多久再出現一次未說明（Q-20）：記錄步驟 3。,新增,
+TC-209,入口 › Music Library › AI Music Generator,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. Demo 頁已被關掉，或開啟時已點「Try It Now」
+3. 從編輯器開啟「Music」頁","1. 把分頁向左滑
+2. 點「AI Music Generator」",開啟 Demo 頁（Demo 頁已關掉時則開啟生成頁）,P1,R-004,Q-10。,新增,
+TC-210,入口 › Music Library › AI Music Generator,用 TC-209 開啟生成頁,"1. 查看頁面
+2. 輸入描述、選一個標籤、加一張圖片，並開啟「Vocal」
+3. 點歷史記錄圖示再返回","步驟 1：該頁面具備從 AI Magic 分頁開啟時的所有控制項
+步驟 2：每個控制項都可操作，按鈕變成藍色
+步驟 3：開啟 My AI Music，返回後輸入內容相同",P2,"R-004, R-012",從這個入口做 UI 檢查。,新增,
+TC-211,入口 › Music Library › AI Music Generator,用 TC-209 開啟生成頁,點 ‹,顯示「Music」頁,P2,"R-004, R-015",KP-086：在 17.0.0 上，‹ 會回到 Music library。,新增,
+TC-212,入口 › Search Music › AI Music Generator,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. 從編輯器開啟「Music」頁","1. 點「Search by keywords」
+2. 收起鍵盤
+3. 點通知上的「Close」
+4. 離開搜尋後再開一次","步驟 1：鍵盤上方的通知顯示「Can't find the right music? Generate one with Google Lyria 3.」，附「Close」和「Try it」
+步驟 2：通知仍然顯示
+步驟 3：通知關閉",P2,R-006,PM 畫的是 ✕ 而不是「Close」：以 Design 為準。關掉後是否會再出現未說明（Q-20）：記錄步驟 4。,新增,
+TC-213,入口 › Search Music › AI Music Generator,"1. PowerDirector 已用測試帳號登入，Stage server，App 語言為 English
+2. Demo 頁已被關掉，或開啟時已點「Try It Now」
+3. Search Music 已開啟並顯示通知",點「Try it」,開啟 Demo 頁（Demo 頁已關掉時則開啟生成頁）,P1,R-006,Q-10。,新增,
+TC-214,入口 › Search Music › AI Music Generator,用 TC-213 開啟生成頁,"1. 查看頁面
+2. 輸入描述、選一個標籤、加一張圖片，並開啟「Vocal」
+3. 點歷史記錄圖示再返回","步驟 1：該頁面具備從 AI Magic 分頁開啟時的所有控制項
+步驟 2：每個控制項都可操作，按鈕變成藍色
+步驟 3：開啟 My AI Music，返回後輸入內容相同",P2,"R-006, R-012",從這個入口做 UI 檢查。,新增,
+TC-215,入口 › Search Music › AI Music Generator,用 TC-213 開啟生成頁,點 ‹,顯示 Search Music 或「Music」頁,P3,"R-006, R-015",是哪一個未說明：記錄下來。,新增,
+TC-216,效能,"1. 已從 AI Magic 分頁開啟 AI Music Generator 頁
+2. 已輸入描述「A short instrumental acoustic guitar piece, warm and relaxing.」
+3. 「Vocal」關閉、長度 01:30、1 首歌曲、三張參考圖片
+4. 網路穩定
+5. 點數足夠生成五首歌曲（25）","1. 點「Generate Song」，計時到歌曲可以播放為止
+2. 重複做五次",歌曲可播放前的平均時間在 5 分鐘以內,P2,R-059,KP-140 和 KP-141。每次也記錄圖片上傳時間：圖片沒有設上限。如果點 Generate 時跳出「AIGC Watermark」彈出視窗，點裡面的「Generate」（該視窗由 pdr/aigc-watermark 檢查）。,新增,
+TC-217,MUI,"1. 受測版本的 APK 放在 `~/.spec-agent-v2/android/apks/<build>/`
+2. `mui.json` 列出此功能的字串資源（`android_prefixes`，第一次 MUI 執行時填寫）","1. 執行 `node scripts/mui-strings.ts pdr/ai-music-generator --apk <build dir> --out <run dir>/mui`
+2. 把 `mui-strings.json` 裡每個語言的每條字串對照英文 逐一閱讀","1. 26 個語言（CHT, CHS, JPN, ESP, KOR, DEU, FRA, ITA, RUS, PTB, NLD, IND, THA, MAY, HIN, ESM, ARA, VIT, PLK, TRK, FAR, HEB, SVE, DAN, NOR, UKR）中，本表每個引號字串都有各自的翻譯，包括「Vocal Gender」和「Language」的提示、進度彈出視窗、空白狀態和「Try Different Content」彈出視窗
+2. 佔位符（%d, %1$s）和英文 中一樣保留
+3. 每個翻譯的意思和英文 相同，使用該語言的文字和地區用語
+4. 沒有翻譯對照表時，只是看起來怪的字串算翻譯疑慮，不算 Fail",P2,R-099; REQ-002,MUI，從 APK 檢查所有語言（不需手機、不花點數）。,新增,
+TC-218,MUI,"1. PowerDirector 已登入，App 語言為繁體中文（launch --lang zh-Hant-TW）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示繁體中文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI CHT。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-219,MUI,"1. PowerDirector 已登入，App 語言為簡體中文（launch --lang zh-Hans-CN）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI CHS。截斷檢查走查：翻譯見 APK 那一列。PM 清單寫 CHT，但「Chinese」是用文字寫的（Q-1）：記錄欄位顯示的內容。,新增,
+TC-220,MUI,"1. PowerDirector 已登入，App 語言為日文（launch --lang ja-JP）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示日文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI JPN。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-221,MUI,"1. PowerDirector 已登入，App 語言為西班牙文（launch --lang es-ES）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示西班牙文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI ESP。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-222,MUI,"1. PowerDirector 已登入，App 語言為韓文（launch --lang ko-KR）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示韓文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI KOR。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-223,MUI,"1. PowerDirector 已登入，App 語言為德文（launch --lang de-DE）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示德文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI DEU。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-224,MUI,"1. PowerDirector 已登入，App 語言為法文（launch --lang fr-FR）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示法文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI FRA。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-225,MUI,"1. PowerDirector 已登入，App 語言為義大利文（launch --lang it-IT）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示義大利文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI ITA。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-226,MUI,"1. PowerDirector 已登入，App 語言為俄文（launch --lang ru-RU）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI RUS。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-227,MUI,"1. PowerDirector 已登入，App 語言為葡萄牙文（巴西）（launch --lang pt-BR）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示葡萄牙文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI PTB。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-228,MUI,"1. PowerDirector 已登入，App 語言為荷蘭文（launch --lang nl-NL）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示荷蘭文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI NLD。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-229,MUI,"1. PowerDirector 已登入，App 語言為印尼文（launch --lang id-ID）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示印尼文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI IND。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-230,MUI,"1. PowerDirector 已登入，App 語言為泰文（launch --lang th-TH）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示泰文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI THA。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-231,MUI,"1. PowerDirector 已登入，App 語言為馬來文（launch --lang ms-MY）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示馬來文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI MAY。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-232,MUI,"1. PowerDirector 已登入，App 語言為印地文（launch --lang hi-IN）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示印地文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI HIN。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-233,MUI,"1. PowerDirector 已登入，App 語言為西班牙文（墨西哥）（launch --lang es-MX）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示西班牙文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI ESM。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-234,MUI,"1. PowerDirector 已登入，App 語言為阿拉伯文（launch --lang ar-SA）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致
+5. 版面維持英文 的順序，只有標籤內的文字由右向左排列（KP-151）",P3,"R-100, R-040",MUI ARA。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-235,MUI,"1. PowerDirector 已登入，App 語言為越南文（launch --lang vi-VN）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示越南文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI VIT。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-236,MUI,"1. PowerDirector 已登入，App 語言為波蘭文（launch --lang pl-PL）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示波蘭文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI PLK。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-237,MUI,"1. PowerDirector 已登入，App 語言為土耳其文（launch --lang tr-TR）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI TRK。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-238,MUI,"1. PowerDirector 已登入，App 語言為波斯文（launch --lang fa-IR）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示波斯文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致
+5. 版面維持英文 的順序，只有標籤內的文字由右向左排列（KP-151）",P3,"R-100, R-040",MUI FAR。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-239,MUI,"1. PowerDirector 已登入，App 語言為希伯來文（launch --lang he-IL）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示希伯來文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致
+5. 版面維持英文 的順序，只有標籤內的文字由右向左排列（KP-151）",P3,"R-100, R-040",MUI HEB。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-240,MUI,"1. PowerDirector 已登入，App 語言為瑞典文（launch --lang sv-SE）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI SVE。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-241,MUI,"1. PowerDirector 已登入，App 語言為丹麥文（launch --lang da-DK）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI DAN。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-242,MUI,"1. PowerDirector 已登入，App 語言為挪威文（launch --lang nb-NO）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示英文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI NOR。截斷檢查走查：翻譯見 APK 那一列。,新增,
+TC-243,MUI,"1. PowerDirector 已登入，App 語言為烏克蘭文（launch --lang uk-UA）
+2. My AI Music 中已有完成和失敗的任務（不需新生成）
+3. 該語言區塊跑完後，還原英文","1. 依序走過 Demo 頁、生成頁（每個標籤框、參考圖片、「Vocal」開啟時的兩個選單和兩個提示）、My AI Music（兩個分頁、⋮、Rename、Delete、Manage、Sort By、View Details）、Music 頁的提示泡泡和 Search Music 通知
+2. 在生成頁和 My AI Music 把手機轉成橫向
+3. 閱讀文字，每個畫面截一張圖","1. 剛開啟「Vocal」時，「Language」欄位顯示烏克蘭文（以 App 的語言顯示）
+2. 沒有任何字串被截斷、裁切、重疊，或把控制項擠出框外
+3. 特別注意檢查：含價格的「Generate Song」、「Manage」列的「Select All」和「Cancel」、「View Details」、「Copy & Generate」、兩個提示和 Search Music 通知
+4. 標籤名稱是 CMS 文字：記錄其語言，且已選取的標籤仍和它加入的文字一致",P3,"R-100, R-040",MUI UKR。截斷檢查走查：翻譯見 APK 那一列。,新增,

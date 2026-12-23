@@ -1,0 +1,38 @@
+[
+ {
+  "time": "2026-12-18 13:17",
+  "credits": "-20",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 13:01",
+  "credits": "-20",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:59",
+  "credits": "+15",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:59",
+  "credits": "-15",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:57",
+  "credits": "+12",
+  "feature": "Generation failed, credits returned",
+  "product": "PowerDirector (iOS)"
+ },
+ {
+  "time": "2026-12-18 12:56",
+  "credits": "-12",
+  "feature": "Image To Video",
+  "product": "PowerDirector (iOS)"
+ }
+]

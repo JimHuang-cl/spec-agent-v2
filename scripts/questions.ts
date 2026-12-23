@@ -4,14 +4,19 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { arg, assertIds, draftsDir, tableDir } from './lib/library.ts';
-import { parseQuestions, readAnswers } from './lib/questions.ts';
+import { isPmQuestion, parseQuestions, readAnswers } from './lib/questions.ts';
+import { queue } from './kc-pm.ts';
 
 const [feature, platform] = process.argv.slice(2);
 assertIds(feature, platform);
 const draft = arg('draft'), all = process.argv.includes('--all');
 const md = draft ? join(draftsDir(feature, platform), draft, 'requirements.md') : join(tableDir(feature, platform), 'requirements.md');
 const qs = existsSync(md) ? parseQuestions(readFileSync(md, 'utf8')) : [];
-const list = Object.entries(readAnswers(feature)).filter(([, a]) => all || a.status === 'open');
+if (qs.some(isPmQuestion)) {
+  for (const { q, state, reference } of queue(feature, platform, draft))
+    console.log(`${q.id} [${state}] ${reference} · ${q.text}`);
+}
+const list = Object.entries(readAnswers(feature, platform)).filter(([, a]) => all || a.status === 'open');
 if (!list.length) console.log(all ? 'No answers.' : 'No open answers.');
 for (const [id, a] of list) {
   const now = qs.find(q => q.id === id);

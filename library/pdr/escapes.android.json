@@ -1,0 +1,173 @@
+{
+  "_note": "What was said about each bug that escaped a release: why it was missed (case: no case covered it; agent: a case covered it and the run missed it; scope: outside what the table tests) and the table that should have caught it; where it came from when eCL does not show it (source: cs, forum, qa = found by QA after the GM, or none = not an escape); where its fix went (fix: hotfix, later, open); and, for a bug added by hand, the version it escaped. summaries: what users reported on each version, written by an agent from the bugs in codes. Set on the Dashboard's Released versions tab or with scripts/quality.ts.",
+  "summaries": {
+    "16.9.0": {
+      "en": "AI Storytelling took credits and then opened the support page instead of a playable video. A FLAC file shown in the audio list could not be added to the timeline.",
+      "zh": "AI Storytelling 已扣點數，卻開啟客服頁面而不是可播放的影片。音訊清單中列出的 FLAC 檔案無法加入時間軸。",
+      "codes": [
+        "DRA262612P0139",
+        "DRA262612P0140"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.8.1": {
+      "en": "One report: People Background left the wall behind after the background was removed or replaced.",
+      "zh": "一則回報：People Background 移除或替換背景後，牆面仍留在畫面上。",
+      "codes": [
+        "DRA262612P0246"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.8.0": {
+      "en": "One report: the app froze when a text template was added after an image or video on the timeline.",
+      "zh": "一則回報：在時間軸加入圖片或影片後，再加入文字範本時 app 會凍結。",
+      "codes": [
+        "DRA262611P0192"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.7.0": {
+      "en": "Mostly exporting: a project with a background-removed photo could not be exported, and a project crashed while exporting or could not be downloaded. Others: Auto Captions listed captions that never showed in the preview, a user who unlocked Pro through gamification still saw the Pro lock on Image to Video, and a request for a frame counter for precise splitting.",
+      "zh": "以匯出問題為主：含去背照片的專案無法匯出，另有專案在匯出時當機或無法下載到裝置。其他還有：Auto Captions 清單中有字幕但預覽不顯示、透過遊戲化活動解鎖 Pro 的使用者在 Image to Video 仍看到 Pro 鎖定，以及希望有影格計數以便精準分割。",
+      "codes": [
+        "DRA262610-0010",
+        "DRA262610-0011",
+        "DRA262610-0072",
+        "DRA262612P0244",
+        "DRA262612P0245"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.6.0": {
+      "en": "Phones that support 4K could not export in 4K. Auto Captions showed a network warning on a two-hour video over working Wi-Fi, and the Stabilizer in Video Enhance could not be applied.",
+      "zh": "支援 4K 的手機無法以 4K 匯出。Auto Captions 處理約兩小時的影片時，Wi-Fi 正常卻出現網路警告；Video Enhance 的 Stabilizer 無法套用。",
+      "codes": [
+        "DRA262608-0219",
+        "DRA262609-0044",
+        "DRA262612P0243"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.5.5": {
+      "en": "One report: Auto Edit let users pick only 19 clips instead of 20.",
+      "zh": "一則回報：Auto Edit 只能選 19 個素材，而不是 20 個。",
+      "codes": [
+        "DRA262608-0080"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.5.0": {
+      "en": "Text with the same spacing and size settings moved out of place, free users got an error when unlocking 4K export with ads, and some Japanese Text to Speech voices failed with a network error.",
+      "zh": "間距與大小設定相同的文字位置會跑掉；免費使用者看廣告解鎖 4K 匯出時出現錯誤；部分日文 Text to Speech 語音出現網路錯誤。",
+      "codes": [
+        "DRA262607-0082",
+        "DRA262607-0174",
+        "DRA262607-0303"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.4.5": {
+      "en": "Mostly wrong pictures on the timeline: pinned overlays moved after a project was reopened, photos got a thin black border, and LOG video previewed green. Character Motion Swap showed a black preview for a range over 15 seconds, and tablets had no Auto Edit entry on the home page.",
+      "zh": "以時間軸畫面錯誤為主：重新開啟專案後，已固定的子母畫面位置跑掉；照片匯入後出現細黑邊；LOG 影片預覽偏綠。Character Motion Swap 選取超過 15 秒時預覽全黑；平板首頁沒有 Auto Edit 入口。",
+      "codes": [
+        "DRA262605-0203",
+        "DRA262605-0211",
+        "DRA262605-0213",
+        "DRA262606-0230",
+        "DRA262606-0285"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.4.0": {
+      "en": "The Fade and Blur transitions were missing from the Basic menu, and a project kept its old name after being renamed during export.",
+      "zh": "Basic 選單中缺少 Fade 與 Blur 轉場；匯出時重新命名專案後，名稱沒有更新。",
+      "codes": [
+        "DRA262605-0127",
+        "DRA262605-0210"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.3.7": {
+      "en": "Two of the three come from one customer on a weak network: text templates and fonts did not load, and Auto Captions stayed on “Please wait”. In the third, some videos and folders could not be found in the library.",
+      "zh": "三張中有兩張來自同一位網路不佳的客戶：文字範本與字型無法載入，Auto Captions 停在「Please wait」。另一張是在媒體庫中找不到部分影片與資料夾。",
+      "codes": [
+        "DRA262605-0095",
+        "DRA262605-0096",
+        "DRA262605-0202"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.3.6": {
+      "en": "Text came out garbled after certain animations (two eBugs for the same customer ticket), and GoPro videos were refused as an unsupported format.",
+      "zh": "套用特定動畫後文字顯示錯亂（同一張客服單開了兩張 eBug）；匯入 GoPro 影片時顯示不支援的格式。",
+      "codes": [
+        "DRA262604-0143",
+        "DRA262605-0027",
+        "DRA262605-0048"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.3.5": {
+      "en": "One report: AI Music Generator sometimes failed when the length was set to 5:00.",
+      "zh": "一則回報：AI Music Generator 長度設為 5:00 時，有時無法產生音樂。",
+      "codes": [
+        "DRA262604-0039"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.3.0": {
+      "en": "Media could no longer be imported from the left toolbar, captions could not be made from Russian speech, and audio glitched where two clips meet.",
+      "zh": "無法再從左側工具列匯入媒體；語音轉文字不支援俄文；兩段音訊交接處有雜音。",
+      "codes": [
+        "DRA262604-0003",
+        "DRA262604-0022",
+        "DRA262604-0030"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.2.0": {
+      "en": "Exported videos had very short cuts in the audio, and choosing the Japanese filter in the font menu did not show the Japanese fonts.",
+      "zh": "匯出的影片中，音訊隨機出現極短的中斷；字型選單選擇日文篩選後，沒有顯示日文字型。",
+      "codes": [
+        "DRA262603-0154",
+        "DRA262603-0335"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.1.5": {
+      "en": "Audio stopped or played nothing after clips were cut and muted, Auto Captions still generated with no free track, and AI Art Pro templates stayed locked after a gamification reward was claimed.",
+      "zh": "剪輯並靜音部分音訊後，播放會中斷或沒有聲音；沒有空的軌道時 Auto Captions 仍會產生字幕；領取遊戲化獎勵後 AI Art 的 Pro 範本仍未解鎖。",
+      "codes": [
+        "DRA262602-0276",
+        "DRA262602-0279",
+        "DRA262602-0294"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    },
+    "16.0.0": {
+      "en": "One report: a text border turned the preview black and showed a “file not supported” error.",
+      "zh": "一則回報：加上文字邊框後預覽變黑，並顯示「不支援的檔案」錯誤。",
+      "codes": [
+        "DRA262601-0132"
+      ],
+      "by": "Claude",
+      "at": "2026-12-22T06:28:02.995Z"
+    }
+  },
+  "tags": {}
+}

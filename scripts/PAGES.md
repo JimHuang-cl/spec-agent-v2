@@ -15,12 +15,61 @@ reduced motion, print (`page-checks.md` › *Foundations*). **Sizes from the tok
 text size is `--fs-*`, every corner `--r-*`, every transition `--dur`; a page writes none of its own, and the
 Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
 
+- **Run comparisons for managers (user, 2026-12-17).** Use `scripts/comparison-page.tpl` via
+  `node scripts/comparison-page.ts <comparison.json> <report.html>`. Follow
+  `spec-agent-v2/references/run-comparison.md` for the figures and audience. One reading column, English and
+  Traditional Chinese switch, conclusion first. Keep related rows together in one four-column table. Emphasize
+  signed changes over the original and new values, or show unlike plans side by side. Use green for reductions,
+  amber for increases and neutral text for incomparable or missing figures. On phones keep the labels with each
+  row. Follow with numbered changes, the two conditional impact figures, assumptions and the run count and dates.
+  Keep diagnostics in the evidence files. The spec agent v1 coverage comparison has its own format.
+  To explain a measurement caveat below the table, provide `analysis.title` and bilingual `analysis.findings`
+  in the comparison draft. For a savings breakdown, also provide `analysis.activities` and `analysis.basis`. Give each matched
+  run its total `activity.tokens` (input, output, cache writes and cache reads) and disjoint `activity.parts`
+  in `analysis.activities` order. Each part contains its own tokens, estimated weekly percentage points and
+  active minutes. Use the run's Progress estimate in proportion to the part's weighted usage. Keep the same
+  cases in each group before and after, count overlapping activities once, and use `null` on both sides when a
+  group does not apply. Leave unassigned work for the calculated remainder. The combined view sums savings
+  before computing shares. Explain the measurement window and limits in `analysis.basis`. When several changes
+  ran together, report observed shares by activity and avoid claiming an isolated effect for each change.
+  For a manager's test-agent-only comparison, keep the original `weeklyPct` from Progress and supply
+  `testAgents: { weighted, runWeighted }` for each run. Use the matched cases' `weighted` in
+  `run-compare.ts --json` (source `segment agents`) and the same run's `stats.wt` from Progress. This excludes
+  unrelated sessions and final reporting while retaining the Progress calibration. Use that same scope for
+  activity totals. Group overlapping or inseparable work in the remainder. Report the percentage of usage
+  and time savings in each activity, with the details collapsed. The annual scenario uses one round of
+  each projected suite, comparing total new usage with total old usage. Separate cross-plan comparisons
+  keep their full-run estimates and stay outside the projection.
+  To show an explanation above the activity chart, set `analysis.title` and `analysis.findings` for the
+  explanation and `analysis.breakdownTitle` for the chart. Use `analysis.otherWork` for a short bilingual
+  example of what remains after the named activities. It appears beside the remainder in every view.
 - **「To do」, the Dashboard's first tab (user, 2026-12-07).** Left of Agentic runs, and where a first visit
   lands: per product and platform, the tasks to plan or do now. **Named 「To do / 待辦事項」 (user, 2026-12-08)**,
   formerly 「What's next / 下一步」; section headings 「Agentic runs: to do」「Regression (AT): to do」; internal names
   (`whats-next` skill, `summary.ts`, tab id `next`) unchanged. **Do now / Plan (user, 2026-12-08):** each card's steps
   come in two groups, 「Do now / 現在執行」 in the agent's order, then 「Plan / 排入計畫」 sorted by the date each must be
   done by (an amber 「By 12-14 / 12-14 前」 badge); a summary saved before then shows all its steps under Do now. One card per agentic version under way, then one card for the AT side, then Comments.
+  **GM blockers first, named owners (user, 2026-12-16:** 「讓所有人都看得懂」, 「放的東西應該是什麼會擋 GM 需要先處理」,
+  「誰待辦應該要列是誰，e.g. Reel Creator: Ethan / Allen」**):** a version's steps each say whether they block its GM
+  (`gm`), and the card shows 「Blocks the GM: handle first / 會擋 GM：優先處理」 (rose heading; 「Nothing is blocking
+  the GM now」 when empty), then 「Can wait: does not block the GM / 可稍後：不擋 GM」; inside each, the steps to do
+  now in the agent's order, then the planned ones by date with their 「By」 badge. The AT card has no GM and keeps Do
+  now / Plan, as does a summary saved before then. Every step carries a blue badge with who does it and the kind of
+  work (「Ethan / Allen · QA」, `owner` + `who`); a step with no owner (an older summary) shows the role alone. **A
+  table's owners come from its eBug filing (user, 2026-12-16:** "use the ebug filing when running the case to mark
+  them … alternatively before running new tests ask the user for the name"**):** the Creator of every ticket in the
+  table's `filed_bugcodes.json`, most tickets first, shown by the name the team uses (the login's first part;
+  `library/people.json` › `names` where that differs); a table with nothing filed is asked about before its run
+  starts (`run.md` › *Before a run*), and a name given by hand (`feature.json` › `owners` › `<platform>`,
+  `node scripts/summary.ts <product> <platform> owner <feature> ["<Name>, <Name>"]`; with no names it prints who and
+  why) wins over the filers. They are given to the agent in the facts and left out of the fingerprint; `save` refuses
+  a step with no `owner`, and a version's step with no `gm`. **AT run results have their own owner (user,
+  2026-12-17:** "if it's related to the code running results (eg. video enhance have a lot of fails and skips), then
+  it should go to the respective owner for that product platform combination"**):** an AT step about what the code's
+  runs show is owned by the product's `at` › `results_owner` › `<platform>` in `product.json` (in the facts as
+  `at.results_owner`), not by the table's owners; a QA step no table's owner covers by `qa_owner` › `<platform>` (2026-12-22); `save` refuses an AT step that links `at-results` under another
+  name. The wording rules for a reader outside QA are in
+  `whats-next/SKILL.md` › *Wording*.
   **Next GM by default (user, 2026-12-07):** the same Version menu as Agentic runs, alone in the toolbar: 「Next GM」
   (the default) shows the next GM's card only, which is always under way (with its roadmap items, even with no table
   yet); 「Next 2 GMs」… the cards among the roadmap's next 2… versions (offered only when it adds a card); 「All versions」
@@ -86,7 +135,12 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   table, a row per version (and build): Share of sessions as a bar and a figure, Crash-free users, Crashes ÷
   sessions, Sessions, Crashes, Users, change; versions under 1% of sessions are folded under 「N versions under 1%
   of sessions」; under it the definition, the note and the query ids. A reading with no users shows by its crash
-  rate alone. No reading: one sentence saying how one is made.
+  rate alone. No reading: one sentence saying how one is made. **Hotfix versions are marked (user, 2026-12-16:**
+  「Hotfix 版要標出來（不在 kanban 的就是 hotfix）」**):** a version that is not on the Kanban roadmap and is newer than
+  the roadmap's oldest version gets an amber 「Hotfix」 badge wherever the section names it (the table, the tiles;
+  「16.8.2 (hotfix)」 in the chart's legend and end label), its tooltip naming the Kanban version before it, and a
+  note under the table says what the badge means (`markHotfixes` / `hotfixBase` in `lib/quality.ts`, added to
+  `/live.json`; the saved reading itself is unchanged).
   **The eBug report** below it: the team's weekly eBug report, counted and laid out as that report is (user, 2026-12-11, with a page of
   it: "dashboard's ebug report should be similar to this"). The current version is the next GM on the roadmap and its
   project the eCL project whose name carries it (「Generic v17.0」, the report's 「current: 17.0」). Counted are the valid
@@ -109,7 +163,8 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   with the report's forecast as a dashed grey line over its weeks, `product.json` › `ecl_report`) and the report's
   「eBug Info: N」 block on the right: Current, Others, Current_postpone and Others_postpone with their counts, each
   with a folded 「eBug list (N)」 in the report's columns (BugCode, Status, RD Assigned, P, S, ShortDescription,
-  Project, Creator). Under them 「New in <version>」 with its own list, and the notes (first point, inferred list,
+  Project, Creator). The five charts share one range of days (user, 2026-12-14: "all the rows doesn't have the same
+  range"): every week's point and the forecast's weeks, so a week sits at the same place in each (`lineChart` › `opt.domain`). Under them 「New in <version>」 with its own list, and the notes (first point, inferred list,
   bugs kept unchecked). With more than one read week, a Snapshot menu (`kweek`) shows an earlier week's lists. The
   chips, search and the single folded list of 2026-12-10 were replaced by this. Both kinds of data are fetched when the tab opens (`/live.json`), not
   with the Dashboard's own, and stay on the pages computer (`~/.spec-agent-v2/crash/`, `known-bugs/`), never in
@@ -119,9 +174,11 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   them"). From `/quality.json` (`lib/quality.ts`): every bug of the product filed in the last 400 days, read from eCL
   with the Monday snapshot (and once when the tab is first opened with nothing read), kept on the pages computer.
   **One row per version of the roadmap**, newest first, the next GM on top in grey, eight rows then 「Show all」:
-  GM day, the KPI light, found before GM, escaped (filed after the GM day), S1+S2 escaped in rose, [CS] (tickets of
-  the customer-service project), hotfixes (later patch versions of the same minor on the roadmap or in the crash
-  readings), DRE (found before ÷ (before + escaped)), the share of S1+S2 and of agent-found bugs (title tags) as
+  GM day, the KPI light, found before GM, escaped (filed after the GM day, or a ticket of the customer-service
+  project; 2026-12-14: the column, the list under the table, S1+S2 escaped and DRE all count the same bugs), S1+S2
+  escaped in rose, [CS] (the customer-service tickets among them), hotfixes (user, 2026-12-14: "anything that's on
+  the kanban is not a hotfix": later patch versions of the same minor that are not on the roadmap, seen in the crash
+  readings or in at least 3 eBug titles, each under the roadmap version it followed), DRE (found before ÷ (before + escaped)), the share of S1+S2 and of agent-found bugs (title tags) as
   bars, and crash-free users over the first 7 and 30 days from launch. **The light** is a tag with words, never
   colour alone: 「Missed」 red when a threshold is missed, 「Not all judged yet」 amber when none is missed but one
   cannot be judged, 「All met」 green; its tooltip lists each check. Thresholds are `product.json` › `<platform>` ›
@@ -135,7 +192,105 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   create and close times, with a note that it is not the eBug report's count. Notes under it state the definitions
   and what is not available: FCS days and a hotfix record (the roadmap has GM days only), and fatal crashes apart
   from ANRs (GA4 has no such field; Crashlytics and Play Console are not connected).
-- **AT pages and Confirm (user, 2026-12-01).** A table's conversion lives in `at/<platform>/<feature>/` at the repo root
+  **What escaped, by source and by fix (user, 2026-12-16:** how many critical CS / VIP issues each version had
+  after it went out, those a hotfix fixed and those a later version fixed listed apart, read automatically where
+  possible and filled in on the page where not; each version sums up what leaked, from CS, from VIP, and what QA
+  saw on the forum and reproduced, 「不只是 GM 後發的 bug」; and the two menus had not shown**).** A bug is escaped by
+  where it came from: a customer-service ticket (the 「[CS] …」 project, a 「_CS:」 or [CS] title);
+  a CS tag also with its ticket number, 「[CS003194680]」: anything opening with 「[CS」 that goes on
+  with no letter (user, 2026-12-18), a forum report QA reproduced ([Forum], or said on the page: eCL has no mark for it), or a bug QA
+  filed after the GM day for that version. A customer's report counts for the release that was out when it was
+  filed, whatever version its title names; a QA bug filed after the GM day whose fix went into a build of that same
+  version did not escape (it counts as found before). Where a fix went comes from eCL's 「Close to build」
+  (「17.0.0.2612151」 → 17.0.0): a version off the Kanban is a hotfix, a later Kanban version is 「later」, a bug still
+  open is 「not fixed yet」, a closed one with no build is 「not said」. Critical = S1 or S2. **VIP is not a source (user, 2026-12-18:** VIP is no longer part of CS, so the tab drops it too**):** no VIP count, column, chip or menu choice; a [VIP] / [VVIP] title tag says nothing here, so such a bug is read like any other (a QA bug: escaped only when filed after the GM day and not fixed in that version), and an older 「vip」 mark is read as not said. **The table** replaces
+  [CS] with 「CS critical」 (the critical ones from CS and the forum; its tooltip counts those not fixed
+  or not said), 「Fixed by hotfix」 and 「Fixed in later version」. **Under the table**, a folded block per released
+  version, its summary line the counts by source (「16.8.0: 15 escaped · CS 2 · forum 0 · QA after GM 13 ·
+  14 critical」); inside, one sentence on the customers' critical issues by fix, two rows of count chips that filter
+  the list (Came from; Fix: the shared `.cb-facets`, each count true to the other choice), then one row per bug:
+  its title without the shared 「PDR-A 16.8.0 - 」 prefix, a muted line (code, S, status, filed), the source and the
+  fix as tags at the right, and **four labelled menus under the title, wrapping** (Came from, Fix went into, Why it
+  was missed, Table that should have caught it; `.esel`, 32 px). They were the last two columns of a table wider
+  than the window and were scrolled out of sight; nothing a person must set sits in a scrolled table now. The first
+  option of Came from and Fix is what eCL shows (「From eCL: CS」); choosing another is a person's word, 「Not an
+  escape」 keeps the bug listed, dimmed and out of every figure. A form adds a bug the list lacks by its code to that
+  version, with its source (forum by default), and such a bug has 「Take off the list」. All of it from this computer
+  only (`POST /escapes/tag` sends the one field that changed), kept in git in
+  `library/<product>/escapes.<platform>.json` (`reason`, `table`, `source`, `fix`, `version`; also
+  `scripts/quality.ts … mark`). The store keeps each bug's build and 「Close to build」 since 2026-12-16; a store read
+  before shows the fix after its next read, and the notes say so.
+- **Escaped is one number (user, 2026-12-22:** "count all, maybe it should just be one number?"**).** This replaces the
+  two entries above where they differ. **Escaped** = every bug found on a version after its GM, by customer service, the
+  forum or QA, and all of them are in S1+S2 escaped, DRE and the KPI light. There is no second column: hovering the
+  number says who found them, and the version's own block says it in its heading, with what QA's came from (exploration
+  testing, server content, other testing) and the day most were filed when it was one batch. **Which version:** a person's word; else the version eCL holds for a bug filed for
+  the support team (`[CS] …` project or `_CS:` title; read once per bug, `QBug.seen`), a hotfix counting for the
+  version it followed; else the version the title names or the build belongs to, where it was out by the day the
+  customer reported it; else the release out that day. That day comes from the CS ticket number, which rises with time
+  across all products (「reported by 09-14」 on the row), not from the day QA filed the eBug. The same report filed twice
+  under one title counts once. **Fix:** a 「Close to build」 that is a build number alone is matched to its version. DRE is
+  empty where nothing was filed before the GM. **The table** has 「Not fixed yet」 and no longer 「CS critical」; each column has a tooltip, and 「What each figure means」 sits folded under the table.
+  **Per version**, always open: a heading with the counts, the written summary of what users reported (`escapes.<platform>.json` ›
+  `summaries`, with the bugs it was written from, so the page says 「2 reported since this was written」), one line on
+  the critical ones; folded under it, one list of the escaped bugs with chips by who found them and by fix, and those left out. **The menus**
+  can be set by anyone who reached the page, with the name typed once (`/escapes/tag` keeps `by`); the hub saves
+  nothing (`can_set`).
+- **Compare releases and open a release brief (user, 2026-12-22).** This is the default layout for Released
+  versions, replacing the wide table above. Show the next GM beside the heading. Compare the seven most recent
+  released versions with an option to show all. Keep the GM date, KPI, escaped total, S1+S2, unfixed S1+S2,
+  DRE, crash-free D+7 and CS issues together. Scale all S1+S2 bars to the largest visible count. Rose shows
+  unfixed bugs, green a recorded hotfix or later fix, and stripes an unknown fix version. Keep zero distinct
+  from unavailable data. On a phone keep the version, KPI and three bug counts visible without sideways scrolling.
+  The selected release starts with its breakdown under the comparison. Selecting a version opens its release
+  brief in the same tab, with a version picker, the actual KPI checks and the unfixed critical bugs first
+  when there are any. Both views offer reports, unfixed S1+S2 and all metrics, with links to the full lists.
+  Keep the weekly CS counts separate from eBugs. Compare releases returns to the table. The address keeps
+  `release`, `brief`, `detail` and `releases=all` for this product and platform independently of `ver`.
+- **Customer support on Released versions (user, 2026-12-21).** Beside the escaped eBugs, the tab shows what the
+  customer-support team's weekly report says, from `/quality.json` › `cs` (`lib/cs.ts`; readings an agent saves with
+  the `cs-report` skill and `scripts/cs.ts`, kept on the pages computer, never in git). **Two blocks, between the
+  version table and 「Escaped bugs and why they were missed」.** 「CS issues after release」: one line per report with
+  its title, week, dates, what it counted, who read it and when, a warning when the expected week is not read, and
+  the reading's note; then a folded block per version the report names (the newest open on the first visit), its
+  summary the counts (「16.9.0: 2 issues, 2 raised by CS, 1 new, 1 improving」), inside one row per issue: title,
+  a muted line of facts (tickets, store reviews, share, the week before, combined platforms, first reported), the
+  description, then CS's status, cited eBugs and where the fix stands; at the right the tags 「Raised by CS」 (the
+  support team's own call: its summary, watch or incident part), 「Fix not with users」 and how it moves (New,
+  Worsening, Ongoing, Improving, Resolved, Awaiting update). 「Top customer concerns」: the concerns the report ties
+  to no version: those raised by CS first, then the ranking, numbered, with count chips (Show: Top 10 by default /
+  Top 15 / All; Category; Source: CS / Store reviews; each count true to the other choice), then, where the product
+  has a suggestion sheet for the platform, 「Feature requests」 ranked apart (by Cumulative, Last 12 weeks, Last 4
+  weeks or Newest week) so long-standing requests do not bury the week's problems. **The table** gains 「CS
+  issues」 after 「S1+S2 escaped」: the issues tied to that version, red when CS raises one, a link that opens the
+  version's block; 「CS critical」 (S1+S2 eBugs from customers), DRE and the KPI light are unchanged and count none
+  of this. **Rules of the figures:** counts are the report's own, in its unit (tickets, cases, inquiries), tickets
+  and store reviews never added into one figure on the page; an issue belongs to a version only when the report
+  names it, never to the newest by date; an item the report does not split by platform is shown once as combined
+  (「Android + iOS together, Android 43」); a week with no reading is missing, never zero; an issue the newest
+  report no longer mentions is 「Awaiting update」 for eight weeks, never resolved by silence; a fix RD made and a
+  fix users have are told apart. **Period:** the ranking's first chips are 「Newest week (WK50)」, 「Last 4 weeks」 and
+  「Last 12 weeks」; a period sums the weeks read in it per concern, says which weeks those are (「WK48, WK50 (2 of
+  4)」) and how many of them each concern appeared in, and shows a platform's own share of a combined item only when
+  every week gave it. **PC, Mac and a product with no table:** on this tab alone the platform menu also offers the
+  platforms the product has customer-support data for (`product.json` › `cs`; the Dashboard's data carries them as
+  `cs`), so PowerDirector and PhotoDirector on PC and Mac and MyEdit can be opened; with no eCL product name the
+  card says no eBugs are read and shows the two blocks only; leaving the tab goes back to a platform with tables.
+  **Corrections:** under each issue of the newest week, on this computer only, two menus: 「Version」 (as the report
+  says / tied to no version / a version) and 「Category」; the first choice says what the report says and takes the
+  correction back; a corrected issue says 「corrected here」. Kept in git
+  (`library/<product>/cs-corrections.json`, also `scripts/cs.ts <product> correct`), applied to that issue in every
+  week; the readings are never changed, and whether CS raised an issue is not correctable; taking the last
+  correction back removes the file. **Refinements (user, 2026-12-21).** A report is 「not read yet」 by its own
+  rhythm: its last period's end, plus a week, plus six days for the mail (`reportDue`), never by the calendar
+  week, since the teams' weeks differ. An issue the report ties to several versions counts in each version's
+  「CS issues」 and summary, and is listed in full once, under the newest of them; under the others a single row
+  names it and links there (「Listed in full under 25.0.1208.0」). In a period, tickets and store reviews are summed
+  and customers are not (one customer can write in two weeks): the row says 「up to 12 customers in a week (WK48)」
+  and ranks by that. A report that counts every environment as one names them in its settings
+  (`product.json` › `cs` › `reports` › `scope`, 「all environments」) and the page says 「All environments together」
+  in place of a list of platforms.
+- **AT pages and Confirm (user, 2026-12-01).** A table's conversion lives in `at/<platform>/<product>/<feature>/` at the repo root
   (moved out of the library 2026-12-04). Once its `conversion.json` exists the Dashboard lists the table under Regression (AT) as 「Waiting to be confirmed」
   while it stays under Agentic runs, where its AT cell is 「Confirm AT」 (this computer only): the checklist is
   accepted, and the whole table leaves Agentic runs. On the Regression (AT) tab a converted feature opens its AT
@@ -228,6 +383,17 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   Blocked, Skipped, [AT Found] eBugs (this run / open: filed since the latest build started, of every one still open; eCL Short Descriptions tagged `[AT Found]`, or `[AT]`; user, 2026-12-02; no PM column), and the build's own
   report last (Allure, ReportPortal, else JUnit). The job is `at.json` in the feature folder (「Link Jenkins job」 or
   `regression.ts … --jenkins <job URL>`); keys stay in `config/at-credentials.json` (git-ignored, user 2026-11-27: copy `config/at-credentials.example.json`; `~/.spec-agent-v2/` still read) (`lib/at-results.ts`).
+  **Allure suites (user, 2026-12-18; PhotoDirector Android, `PHD_Android_SFT`):** a suite job that publishes an Allure
+  report on Jenkins and nothing else is read from that report (`product.json` › `at`: `"jenkins"`, `"source":
+  "allure"`; a build that lists no Allure action is still asked for the report before its console counts). Each
+  Allure suite the entry names (`suites[].allure_suite`) is a line of its own, 「<job> › <Allure suite>」, counted from
+  the report's suite tree; a sub-suite (one scenario file's id) is a folder, as a ReportPortal folder is. A converted
+  table links itself to the sub-suite its one scenario file names (`@allure.sub_suite`) and is counted by its own
+  stories (its checklist's scenarios): where its blocks were merged into a file the team already had, only those
+  stories are its figures and the rest stay on the suite's line; until one of them is in the latest build it stays
+  「Not run yet」. Its AT results page reads each test from the report (class and method, message, the report's
+  history) and lays it on the checklist by story and title: in a scenario suite a step with a title is a test, the
+  action steps before it run inside it. The job's [AT Found] eBugs are counted on its first suite line only.
   **Core AT suite (user, 2026-11-27):** the automated cases the spec agent v2 did not create are one line, named after its
   job, from the product's suite job (`product.json` › `at`; PDR Android: `PDR_Android_SFT`). **SFT only, a section of
   its own (user, 2026-12-03):** the suite shows SFT results alone (no BFT or other jobs) in a 「Core AT suite」 section
@@ -237,7 +403,7 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   whose tests sit in the suite is linked to its top-level folder (`regression.ts <feature> android --folder
   <folder>`, or 「Link AT results」), and its row is that folder of the same launch. **Linked by itself (user,
   2026-12-04):** a converted table with no link is linked at the next refresh when its AT code's one tests folder
-  (`at/<platform>/<feature>/code/tests/<folder>`) is a folder of that launch by exactly that name; unlinking keeps it off (`"auto": false`). **The suite row holds only the
+  (`at/<platform>/<product>/<feature>/code/tests/<folder>`) is a folder of that launch by exactly that name; unlinking keeps it off (`"auto": false`). **The suite row holds only the
   cases not created by the spec agent v2 (user, 2026-11-27):** a converted table's linked folder leaves its figures. Folders
   are not spec agent v2 features by name: `ai_video_upscaler` is AI Video Upscaler, not Video Enhance (KP-138).
 - **Settings: this computer and this browser (user, 2026-11-27).** The Settings page keeps this computer's settings
@@ -249,7 +415,32 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   and remove this entry.
 - **Dashboard versions and results (user, 2026-11-27).** Pass, Fail and Blocked count each case at its newest result
   from any run (R1 pass, pass, fail; R2 re-runs 2 and 3 as fail, blocked → 1 / 1 / 1), opening Results' 「Latest
-  results」 (`boards.ts latestTally`, `results-page.ts`). Versions follow the roadmap's GM dates: the next version before
+  results」 (`boards.ts latestTally`, `results-page.ts`). **A run going now counts from zero (user, 2026-12-17):** while a
+  table's last run is Running, its Pass, Fail and Blocked, the bar under its name and the group's total show that run's
+  own results as recorded, 0 0 0 when it starts and rising as it records, the same figures Progress shows (user,
+  2026-12-18: no Fail follows its eBugs while the run goes; that rule counts again when it has stopped), each count opening
+  Results on that run; the page reads them again every 10 seconds while any run is Running, as Progress does. When
+  the run is no longer Running the newest results from any run come back (`latestTally` › `only`, `running` in
+  `/boards.json`, `shown` in `boards-page.tpl`). **A Fail follows its eBugs (user, 2026-12-16):** 「Refresh
+  eBugs」 lowered the open eBugs but left the Fail count, so a version read as few bugs with many failures. A case whose
+  newest result is Fail and whose linked eBugs are all finished in eCL is counted by what eCL says, on the Dashboard,
+  in To do and on Results › Latest results alike, without touching results.csv: all Close (fix verified) → Pass; all
+  finished with one ruled not a bug (NAB, Cancelled, CreatorClose, Not reproducible, or the eBug review's ruling) →
+  Pass too, and a finished eBug that leaves the problem in the app (Won't fix, Postpone, External issue) keeps the case
+  Fail (user, 2026-12-17: 「NAB should be pass, postpone and won't fix are fail」; until then ruled cases were counted
+  apart and Pass + Fail + Blocked fell short of Cases); the Pass figure's hover says how many. Still Fail: an eBug open or not read,
+  no eBug linked, or a failure recorded after eCL closed the bug as fixed or not reproducible (its CloseTime, kept
+  with the status: the bug came back, or it is another problem; a ruling stands whenever it was made). The links are
+  every way the batches name a case's eBug (user, same day: 「I thought that I have asked for all failed cases to be
+  linked to a bug」; they were, the reader knew two forms of six): the Report step of an entry filed, filed under a
+  「Filed as / by」 line or left unfiled as a repeat of an existing ticket (`filed_bugcodes.json` › `dispositions`),
+  a draft's summary-table row, and dedupe.txt's three forms. **The eBug review's rulings count too (user, same
+  day):** an entry's disposition 「已修正（重驗）」 → Pass (for a failure recorded no later than that batch's day);
+  「不開單（使用者 / 審核者裁示…）」, 「撤回」, a WITHDRAWN entry, or a summary-table row that says the question was
+  determined or 「not a defect / not an eBug」 → Pass, like NAB (user, 2026-12-17); an entry on hold, or drafted with no eBug
+  and no ruling, keeps its cases Fail (these are the real 「Fail with no eBug」). Blocked stays Blocked: nobody has seen it pass. A
+  run's own view on Results always shows what the run recorded. 「Refresh eBugs」 reads the existing tickets the cases
+  are linked to as well as the ones the tables filed (`lib/closed-bugs.ts`). Versions follow the roadmap's GM dates: the next version before
   its GM on top, with its roadmap items that no table covers (`releases.json` › `items`, read from the Kanban sheet),
   then later ones, then versions past GM, folded to one line; every version folds from its heading (per browser).
   **Next GMs and folding (user, 2026-12-02):** versions run newest first (upcoming ones with the furthest GM on top,
@@ -283,6 +474,11 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   version, no items and a `note` saying why. Every roadmap read prints the same list, and `check.ts` warns on the table
   it checks. An item the sheet rewrote is followed when one item alone shares at least three words and 3/4 of the
   shorter title (`findItem`).
+  **Linked by the scripts (user, 2026-12-22):** a table or first draft with no entry gets one from `autoLink`
+  (`new-draft.ts`, Save, every roadmap read) when the match is sure: the items its Jira tickets are named after, else
+  the items holding every telling word of the feature's folder name; items that differ only in a bracket
+  (「… (Portrait)」, 「… (Landscape)」) are one feature. An entry that is there is never changed by it. `links` lists
+  first drafts too.
   An empty figure is 「–」 when it never had a value and 0 when it had one and is now none (questions all settled: 0).
 - **Design tab: filed eBugs where they came from (user, 2026-12-02).** Like Results shows a failed case's eBugs, each
   Design item shows the eBug it became once its batch is filed (「Filed as DRA…」, or 「Already filed as」 the ticket it was
@@ -308,19 +504,118 @@ Dashboard sets Signal's values on the same tokens (`page-lint.ts`).
   shared tab bar holding the only language switch. `+ Add case` takes free text; the agent turns open notes into rows
   (`SKILL.md` step 4, New-case notes). No new tabs without asking (user, 2026-11-04: keep the pages few and readable);
   a table's Open questions sit on Cases above the table with answer boxes, applied as rulings (`SKILL.md` step 4,
-  Question answers). Open pages update only when what they show changed (user, 2026-11-05): Progress, Results, Coverage and
+  Question answers). PM questions show their local Knowledge Center delivery state or verified question number
+  here (2026-12-22). A page load or Save never sends a question to Knowledge Center.
+  Open pages update only when what they show changed (user, 2026-11-05): Progress, Results, Coverage and
   Design redraw in place, patching only what differs; Cases offers a Reload button (`scripts/pages.ts` header).
+  **The server starts again by itself (user, 2026-12-18).** A running server holds `pages.ts` and every lib file it
+  imports in memory (32 files; `importClosure`), so a change to any of them needs a new process: the first process of
+  a start only keeps the server running (`lib/supervise.ts`), the server ends with code 75 once no Save, other
+  change, roadmap or eCL read or pull is under way (2 minutes at most), and the next one takes over the same port and
+  handed-over run plans, so open pages find it again within seconds and nobody signs in again.
+  New code that does not start is said once and tried again (after 3 s, then every 30 s). Only a change to
+  `lib/supervise.ts` needs Ctrl+C and a new start; `SPEC_AGENT_V2_SUPERVISED=0` runs one plain process as before.
+  **The Dashboard updates by itself (user, 2026-12-18).** It listens to the server's stamps like the table pages
+  (`cbLive`; from another computer `/__stamp` is asked every 3 s): `dash` moves with the library, the repo's `at/`
+  folder and the readings in the state folder (eBug statuses, AT results, TR versions, To do summaries), `crash` and
+  `quality` with what the last two tabs fetch, read again only for the tab that is open. On a new `dash` it asks
+  `/boards.json?v=<its version>` (204 while the list is the same) and redraws inside `cbQuiet`, so only the nodes
+  that differ are touched and focus, selection, a typed comment, folds and the search stay; version sections and
+  feature rows carry ids (`s-…`, `r-…`) so they are kept as nodes, and the first row in view is put back where it was
+  when rows came or went above it (`redraw` in `boards-page.tpl`); an open hover menu is waited for. A hidden tab
+  asks for nothing and catches up when shown. The 10 s read while a run is going stays. **One build for everyone:**
+  the lists are built once and kept until `dash` moves, at most 10 s while a run is going and a minute otherwise
+  (a run going quiet, the day turning over), never while a page is writing a change (`boardsLists` in `pages.ts`):
+  about 130 ms per view became about 4 ms, and a look that finds nothing new about 2 ms.
+  **The AT pages update by themselves too (user, 2026-12-18).** `…/at/data.json?v=` answers 204 while the data is the
+  same; the page asks when the table's files, the repo's `at/` folder or the AT readings moved and redraws with
+  `cbKeep` (in `pages.ts`, shared with the Dashboard and, as `SPEC_AGENT_V2.keep`, the table pages): the row being
+  read stays where it is and every `<details>` stays as the reader left it.
+  **A page reloads only for its own script (user, 2026-12-18).** The stamps carry a short hash per kind of page
+  (`pageCodes`: its template, for Cases the files `lib/render.ts` is made of, the shared styles and script). A page
+  whose hash moved shows the Reload button (the table pages) and reloads by itself once that disturbs nobody: when
+  its tab comes back into view, or after 30 s with no pointer, key or scroll, never while text is being typed or a
+  dialog or menu is open, with the scroll position kept (`cbFresh`, `cbReload`). Cases and Design hold unsaved edits
+  and keep the button (a page can say otherwise with `SPEC_AGENT_V2.busy`); the Dashboard waits for a comment being
+  written. Any other scripts change, and a server that started again, only makes open pages read their data again:
+  no button.
+  **Cases updates in place while nothing is unsaved (user, 2026-12-21).** The page takes new data like the others
+  (`review.ts` `/data.json`, `applyData` in `templates/table.html`), the row being read staying where it is inside
+  the table's own scroll box; with an edit, a deletion or a new-case note not saved yet it changes nothing and the
+  tab bar shows 「Files changed · Reload」 as before. Its own Save coming back is not a change: the button goes on
+  saying 「Saved as version N」. New page script reloads it by itself only while nothing is unsaved.
+  **A Save from a page older than the table is refused (user, 2026-12-21).** Save sends what the page was built from:
+  the approved version of that moment and a hash of the rows file (`src`; edits kept in the browser keep the one they
+  were started on). When the version moved on, the page says to reload (the edits stay in the browser); when the
+  rows themselves changed, it asks whether to drop the edits for the current cases or keep them for 「Copy
+  decisions」. Nothing is written either way (`review.ts` `save`, 409). The template is outside `scripts/`
+  (`templates/table.html`): `pages.ts` watches that folder too.
+  **Images are sent with `sendFile` (2026-12-21).** A page's server sends a screenshot, a board or its small copy
+  with `scripts/lib/send-file.ts`: streamed, with its length and date, and answered 304 with no bytes when the
+  browser's copy is still the file. Never `res.end(readFileSync(image))`. Pages are compressed off the server's own
+  thread (`sendText`). A page's process stops after 10 minutes without a request, 30 on the hub (`--idle`).
+  Measured and left alone: the shared CSS and script as separate cacheable files (about 11 KB of a 129 KB compressed
+  Dashboard, for one more request and a second thing to keep in step).
 - **One pages server, only what is open (user, 2026-11-06).** `node scripts/pages.ts [--lan]` opens a navigation page
   for every table; a page's process starts on its first visit and stops when idle, and what the pages leave on disk
   is cleared (`scripts/pages.ts` header, `lib/housekeeping.ts`). A second start reuses the running server.
-- **`--lan` passcode (user, 2026-11-06).** Other computers enter a passcode, made at each start and printed for copying,
-  or set with `--passcode`; this computer needs none (`lib/passcode.ts`).
+- **`--lan` passcode, optional (user, 2026-11-06; no passcode by default 2026-12-22).** Shared pages ask other
+  computers for nothing unless a passcode is set: `--passcode <code>`, or on the hub `hub.ts on --passcode <code>`
+  (`--no-passcode` drops it). This computer never needs one (`lib/passcode.ts`).
+- **The hub (user, 2026-12-11).** One computer holds every computer's files and hosts the pages, so its Dashboard is
+  the complete one. **Files travel by rsync over SSH, never by git** (user, the same day: "it shouldn't be using git
+  to sync"; expected on the hub: logs, key images, cases, results, design boards): `node scripts/hub.ts push` sends a
+  checkout's `library/` and `at/`, git-ignored files included, `-a -u` with no delete, so a file newer on the hub is
+  never replaced; session and pid files, app builds and evidence ZIPs are left out; each push leaves a mark the hub's
+  `hub.ts` lists. **The hub's folder** (`hub.json` › `folder`, `~/spec-agent-v2-hub`) is its own clone, not a working
+  checkout: sparse, with `library/` and `at/` outside git's hands, so git only keeps the code on `origin/main`
+  (`lib/hub.ts` › `pullOnce`, fast-forward only, every 5 minutes from the server) and never meets the synced files.
+  **A computer marks itself** (`hub.ts on`: its own `settings.json`, a passcode only if its owner chose one; nothing in git can make a
+  hub); **where the hub is, is committed** (`hub.json`: address, SSH account, folder; never a passcode or key).
+  `hub.ts serve` runs `pages.ts --hub` from the folder: `--lan` (with that passcode, if any) on the address's port, and
+  every Save is refused there (the hub shows, working computers save and push). A plain `pages.ts` on the same
+  computer stays that checkout's own server on the next port.
+  **One start for both, and while a run is going (user, 2026-12-17).** `node scripts/pages.ts --hub` from a working
+  checkout on the hub computer keeps that checkout's own pages and starts the hub's beside them (`hub.ts on
+  --with-pages` makes every start do so; `hub.ts autostart on` starts the hub at login and keeps the computer awake);
+  a working server never takes the hub's port. **A push is light or full** (`lib/hub.ts` › TIERS). Light: the small
+  files and a 480 px copy of each run screenshot (`<run>/.thumbs/`, git-ignored), which Results shows until the
+  original arrives. Full: the originals, logs and recordings too. **When** (chosen over "every N cases", which a
+  20-second case and a 20-minute one make uneven): light after each recorded case (at most every 2 minutes), after a
+  Save and a To do save, every 10 minutes for a feature with a run that recorded something, every hour for everything
+  (the last two from a running `pages.ts`); full at each checkpoint and at the wrap-up (step `hub` of `run-log.ts
+  finish`). One push at a time per computer; a background push that fails says so once, and `hub.ts` shows the last
+  one. **Also sent:** this computer's readings (eBug statuses, TR details, crash, known-bug and released-version
+  snapshots, the customer-support readings and suggestion sheets), which the hub folds into its own (`mergeState`: the newest per bug, the newest file per snapshot);
+  never settings, tokens, the passcode or the To do comments (typed on the hub's pages, kept there). **Removed
+  folders:** a run or eBug batch folder its sender no longer has is moved to `<hub folder>/removed/<date>/` unless
+  another computer has it (`tidy`); a file is never taken out of a folder that is still there, so the hub keeps the
+  originals a computer cleared under the newest-run rule. A file newer on the hub that differs is named in the push's
+  line and kept. The hub's server tidies every 5 minutes and starts again by itself when
+  a pull changed its own code (any file it holds, 2026-12-18: *Live pages*); when the pulled code does not start, it
+  pulls again before each new try, so a fix on main still arrives. Not built yet: a key limited to the hub's folder for the SSH account, a way in from
+  outside the office network, a limit on how long the hub keeps originals; and still: the state folder's data (To do
+  summaries and comments, crash readings, known bugs, AT and Skip marks) and runs in progress reaching the hub.
 - **Full images where things are compared (user, 2026-11-06).** Coverage boards and Design comparisons stay full quality and
   load in the background behind a small copy; only Design's screen cards use the small copy itself.
 - **Usage table stays on top (user, 2026-11-06).** Progress and Design open with the time and plan usage, clear and
   visible on entering the page: make it more compact, never collapse it or move it below the content.
   Design's table lists only runs with design work; spec agent v2 runs that only carried captures share one line pointing to
   Progress, and the five usage tiles sit on one row (user, 2026-12-02: the box had grown to 1.5 screens).
+- **Codex usage on Progress (user, 2026-12-15).** A run made with Codex shows its tokens from the run folder's
+  `tokens-codex.jsonl`: the tokens tile reads 「AI tokens」 with the total, then a Codex line and a Claude line, each
+  with its weighted figure, and every table row gives the same two lines. **A run made mostly with Codex shows Codex's
+  % (same day):** the estimate tiles and cells give its share of the Codex plan (「of the Codex plan」, a 「Codex
+  plan」 tag in the table; never divided by the seat), a limit the plan does not have shows a dash with the reason,
+  the account tile gives the rise of the Codex account's own readings (「2% → 5%」), and the little Claude usage is
+  said under each tile as a share of the 6.25× seat. **The estimate's rate is per model (same day, later):** from
+  every one-point rise of the reading this computer logged, the approval reviewer's responses left out
+  (`lib/codex-usage.ts` › *the Codex plan's limits*); the footnote says how many intervals it rests on. A Claude run with some Codex usage keeps Claude's estimates,
+  marked 「Claude only」. A run with no Codex ledger looks as before (`plan-page.ts`, `cbUsageTiles` in `page-shared.js.tpl`).
+- **Rounds under way at once are separate runs (user, 2026-12-15).** When `phases.json` › `current` lists two or
+  more phases marked `round` (two phones running R5 and R6), Progress never merges them into one 「R5 + R6」 run: the
+  run menu has an entry for each, both marked current, the page opens on the first, and each shows only its own
+  results, time and usage. Phases of one run (P1 + P2) still share the top of the page (`plan-page.tpl` `splitCur`).
 - **Page layout (user, 2026-11-06).** Every tab has the same page width and side gutter (`--gutter` in
   `scripts/page-shared.css.tpl`); Results shows each case in full by default, with Compact list as the option.
 - **Usage in a 6.25× seat only (user, 2026-12-10; replaces 2026-12-08).** Every usage strip, table and note (Progress,

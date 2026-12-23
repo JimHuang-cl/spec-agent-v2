@@ -1,0 +1,71 @@
+# tc365-controls.steps: My Artwork controls pass for AIGC Watermark TC-365 (☰ Menu › My Artwork), cut from replay/R7-n-06.steps (R6's TC-369 commands, lines 3-70 without page checks), screenshots renamed TC-365-*.
+# Starts: My Artwork open (from ☰ Menu). Ends: after the Image to Video result's Full Editor round trip and the task list's back controls.
+case TC-365
+lbl "View More"
+back
+scrollto "AI Anime Video" 540 300 1300
+tap 168 887 --on layout_normal
+back
+expect "My Artwork"
+scrollto "AI Art" 540 300 1300
+tap 168 1329 --on layout_normal
+back
+expect "My Artwork"
+scrollto "Character Motion Swap" 540 300 1300
+tap 168 1393 --on card_view
+back
+expect "My Artwork"
+scrollto "Image to Video" 540 300 1300
+tap 168 1190 --on layout_normal
+back
+expect "My Artwork"
+scrollto "Reel Creator" 540 300 1300
+tap 168 979 --on layout_normal
+back
+expect "My Artwork"
+scrollto "Talking Avatar" 540 300 1300
+tap 168 1421 --on layout_normal
+back
+expect "My Artwork"
+scrollto "Text to Image" 540 300 1300
+tap 168 1215 --on layout_normal
+back
+expect "My Artwork"
+scrollto "Video Edit by Chat"
+scrollto "Text to Video"
+tap 168 1589 --on layout_normal
+back
+scrollto "Video Edit by Chat"
+tap 168 2031 --on layout_normal
+back
+scrollto "Image to Video" 540 300 1300
+tap 168 834 --on layout_normal
+tap 916 1103 --on View
+lbl YouTube
+shot TC-365-ctl-1 --settle
+tap 540 1461 --on YouTube
+back
+lbl TikTok
+shot TC-365-ctl-2 --settle
+back
+lbl Facebook
+shot TC-365-ctl-3 --settle
+tap 540 1461 --on YouTube
+back
+lbl More
+shot TC-365-ctl-4 --settle
+back
+id preview_button
+shot TC-365-ctl-5 --settle
+back
+id btn_file_location
+lbl [AID]ConfirmDialog_OK
+id report_button
+back
+lbl "Full Editor"
+?tapif Close
+back
+tap 916 1103 --on View
+id back_button
+id btnBack
+id btn_back

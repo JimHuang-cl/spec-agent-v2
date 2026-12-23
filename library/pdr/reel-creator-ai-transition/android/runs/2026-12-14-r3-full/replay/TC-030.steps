@@ -1,0 +1,14 @@
+# Replay of TC-030: the commands that passed it in 2026-12-11-r2-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 4 screenshot(s) (`look TC-030-replay-1 TC-030-replay-2 TC-030-replay-3 TC-030-replay-4`) and record the result.
+case TC-030
+tap 198 758 --on source_image_view
+tap 539 758 --on album_area
+tap 880 758 --on album_area
+shot TC-030-replay-1
+tap 539 758 --on album_area
+shot TC-030-replay-2
+tap 254 1974 --on pickerStoryboardItemDelete
+shot TC-030-replay-3
+shot TC-030-replay-4

@@ -1,0 +1,19 @@
+# 2026-12-15, PowerDirector Mobile for Android. My Credits 21 matches including 2 open on 17.0.0. Reel Creator 221 matches. Also searched free credits and daily credit.
+# ISS-RCAT6A-02: DRA252512-0238 and DRA252512-0239 are Chromebook portrait orientation issues. DRA262612P0127 is font weight, P0211 is attribution. DRA262608-0114 (16.6.0, closed) mentions Complementary daily credits, old ASP detail query returned HTTP 500. Review before filing.
+DRA262612P0091	Q-7 fast drag verified by ETHAN_HSU 2026-12-14 on later 2612111. Here a 399 ms initial delay, no sustained freeze.	TC-017
+DRA262612P0083	Zero panel verified by ETHAN_HSU 2026-12-14 on newer 2612111. Fixed field 2612101 differs. Only fixed-count substitutes available here, no range fixture.	TC-027, TC-033
+DRA262612P0090	Clip count wording fixed on newer 2612111, ETHAN_HSU verified 2026-12-14.	TC-028, TC-029
+DRA262612P0105	Q-8 single-digit selection numbering	TC-028, TC-029
+DRA262612P0089	Q-11 file limits undefined	TC-034
+DRA262612P0111	Q-11 no unsupported label	TC-034
+DRA262612P0115	Q-17 language names include regions	TC-047
+DRA262612P0189	Missing ETA and empty progress. JIMMY_FU and PAUL_LIN 2026-12-15 note unreliable estimates, Propose Wont Fix.	TC-062
+DRA262612P0097	Share shortcuts fixed on later 2612111, ETHAN_HSU verified 2026-12-14.	TC-072, TC-076
+DRA262612P0099	Feedback attachment fixed on later 2612111, ETHAN_HSU verified 2026-12-14.	TC-079
+DRA262612P0190	Photos & Videos generation average above five minutes	TC-080
+DRA262612P0087	Q-19 ten-file minimum, SAM_CHANG 2026-12-08 NAB and spec changed	TC-081
+DRA262612P0128	Minimum hidden until Next	TC-081
+DRA262612P0081	AI Magic card still Cinematic Reel Creator	TC-082
+# ISS-RCAT6A-01: My Artwork 69 candidates, no open 17.0.0. DRA262608-0045 and -0056 concern View More and item limits. DRA262607-0080 fixed in 16.5.5.2607221 concerns projects missing entirely, unlike these tappable slots.
+DRA262612P0088	Q-21 photo toolbar placement, SAM_CHANG 2026-12-08 notes promotional intent, PM reconsidering	TC-089, TC-092
+DRA262612P0191	Time moved to 00:10 of 00:05 after editor round trips, RDResolved	TC-088, TC-091, TC-094

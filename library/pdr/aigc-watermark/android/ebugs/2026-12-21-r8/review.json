@@ -1,0 +1,28 @@
+{
+ "tr": "TR261216-0056",
+ "build": "2612161",
+ "trNote": "TR261216-0056 reads 「17.0.0.2612161 (Deluxe) for CyberLink 6 Languages (R6)」 (ecl_query.py tr, read for R6 on 2026-12-18): the build the R8 run tested.",
+ "lede": "Nine cards from the R8 full run on 17.0.0.2612161 (Samsung SM-A5560, Stage, old run format). This batch replaces the R6 and R7 batches on the same build (neither reviewed). New: ISS-AWA-50 (Reel Creator cover tap swaps the template and drops the photo, O-8) and ISS-AWA-51 (empty AI Music Generator page after Back twice, O-13 – O-15). Seen again on R8: ISS-AWA-32, ISS-AWA-45, ISS-AWA-31 (Q-22, PM) and ISS-AWA-17 (PM). Redrafted from R8: ISS-AWA-42 (a whole day of Text to Image tiles blank on both My Artwork pages). Kept, not seen on R8: ISS-AWA-46 (filled at once on R8, O-9) and ISS-AWA-44. AI Storytelling failed 3/3 with 75 credits not refunded by 04:01 on 12-22: cited on DRA262612P0140 / P0225. Every other failure is cited against an open Android ticket or dropped by a ruling (P0229, P0342).",
+ "why": {
+  "ISS-AWA-50": "RD, Functional (O-8): new on R8, 4/4 from both entries; the picked photo is dropped and Cover Story's page opens. Reel Creator's own behaviour: the reviewer may move it to a Reel Creator table.",
+  "ISS-AWA-51": "RD, Functional (O-13 – O-15): new on R8, 3/3 from the three editor entries; Back twice after the automatic jump to My AI Music shows a generator page with only its top bar.",
+  "ISS-AWA-32": "RD, Functional (TC-126): the C2PA sheet says VoiceChangerV2 is CyberLink-signed; the voice file reads 「No claim found」 on R5, R6, R7 and R8.",
+  "ISS-AWA-45": "RD, Functional, S4: three rows in the playing look on TC-359's screenshot again on R8; AI Music is outside the watermark tool list (KF-012), so drop it if out of scope.",
+  "ISS-AWA-31": "PM decision, Type UX (Q-22): the toolbar sheet lists Video Edit by Chat under Effects on the Video and PIP Video toolbars; the build has it as a first-layer button. Reel Creator's half is DRA262612P0088.",
+  "ISS-AWA-17": "PM decision, Functional: Jira PDRA-649 / REQ-007 say every result is signed, but the sheet and RD's scope note leave Music Generator out. Drop instead if P0229's Won't Fix is taken to cover it.",
+  "ISS-AWA-42": "RD, Functional: R6 saw the Pro page's Text to Image tiles blank; R8 saw a whole earlier day (Dec 21) blank on both My Artwork pages while Dec 22 drew.",
+  "ISS-AWA-46": "RD, Functional (R7 TC-252): 3/3 after a launch on R7, not reproduced on R8 (O-9): hold for a recheck right after a launch if wanted.",
+  "ISS-AWA-44": "RD, Functional (R6 O-4): seen twice on R6; R7 and R8 opened the result from My Artwork, not the task list. Recheck first if a newer sighting is wanted."
+ },
+ "related": {
+  "ISS-AWA-50": "TC-196, TC-198 (Pass on their own checks); O-8. DRA262612P0188 / P0215 / P0235 are other Reel Creator points.",
+  "ISS-AWA-51": "TC-343, TC-351, TC-359; O-13, O-14, O-15. DRA252505-0042 (Close, 15.3.0) is another point.",
+  "ISS-AWA-32": "TC-126; TC-123, TC-127 Pass. Q-13 / DRA262611P0322 is the export's manifest, a different point.",
+  "ISS-AWA-45": "TC-343, TC-351, TC-359.",
+  "ISS-AWA-31": "TC-172, TC-178. DRA262611P0341 (Cancelled for AI Remove); DRA262612P0088 (Reel Creator, photo toolbars).",
+  "ISS-AWA-17": "TC-119, TC-343, TC-351, TC-359. DRA262611P0229 / P0222 Won't Fix; KF-008.",
+  "ISS-AWA-42": "TC-364, TC-368 (Pass on their own checks), R6 TC-368. DRA262611P0351 (Pro tab margin) is another point.",
+  "ISS-AWA-46": "R7 TC-252; R8 TC-252 Pass, O-9 (inbox I-387). DRA262611P0344 is another point.",
+  "ISS-AWA-44": "TC-114 (saved from My Artwork, Pass on R6, R7, R8); KP-285."
+ }
+}

@@ -1,6 +1,8 @@
 # Writing the AT code: Android (Page Object + chained classes)
 
-For Android tables only; an iOS table is written from `code-ios.md`. The target is the Android AT repo `rdqe-android-autotest-pdrm` (Appium + pytest, Page Object + Flow). What follows
+For Android tables of a product whose Android AT suite is of the `pom-chain` framework (`product.json` ›
+`at.android[].framework`); a `scenario` suite is written from `code-scenario-android.md`, an iOS table from the iOS
+files. The target is the Android AT repo `rdqe-android-autotest-pdrm` (Appium + pytest, Page Object + Flow). What follows
 is how its tests are written, read from the repo on 2026-12-01. When the checkout is on this computer, its own files
 win over this snapshot: read `src/pages/base_page.py`, the default pages and `src/flows/` there before using a method.
 

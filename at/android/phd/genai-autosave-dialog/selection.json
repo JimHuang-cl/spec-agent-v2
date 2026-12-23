@@ -1,0 +1,32 @@
+{
+  "feature": "phd/genai-autosave-dialog",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 1,
+  "order_from": "2026-12-03-r1",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Dialog content",
+      "result": "Fail",
+      "run": "2026-12-03-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-009",
+      "priority": "P1",
+      "section": "Shown once",
+      "result": "Pass",
+      "run": "2026-12-03-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    }
+  ],
+  "not_ready": []
+}

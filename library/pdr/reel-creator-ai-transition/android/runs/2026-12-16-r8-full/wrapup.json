@@ -1,0 +1,49 @@
+{
+ "steps": {
+  "logs": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:37.217Z"
+  },
+  "ebug-drafts": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:37.387Z"
+  },
+  "ebug-dedupe": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:37.557Z"
+  },
+  "questions": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:37.723Z"
+  },
+  "coverage": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:37.922Z"
+  },
+  "knowledge": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:38.109Z"
+  },
+  "usage": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:54.983Z"
+  },
+  "ebug-review-page": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:01:55.138Z"
+  },
+  "todo": {
+   "state": "done",
+   "note": "",
+   "at": "2026-12-16T11:02:36.917Z"
+  }
+ }
+}

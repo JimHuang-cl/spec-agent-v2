@@ -1,0 +1,10 @@
+# A53 inspect a shelf row without entering a preview. $1 y, $2 evidence prefix.
+drag 950 $1 160 $1 850
+wait 1
+shot $2-mid
+drag 950 $1 120 $1 700
+wait 1
+shot $2-end
+drag 130 $1 1000 $1 220
+wait 1
+shot $2-back

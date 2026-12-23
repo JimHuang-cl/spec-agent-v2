@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "creator": "ETHAN_HSU",
+    "creators_read_back": [
+      "ETHAN_HSU"
+    ],
+    "token_owner": "",
+    "method": "api",
+    "tr": "TR261210-0057",
+    "server": "Stage",
+    "version": "17.0.0",
+    "build": "2612101",
+    "filed_on": "2026-12-15"
+  },
+  "bugs": [
+    {
+      "bugcode": "DRA262612P0214",
+      "short": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Generate waits about 10 s on the preview page before Recent Task opens",
+      "status": "BugNeedReview",
+      "severity": 3,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-15T15:19:52",
+      "build": "2612101",
+      "tr": "TR261210-0057",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "2/5",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Open Reel Creator from the Launcher\n3. Tap Memory Quest under Year-End Recap\n4. Tap Use\n5. Tap Photo\n6. Select ten photos\n7. Tap Next\n8. Tap Generate\n\nResult:\nThe preview page waits about 10 seconds, Generate greyed, before Recent Task opens (2 of 5 tries).\n摘要：點 Generate 後預覽頁停留約 10 秒（Generate 變灰、一張照片上轉圈）才進入 Recent Task。\n{17.0.0_r5_generate.jpg} {17.0.0_r5_waiting.jpg}\n\nExpect Result:\nGenerate opens Recent Task at once with the new task Processing, with no toast and no loading page.\n摘要：點 Generate 後直接進入 Recent Task，不出現等待或 loading 頁。\n\nNote:\nDevice: Samsung SM-A5560 / Android 17\nSpec Link: Reel Creator Design spec, Main Flow board (Generate opens Recent Task directly) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1423-38244\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_r5_generate.jpg",
+        "17.0.0_r5_waiting.jpg"
+      ],
+      "key": "Reel-Creator-AI-Transition-R5-01",
+      "iss": "ISS-RCAT5-01",
+      "feature": "Reel-Creator-AI-Transition-R5",
+      "problem_type": "Functional"
+    },
+    {
+      "bugcode": "DRA262612P0215",
+      "short": "PDR-A 17.0.0 - [AIAgent] Reel Creator: After View on the done notice, Back from Recent Task exits to the Launcher",
+      "status": "BugNeedReview",
+      "severity": 3,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-15T15:19:56",
+      "build": "2612101",
+      "tr": "TR261210-0057",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "1/1",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Tap AI Magic\n3. Tap Cinematic Reel Creator under AI Creation\n4. Tap Travel Recap under Transitions\n5. Tap Use\n6. Select three photos\n7. Tap Generate\n8. Wait on Recent Task for the completion notice\n9. Tap View on the notice\n10. Tap Back on the result page\n11. Tap Back on Recent Task\n\nResult:\nBack from Recent Task exits to the Launcher Home tab, skipping the preview page, Reel Creator Home and AI Magic.\n摘要：點通知 View 後，在 Recent Task 按返回直接回到首頁，跳過預覽頁與 AI Magic。\n{17.0.0_r5_notice.jpg} {17.0.0_r5_launcher.jpg}\n\nExpect Result:\nBack steps through Recent Task, the preview page and Reel Creator Home to AI Magic, as after the card's View.\n摘要：返回路徑應與點卡片 View 相同，逐頁回到 AI Magic。\n\nNote:\nDevice: Samsung SM-A5560 / Android 17\nSpec Link: Reel Creator Design spec, Alternative & Exception board (in-app completion notice, View opens the result) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1427-45278\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_r5_notice.jpg",
+        "17.0.0_r5_launcher.jpg"
+      ],
+      "key": "Reel-Creator-AI-Transition-R5-02",
+      "iss": "ISS-RCAT5-02",
+      "feature": "Reel-Creator-AI-Transition-R5",
+      "problem_type": "Functional"
+    }
+  ],
+  "dispositions": {}
+}

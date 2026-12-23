@@ -1,0 +1,25 @@
+# A55, Memory Quest Add Media on Photo > All to the 10/40 preview. Ten distinct fixtures for TC-054 and TC-080.
+tap 115 501
+lbl "Text to Image"
+wait 1
+expect "Text to Im"
+tap 198 760
+tap 540 760
+tap 880 760
+tap 198 1100
+tap 540 1100
+tap 198 1440
+tap 198 1760
+tap 540 1760
+tap 880 1760
+expect 9/40 files
+tap 144 501
+lbl rc-opus
+wait 1
+expect rc-opus
+tap 198 760
+expect 10/40 files
+id mediaPickerStoryboardOK
+wait 3
+expect 10/40
+shot $1

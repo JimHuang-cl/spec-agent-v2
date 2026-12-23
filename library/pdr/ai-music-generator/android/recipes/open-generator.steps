@@ -1,0 +1,13 @@
+# Opens AI Music Generator again from the AI Magic tab.
+# Starts: a Launcher tab, or the editor that ‹ / Back of the generator page leads to on 2612211. Ends: the generator page with its price loaded
+# (demo page already turned off).
+? tapif [AID]TimeLine_Home
+wait 3
+? tapif Later
+lbl AI Magic
+waitfor "AI Storytelling" --timeout 60
+wait 2
+scrollto "AI Music Generator"
+# the card's picture, above its title (KP-150)
+tap 215 1750
+waitfor "Charge 5 credits per song" --timeout 60

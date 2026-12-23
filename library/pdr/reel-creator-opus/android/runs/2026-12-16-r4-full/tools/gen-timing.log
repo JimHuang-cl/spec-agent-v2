@@ -1,0 +1,45 @@
+15:57:00 TC-084-g1 phone clock minus computer clock 0.02 s
+15:57:01 TC-084-g1 tapped 472 2158
+15:57:05 TC-084-g1 +3.3s task 28709937 status=Uploading progress=0 uploaded=2/10 created=15:57:03 applied=- credit=90 downloaded=False
+15:57:07 TC-084-g1 +5.7s task 28709937 status=TaskCreateSuccess progress=0 uploaded=10/10 created=15:57:03 applied=- credit=90 downloaded=False
+15:57:09 TC-084-g1 +8.1s task 28709937 status=Waiting progress=0 uploaded=10/10 created=15:57:03 applied=15:57:07 credit=90 downloaded=False
+15:58:08 TC-084-g1 +66.9s task 28709937 status=Applying progress=0 uploaded=10/10 created=15:57:03 applied=15:57:07 credit=90 downloaded=False
+16:05:27 TC-084-g1 phone clock minus computer clock 0.02 s
+16:05:27 TC-084-g1 watching 28709937
+16:05:27 TC-084-g1 +0.1s task 28709937 status=Applying progress=0 uploaded=10/10 created=15:57:03 applied=15:57:07 credit=90 downloaded=False
+16:06:31 TC-084-g1 still going at the limit
+16:10:58 TC-084-g1 +331.0s task 28709937 status=Success progress=100 uploaded=10/10 created=15:57:03 applied=15:57:07 credit=90 downloaded=False
+16:11:16 TC-084-g2 phone clock minus computer clock 0.02 s
+16:11:17 TC-084-g2 tapped 472 2158
+16:11:20 TC-084-g2 +3.4s task 28710107 status=Uploading progress=0 uploaded=2/10 created=16:11:19 applied=- credit=90 downloaded=False
+16:11:23 TC-084-g2 +5.7s task 28710107 status=Uploading progress=0 uploaded=7/10 created=16:11:19 applied=- credit=90 downloaded=False
+16:11:24 TC-084-g2 +7.3s task 28710107 status=TaskCreateSuccess progress=0 uploaded=10/10 created=16:11:19 applied=- credit=90 downloaded=False
+16:11:27 TC-084-g2 +9.7s task 28710107 status=Waiting progress=0 uploaded=10/10 created=16:11:19 applied=16:11:24 credit=90 downloaded=False
+16:12:25 TC-084-g2 +68.4s task 28710107 status=Applying progress=0 uploaded=10/10 created=16:11:19 applied=16:11:24 credit=90 downloaded=False
+16:25:26 TC-084-g2 +849.4s task 28710107 status=Success progress=100 uploaded=10/10 created=16:11:19 applied=16:11:24 credit=90 downloaded=False
+16:25:45 TC-084-g3 phone clock minus computer clock 0.01 s
+16:25:46 TC-084-g3 tapped 472 2158
+16:25:49 TC-084-g3 +3.4s task 28710408 status=Uploading progress=0 uploaded=0/10 created=16:25:49 applied=- credit=90 downloaded=False
+16:25:52 TC-084-g3 +6.0s task 28710408 status=TaskCreateSuccess progress=0 uploaded=10/10 created=16:25:49 applied=- credit=90 downloaded=False
+16:25:54 TC-084-g3 +8.3s task 28710408 status=Waiting progress=0 uploaded=10/10 created=16:25:49 applied=16:25:52 credit=90 downloaded=False
+16:26:53 TC-084-g3 +67.0s task 28710408 status=Applying progress=0 uploaded=10/10 created=16:25:49 applied=16:25:52 credit=90 downloaded=False
+16:39:07 TC-084-g3 +801.0s task 28710408 status=Success progress=100 uploaded=10/10 created=16:25:49 applied=16:25:52 credit=90 downloaded=False
+16:39:23 TC-084-g4 phone clock minus computer clock 0.01 s
+16:39:24 TC-084-g4 tapped 472 2158
+16:39:28 TC-084-g4 +3.4s task 28710676 status=Uploading progress=0 uploaded=1/10 created=16:39:26 applied=- credit=90 downloaded=False
+16:39:30 TC-084-g4 +5.7s task 28710676 status=Uploading progress=0 uploaded=5/10 created=16:39:26 applied=- credit=90 downloaded=False
+16:39:31 TC-084-g4 +7.3s task 28710676 status=Uploading progress=0 uploaded=9/10 created=16:39:26 applied=- credit=90 downloaded=False
+16:39:33 TC-084-g4 +8.9s task 28710676 status=Waiting progress=0 uploaded=10/10 created=16:39:26 applied=16:39:32 credit=90 downloaded=False
+16:40:34 TC-084-g4 +69.6s task 28710676 status=Applying progress=0 uploaded=10/10 created=16:39:26 applied=16:39:32 credit=90 downloaded=False
+16:51:18 TC-084-g4 +713.8s task 28710676 status=Success progress=100 uploaded=10/10 created=16:39:26 applied=16:39:32 credit=90 downloaded=False
+16:51:40 TC-084-g5 phone clock minus computer clock 0.01 s
+16:51:41 TC-084-g5 tapped 472 2158
+16:51:43 TC-084-g5 +1.7s task 28710847 status=Uploading progress=0 uploaded=0/10 created=16:51:42 applied=- credit=90 downloaded=False
+16:51:45 TC-084-g5 +4.3s task 28710847 status=Uploading progress=0 uploaded=3/10 created=16:51:42 applied=- credit=90 downloaded=False
+16:51:47 TC-084-g5 +5.9s task 28710847 status=Uploading progress=0 uploaded=5/10 created=16:51:42 applied=- credit=90 downloaded=False
+16:51:49 TC-084-g5 +7.5s task 28710847 status=Uploading progress=0 uploaded=7/10 created=16:51:42 applied=- credit=90 downloaded=False
+16:51:50 TC-084-g5 +9.1s task 28710847 status=Uploading progress=0 uploaded=9/10 created=16:51:42 applied=- credit=90 downloaded=False
+16:51:52 TC-084-g5 +10.7s task 28710847 status=TaskCreateSuccess progress=0 uploaded=10/10 created=16:51:42 applied=- credit=90 downloaded=False
+16:51:54 TC-084-g5 +13.0s task 28710847 status=Waiting progress=0 uploaded=10/10 created=16:51:42 applied=16:51:51 credit=90 downloaded=False
+16:52:53 TC-084-g5 +71.5s task 28710847 status=Applying progress=0 uploaded=10/10 created=16:51:42 applied=16:51:51 credit=90 downloaded=False
+17:05:24 TC-084-g5 +823.0s task 28710847 status=Success progress=100 uploaded=10/10 created=16:51:42 applied=16:51:51 credit=90 downloaded=False

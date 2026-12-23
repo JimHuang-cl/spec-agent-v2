@@ -1,0 +1,25 @@
+{
+  "made": "2026-12-17",
+  "table_version": 1,
+  "priorities": [
+    "P1"
+  ],
+  "failed": "include",
+  "order_from": "2026-12-16-r5-full",
+  "sections": 5,
+  "steps": 216,
+  "cases": {
+    "chosen": 33,
+    "in_steps": 26,
+    "partial": 19,
+    "left_out": 1,
+    "not_ready": 6
+  },
+  "code": {
+    "steps": 216,
+    "with_body": 216,
+    "todo": 8,
+    "checked": "2026-12-17T07:30:43.395Z",
+    "ok": true
+  }
+}

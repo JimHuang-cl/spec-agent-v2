@@ -1,0 +1,762 @@
+{
+  "tr": "TR261215-0049",
+  "product": "PowerDirector Mobile for Android",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/16",
+  "version": "17.0.0",
+  "build": "2612151",
+  "buildDay": "1215",
+  "os": "Android 12",
+  "osLanguage": "24 Languages",
+  "env": {
+    "device": "Sony Xperia 10 III (XQ-BT52) / Android 12",
+    "server": "Stage",
+    "account": "acda.test7@gmail.com (Free; Pro test subscription during the Video Enhance price checks and some of the first language checks)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612101 (data kept)",
+    "scope": "the eBugs created by ETHAN_HSU in this TR's verify list that were not yet verified; RD's newest resolve note on each bug was read and tested. Language bugs were checked with the phone's system language set to each language. The regular IAP page was opened with the phone date set after the Christmas sale"
+  },
+  "observations": [
+    "Reel Creator Home (Stage): the emoji after each shelf title show as a CJK character or an empty box, in every language checked since the afternoon, English included.",
+    "Send Feedback: the consent line under the Send button is blank in Dutch and Arabic.",
+    "IAP page, Thai: the footer Terms link still breaks inside a word, 「ใช้/งาน」 (DRA262612P0184, not on this TR).",
+    "Christmas IAP page, Spanish (Mexico): the longer badge pushes the Christmas tree over 「Año」 in the yearly price.",
+    "Christmas IAP page, Russian: the header 「Рождественская акция」 runs into the back arrow.",
+    "Christmas IAP page, Ukrainian: the trial button text is cut; the last word 「період」 is missing.",
+    "Opening the app from a completion notification shows the toast 「PiP video was enabled before.」.",
+    "IAP page, Simplified Chinese and Korean: the discount badge keeps the English 「OFF」.",
+    "Failed-task dialog, Danish and Norwegian: the end of the feedback button is cut (「Send tilbagemeldi」, 「Send tilbakemeldin」)."
+  ],
+  "rows": [
+    {
+      "bug": "DRA262611P0076",
+      "title": "PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Videos of exactly 1 s, 3 s, 30 s or 3:00 are billed one extra second",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "on the Sony, clips of 1 s, 3 s, 30 s and 3:00 are priced 1, 3, 30 and 180 credits",
+      "note": "Needs the Galaxy A53: the bug was seen on that phone, and RD made no change. The Sony prices every clip right.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262611P0076_prices_all.png",
+        "screenshots/17.0.0.2612151_DRA262611P0076_source1s_pro.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262611P0403",
+      "title": "PDR-A 16.9.0 - [AIAgent][UI] My Artwork: Feature row titles are Bold; Design uses Semibold (Medium on Android)",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the 「Recent」 header on My Artwork is now Medium (500), the same weight as the 「Reel Creator」 row title",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262611P0403_my_artwork.png",
+        "screenshots/17.0.0.2612151_DRA262611P0403_recent_weight_compare.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0145",
+      "title": "PDR-A 17.0.0 - [AIAgent][MUI] Reel Creator: 「Use」, 「Your media」, Add Media titles and toasts are not translated",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "German: 「Benutzen」, 「4 Fotos auswählen (1/4)」, 「Ihre Medien」 and the limit toast 「Bis zu 4 Fotos für diese Vorlage.」 are all translated",
+      "note": "Seen on screen in full only in German; the other languages were not all checked.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0145_DEU_tplpreview.png",
+        "screenshots/17.0.0.2612151_DRA262612P0145_DEU_addmedia_1pick.png",
+        "screenshots/17.0.0.2612151_DRA262612P0145_DEU_addmedia_maxtoast.png",
+        "screenshots/17.0.0.2612151_DRA262612P0145_DEU_preview.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0146",
+      "title": "PDR-A 17.0.0 - [AIAgent][ARA][TRK] Reel Creator: Send Feedback field labels show raw 「<font color=…>」 markup",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Arabic and Turkish Send Feedback labels end in a red 「*」 with no markup",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0146_ARA_feedback.png",
+        "screenshots/17.0.0.2612151_DRA262612P0146_TRK_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0147",
+      "title": "PDR-A 17.0.0 - [AIAgent][PLK][FAR][HEB][SVE][DAN][NOR][UKR] Reel Creator: Send Feedback 「*」 is white, not red",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the 「*」 after the required Send Feedback labels is red in all 7 languages (PLK, FAR, HEB, SVE, DAN, NOR, UKR)",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0147_PLK_SVE_DAN_NOR_feedback.png",
+        "screenshots/17.0.0.2612151_DRA262612P0147_UKR_FAR_HEB_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0148",
+      "title": "PDR-A 17.0.0 - [AIAgent][CHS] Reel Creator: Send Feedback mixes 「你」 and 「您」",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "Simplified Chinese Send Feedback uses 「您」 in the labels, hints and consent line; no 「你」 on the AI, General and Order (cancel) forms",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0148_CHS_feedback_ai.png",
+        "screenshots/17.0.0.2612151_DRA262612P0148_CHS_feedback_order_cancel.png",
+        "screenshots/17.0.0.2612151_DRA262612P0148_CHS_feedback_general.png"
+      ],
+      "logs": [],
+      "note": "The wrong-account form was not seen on screen."
+    },
+    {
+      "bug": "DRA262612P0149",
+      "title": "PDR-A 17.0.0 - [AIAgent][ESP] Reel Creator: Send Feedback and Recent Task switch between tú and usted",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Spanish notice, consent line and leave dialog all use tú (「Descarga las que quieras…」, 「Al enviar, aceptas…」, 「¿Seguro que quieres salir?」)",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0149_ESP_recenttask.png",
+        "screenshots/17.0.0.2612151_DRA262612P0149_ESP_feedback.png",
+        "screenshots/17.0.0.2612151_DRA262612P0149_ESP_leave.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0150",
+      "title": "PDR-A 17.0.0 - [AIAgent][KOR] Reel Creator: feature name differs between the 「?」 sheet and its pages",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Korean uses one name, 「시네마 릴 크리에이터」, on the Launcher, AI Magic, the 「?」 sheet, Recent Task and Send Feedback",
+      "note": "The name is RD's glossary name.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0150_KOR_launcher.png",
+        "screenshots/17.0.0.2612151_DRA262612P0150_KOR_aimagic.png",
+        "screenshots/17.0.0.2612151_DRA262612P0150_KOR_sheet.png",
+        "screenshots/17.0.0.2612151_DRA262612P0150_KOR_recenttask.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0152",
+      "title": "PDR-A 17.0.0 - [AIAgent][FRA] Reel Creator: sheet title, Auto Pass banner and Feedback field 3 are mistranslated",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "French reads 「Qu'est-ce que le Créateur de Reels ?」, 「Réduction annuelle Auto Pass」 and 「3. Quel prompt avez-vous utilisé ?」",
+      "note": "The banner follows RD's wording, which keeps the product name Auto Pass.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0152_FRA_sheet_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0152_FRA_buymore.png",
+        "screenshots/17.0.0.2612151_DRA262612P0152_FRA_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0153",
+      "title": "PDR-A 17.0.0 - [AIAgent][ITA] Reel Creator: feature name differs between screens",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Italian uses one name, 「Creatore di Reel」, on the Launcher, the 「?」 sheet and Recent Task",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0153_ITA_launcher.png",
+        "screenshots/17.0.0.2612151_DRA262612P0153_ITA_sheet.png",
+        "screenshots/17.0.0.2612151_DRA262612P0153_ITA_recenttask.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0154",
+      "title": "PDR-A 17.0.0 - [AIAgent][RUS] Reel Creator: title case and imperative 「Выберите」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Russian button reads 「Выбрать」 and field 3 「3. Какую подсказку вы использовали?」",
+      "note": "Per RD's note, the template names (still title case) come from the CMS and need a separate ticket to PM.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0154_RUS_recenttask.png",
+        "screenshots/17.0.0.2612151_DRA262612P0154_RUS_feedback.png",
+        "screenshots/17.0.0.2612151_DRA262612P0154_RUS_template1.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0155",
+      "title": "PDR-A 17.0.0 - [AIAgent][NLD] Reel Creator: English title case in three strings",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "「Details bekijken」 and 「Feedback verzenden」 are fixed; the third place was not reached",
+      "note": "The 「Probeer andere inhoud」 dialog was not reachable: it needs a task rejected by content moderation; every failed task on the test account opens the Need-help dialog instead.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0155_NLD_details_pill.png",
+        "screenshots/17.0.0.2612151_DRA262612P0155_NLD_dialog.png",
+        "screenshots/17.0.0.2612151_DRA262612P0155_NLD_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0156",
+      "title": "PDR-A 17.0.0 - [AIAgent][IND] Reel Creator: Send Feedback title and field 3 are wrong",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Indonesian Send Feedback title is 「Kirim Masukan」 and field 3 「3. Prompt apa yang Anda gunakan?」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0156_IND_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0157",
+      "title": "PDR-A 17.0.0 - [AIAgent][THA] Reel Creator: 「Order Issues」 tab means sorting problems",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Thai order tab reads 「ปัญหาคำสั่งซื้อ」 (purchase-order problems), on one line",
+      "note": "Per RD's wording, the shorter form of the expected text.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0157_THA_feedback.png",
+        "screenshots/17.0.0.2612151_DRA262612P0157_THA_order_tab.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0159",
+      "title": "PDR-A 17.0.0 - [AIAgent][ESM] Reel Creator: Send Feedback 「1. AI Feature Name」 is in English",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Spanish (Mexico) field 1 reads 「1. Nombre de la función de IA*」 with a red 「*」; the notice and consent line use tú",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0159_ESM_notice_feedback_leave.png",
+        "screenshots/17.0.0.2612151_DRA262612P0159_ESM_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0160",
+      "title": "PDR-A 17.0.0 - [AIAgent][ARA] Reel Creator: leave dialog 「لا يوجد」 and 「٧ يومًا」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Arabic leave dialog button reads 「لا」 and the My Credits line 「خلال ٧ أيام」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0160_ARA_leave.png",
+        "screenshots/17.0.0.2612151_DRA262612P0160_ARA_leave_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0160_ARA_credits_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0161",
+      "title": "PDR-A 17.0.0 - [AIAgent][VIT] Reel Creator: Send Feedback consent line is in English",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Vietnamese consent line is translated; the leave dialog reads 「Không」 and the Add Media tab 「Tất cả」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0161_VIT_feedback.png",
+        "screenshots/17.0.0.2612151_DRA262612P0161_VIT_leave_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0161_VIT_addmedia_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0162",
+      "title": "PDR-A 17.0.0 - [AIAgent][PLK] Reel Creator: leave dialog 「Czy na pewno chcesz opuścić?」 is incomplete",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Polish leave dialog reads 「Czy na pewno chcesz wyjść?」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0162_PLK_leave.png",
+        "screenshots/17.0.0.2612151_DRA262612P0162_PLK_leave_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0163",
+      "title": "PDR-A 17.0.0 - [AIAgent][TRK] Reel Creator: leave dialog No reads 「Medya yok」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Turkish leave dialog No button reads 「Hayır」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0163_TRK_leave.png",
+        "screenshots/17.0.0.2612151_DRA262612P0163_TRK_leave_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0164",
+      "title": "PDR-A 17.0.0 - [AIAgent][DAN] Reel Creator: English title case on the failed-task dialog and template names",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "the failed-task dialog was not reached",
+      "note": "The 「Prøv andet indhold」 dialog was not reachable: it needs a task rejected by content moderation; every failed task on the test account opens the Need-help dialog instead. Per RD's note, the template names come from the CMS and need a separate ticket to PM.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0164_DAN_failed_dialog.png",
+        "screenshots/17.0.0.2612151_DRA262612P0164_DAN_tplpreview.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0165",
+      "title": "PDR-A 17.0.0 - [AIAgent][NOR] Reel Creator: English title case on the failed-task dialog and template names",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "the failed-task dialog was not reached",
+      "note": "The 「Prøv annet innhold」 dialog was not reachable: it needs a task rejected by content moderation; every failed task on the test account opens the Need-help dialog instead. Per RD's note, the template names come from the CMS and need a separate ticket to PM.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0165_NOR_failed_dialog.png",
+        "screenshots/17.0.0.2612151_DRA262612P0165_NOR_tplpreview.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0166",
+      "title": "PDR-A 17.0.0 - [AIAgent][UKR] Reel Creator: feature name differs between screens",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Ukrainian uses one name, 「Творець роликів」, on the Launcher, the 「?」 sheet, Recent Task and Send Feedback",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0166_UKR_launcher.png",
+        "screenshots/17.0.0.2612151_DRA262612P0166_UKR_sheet.png",
+        "screenshots/17.0.0.2612151_DRA262612P0166_UKR_recenttask.png",
+        "screenshots/17.0.0.2612151_DRA262612P0166_UKR_feedback.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0167",
+      "title": "PDR-A 17.0.0 - [AIAgent][CHS] IAP page: badge 「熱門」 is traditional Chinese",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Simplified Chinese badge reads 「热门」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0167_CHS_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0167_CHS_badge_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0168",
+      "title": "PDR-A 17.0.0 - [AIAgent][DEU] IAP page: subtitle 「Unbegrenze Assets」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the German subtitle reads 「Unbegrenzte Assets」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0168_DEU_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0168_DEU_subtitle_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0169",
+      "title": "PDR-A 17.0.0 - [AIAgent][ITA] IAP page: subtitle article and capitals",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Italian subtitle reads 「Senza Filigrana. Risorse Illimitate. Senza Pubblicità. 50% di sconto su tutti i pacchetti di crediti.」",
+      "note": "Per RD's note, the Title Case is kept by the Italian linguist's rule for short labels.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0169_ITA_pro_page.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0170",
+      "title": "PDR-A 17.0.0 - [AIAgent][NLD] IAP page: badge 「59% UIT」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Dutch badge reads 「59% KORTING」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0170_NLD_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0170-christmas_NLD_pro_page.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0171",
+      "title": "PDR-A 17.0.0 - [AIAgent][HIN] IAP page: subtitle 「असीमित गुण」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Hindi subtitle reads 「असीमित एसेट्स」 on the regular and Christmas IAP pages",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0171_HIN_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0171-regular_HIN_subtitle_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0172",
+      "title": "PDR-A 17.0.0 - [AIAgent][ESM] IAP page: 「59% DESACTIVADO」 and 「Video Mejorar」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Spanish (Mexico) badge reads 「59% DE DESCUENTO」 and the tile 「Mejora de video」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0172_ESM_pro_page_regular.png",
+        "screenshots/17.0.0.2612151_DRA262612P0172_ESM_badge_and_legal_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0173",
+      "title": "PDR-A 17.0.0 - [AIAgent][ARA] IAP page: badge 「59% إيقاف」",
+      "creator": "ETHAN_HSU",
+      "result": "Fail",
+      "summary": "badge word fixed (「خصم」), but the number comes first: 「59%」 above 「خصم」",
+      "observed": "The wrong word 「إيقاف」 is fixed, but the badge shows 「59%」 above 「خصم」: the number comes before the word.",
+      "expected": "The badge reads 「خصم 59%」, with the word before the number.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0173_ARA_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0173_ARA_badge_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0173-christmas_ARA_badge_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0174",
+      "title": "PDR-A 17.0.0 - [AIAgent][VIT] IAP page: 「59% TẮT」 and three tiles",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Vietnamese badge reads 「GIẢM 59%」; tiles read 「Không dấu chìm」, 「Cải thiện video」 and 「Xuất 4K」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0174_VIT_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0174_VIT_tiles_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0174_VIT_tiles4k_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0174-christmas_VIT_badge_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0175",
+      "title": "PDR-A 17.0.0 - [AIAgent][PLK] IAP page: benefit tiles grammar",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Polish tiles read 「Brak znaku wodnego」, 「100 kredytów miesięcznie」 and 「Ulepszanie wideo」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0175_PLK_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0175_PLK_tiles_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0176",
+      "title": "PDR-A 17.0.0 - [AIAgent][TRK] IAP page: 「59% KAPALI」 and 「Video İyileştir」",
+      "creator": "ETHAN_HSU",
+      "result": "Fail",
+      "summary": "badge word and tile fixed (「İNDİRİM」, 「Video İyileştirme」), but the badge number reads 「59%」, not 「%59」",
+      "observed": "The wrong word 「KAPALI」 and the tile 「Video İyileştirme」 are fixed, but the badge reads 「59% İNDİRİM」: the percent sign is after the number.",
+      "expected": "The badge reads 「%59 İNDİRİM」, with the percent sign before the number.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0176_TRK_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0176_TRK_badge_tiles_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0176-christmas_TRK_badge_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0177",
+      "title": "PDR-A 17.0.0 - [AIAgent][SVE] IAP page: subtitle case and 「Video förbättra」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "each Swedish subtitle sentence starts with a capital, and the tile reads 「Videoförbättring」 as one word",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0177_SVE_subtitle_tiles_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0177-christmas_SVE_pro_page.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0178",
+      "title": "PDR-A 17.0.0 - [AIAgent][DAN] IAP page: tiles 「Ingen Vandmærke」, 「Video forbedring」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Danish tiles read 「Ingen vandmærke」, 「100 kreditter om måneden」 and 「Videoforbedring」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0178_DAN_tiles_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0178-christmas_DAN_pro_page.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0179",
+      "title": "PDR-A 17.0.0 - [AIAgent][NOR] IAP page: badge 「59% AV」 and 「Video forbedre」",
+      "creator": "ETHAN_HSU",
+      "result": "Fail",
+      "summary": "badge word and tiles fixed (「RABATT」, 「Videoforbedring」), but the badge number reads 「59%」 with no space",
+      "observed": "The wrong word 「AV」 and both tiles are fixed, but the badge reads 「59% RABATT」: there is no space before the percent sign.",
+      "expected": "The badge reads 「59 % RABATT」, with a space before the percent sign.",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0179_NOR_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0179_NOR_badge_tiles_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0179-christmas_NOR_pro_page.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0180",
+      "title": "PDR-A 17.0.0 - [AIAgent][UKR] IAP page: tiles 「100 Місячні кредити」, 「Покращення Відео」",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Ukrainian tiles read 「100 кредитів щомісяця」 and 「Покращення відео」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0180_UKR_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0180_UKR_tiles_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0181",
+      "title": "PDR-A 17.0.0 - [AIAgent][JPN] IAP page: footer link 「プライバシー ポリシー」 breaks mid-word",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Japanese footer link 「プライバシー ポリシー」 is whole on one line, on the regular and Christmas IAP pages",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0181_JPN_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0181_JPN_footer_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0181-regular_JPN_footer_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0182",
+      "title": "PDR-A 17.0.0 - [AIAgent][DEU] IAP page: footer link 「Nutzungsbedingungen」 breaks mid-word",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "German footer link 「Nutzungsbedingungen」 is whole on one line",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0182_DEU_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0182_DEU_footer_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0183",
+      "title": "PDR-A 17.0.0 - [AIAgent][RUS] IAP page: footer link 「Политика конфиденциальности」 breaks mid-word",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Russian footer link wraps only between 「Политика」 and 「конфиденциальности」",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0183_RUS_pro_page.png",
+        "screenshots/17.0.0.2612151_DRA262612P0183_RUS_footer_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0185",
+      "title": "PDR-A 17.0.0 - [AIAgent][NOR] IAP page: footer link 「Personvernerklæring」 breaks mid-word",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Norwegian footer link 「Personvernerklæring」 is whole on one line, on the regular and Christmas IAP pages",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0185_NOR_footer_crop.png",
+        "screenshots/17.0.0.2612151_DRA262612P0185-christmas_NOR_footer_crop.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0191",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Editor: Time reads past the project end (00:07/00:05) after a Reel Creator reel",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "after a Reel Creator reel the editor is back at 00:00/00:05; play stops at 00:05/00:05 and scrubbing works",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0191_editor_before.png",
+        "screenshots/17.0.0.2612151_DRA262612P0191_editor_after.png",
+        "screenshots/17.0.0.2612151_DRA262612P0191_play_to_end.png",
+        "screenshots/17.0.0.2612151_DRA262612P0191_scrub.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0217",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Opening the Micro Cinema completion notification drops back to Launcher",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the completion notification opens the result, also while its download is still running; with no network it returns to Recent Task with an error toast",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0217_race_sequence.png",
+        "screenshots/17.0.0.2612151_DRA262612P0217_notif_result.png",
+        "screenshots/17.0.0.2612151_DRA262612P0217_offline_view_error_toast.png"
+      ],
+      "logs": [
+        "17.0.0.2612151_DRA262612P0217_log.txt"
+      ]
+    },
+    {
+      "bug": "DRA262612P0218",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: First View of a completed Travel Recap closes during loading",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "「View」 tapped 1 s after completion shows the loading spinner, then the reel; the page stays open",
+      "images": [
+        "screenshots/17.0.0.2612151_DRA262612P0218_race_sequence.png",
+        "screenshots/17.0.0.2612151_DRA262612P0218_race_result_opened.png",
+        "screenshots/17.0.0.2612151_DRA262612P0218_view_after_download.png"
+      ],
+      "logs": [
+        "17.0.0.2612151_DRA262612P0218_log.txt"
+      ]
+    }
+  ],
+  "uploaded": {
+    "DRA262611P0403": [
+      "17.0.0.2612151_DRA262611P0403_my_artwork.png",
+      "17.0.0.2612151_DRA262611P0403_recent_weight_compare.png"
+    ],
+    "DRA262612P0146": [
+      "17.0.0.2612151_DRA262612P0146_ARA_feedback.png",
+      "17.0.0.2612151_DRA262612P0146_TRK_feedback.png"
+    ],
+    "DRA262612P0147": [
+      "17.0.0.2612151_DRA262612P0147_PLK_SVE_DAN_NOR_feedback.png",
+      "17.0.0.2612151_DRA262612P0147_UKR_FAR_HEB_feedback.png"
+    ],
+    "DRA262612P0149": [
+      "17.0.0.2612151_DRA262612P0149_ESP_recenttask.png",
+      "17.0.0.2612151_DRA262612P0149_ESP_feedback.png",
+      "17.0.0.2612151_DRA262612P0149_ESP_leave.png"
+    ],
+    "DRA262612P0150": [
+      "17.0.0.2612151_DRA262612P0150_KOR_launcher.png",
+      "17.0.0.2612151_DRA262612P0150_KOR_aimagic.png",
+      "17.0.0.2612151_DRA262612P0150_KOR_sheet.png",
+      "17.0.0.2612151_DRA262612P0150_KOR_recenttask.png"
+    ],
+    "DRA262612P0152": [
+      "17.0.0.2612151_DRA262612P0152_FRA_sheet_crop.png",
+      "17.0.0.2612151_DRA262612P0152_FRA_buymore.png",
+      "17.0.0.2612151_DRA262612P0152_FRA_feedback.png"
+    ],
+    "DRA262612P0153": [
+      "17.0.0.2612151_DRA262612P0153_ITA_launcher.png",
+      "17.0.0.2612151_DRA262612P0153_ITA_sheet.png",
+      "17.0.0.2612151_DRA262612P0153_ITA_recenttask.png"
+    ],
+    "DRA262612P0154": [
+      "17.0.0.2612151_DRA262612P0154_RUS_recenttask.png",
+      "17.0.0.2612151_DRA262612P0154_RUS_feedback.png",
+      "17.0.0.2612151_DRA262612P0154_RUS_template1.png"
+    ],
+    "DRA262612P0156": [
+      "17.0.0.2612151_DRA262612P0156_IND_feedback.png"
+    ],
+    "DRA262612P0157": [
+      "17.0.0.2612151_DRA262612P0157_THA_feedback.png",
+      "17.0.0.2612151_DRA262612P0157_THA_order_tab.png"
+    ],
+    "DRA262612P0159": [
+      "17.0.0.2612151_DRA262612P0159_ESM_notice_feedback_leave.png",
+      "17.0.0.2612151_DRA262612P0159_ESM_feedback.png"
+    ],
+    "DRA262612P0160": [
+      "17.0.0.2612151_DRA262612P0160_ARA_leave.png",
+      "17.0.0.2612151_DRA262612P0160_ARA_leave_crop.png",
+      "17.0.0.2612151_DRA262612P0160_ARA_credits_crop.png"
+    ],
+    "DRA262612P0161": [
+      "17.0.0.2612151_DRA262612P0161_VIT_feedback.png",
+      "17.0.0.2612151_DRA262612P0161_VIT_leave_crop.png",
+      "17.0.0.2612151_DRA262612P0161_VIT_addmedia_crop.png"
+    ],
+    "DRA262612P0162": [
+      "17.0.0.2612151_DRA262612P0162_PLK_leave.png",
+      "17.0.0.2612151_DRA262612P0162_PLK_leave_crop.png"
+    ],
+    "DRA262612P0163": [
+      "17.0.0.2612151_DRA262612P0163_TRK_leave.png",
+      "17.0.0.2612151_DRA262612P0163_TRK_leave_crop.png"
+    ],
+    "DRA262612P0166": [
+      "17.0.0.2612151_DRA262612P0166_UKR_launcher.png",
+      "17.0.0.2612151_DRA262612P0166_UKR_sheet.png",
+      "17.0.0.2612151_DRA262612P0166_UKR_recenttask.png",
+      "17.0.0.2612151_DRA262612P0166_UKR_feedback.png"
+    ],
+    "DRA262612P0167": [
+      "17.0.0.2612151_DRA262612P0167_CHS_pro_page.png",
+      "17.0.0.2612151_DRA262612P0167_CHS_badge_crop.png"
+    ],
+    "DRA262612P0168": [
+      "17.0.0.2612151_DRA262612P0168_DEU_pro_page.png",
+      "17.0.0.2612151_DRA262612P0168_DEU_subtitle_crop.png"
+    ],
+    "DRA262612P0169": [
+      "17.0.0.2612151_DRA262612P0169_ITA_pro_page.png"
+    ],
+    "DRA262612P0170": [
+      "17.0.0.2612151_DRA262612P0170_NLD_pro_page.png",
+      "17.0.0.2612151_DRA262612P0170-christmas_NLD_pro_page.png"
+    ],
+    "DRA262612P0171": [
+      "17.0.0.2612151_DRA262612P0171_HIN_pro_page.png",
+      "17.0.0.2612151_DRA262612P0171-regular_HIN_subtitle_crop.png"
+    ],
+    "DRA262612P0172": [
+      "17.0.0.2612151_DRA262612P0172_ESM_pro_page_regular.png",
+      "17.0.0.2612151_DRA262612P0172_ESM_badge_and_legal_crop.png"
+    ],
+    "DRA262612P0173": [
+      "17.0.0.2612151_DRA262612P0173_ARA_pro_page.png",
+      "17.0.0.2612151_DRA262612P0173_ARA_badge_crop.png",
+      "17.0.0.2612151_DRA262612P0173-christmas_ARA_badge_crop.png"
+    ],
+    "DRA262612P0174": [
+      "17.0.0.2612151_DRA262612P0174_VIT_pro_page.png",
+      "17.0.0.2612151_DRA262612P0174_VIT_tiles_crop.png",
+      "17.0.0.2612151_DRA262612P0174_VIT_tiles4k_crop.png",
+      "17.0.0.2612151_DRA262612P0174-christmas_VIT_badge_crop.png"
+    ],
+    "DRA262612P0175": [
+      "17.0.0.2612151_DRA262612P0175_PLK_pro_page.png",
+      "17.0.0.2612151_DRA262612P0175_PLK_tiles_crop.png"
+    ],
+    "DRA262612P0176": [
+      "17.0.0.2612151_DRA262612P0176_TRK_pro_page.png",
+      "17.0.0.2612151_DRA262612P0176_TRK_badge_tiles_crop.png",
+      "17.0.0.2612151_DRA262612P0176-christmas_TRK_badge_crop.png"
+    ],
+    "DRA262612P0177": [
+      "17.0.0.2612151_DRA262612P0177_SVE_subtitle_tiles_crop.png",
+      "17.0.0.2612151_DRA262612P0177-christmas_SVE_pro_page.png"
+    ],
+    "DRA262612P0178": [
+      "17.0.0.2612151_DRA262612P0178_DAN_tiles_crop.png",
+      "17.0.0.2612151_DRA262612P0178-christmas_DAN_pro_page.png"
+    ],
+    "DRA262612P0179": [
+      "17.0.0.2612151_DRA262612P0179_NOR_pro_page.png",
+      "17.0.0.2612151_DRA262612P0179_NOR_badge_tiles_crop.png",
+      "17.0.0.2612151_DRA262612P0179-christmas_NOR_pro_page.png"
+    ],
+    "DRA262612P0180": [
+      "17.0.0.2612151_DRA262612P0180_UKR_pro_page.png",
+      "17.0.0.2612151_DRA262612P0180_UKR_tiles_crop.png"
+    ],
+    "DRA262612P0181": [
+      "17.0.0.2612151_DRA262612P0181_JPN_pro_page.png",
+      "17.0.0.2612151_DRA262612P0181_JPN_footer_crop.png",
+      "17.0.0.2612151_DRA262612P0181-regular_JPN_footer_crop.png"
+    ],
+    "DRA262612P0182": [
+      "17.0.0.2612151_DRA262612P0182_DEU_pro_page.png",
+      "17.0.0.2612151_DRA262612P0182_DEU_footer_crop.png"
+    ],
+    "DRA262612P0183": [
+      "17.0.0.2612151_DRA262612P0183_RUS_pro_page.png",
+      "17.0.0.2612151_DRA262612P0183_RUS_footer_crop.png"
+    ],
+    "DRA262612P0185": [
+      "17.0.0.2612151_DRA262612P0185_NOR_footer_crop.png",
+      "17.0.0.2612151_DRA262612P0185-christmas_NOR_footer_crop.png"
+    ],
+    "DRA262612P0191": [
+      "17.0.0.2612151_DRA262612P0191_editor_before.png",
+      "17.0.0.2612151_DRA262612P0191_editor_after.png",
+      "17.0.0.2612151_DRA262612P0191_play_to_end.png",
+      "17.0.0.2612151_DRA262612P0191_scrub.png"
+    ],
+    "DRA262612P0217": [
+      "17.0.0.2612151_DRA262612P0217_race_sequence.png",
+      "17.0.0.2612151_DRA262612P0217_notif_result.png",
+      "17.0.0.2612151_DRA262612P0217_offline_view_error_toast.png",
+      "17.0.0.2612151_DRA262612P0217_log.txt"
+    ],
+    "DRA262612P0218": [
+      "17.0.0.2612151_DRA262612P0218_race_sequence.png",
+      "17.0.0.2612151_DRA262612P0218_race_result_opened.png",
+      "17.0.0.2612151_DRA262612P0218_view_after_download.png",
+      "17.0.0.2612151_DRA262612P0218_log.txt"
+    ]
+  }
+}

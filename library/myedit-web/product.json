@@ -1,0 +1,21 @@
+{
+  "name": "MyEdit Web",
+  "cs": {
+    "_note": "Customer support on the Dashboard's Released versions tab (user, 2026-12-21). MyEdit has no table, roadmap or eCL product here yet: this file exists for its support report and suggestion sheet. The report counts every environment together (web on PC and Mac, the mobile apps), so it covers all four platforms and is shown as combined on each.",
+    "reports": [
+      {
+        "id": "desktop-weekly",
+        "subject": "PDR365, PHD365 & MyEdit Product Summary",
+        "platforms": ["pc", "mac", "android", "ios"],
+        "scope": { "en": "all environments", "zh": "所有環境" },
+        "unit": "inquiries"
+      }
+    ],
+    "suggestions": {
+      "sheet_id": "1isB7e19sWB3rjwi3cdm3S5KaXG2eRCRmddRo53IG5xA",
+      "gid": "368169857",
+      "platforms": ["pc", "mac", "android", "ios"],
+      "url": "https://docs.google.com/spreadsheets/d/1isB7e19sWB3rjwi3cdm3S5KaXG2eRCRmddRo53IG5xA/edit?gid=368169857"
+    }
+  }
+}

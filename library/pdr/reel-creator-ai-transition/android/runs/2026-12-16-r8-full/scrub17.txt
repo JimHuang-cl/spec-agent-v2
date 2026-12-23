@@ -1,0 +1,338 @@
+2.312s 110px change after 117ms
+2.408s 156px change after 21ms
+2.532s 198px change after 41ms
+2.656s 242px change after 58ms
+2.789s 286px change after 13ms
+2.946s 330px change after 215ms
+3.047s 374px change after 114ms
+3.171s 418px change after 108ms
+3.330s 460px change after 84ms
+3.454s 504px change after 32ms
+3.592s 548px change after 20ms
+3.711s 592px change after 101ms
+3.841s 636px change after 130ms
+3.980s 680px change after 132ms
+4.112s 724px change after 0ms
+4.220s 766px change after 79ms
+4.345s 810px change after 92ms
+4.471s 776px change after 191ms
+4.605s 744px change after 57ms
+4.754s 710px change after 16ms
+4.885s 676px change after 169ms
+5.009s 642px change after 45ms
+5.136s 608px change after 26ms
+5.253s 576px change after 91ms
+5.370s 540px change after 133ms
+5.522s 506px change after 47ms
+5.633s 474px change after 106ms
+5.779s 440px change after 49ms
+5.897s 406px change after 106ms
+6.047s 372px change after 94ms
+6.187s 338px change after 201ms
+6.312s 306px change after 75ms
+6.478s 270px change after 143ms
+6.622s 0px change after 0ms
+Reference width 2 1078
+2.312s bar 110 nearest 86 delta 24 mean RGB error 0.1
+2.322s bar 110 nearest 86 delta 24 mean RGB error 0.1
+2.339s bar 110 nearest 86 delta 24 mean RGB error 0.1
+2.353s bar 110 nearest 86 delta 24 mean RGB error 0.1
+2.361s bar 110 nearest 86 delta 24 mean RGB error 0.1
+2.371s bar 110 nearest 86 delta 24 mean RGB error 0.1
+2.387s bar 110 nearest 86 delta 24 mean RGB error 0.2
+2.408s bar 156 nearest 86 delta 70 mean RGB error 0.2
+2.413s bar 156 nearest 86 delta 70 mean RGB error 0.2
+2.429s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.445s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.464s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.474s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.488s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.496s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.505s bar 156 nearest 156 delta 0 mean RGB error 0.5
+2.532s bar 198 nearest 168 delta 30 mean RGB error 0.5
+2.541s bar 198 nearest 168 delta 30 mean RGB error 0.5
+2.553s bar 198 nearest 168 delta 30 mean RGB error 0.2
+2.568s bar 198 nearest 168 delta 30 mean RGB error 0.2
+2.574s bar 198 nearest 168 delta 30 mean RGB error 0.2
+2.580s bar 198 nearest 168 delta 30 mean RGB error 0.2
+2.613s bar 198 nearest 168 delta 30 mean RGB error 0.2
+2.622s bar 198 nearest 168 delta 30 mean RGB error 0.2
+2.656s bar 242 nearest 168 delta 74 mean RGB error 0.2
+2.662s bar 242 nearest 168 delta 74 mean RGB error 0.2
+2.673s bar 242 nearest 168 delta 74 mean RGB error 0.2
+2.682s bar 242 nearest 168 delta 74 mean RGB error 0.2
+2.687s bar 242 nearest 168 delta 74 mean RGB error 0.2
+2.714s bar 242 nearest 212 delta 30 mean RGB error 0.3
+2.723s bar 242 nearest 212 delta 30 mean RGB error 0.2
+2.729s bar 242 nearest 212 delta 30 mean RGB error 0.2
+2.745s bar 242 nearest 212 delta 30 mean RGB error 0.2
+2.757s bar 242 nearest 212 delta 30 mean RGB error 0.2
+2.767s bar 242 nearest 212 delta 30 mean RGB error 0.2
+2.779s bar 242 nearest 212 delta 30 mean RGB error 0.2
+2.789s bar 286 nearest 212 delta 74 mean RGB error 0.2
+2.803s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.812s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.838s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.847s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.859s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.875s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.880s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.887s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.899s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.911s bar 286 nearest 256 delta 30 mean RGB error 0.2
+2.938s bar 286 nearest 284 delta 2 mean RGB error 0.5
+2.946s bar 330 nearest 296 delta 34 mean RGB error 0.5
+2.954s bar 330 nearest 296 delta 34 mean RGB error 0.5
+2.971s bar 330 nearest 296 delta 34 mean RGB error 0.5
+2.988s bar 330 nearest 296 delta 34 mean RGB error 0.5
+2.997s bar 330 nearest 296 delta 34 mean RGB error 0.5
+3.007s bar 330 nearest 296 delta 34 mean RGB error 0.5
+3.025s bar 330 nearest 296 delta 34 mean RGB error 0.5
+3.037s bar 330 nearest 296 delta 34 mean RGB error 0.5
+3.047s bar 374 nearest 296 delta 78 mean RGB error 0.5
+3.062s bar 374 nearest 296 delta 78 mean RGB error 0.4
+3.105s bar 374 nearest 296 delta 78 mean RGB error 0.3
+3.110s bar 374 nearest 296 delta 78 mean RGB error 0.3
+3.114s bar 374 nearest 296 delta 78 mean RGB error 0.3
+3.122s bar 374 nearest 296 delta 78 mean RGB error 0.3
+3.146s bar 374 nearest 296 delta 78 mean RGB error 0.3
+3.161s bar 374 nearest 338 delta 36 mean RGB error 0.3
+3.171s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.178s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.197s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.205s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.227s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.235s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.241s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.247s bar 418 nearest 338 delta 80 mean RGB error 0.3
+3.279s bar 418 nearest 382 delta 36 mean RGB error 0.3
+3.288s bar 418 nearest 382 delta 36 mean RGB error 0.2
+3.314s bar 418 nearest 382 delta 36 mean RGB error 0.3
+3.330s bar 460 nearest 382 delta 78 mean RGB error 0.2
+3.340s bar 460 nearest 382 delta 78 mean RGB error 0.2
+3.359s bar 460 nearest 382 delta 78 mean RGB error 0.3
+3.365s bar 460 nearest 382 delta 78 mean RGB error 0.3
+3.396s bar 460 nearest 382 delta 78 mean RGB error 0.3
+3.414s bar 460 nearest 420 delta 40 mean RGB error 0.3
+3.420s bar 460 nearest 420 delta 40 mean RGB error 0.3
+3.445s bar 460 nearest 420 delta 40 mean RGB error 0.3
+3.454s bar 504 nearest 420 delta 84 mean RGB error 0.3
+3.463s bar 504 nearest 420 delta 84 mean RGB error 0.3
+3.487s bar 504 nearest 464 delta 40 mean RGB error 0.4
+3.504s bar 504 nearest 464 delta 40 mean RGB error 0.4
+3.514s bar 504 nearest 464 delta 40 mean RGB error 0.5
+3.520s bar 504 nearest 464 delta 40 mean RGB error 0.4
+3.545s bar 504 nearest 464 delta 40 mean RGB error 0.4
+3.557s bar 504 nearest 464 delta 40 mean RGB error 0.4
+3.564s bar 504 nearest 464 delta 40 mean RGB error 0.4
+3.584s bar 504 nearest 464 delta 40 mean RGB error 0.3
+3.592s bar 548 nearest 464 delta 84 mean RGB error 0.4
+3.604s bar 548 nearest 464 delta 84 mean RGB error 0.4
+3.611s bar 548 nearest 508 delta 40 mean RGB error 0.5
+3.622s bar 548 nearest 508 delta 40 mean RGB error 0.4
+3.629s bar 548 nearest 508 delta 40 mean RGB error 0.4
+3.655s bar 548 nearest 508 delta 40 mean RGB error 0.4
+3.667s bar 548 nearest 508 delta 40 mean RGB error 0.4
+3.675s bar 548 nearest 508 delta 40 mean RGB error 0.4
+3.700s bar 548 nearest 548 delta 0 mean RGB error 0.2
+3.711s bar 592 nearest 564 delta 28 mean RGB error 0.2
+3.737s bar 592 nearest 564 delta 28 mean RGB error 0.2
+3.747s bar 592 nearest 564 delta 28 mean RGB error 0.1
+3.756s bar 592 nearest 564 delta 28 mean RGB error 0.1
+3.770s bar 592 nearest 564 delta 28 mean RGB error 0.1
+3.796s bar 592 nearest 564 delta 28 mean RGB error 0.1
+3.812s bar 592 nearest 590 delta 2 mean RGB error 0.3
+3.821s bar 592 nearest 590 delta 2 mean RGB error 0.3
+3.835s bar 592 nearest 590 delta 2 mean RGB error 0.2
+3.841s bar 636 nearest 612 delta 24 mean RGB error 0.2
+3.848s bar 636 nearest 612 delta 24 mean RGB error 0.2
+3.881s bar 636 nearest 612 delta 24 mean RGB error 0.2
+3.887s bar 636 nearest 612 delta 24 mean RGB error 0.2
+3.923s bar 636 nearest 612 delta 24 mean RGB error 0.3
+3.931s bar 636 nearest 612 delta 24 mean RGB error 0.3
+3.946s bar 636 nearest 612 delta 24 mean RGB error 0.3
+3.954s bar 636 nearest 612 delta 24 mean RGB error 0.3
+3.970s bar 636 nearest 634 delta 2 mean RGB error 0.2
+3.980s bar 680 nearest 662 delta 18 mean RGB error 0.2
+3.997s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.005s bar 680 nearest 662 delta 18 mean RGB error 0.3
+4.020s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.044s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.048s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.067s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.073s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.081s bar 680 nearest 662 delta 18 mean RGB error 0.2
+4.112s bar 724 nearest 700 delta 24 mean RGB error 0.3
+4.120s bar 724 nearest 700 delta 24 mean RGB error 0.3
+4.156s bar 724 nearest 700 delta 24 mean RGB error 0.3
+4.163s bar 724 nearest 700 delta 24 mean RGB error 0.3
+4.175s bar 724 nearest 700 delta 24 mean RGB error 0.3
+4.194s bar 724 nearest 722 delta 2 mean RGB error 0.6
+4.203s bar 724 nearest 722 delta 2 mean RGB error 0.6
+4.220s bar 766 nearest 748 delta 18 mean RGB error 0.6
+4.228s bar 766 nearest 748 delta 18 mean RGB error 0.6
+4.245s bar 766 nearest 748 delta 18 mean RGB error 0.6
+4.272s bar 766 nearest 748 delta 18 mean RGB error 0.6
+4.283s bar 766 nearest 748 delta 18 mean RGB error 0.6
+4.299s bar 766 nearest 764 delta 2 mean RGB error 0.6
+4.305s bar 766 nearest 764 delta 2 mean RGB error 0.5
+4.320s bar 766 nearest 764 delta 2 mean RGB error 0.4
+4.328s bar 766 nearest 764 delta 2 mean RGB error 0.4
+4.345s bar 810 nearest 792 delta 18 mean RGB error 0.4
+4.376s bar 810 nearest 792 delta 18 mean RGB error 0.4
+4.386s bar 810 nearest 792 delta 18 mean RGB error 0.4
+4.392s bar 810 nearest 792 delta 18 mean RGB error 0.4
+4.399s bar 810 nearest 792 delta 18 mean RGB error 0.3
+4.421s bar 810 nearest 792 delta 18 mean RGB error 0.3
+4.437s bar 810 nearest 808 delta 2 mean RGB error 0.2
+4.446s bar 810 nearest 808 delta 2 mean RGB error 0.3
+4.454s bar 810 nearest 808 delta 2 mean RGB error 0.2
+4.471s bar 776 nearest 792 delta 16 mean RGB error 0.2
+4.486s bar 776 nearest 792 delta 16 mean RGB error 0.2
+4.499s bar 776 nearest 792 delta 16 mean RGB error 0.2
+4.505s bar 776 nearest 792 delta 16 mean RGB error 0.2
+4.520s bar 776 nearest 792 delta 16 mean RGB error 0.2
+4.547s bar 776 nearest 792 delta 16 mean RGB error 0.1
+4.555s bar 776 nearest 792 delta 16 mean RGB error 0.1
+4.563s bar 776 nearest 792 delta 16 mean RGB error 0.1
+4.573s bar 776 nearest 792 delta 16 mean RGB error 0.1
+4.605s bar 744 nearest 792 delta 48 mean RGB error 0.2
+4.613s bar 744 nearest 792 delta 48 mean RGB error 0.1
+4.621s bar 744 nearest 792 delta 48 mean RGB error 0.1
+4.662s bar 744 nearest 748 delta 4 mean RGB error 0.1
+4.672s bar 744 nearest 748 delta 4 mean RGB error 0.1
+4.679s bar 744 nearest 748 delta 4 mean RGB error 0.1
+4.698s bar 744 nearest 748 delta 4 mean RGB error 0.2
+4.703s bar 744 nearest 748 delta 4 mean RGB error 0.2
+4.713s bar 744 nearest 748 delta 4 mean RGB error 0.1
+4.738s bar 744 nearest 748 delta 4 mean RGB error 0.1
+4.754s bar 710 nearest 748 delta 38 mean RGB error 0.1
+4.770s bar 710 nearest 710 delta 0 mean RGB error 0.2
+4.790s bar 710 nearest 710 delta 0 mean RGB error 0.2
+4.799s bar 710 nearest 710 delta 0 mean RGB error 0.2
+4.805s bar 710 nearest 710 delta 0 mean RGB error 0.2
+4.812s bar 710 nearest 710 delta 0 mean RGB error 0.2
+4.822s bar 710 nearest 710 delta 0 mean RGB error 0.1
+4.848s bar 710 nearest 710 delta 0 mean RGB error 0.1
+4.854s bar 710 nearest 710 delta 0 mean RGB error 0.1
+4.863s bar 710 nearest 710 delta 0 mean RGB error 0.2
+4.885s bar 676 nearest 704 delta 28 mean RGB error 0.1
+4.903s bar 676 nearest 704 delta 28 mean RGB error 0.2
+4.915s bar 676 nearest 704 delta 28 mean RGB error 0.2
+4.930s bar 676 nearest 704 delta 28 mean RGB error 0.1
+4.942s bar 676 nearest 704 delta 28 mean RGB error 0.1
+4.954s bar 676 nearest 704 delta 28 mean RGB error 0.1
+4.967s bar 676 nearest 704 delta 28 mean RGB error 0.1
+4.978s bar 676 nearest 704 delta 28 mean RGB error 0.1
+5.009s bar 642 nearest 704 delta 62 mean RGB error 0.1
+5.015s bar 642 nearest 704 delta 62 mean RGB error 0.1
+5.030s bar 642 nearest 704 delta 62 mean RGB error 0.1
+5.054s bar 642 nearest 682 delta 40 mean RGB error 0.2
+5.065s bar 642 nearest 682 delta 40 mean RGB error 0.1
+5.070s bar 642 nearest 682 delta 40 mean RGB error 0.1
+5.096s bar 642 nearest 682 delta 40 mean RGB error 0.2
+5.105s bar 642 nearest 682 delta 40 mean RGB error 0.2
+5.122s bar 642 nearest 682 delta 40 mean RGB error 0.2
+5.136s bar 608 nearest 682 delta 74 mean RGB error 0.2
+5.161s bar 608 nearest 624 delta 16 mean RGB error 0.2
+5.170s bar 608 nearest 624 delta 16 mean RGB error 0.2
+5.194s bar 608 nearest 624 delta 16 mean RGB error 0.2
+5.208s bar 608 nearest 624 delta 16 mean RGB error 0.2
+5.222s bar 608 nearest 624 delta 16 mean RGB error 0.2
+5.236s bar 608 nearest 624 delta 16 mean RGB error 0.2
+5.253s bar 576 nearest 624 delta 48 mean RGB error 0.2
+5.280s bar 576 nearest 624 delta 48 mean RGB error 0.2
+5.289s bar 576 nearest 624 delta 48 mean RGB error 0.2
+5.297s bar 576 nearest 624 delta 48 mean RGB error 0.2
+5.344s bar 576 nearest 580 delta 4 mean RGB error 0.2
+5.353s bar 576 nearest 580 delta 4 mean RGB error 0.3
+5.370s bar 540 nearest 580 delta 40 mean RGB error 0.3
+5.382s bar 540 nearest 580 delta 40 mean RGB error 0.3
+5.388s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.408s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.419s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.425s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.430s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.463s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.471s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.480s bar 540 nearest 580 delta 40 mean RGB error 0.2
+5.503s bar 540 nearest 548 delta 8 mean RGB error 0.2
+5.522s bar 506 nearest 548 delta 42 mean RGB error 0.2
+5.528s bar 506 nearest 548 delta 42 mean RGB error 0.2
+5.536s bar 506 nearest 548 delta 42 mean RGB error 0.2
+5.569s bar 506 nearest 536 delta 30 mean RGB error 0.4
+5.578s bar 506 nearest 536 delta 30 mean RGB error 0.3
+5.587s bar 506 nearest 536 delta 30 mean RGB error 0.2
+5.611s bar 506 nearest 536 delta 30 mean RGB error 0.3
+5.625s bar 506 nearest 536 delta 30 mean RGB error 0.2
+5.633s bar 474 nearest 536 delta 62 mean RGB error 0.2
+5.648s bar 474 nearest 536 delta 62 mean RGB error 0.2
+5.670s bar 474 nearest 536 delta 62 mean RGB error 0.3
+5.675s bar 474 nearest 536 delta 62 mean RGB error 0.2
+5.696s bar 474 nearest 536 delta 62 mean RGB error 0.2
+5.706s bar 474 nearest 536 delta 62 mean RGB error 0.3
+5.722s bar 474 nearest 536 delta 62 mean RGB error 0.2
+5.739s bar 474 nearest 492 delta 18 mean RGB error 0.3
+5.753s bar 474 nearest 492 delta 18 mean RGB error 0.3
+5.762s bar 474 nearest 492 delta 18 mean RGB error 0.3
+5.779s bar 440 nearest 492 delta 52 mean RGB error 0.3
+5.789s bar 440 nearest 492 delta 52 mean RGB error 0.2
+5.797s bar 440 nearest 492 delta 52 mean RGB error 0.2
+5.828s bar 440 nearest 460 delta 20 mean RGB error 0.5
+5.838s bar 440 nearest 460 delta 20 mean RGB error 0.5
+5.854s bar 440 nearest 460 delta 20 mean RGB error 0.4
+5.861s bar 440 nearest 460 delta 20 mean RGB error 0.5
+5.873s bar 440 nearest 460 delta 20 mean RGB error 0.4
+5.881s bar 440 nearest 460 delta 20 mean RGB error 0.4
+5.897s bar 406 nearest 460 delta 54 mean RGB error 0.3
+5.909s bar 406 nearest 460 delta 54 mean RGB error 0.4
+5.923s bar 406 nearest 460 delta 54 mean RGB error 0.3
+5.928s bar 406 nearest 460 delta 54 mean RGB error 0.3
+5.963s bar 406 nearest 460 delta 54 mean RGB error 0.3
+5.971s bar 406 nearest 460 delta 54 mean RGB error 0.3
+5.982s bar 406 nearest 460 delta 54 mean RGB error 0.3
+5.990s bar 406 nearest 460 delta 54 mean RGB error 0.3
+6.003s bar 406 nearest 426 delta 20 mean RGB error 0.2
+6.013s bar 406 nearest 426 delta 20 mean RGB error 0.2
+6.030s bar 406 nearest 426 delta 20 mean RGB error 0.2
+6.041s bar 406 nearest 426 delta 20 mean RGB error 0.2
+6.047s bar 372 nearest 426 delta 54 mean RGB error 0.2
+6.073s bar 372 nearest 426 delta 54 mean RGB error 0.2
+6.080s bar 372 nearest 426 delta 54 mean RGB error 0.2
+6.088s bar 372 nearest 426 delta 54 mean RGB error 0.1
+6.104s bar 372 nearest 426 delta 54 mean RGB error 0.1
+6.120s bar 372 nearest 426 delta 54 mean RGB error 0.1
+6.141s bar 372 nearest 392 delta 20 mean RGB error 0.4
+6.154s bar 372 nearest 392 delta 20 mean RGB error 0.4
+6.166s bar 372 nearest 392 delta 20 mean RGB error 0.4
+6.171s bar 372 nearest 392 delta 20 mean RGB error 0.4
+6.187s bar 338 nearest 392 delta 54 mean RGB error 0.4
+6.202s bar 338 nearest 392 delta 54 mean RGB error 0.3
+6.209s bar 338 nearest 392 delta 54 mean RGB error 0.4
+6.227s bar 338 nearest 392 delta 54 mean RGB error 0.4
+6.232s bar 338 nearest 392 delta 54 mean RGB error 0.3
+6.249s bar 338 nearest 392 delta 54 mean RGB error 0.3
+6.262s bar 338 nearest 392 delta 54 mean RGB error 0.3
+6.286s bar 338 nearest 392 delta 54 mean RGB error 0.3
+6.296s bar 338 nearest 392 delta 54 mean RGB error 0.3
+6.312s bar 306 nearest 392 delta 86 mean RGB error 0.3
+6.334s bar 306 nearest 392 delta 86 mean RGB error 0.3
+6.345s bar 306 nearest 392 delta 86 mean RGB error 0.2
+6.353s bar 306 nearest 392 delta 86 mean RGB error 0.2
+6.388s bar 306 nearest 350 delta 44 mean RGB error 0.2
+6.395s bar 306 nearest 344 delta 38 mean RGB error 0.2
+6.416s bar 306 nearest 350 delta 44 mean RGB error 0.3
+6.425s bar 306 nearest 350 delta 44 mean RGB error 0.2
+6.430s bar 306 nearest 350 delta 44 mean RGB error 0.2
+6.440s bar 306 nearest 350 delta 44 mean RGB error 0.2
+6.459s bar 306 nearest 306 delta 0 mean RGB error 0.3
+6.466s bar 306 nearest 306 delta 0 mean RGB error 0.3
+6.478s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.487s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.504s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.521s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.534s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.540s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.547s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.582s bar 270 nearest 294 delta 24 mean RGB error 0.3
+6.587s bar 270 nearest 294 delta 24 mean RGB error 0.3

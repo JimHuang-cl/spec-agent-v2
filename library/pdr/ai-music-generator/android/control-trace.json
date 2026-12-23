@@ -1,0 +1,2931 @@
+{
+  "spec_folder": "specs/2026-12-22",
+  "platform": "android",
+  "inventory": "specs/2026-12-22/extracted/inventory.json",
+  "entries": [
+    {
+      "group": "K-d1790a",
+      "kind": "button",
+      "board": "ds-error",
+      "boards": [
+        "ds-error"
+      ],
+      "name": "Button/Pill",
+      "label": "View Details",
+      "set": false,
+      "instances": 10,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-7c55af",
+        "K-7a55ac",
+        "K-7455a3",
+        "K-f6529e",
+        "K-7955aa",
+        "K-f35299"
+      ],
+      "app": [],
+      "press": "TC-161"
+    },
+    {
+      "group": "K-ab7138",
+      "kind": "button",
+      "board": "ds-error",
+      "boards": [
+        "ds-error"
+      ],
+      "name": "cta",
+      "label": "OK",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-90bc95"
+      ],
+      "app": [],
+      "press": "TC-161"
+    },
+    {
+      "group": "K-e544c1",
+      "kind": "button",
+      "board": "ds-error",
+      "boards": [
+        "ds-error"
+      ],
+      "name": "round/ic_caution",
+      "label": "",
+      "set": false,
+      "instances": 10,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-cbccfd",
+        "K-ccccff",
+        "K-c3ccf1",
+        "K-bac627",
+        "K-cecd02",
+        "K-bcc62a"
+      ],
+      "app": [],
+      "press": "TC-161"
+    },
+    {
+      "group": "K-7fdef1",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "Action Button_M",
+      "label": "Generate Song",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-1f5bf3",
+        "K-21eff1"
+      ],
+      "app": [],
+      "press": "TC-049"
+    },
+    {
+      "group": "K-33e9b1",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "btn_credit",
+      "label": "182",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-03d12b",
+        "K-bf4dbb"
+      ],
+      "app": [],
+      "press": "TC-008"
+    },
+    {
+      "group": "C-b476ca",
+      "kind": "item",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator"
+      ],
+      "name": "chips",
+      "label": "choice of 14: 「Acoustic」 「Ambient」 「Christmas」 「Country」 …",
+      "set": true,
+      "instances": 14,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-2d6863",
+        "K-b81e30",
+        "K-93a281",
+        "K-68de35",
+        "K-09afad",
+        "K-c24dba",
+        "K-014c0f",
+        "K-79a429",
+        "K-803a32",
+        "K-90d954",
+        "K-a2b9b4",
+        "K-20d1bd",
+        "K-850437",
+        "K-823391"
+      ],
+      "app": [],
+      "press": "TC-021, TC-020"
+    },
+    {
+      "group": "K-67c2e7",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator"
+      ],
+      "name": "dropdown",
+      "label": "Female",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-ebb1d3"
+      ],
+      "app": [],
+      "press": "TC-040"
+    },
+    {
+      "group": "K-bb8e5b",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator"
+      ],
+      "name": "dropdown",
+      "label": "English",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-4643bb"
+      ],
+      "app": [],
+      "press": "TC-041"
+    },
+    {
+      "group": "K-c299c1",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "ic_history_n",
+      "label": "",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-a828f9",
+        "K-5dfde5"
+      ],
+      "app": [],
+      "press": "TC-009"
+    },
+    {
+      "group": "K-d3241e",
+      "kind": "input",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "Imput",
+      "label": "Describe the music, Instrumentation, moo",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-b77942",
+        "K-f50c44"
+      ],
+      "app": [],
+      "press": "TC-011",
+      "dismiss": "TC-011, TC-188"
+    },
+    {
+      "group": "K-90f9d2",
+      "kind": "input",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "Imput",
+      "label": "Blend musical elements from different cu",
+      "set": false,
+      "instances": 9,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-6d0370",
+        "K-69bec6"
+      ],
+      "app": [],
+      "press": "TC-011, TC-015",
+      "dismiss": "TC-011, TC-188"
+    },
+    {
+      "group": "K-36db93",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "round/ic_add_image",
+      "label": "",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-7e952c",
+        "K-a6d254",
+        "K-f39213",
+        "K-21268a"
+      ],
+      "app": [],
+      "press": "TC-029, TC-033"
+    },
+    {
+      "group": "K-b0af8c",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-land-recent-task",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_check",
+      "label": "",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "AI Music Generator",
+        "filter_language",
+        "Recent Task"
+      ],
+      "controls": [
+        "K-981ef5",
+        "K-a21f05",
+        "K-c0fb24",
+        "K-b74d0c"
+      ],
+      "app": [],
+      "press": "TC-144, TC-040"
+    },
+    {
+      "group": "C-4375f7",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "round/ic_chevron_down",
+      "label": "choice of 6",
+      "set": true,
+      "instances": 32,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-0a9d67",
+        "K-359ce0",
+        "K-65c8af",
+        "K-484c27",
+        "K-52987d",
+        "K-508ce8"
+      ],
+      "app": [],
+      "press": "TC-017, TC-018, TC-019, TC-040, TC-041"
+    },
+    {
+      "group": "K-ff57bc",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_chevron_left",
+      "label": "",
+      "set": false,
+      "instances": 31,
+      "screens": [
+        "AI Music Generator",
+        "Recent Task",
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-69f403",
+        "K-97f2c5",
+        "K-98f2c7",
+        "K-a198bc",
+        "K-be1efb"
+      ],
+      "app": [],
+      "press": "TC-010, TC-004, TC-009"
+    },
+    {
+      "group": "K-d0d9e7",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator"
+      ],
+      "name": "round/ic_chevron_up",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-fa4dd0"
+      ],
+      "app": [],
+      "press": "TC-017"
+    },
+    {
+      "group": "K-5991b4",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator"
+      ],
+      "name": "round/ic_expand_text",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-6511ed"
+      ],
+      "app": [],
+      "press": "TC-015"
+    },
+    {
+      "group": "K-3a7c21",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-other",
+        "ds-error"
+      ],
+      "name": "round/ic_info",
+      "label": "",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music Generator",
+        "Music library",
+        "Recent Task"
+      ],
+      "controls": [
+        "K-7a3703",
+        "K-a8b2be",
+        "K-ea35d5",
+        "K-da8591"
+      ],
+      "app": [],
+      "press": "TC-042, TC-162"
+    },
+    {
+      "group": "K-d157f5",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_trash",
+      "label": "",
+      "set": false,
+      "instances": 17,
+      "screens": [
+        "AI Music Generator",
+        "Recent Task"
+      ],
+      "controls": [
+        "K-8909e0",
+        "K-921690",
+        "K-1150ee"
+      ],
+      "app": [],
+      "press": "TC-012, TC-152"
+    },
+    {
+      "group": "C-902345",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator"
+      ],
+      "name": "round/ic_xmark",
+      "label": "choice of 3",
+      "set": true,
+      "instances": 3,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-080a01",
+        "K-959059",
+        "K-eb6bba"
+      ],
+      "app": [],
+      "press": "TC-032"
+    },
+    {
+      "group": "K-15b2ee",
+      "kind": "button",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "Slider_tool4",
+      "label": "",
+      "set": false,
+      "instances": 22,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-d0e0e3",
+        "K-d3e0e8",
+        "K-d4e0ea",
+        "K-cae0da",
+        "K-c9e0d8",
+        "K-d7e32d",
+        "K-d8e32f",
+        "K-73a270",
+        "K-78a278"
+      ],
+      "app": [],
+      "press": "TC-046, TC-047"
+    },
+    {
+      "group": "K-a82ec3",
+      "kind": "toggle",
+      "board": "ds-generator",
+      "boards": [
+        "ds-generator",
+        "ds-main-flow"
+      ],
+      "name": "Switch",
+      "label": "",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-e7934f",
+        "K-a964f6"
+      ],
+      "app": [],
+      "press": "TC-039"
+    },
+    {
+      "group": "C-5c212a",
+      "kind": "button",
+      "board": "ds-land-recent-task",
+      "boards": [
+        "ds-land-recent-task"
+      ],
+      "name": "List_style_02",
+      "label": "choice of 4: 「Newest」 「Oldest」 「Name (A → Z)」 「Name (Z → A)」",
+      "set": true,
+      "instances": 4,
+      "screens": [
+        "filter_language"
+      ],
+      "controls": [
+        "K-44a612",
+        "K-2458f9",
+        "K-e678c6",
+        "K-71055a"
+      ],
+      "app": [],
+      "press": "TC-143, TC-144, TC-145, TC-146, TC-182"
+    },
+    {
+      "group": "K-884285",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "btn",
+      "label": "Try It Now",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-5ca5ef"
+      ],
+      "app": [],
+      "press": "TC-005"
+    },
+    {
+      "group": "K-94abbc",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "btn",
+      "label": "Manage",
+      "set": false,
+      "instances": 13,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-457ed5",
+        "K-2f1ada",
+        "K-a8f6aa"
+      ],
+      "app": [],
+      "press": "TC-148"
+    },
+    {
+      "group": "K-cc0635",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "btn_add_music",
+      "label": "",
+      "set": false,
+      "instances": 47,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-40c569",
+        "K-41c56b",
+        "K-2796d1",
+        "K-2496cc",
+        "K-2296c9",
+        "K-2f96dd",
+        "K-ae99e4",
+        "K-ac99e0",
+        "K-a599d5",
+        "K-b29c29",
+        "K-856469",
+        "K-f42657",
+        "K-f32655",
+        "K-f22654",
+        "K-eb2649",
+        "K-ed240d",
+        "K-ea2409",
+        "K-e52401",
+        "K-e721c5",
+        "K-ea21ca",
+        "K-f02651",
+        "K-eb240a",
+        "K-f02412"
+      ],
+      "app": [],
+      "press": "TC-135"
+    },
+    {
+      "group": "K-6eb03f",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "btn_audio",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-21db76"
+      ],
+      "app": [],
+      "press": "TC-003"
+    },
+    {
+      "group": "K-428bb1",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "btn_mani_text_icon_m",
+      "label": "Go to My AI Music",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music Generator"
+      ],
+      "controls": [
+        "K-9050da"
+      ],
+      "app": [],
+      "press": "TC-049"
+    },
+    {
+      "group": "K-2306c6",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "button",
+      "label": "Don’t show again",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-978861"
+      ],
+      "app": [],
+      "press": "TC-006"
+    },
+    {
+      "group": "K-7f77be",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "Button/Credit/Balance",
+      "label": "182",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Launcher_AI Magic"
+      ],
+      "controls": [
+        "K-f38a4e"
+      ],
+      "app": [],
+      "press": "n/a: other feature: credit balance of the Launcher"
+    },
+    {
+      "group": "C-15283c",
+      "kind": "item",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "Launcher_icon",
+      "label": "choice of 5: 「Home」 「AI Magic」 「Template」 「Project」 …",
+      "set": true,
+      "instances": 5,
+      "screens": [
+        "Launcher_AI Magic"
+      ],
+      "controls": [
+        "K-c83313",
+        "K-bc50ba",
+        "K-315413",
+        "K-7b8b51",
+        "K-8eceea"
+      ],
+      "app": [],
+      "press": "n/a: other feature: Launcher tab bar"
+    },
+    {
+      "group": "K-b9b8ed",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "Main Tab_Fixed_unselect_L",
+      "label": "My Artwork",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Launcher_AI Magic"
+      ],
+      "controls": [
+        "K-5bd12a"
+      ],
+      "app": [],
+      "press": "n/a: other feature: My Artwork tab of the AI Magic page"
+    },
+    {
+      "group": "K-1d62d4",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow"
+      ],
+      "name": "Main Tab_Flexible_select_L",
+      "label": "AI Magic",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Launcher_AI Magic"
+      ],
+      "controls": [
+        "K-37b4bb"
+      ],
+      "app": [],
+      "press": "TC-001"
+    },
+    {
+      "group": "K-6c9ea4",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_copy",
+      "label": "",
+      "set": false,
+      "instances": 13,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-638c83",
+        "K-b946d8",
+        "K-077aa1",
+        "K-94f6f2",
+        "K-eed71c",
+        "K-8ef6e9",
+        "K-e0d706"
+      ],
+      "app": [],
+      "press": "TC-156"
+    },
+    {
+      "group": "K-9be21b",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-other",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_heart_stroke",
+      "label": "",
+      "set": false,
+      "instances": 44,
+      "screens": [
+        "Recent Task",
+        "Music library"
+      ],
+      "controls": [
+        "K-0cb9ae",
+        "K-0fb9b3",
+        "K-a565cc",
+        "K-0d27d7",
+        "K-0c27d5",
+        "K-1227de",
+        "K-0527ca",
+        "K-06258d",
+        "K-04258a",
+        "K-0f259b",
+        "K-82227f",
+        "K-bcc715",
+        "K-b9c711",
+        "K-c4c722",
+        "K-c2c95d",
+        "K-c1c95c",
+        "K-bac951",
+        "K-c8cba5",
+        "K-c9cba7",
+        "K-b7c70e",
+        "K-c0c95a",
+        "K-c7c965"
+      ],
+      "app": [],
+      "press": "TC-139"
+    },
+    {
+      "group": "K-856981",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_home",
+      "label": "",
+      "set": false,
+      "instances": 19,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-e959b5",
+        "K-255a7f",
+        "K-d3b3fa"
+      ],
+      "app": [],
+      "press": "TC-122"
+    },
+    {
+      "group": "K-df4b78",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_more_vertical_filled",
+      "label": "",
+      "set": false,
+      "instances": 47,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-24f303",
+        "K-21f2fe",
+        "K-104586",
+        "K-114587",
+        "K-13458b",
+        "K-084579",
+        "K-ff3eaf",
+        "K-013eb3",
+        "K-063eba",
+        "K-0340f4",
+        "K-76660f",
+        "K-4fbe99",
+        "K-4ebe98",
+        "K-51be9c",
+        "K-56bea4",
+        "K-e0c639",
+        "K-e1c63b",
+        "K-d8c62d",
+        "K-dac3f1",
+        "K-d9c3f0",
+        "K-4bbe93",
+        "K-e2c63c",
+        "K-dbc631"
+      ],
+      "app": [],
+      "press": "TC-126"
+    },
+    {
+      "group": "K-1681de",
+      "kind": "button",
+      "board": "ds-main-flow",
+      "boards": [
+        "ds-main-flow",
+        "ds-error",
+        "ds-recent-task"
+      ],
+      "name": "round/ic_play",
+      "label": "",
+      "set": false,
+      "instances": 76,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-f634a7",
+        "K-f534a5",
+        "K-003321",
+        "K-033326",
+        "K-fd331c",
+        "K-08332e",
+        "K-913ac1",
+        "K-933ac4",
+        "K-8a3ab6",
+        "K-8d387c",
+        "K-16bc9d",
+        "K-3cff62",
+        "K-3dff63",
+        "K-3aff5f",
+        "K-35ff57",
+        "K-4401ab",
+        "K-4301aa",
+        "K-3c019f",
+        "K-a90489",
+        "K-ab048c",
+        "K-40ff68",
+        "K-4201a8",
+        "K-4101a7",
+        "K-aa048a"
+      ],
+      "app": [],
+      "press": "TC-123"
+    },
+    {
+      "group": "C-5ed813",
+      "kind": "item",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "chips",
+      "label": "choice of 7: 「Travel」 「Daily Life」 「Sports」 「Party」 …",
+      "set": true,
+      "instances": 7,
+      "screens": [
+        "Music search"
+      ],
+      "controls": [
+        "K-0d0d0e",
+        "K-623a55",
+        "K-53e2ab",
+        "K-42afcb",
+        "K-7aef53",
+        "K-7c39b2",
+        "K-e8bc39"
+      ],
+      "app": [],
+      "press": "n/a: other feature: search keywords of the Music page"
+    },
+    {
+      "group": "C-3880a4",
+      "kind": "item",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "chips",
+      "label": "choice of 7: 「Happy」 「Sad」 「Chill」 「Energetic」 …",
+      "set": true,
+      "instances": 7,
+      "screens": [
+        "Music search"
+      ],
+      "controls": [
+        "K-55e731",
+        "K-37cdfe",
+        "K-099e21",
+        "K-8ea050",
+        "K-1284e9",
+        "K-86db87",
+        "K-723f3c"
+      ],
+      "app": [],
+      "press": "n/a: other feature: search keywords of the Music page"
+    },
+    {
+      "group": "K-ef721d",
+      "kind": "button",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "Hyperlink_S",
+      "label": "Close",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Music search"
+      ],
+      "controls": [
+        "K-c23b30"
+      ],
+      "app": [],
+      "press": "TC-212"
+    },
+    {
+      "group": "K-a18033",
+      "kind": "button",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "round/ic_ai music",
+      "label": "AI",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Music search",
+        "Music library"
+      ],
+      "controls": [
+        "K-19a881",
+        "K-0760fd"
+      ],
+      "app": [],
+      "press": "TC-209"
+    },
+    {
+      "group": "K-7425b9",
+      "kind": "button",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "round/ic_history",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Music library"
+      ],
+      "controls": [
+        "K-7e9f94"
+      ],
+      "app": [],
+      "press": "n/a: other feature: earlier searches of the Music page"
+    },
+    {
+      "group": "K-b96034",
+      "kind": "button",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "round/ic_music",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Music library"
+      ],
+      "controls": [
+        "K-245350"
+      ],
+      "app": [],
+      "press": "n/a: other feature: other tabs of the Music page"
+    },
+    {
+      "group": "K-829cb5",
+      "kind": "input",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "Search_default",
+      "label": "Search by keywords",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Music search",
+        "Music library"
+      ],
+      "controls": [
+        "K-e3cf6c"
+      ],
+      "app": [],
+      "press": "TC-212",
+      "dismiss": "TC-212, TC-200"
+    },
+    {
+      "group": "C-7ca267",
+      "kind": "item",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "Thumb_music_S",
+      "label": "choice of 6: 「Travel」 「Daily Life」 「Sports」 「Party」 …",
+      "set": true,
+      "instances": 6,
+      "screens": [
+        "Music library"
+      ],
+      "controls": [
+        "K-349f5a",
+        "K-84421c",
+        "K-342d31",
+        "K-a7d004",
+        "K-1e2ab3",
+        "K-a416a9"
+      ],
+      "app": [],
+      "press": "n/a: other feature: Music page themes"
+    },
+    {
+      "group": "C-fb68bb",
+      "kind": "item",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "Thumb_music_S",
+      "label": "choice of 6: 「Happy」 「Sad」 「Chill」 「Energetic」 …",
+      "set": true,
+      "instances": 6,
+      "screens": [
+        "Music library"
+      ],
+      "controls": [
+        "K-f90b8e",
+        "K-90a10b",
+        "K-38544d",
+        "K-172b71",
+        "K-d75632",
+        "K-f1039a"
+      ],
+      "app": [],
+      "press": "n/a: other feature: Music page moods"
+    },
+    {
+      "group": "K-778039",
+      "kind": "button",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "Top_Navigation_menu",
+      "label": "Search Music",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Music search"
+      ],
+      "controls": [
+        "K-6660f3"
+      ],
+      "app": [],
+      "press": "TC-200"
+    },
+    {
+      "group": "K-6ba57f",
+      "kind": "button",
+      "board": "ds-other",
+      "boards": [
+        "ds-other"
+      ],
+      "name": "Top_Navigation_menu",
+      "label": "Music",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Music library"
+      ],
+      "controls": [
+        "K-737da9"
+      ],
+      "app": [],
+      "press": "TC-211"
+    },
+    {
+      "group": "K-f7a996",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "Action Button_M",
+      "label": "Generate Now",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-b0acfa"
+      ],
+      "app": [],
+      "press": "TC-120"
+    },
+    {
+      "group": "K-d325e4",
+      "kind": "toggle",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "checkbox",
+      "label": "",
+      "set": false,
+      "instances": 34,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-53a7a6",
+        "K-35d79b",
+        "K-15e3ba",
+        "K-13e3b7",
+        "K-19e3c1",
+        "K-0de16f",
+        "K-34d79a",
+        "K-37d79e",
+        "K-2cd78d",
+        "K-a6df09",
+        "K-a7df0a",
+        "K-aedf15",
+        "K-a0dcc1",
+        "K-9fdcbf"
+      ],
+      "app": [],
+      "press": "TC-148"
+    },
+    {
+      "group": "K-c95af7",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "round/ic_edit_square",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-eda315"
+      ],
+      "app": [],
+      "press": "TC-129"
+    },
+    {
+      "group": "K-6fb9e9",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "round/ic_heart_solid",
+      "label": "",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-5c3bad",
+        "K-9f058a"
+      ],
+      "app": [],
+      "press": "TC-139"
+    },
+    {
+      "group": "K-71dea2",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "round/ic_pause",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-fffec0"
+      ],
+      "app": [],
+      "press": "TC-123"
+    },
+    {
+      "group": "K-c312b6",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "round/ic_report",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-0350e2"
+      ],
+      "app": [],
+      "press": "TC-134"
+    },
+    {
+      "group": "K-631bce",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "round/ic_share",
+      "label": "",
+      "set": false,
+      "instances": 6,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-1843dc"
+      ],
+      "app": [],
+      "press": "TC-127, TC-151"
+    },
+    {
+      "group": "K-1a8e84",
+      "kind": "button",
+      "board": "ds-recent-task",
+      "boards": [
+        "ds-recent-task"
+      ],
+      "name": "round/ic_sort",
+      "label": "",
+      "set": false,
+      "instances": 5,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-c192c7"
+      ],
+      "app": [],
+      "press": "TC-142"
+    },
+    {
+      "group": "K-69d689",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "Action Button_M",
+      "label": "Generate Video",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Video to Video"
+      ],
+      "controls": [
+        "K-975218"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-761393",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "btn_back",
+      "label": "",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-b87ea2"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-7ff1f7",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "btn_credit",
+      "label": "182",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Video to Video"
+      ],
+      "controls": [
+        "K-15b067"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-e1705d",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "btn_outline_text_s",
+      "label": "Write lyrics for me",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-997123"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-ee3e6b",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "round/ic_add_video",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Video to Video"
+      ],
+      "controls": [
+        "K-5fb4e2"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-c35789",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "round/ic_chevron_down",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Video to Video"
+      ],
+      "controls": [
+        "K-fd18a4"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-8d1e1c",
+      "kind": "button",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "round/ic_chevron_right",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Video to Video"
+      ],
+      "controls": [
+        "K-8527d0"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-befca7",
+      "kind": "toggle",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "switch_i2v",
+      "label": "Music",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-c08921"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-631c5e",
+      "kind": "toggle",
+      "board": "pm-draft",
+      "boards": [
+        "pm-draft"
+      ],
+      "name": "switch_on",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-1d00e5"
+      ],
+      "app": [],
+      "press": "n/a: pm-draft is an earlier sketch, superseded by pm-form and the Design"
+    },
+    {
+      "group": "K-6fcf04",
+      "kind": "button",
+      "board": "pm-entry",
+      "boards": [
+        "pm-entry"
+      ],
+      "name": "btn",
+      "label": "Try It Now",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-2d0bc8"
+      ],
+      "app": [],
+      "press": "TC-005"
+    },
+    {
+      "group": "K-c025f7",
+      "kind": "button",
+      "board": "pm-entry",
+      "boards": [
+        "pm-entry"
+      ],
+      "name": "btn_audio",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-8f86c4"
+      ],
+      "app": [],
+      "press": "TC-003"
+    },
+    {
+      "group": "K-04c51c",
+      "kind": "button",
+      "board": "pm-entry",
+      "boards": [
+        "pm-entry"
+      ],
+      "name": "btn_back",
+      "label": "",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Demo page_Straight video",
+        "AI Creation"
+      ],
+      "controls": [
+        "K-81dc86"
+      ],
+      "app": [],
+      "press": "TC-004"
+    },
+    {
+      "group": "K-aa6682",
+      "kind": "button",
+      "board": "pm-entry",
+      "boards": [
+        "pm-entry"
+      ],
+      "name": "button",
+      "label": "Don’t show again",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Demo page_Straight video"
+      ],
+      "controls": [
+        "K-c44341"
+      ],
+      "app": [],
+      "press": "TC-006"
+    },
+    {
+      "group": "K-67865a",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "back",
+      "label": "AI Music Generator",
+      "set": false,
+      "instances": 8,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-01262b"
+      ],
+      "app": [],
+      "press": "TC-010"
+    },
+    {
+      "group": "K-779f64",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form",
+        "pm-draft"
+      ],
+      "name": "btn",
+      "label": "Generate Music",
+      "set": false,
+      "instances": 10,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-fe07fe",
+        "K-f807f5",
+        "K-f905b8",
+        "K-a0ffe0",
+        "K-9cf0cf"
+      ],
+      "app": [],
+      "press": "TC-049"
+    },
+    {
+      "group": "K-e62e96",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "BTN",
+      "label": "Go to My AI Music",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-85b06b"
+      ],
+      "app": [],
+      "press": "TC-049"
+    },
+    {
+      "group": "K-5fac69",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "btn_mani_text_14_s",
+      "label": "Next",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-992b8f"
+      ],
+      "app": [],
+      "press": "TC-030"
+    },
+    {
+      "group": "K-a1380e",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "btn_video-capture",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-a32c1b"
+      ],
+      "app": [],
+      "press": "TC-036"
+    },
+    {
+      "group": "C-69665b",
+      "kind": "item",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "chips",
+      "label": "choice of 2: 「On」 「Off」",
+      "set": true,
+      "instances": 16,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-2ef317",
+        "K-9e17b6",
+        "K-34f321",
+        "K-9817ac",
+        "K-2ff319",
+        "K-9d17b4"
+      ],
+      "app": [],
+      "press": "TC-039"
+    },
+    {
+      "group": "C-d07a7e",
+      "kind": "item",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "chips",
+      "label": "choice of 2: 「Female」 「Male」",
+      "set": true,
+      "instances": 4,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-89a1b5",
+        "K-3f45d7"
+      ],
+      "app": [],
+      "press": "TC-040"
+    },
+    {
+      "group": "K-548dd7",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form",
+        "pm-recent-task",
+        "pm-draft"
+      ],
+      "name": "ic_history_n",
+      "label": "",
+      "set": false,
+      "instances": 29,
+      "screens": [
+        "AI Music",
+        "Recent Task",
+        "Video to Video"
+      ],
+      "controls": [
+        "K-9b05f5",
+        "K-9705ee",
+        "K-8e32d8",
+        "K-7161e9",
+        "K-7361ec",
+        "K-655f98",
+        "K-ddf3ef"
+      ],
+      "app": [],
+      "press": "TC-009"
+    },
+    {
+      "group": "K-49b163",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form",
+        "pm-draft"
+      ],
+      "name": "round/ic_add_image",
+      "label": "",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "AI Music",
+        "Video to Video"
+      ],
+      "controls": [
+        "K-d30de3",
+        "K-1634a5",
+        "K-fa78ee",
+        "K-eaadf0",
+        "K-e3ade5",
+        "K-74b585"
+      ],
+      "app": [],
+      "press": "TC-029"
+    },
+    {
+      "group": "K-45c024",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_chevron_down",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-b6e437"
+      ],
+      "app": [],
+      "press": "TC-017"
+    },
+    {
+      "group": "K-a9fac4",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form",
+        "pm-recent-task",
+        "pm-draft"
+      ],
+      "name": "round/ic_chevron_left",
+      "label": "",
+      "set": false,
+      "instances": 12,
+      "screens": [
+        "AI Music",
+        "Add Media",
+        "Timeline_defualt",
+        "Recent Task",
+        "Video to Video"
+      ],
+      "controls": [
+        "K-a9b407",
+        "K-aacdb9",
+        "K-71eb93",
+        "K-63579e",
+        "K-f64693"
+      ],
+      "app": [],
+      "press": "TC-010, TC-036"
+    },
+    {
+      "group": "K-5a199f",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_image",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-ece6a5"
+      ],
+      "app": [],
+      "press": "TC-036"
+    },
+    {
+      "group": "K-4bbb99",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_info",
+      "label": "",
+      "set": false,
+      "instances": 12,
+      "screens": [
+        "AI Music"
+      ],
+      "controls": [
+        "K-fb41d5",
+        "K-844968",
+        "K-81a3b3",
+        "K-01dbdd"
+      ],
+      "app": [],
+      "press": "TC-037, TC-042"
+    },
+    {
+      "group": "C-713034",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_project_9-16",
+      "label": "choice of 2",
+      "set": true,
+      "instances": 2,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-098d2f",
+        "K-9f746e"
+      ],
+      "app": [],
+      "press": "n/a: aspect ratio marks on photo thumbnails, not a control"
+    },
+    {
+      "group": "K-c21285",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_slider",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-15a301"
+      ],
+      "app": [],
+      "press": "TC-036"
+    },
+    {
+      "group": "K-0ab8ca",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_text_to_image",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-f2b094"
+      ],
+      "app": [],
+      "press": "TC-036"
+    },
+    {
+      "group": "C-51d6bd",
+      "kind": "button",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "round/ic_xmark",
+      "label": "choice of 6",
+      "set": true,
+      "instances": 6,
+      "screens": [
+        "AI Music",
+        "Add Media"
+      ],
+      "controls": [
+        "K-89fc10",
+        "K-046e52",
+        "K-c3c0f1",
+        "K-b5545a",
+        "K-310a6f",
+        "K-dfadc1"
+      ],
+      "app": [],
+      "press": "TC-030, TC-032"
+    },
+    {
+      "group": "K-1065d5",
+      "kind": "item",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "thumb_media",
+      "label": "01",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-5f51dd",
+        "K-0230e6"
+      ],
+      "app": [],
+      "press": "TC-030"
+    },
+    {
+      "group": "K-81adf0",
+      "kind": "item",
+      "board": "pm-form",
+      "boards": [
+        "pm-form"
+      ],
+      "name": "thumb_media",
+      "label": "",
+      "set": false,
+      "instances": 13,
+      "screens": [
+        "Add Media"
+      ],
+      "controls": [
+        "K-83d7f8",
+        "K-b0e795",
+        "K-12c590",
+        "K-88d800",
+        "K-b5e79d",
+        "K-16c597",
+        "K-b9e7a3",
+        "K-11c7cd",
+        "K-79d5aa",
+        "K-46ef3d",
+        "K-1ec7e2",
+        "K-84d5bb",
+        "K-39ef28"
+      ],
+      "app": [],
+      "press": "TC-030"
+    },
+    {
+      "group": "K-13a273",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "btn",
+      "label": "Select",
+      "set": false,
+      "instances": 12,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-6014c9"
+      ],
+      "app": [],
+      "press": "TC-148"
+    },
+    {
+      "group": "K-fe41b6",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "btn",
+      "label": "Generate Now",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-2f1e44"
+      ],
+      "app": [],
+      "press": "TC-120"
+    },
+    {
+      "group": "K-fa9c1f",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "btn",
+      "label": "Manage",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-01afe8"
+      ],
+      "app": [],
+      "press": "TC-148"
+    },
+    {
+      "group": "K-b90318",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "btn_add_music",
+      "label": "",
+      "set": false,
+      "instances": 7,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-85790b",
+        "K-87790e",
+        "K-7a78f9",
+        "K-f38074",
+        "K-f58077",
+        "K-fc8082",
+        "K-0f7e61"
+      ],
+      "app": [],
+      "press": "TC-135"
+    },
+    {
+      "group": "K-7a0bf3",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "btn_export",
+      "label": "Export",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-e413b1"
+      ],
+      "app": [],
+      "press": "n/a: other feature: Export of the editor"
+    },
+    {
+      "group": "K-03f4ea",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "btn_outline_text_s",
+      "label": "View Details",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-b3bc36",
+        "K-b2bc35"
+      ],
+      "app": [],
+      "press": "TC-161"
+    },
+    {
+      "group": "K-7b49d5",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "cta",
+      "label": "OK",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-9a2108"
+      ],
+      "app": [],
+      "press": "TC-161, TC-129"
+    },
+    {
+      "group": "K-420bc7",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "cta",
+      "label": "Cancel",
+      "set": false,
+      "instances": 7,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-df060f",
+        "K-540d83",
+        "K-9e3bfc",
+        "K-26ccbe"
+      ],
+      "app": [],
+      "press": "TC-130, TC-132"
+    },
+    {
+      "group": "K-84bd2f",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "ic_audio_number",
+      "label": "1",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-38ec24"
+      ],
+      "app": [],
+      "press": "n/a: other feature: track numbers of the timeline"
+    },
+    {
+      "group": "K-3e907c",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "ic_layer_number",
+      "label": "1",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-269a44"
+      ],
+      "app": [],
+      "press": "n/a: other feature: track numbers of the timeline"
+    },
+    {
+      "group": "K-56d03c",
+      "kind": "input",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "input_contained_default",
+      "label": "Project 01",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-952765"
+      ],
+      "app": [],
+      "press": "TC-129",
+      "dismiss": "TC-129"
+    },
+    {
+      "group": "K-c6be92",
+      "kind": "toggle",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "Launcher/ic_checkbox_check",
+      "label": "",
+      "set": false,
+      "instances": 3,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-22bddd"
+      ],
+      "app": [],
+      "press": "TC-148"
+    },
+    {
+      "group": "K-329be6",
+      "kind": "toggle",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "Launcher/ic_checkbox_n",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-432b4d"
+      ],
+      "app": [],
+      "press": "TC-148"
+    },
+    {
+      "group": "K-ee14a3",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_add",
+      "label": "",
+      "set": false,
+      "instances": 8,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-600396",
+        "K-6703a1",
+        "K-26a47c"
+      ],
+      "app": [],
+      "press": "n/a: other feature: add buttons of the timeline"
+    },
+    {
+      "group": "C-dae6c5",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_add",
+      "label": "choice of 2",
+      "set": true,
+      "instances": 2,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-00a45c",
+        "K-d40145"
+      ],
+      "app": [],
+      "press": "n/a: other feature: add buttons of the timeline"
+    },
+    {
+      "group": "K-f4e1ae",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_add keyframe",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-37b4ba"
+      ],
+      "app": [],
+      "press": "n/a: other feature: keyframes of the timeline"
+    },
+    {
+      "group": "K-c4d7a9",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_caution",
+      "label": "",
+      "set": false,
+      "instances": 8,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-094ff2",
+        "K-084ff0",
+        "K-064fed",
+        "K-114ffe",
+        "K-824cdf",
+        "K-804cdc"
+      ],
+      "app": [],
+      "press": "TC-161"
+    },
+    {
+      "group": "K-545540",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_copy",
+      "label": "",
+      "set": false,
+      "instances": 11,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-e38921",
+        "K-bc10ce",
+        "K-e18b5c"
+      ],
+      "app": [],
+      "press": "TC-156"
+    },
+    {
+      "group": "K-6bc193",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_drag_preveiw",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-a26878"
+      ],
+      "app": [],
+      "press": "n/a: other feature: preview of the editor"
+    },
+    {
+      "group": "K-6888a6",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_full screen",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-50254d"
+      ],
+      "app": [],
+      "press": "n/a: other feature: preview of the editor"
+    },
+    {
+      "group": "K-dedc6d",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_heart_stroke",
+      "label": "",
+      "set": false,
+      "instances": 18,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-9b7eaa",
+        "K-9a7ea8",
+        "K-ada24c",
+        "K-afa24f",
+        "K-3e2ed2",
+        "K-e899cc",
+        "K-b1a252",
+        "K-aba249",
+        "K-b8a25d",
+        "K-3f9ae3",
+        "K-419ae6",
+        "K-369ad5",
+        "K-439d28"
+      ],
+      "app": [],
+      "press": "TC-139"
+    },
+    {
+      "group": "K-925436",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_home",
+      "label": "",
+      "set": false,
+      "instances": 2,
+      "screens": [
+        "Timeline_defualt",
+        "Recent Task"
+      ],
+      "controls": [
+        "K-94c6d1",
+        "K-33a77b"
+      ],
+      "app": [],
+      "press": "TC-122"
+    },
+    {
+      "group": "K-4e4c0d",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_info",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Frame 758532564"
+      ],
+      "controls": [
+        "K-031c3c"
+      ],
+      "app": [],
+      "press": "n/a: other feature: ⓘ of the Meta tab of the Music page"
+    },
+    {
+      "group": "K-5f41a8",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_more_filled",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-228597"
+      ],
+      "app": [],
+      "press": "n/a: other feature: editor menu"
+    },
+    {
+      "group": "K-dc7182",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_more_vertical_filled",
+      "label": "",
+      "set": false,
+      "instances": 15,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-2fb6ed",
+        "K-2db6ea",
+        "K-c66623",
+        "K-2bb6e6",
+        "K-31b6f0",
+        "K-34b6f5",
+        "K-c5b407",
+        "K-c3b404",
+        "K-beb3fc",
+        "K-c1b1c2"
+      ],
+      "app": [],
+      "press": "TC-126"
+    },
+    {
+      "group": "K-8bfb57",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_music",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-f1ece9"
+      ],
+      "app": [],
+      "press": "n/a: other feature: tracks of the timeline"
+    },
+    {
+      "group": "K-c31306",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_pin_filled",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-1d7e65"
+      ],
+      "app": [],
+      "press": "n/a: other feature: tracks of the timeline"
+    },
+    {
+      "group": "K-23bd72",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_play",
+      "label": "",
+      "set": false,
+      "instances": 12,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-a3d68f",
+        "K-a4d691",
+        "K-abd69c",
+        "K-a2d68e",
+        "K-69c8ae",
+        "K-29cf14",
+        "K-36d167"
+      ],
+      "app": [],
+      "press": "TC-123"
+    },
+    {
+      "group": "K-8154a4",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_play",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-f89c26"
+      ],
+      "app": [],
+      "press": "TC-123"
+    },
+    {
+      "group": "K-66b6d6",
+      "kind": "toggle",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_radio_button_checked",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-cac4c3"
+      ],
+      "app": [],
+      "press": "TC-142"
+    },
+    {
+      "group": "C-27b972",
+      "kind": "toggle",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_radio_button_unchecked",
+      "label": "choice of 3",
+      "set": true,
+      "instances": 3,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-a3ead8",
+        "K-a5e89d",
+        "K-a6e89f"
+      ],
+      "app": [],
+      "press": "TC-143, TC-144, TC-145, TC-146"
+    },
+    {
+      "group": "K-e9609a",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_redo",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-abb9f0"
+      ],
+      "app": [],
+      "press": "n/a: other feature: redo of the editor"
+    },
+    {
+      "group": "K-7911b3",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_share",
+      "label": "",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-5f6b16"
+      ],
+      "app": [],
+      "press": "TC-127, TC-151"
+    },
+    {
+      "group": "K-edb6f6",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_sort",
+      "label": "",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-80aa54"
+      ],
+      "app": [],
+      "press": "TC-142"
+    },
+    {
+      "group": "K-3c0482",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_text",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-3a76bc"
+      ],
+      "app": [],
+      "press": "n/a: other feature: tracks of the timeline"
+    },
+    {
+      "group": "K-8a7f01",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_trash",
+      "label": "",
+      "set": false,
+      "instances": 4,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-8e7f81"
+      ],
+      "app": [],
+      "press": "TC-152, TC-132"
+    },
+    {
+      "group": "K-f9562c",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "round/ic_undo",
+      "label": "",
+      "set": false,
+      "instances": 1,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-3f2988"
+      ],
+      "app": [],
+      "press": "n/a: other feature: undo of the editor"
+    },
+    {
+      "group": "C-c551e6",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "tool-button",
+      "label": "choice of 4: 「Split」 「Replace」 「Volume」 「Audio Tool」",
+      "set": true,
+      "instances": 4,
+      "screens": [
+        "Timeline_defualt"
+      ],
+      "controls": [
+        "K-108946",
+        "K-c6d374",
+        "K-27074d",
+        "K-1af9a5"
+      ],
+      "app": [],
+      "press": "TC-136"
+    },
+    {
+      "group": "K-148ffe",
+      "kind": "button",
+      "board": "pm-recent-task",
+      "boards": [
+        "pm-recent-task"
+      ],
+      "name": "Top_Navigation_menu",
+      "label": "My AI Music",
+      "set": false,
+      "instances": 16,
+      "screens": [
+        "Recent Task"
+      ],
+      "controls": [
+        "K-f27d6c"
+      ],
+      "app": [],
+      "press": "TC-009"
+    }
+  ]
+}

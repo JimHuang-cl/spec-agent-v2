@@ -1,0 +1,1520 @@
+{
+  "feature": "reel_creator_opus",
+  "title": "Reel Creator Opus",
+  "classes": [
+    {
+      "title": "Reel Creator Opus from launcher",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher"
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Enter Reel Creator Home"
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to launcher"
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Enter Reel Creator Home with no Demo page",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to launcher",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Close AP and launch it again",
+          "expect": "Enter launcher",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Enter Reel Creator Home with no Demo page",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Check back button",
+          "expect": "Back button is shown",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check credit button",
+          "expect": "Show the balance",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check help button",
+          "expect": "\"?\" is shown",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check recent task button",
+          "expect": "Recent task button is shown",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the tabs",
+          "expect": "No tab is shown",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the first theme",
+          "expect": "Theme name is above a row of cards",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the template cards",
+          "expect": "Cards are 9:16",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the first card",
+          "expect": "Example video is playing",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check the labels on the cards",
+          "expect": "No input label on the cards",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Scroll to the last theme",
+          "expect": "Every theme has a name",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Check \"See all\"",
+          "expect": "\"See all\" is not shown on any theme",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Open template \"Paper Play\"",
+          "expect": "Enter template preview"
+        },
+        {
+          "action": "Check the example video",
+          "expect": "Video is playing",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the video size",
+          "expect": "Video fills the screen",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check back button",
+          "expect": "Back button is shown",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check credit button",
+          "expect": "Show the balance",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check help button",
+          "expect": "\"?\" is shown",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check recent task button",
+          "expect": "Recent task button is shown",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the template name",
+          "expect": "Show \"Paper Play\"",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the description",
+          "expect": "Description is shown",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the input label",
+          "expect": "Show \"Photos & Videos\" with its icon",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the output length",
+          "expect": "Show the length with the clock icon",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check volume button",
+          "expect": "Volume button is shown",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check \"Use\"",
+          "expect": "Show \"Use\"",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check the timeline",
+          "expect": "Timeline runs along the bottom of the video",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap \"Use\"",
+          "expect": "Enter \"Add Media\"",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the title",
+          "expect": "Show \"Select photos & videos\"",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the type tabs",
+          "expect": "Show \"All\", \"Video\" and \"Photo\"",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check \"All\" tab",
+          "expect": "\"All\" is selected",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the sources",
+          "expect": "No stock source on \"All\" tab",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the counter",
+          "expect": "Show \"0/40 files · Video 00:00 / 05:00\"",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check \"Next\"",
+          "expect": "\"Next\" is not shown",
+          "cases": [
+            "TC-024",
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Select the test album",
+          "expect": "Test album is shown"
+        },
+        {
+          "action": "Scroll the list",
+          "expect": "Photos and videos are shown together",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Tap \"Video\" tab",
+          "expect": "Every video shows its length",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Check the length tags",
+          "expect": "All tags have the same width",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Tap \"Photo\" tab",
+          "expect": "No length on the photos",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Select a 5-second video",
+          "expect": "Show \"1/40 files · Video 00:05 / 05:00\"",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Check the number on the video",
+          "expect": "Number 1 is shown",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Check the length in the bottom panel",
+          "expect": "Show \"00:05\"",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Check remove button in the bottom panel",
+          "expect": "Remove button is shown",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Show \"At least 10 files are required.\"",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Check \"Add Media\"",
+          "expect": "Stay on \"Add Media\"",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap back button and \"Use\" again",
+          "expect": "Show \"0/40 files · Video 00:00 / 05:00\""
+        },
+        {
+          "action": "Select two photos",
+          "expect": "Show \"2/40 files · Video 00:00 / 05:00\"",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Check the numbers on the photos",
+          "expect": "Numbers 1 and 2 are shown",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Select two videos of 00:10 in total",
+          "expect": "Show \"4/40 files · Video 00:10 / 05:00\"",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Check the number on the last video",
+          "expect": "Number 4 is shown",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Select four photos and two videos in turn",
+          "expect": "Show \"10/40 files · Video 00:20 / 05:00\"",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Check the number on the last video",
+          "expect": "Number 10 is shown",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter preview page",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Check \"Your media\"",
+          "expect": "Show \"10/40\"",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Check the files",
+          "expect": "Ten files are shown",
+          "cases": [
+            "TC-026"
+          ]
+        },
+        {
+          "action": "Tap \"+\"",
+          "expect": "Enter \"Add Media\"",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Check the counter",
+          "expect": "Show \"10/40 files · Video 00:20 / 05:00\"",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Select one more video and two photos",
+          "expect": "Show \"13/40 files · Video 00:25 / 05:00\"",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter preview page",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Check \"Your media\"",
+          "expect": "Show \"13/40\"",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Check the files",
+          "expect": "Thirteen files are shown",
+          "cases": [
+            "TC-045"
+          ]
+        },
+        {
+          "action": "Tap remove button on a video",
+          "expect": "Show \"12/40\"",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Tap remove button on a photo",
+          "expect": "Show \"11/40\"",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Check \"Generate\"",
+          "expect": "\"Generate\" is enabled",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Check for a toast",
+          "expect": "No toast was shown",
+          "cases": [
+            "TC-046"
+          ]
+        },
+        {
+          "action": "Tap \"Language\"",
+          "expect": "Language menu opens",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Check the menu",
+          "expect": "Menu is above the field",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Check the selected language",
+          "expect": "\"English (United States)\" is ticked",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Scroll the menu",
+          "expect": "More languages are shown",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Select \"Traditional Chinese\"",
+          "expect": "\"Traditional Chinese\" is shown in the field",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Tap \"Language\"",
+          "expect": "Language menu opens"
+        },
+        {
+          "action": "Tap outside the menu",
+          "expect": "Menu closes",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Check \"Language\"",
+          "expect": "\"Traditional Chinese\" is still shown",
+          "cases": [
+            "TC-051"
+          ]
+        },
+        {
+          "action": "Check the price",
+          "expect": "Price is shown",
+          "cases": [
+            "TC-059"
+          ]
+        },
+        {
+          "action": "Check \"Generate\"",
+          "expect": "\"Generate\" is enabled",
+          "cases": [
+            "TC-059"
+          ]
+        },
+        {
+          "action": "Remove files until one video and one photo are left",
+          "expect": "Show \"2/40\""
+        },
+        {
+          "action": "Tap remove button on the photo",
+          "expect": "Show \"1/40\"",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Tap remove button on the video",
+          "expect": "Show \"0/40\"",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Check the toast",
+          "expect": "Showed \"At least 10 files are required.\"",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Check \"Generate\"",
+          "expect": "\"Generate\" is disabled",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Tap \"Generate\"",
+          "expect": "Stay on the preview page",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Check credit button",
+          "expect": "Balance is unchanged",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Tap \"+\"",
+          "expect": "Enter \"Add Media\"",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Select four videos and six photos",
+          "expect": "Show \"10/40 files · Video 00:20 / 05:00\"",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Show \"10/40\" on the preview page",
+          "cases": [
+            "TC-047"
+          ]
+        },
+        {
+          "action": "Check \"Generate\"",
+          "expect": "\"Generate\" is enabled",
+          "cases": [
+            "TC-047"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator Opus file and video limits",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher"
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Enter Reel Creator Home"
+        },
+        {
+          "action": "Open template \"Paper Play\"",
+          "expect": "Enter template preview"
+        },
+        {
+          "action": "Tap \"Use\"",
+          "expect": "Enter \"Add Media\""
+        },
+        {
+          "action": "Select the test album",
+          "expect": "Test album is shown"
+        },
+        {
+          "action": "Select the 04:50 video",
+          "expect": "Show \"1/40 files · Video 04:50 / 05:00\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Tap the 05:00 video",
+          "expect": "Show \"Videos can be up to 05:00 in total for this template.\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the counter",
+          "expect": "Show \"1/40 files · Video 04:50 / 05:00\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Select the 6-second video",
+          "expect": "Show \"2/40 files · Video 04:56 / 05:00\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Tap remove button on the 6-second video",
+          "expect": "Show \"1/40 files · Video 04:50 / 05:00\""
+        },
+        {
+          "action": "Select a 5-second video",
+          "expect": "Show \"2/40 files · Video 04:55 / 05:00\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Tap the 6-second video",
+          "expect": "Show \"Videos can be up to 05:00 in total for this template.\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the counter",
+          "expect": "Show \"2/40 files · Video 04:55 / 05:00\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Select another 5-second video",
+          "expect": "Show \"3/40 files · Video 05:00 / 05:00\"",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Wait for the toast to go",
+          "expect": "No toast is shown"
+        },
+        {
+          "action": "Tap a third 5-second video",
+          "expect": "Show \"Videos can be up to 05:00 in total for this template.\"",
+          "cases": [
+            "TC-033",
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Check the counter",
+          "expect": "Show \"3/40 files · Video 05:00 / 05:00\"",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Wait for the toast to go",
+          "expect": "Toast is gone by itself",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Select a photo",
+          "expect": "Show \"4/40 files · Video 05:00 / 05:00\"",
+          "cases": [
+            "TC-033",
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Check for a toast",
+          "expect": "No toast was shown",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Select a second photo",
+          "expect": "Show \"5/40 files · Video 05:00 / 05:00\"",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Tap back button and \"Use\" again",
+          "expect": "Show \"0/40 files · Video 00:00 / 05:00\""
+        },
+        {
+          "action": "Select the 04:50 and the 6-second videos",
+          "expect": "Show \"2/40 files · Video 04:56 / 05:00\"",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Select 38 photos",
+          "expect": "Show \"40/40 files · Video 04:56 / 05:00\"",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Tap a 5-second video",
+          "expect": "Show \"You've reached the limit of 40 files and 05:00 of video.\"",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Wait for the toast to go",
+          "expect": "Toast is gone by itself",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Tap a photo that is not selected",
+          "expect": "Show \"You can add up to 40 files for this template.\"",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Wait for the toast to go",
+          "expect": "Toast is gone by itself",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Tap the 3-second video",
+          "expect": "Show \"You can add up to 40 files for this template.\"",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Check the counter",
+          "expect": "Show \"40/40 files · Video 04:56 / 05:00\"",
+          "cases": [
+            "TC-037"
+          ]
+        },
+        {
+          "action": "Tap back button and \"Use\" again",
+          "expect": "Show \"0/40 files · Video 00:00 / 05:00\""
+        },
+        {
+          "action": "Select two 5-second videos",
+          "expect": "Show \"2/40 files · Video 00:10 / 05:00\"",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Select 37 photos",
+          "expect": "Show \"39/40 files · Video 00:10 / 05:00\"",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Check for a toast",
+          "expect": "No toast was shown",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Select one more photo",
+          "expect": "Show \"40/40 files · Video 00:10 / 05:00\"",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Tap a photo that is not selected",
+          "expect": "Show \"You can add up to 40 files for this template.\"",
+          "cases": [
+            "TC-030",
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Wait for the toast to go",
+          "expect": "Toast is gone by itself",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap a 5-second video that is not selected",
+          "expect": "Show \"You can add up to 40 files for this template.\"",
+          "cases": [
+            "TC-030",
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap two more files quickly",
+          "expect": "Show \"40/40 files · Video 00:10 / 05:00\"",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Wait for the toast to go",
+          "expect": "Toast is gone by itself",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Show \"40/40\" on the preview page",
+          "cases": [
+            "TC-030"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator Opus generation",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher"
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Enter Reel Creator Home"
+        },
+        {
+          "action": "Open template \"Paper Play\"",
+          "expect": "Enter template preview"
+        },
+        {
+          "action": "Tap \"Use\"",
+          "expect": "Enter \"Add Media\""
+        },
+        {
+          "action": "Select the test album",
+          "expect": "Test album is shown"
+        },
+        {
+          "action": "Select four videos and six photos",
+          "expect": "Ten files are selected",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Enter preview page"
+        },
+        {
+          "action": "Check the output length",
+          "expect": "Length is shown"
+        },
+        {
+          "action": "Check \"Language\"",
+          "expect": "Show \"English (United States)\"",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check the price",
+          "expect": "Price is shown",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check credit button",
+          "expect": "Show the balance",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Tap \"Generate\"",
+          "expect": "Enter Recent Task",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check for a toast after \"Generate\"",
+          "expect": "No toast was shown",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check for a leave message",
+          "expect": "No \"View later\" or \"Create another one\"",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check the new task",
+          "expect": "Show \"Processing...\"",
+          "cases": [
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check the title",
+          "expect": "Show \"Reel Creator\"",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check \"Select\"",
+          "expect": "Show \"Select\"",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the notice",
+          "expect": "Show the one-year cloud storage notice",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the thumbnail of the new task",
+          "expect": "Thumbnail is shown",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the date of the new task",
+          "expect": "Show today's date",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the name of the new task",
+          "expect": "Show \"Paper Play\"",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the length of the new task",
+          "expect": "Show the length of the template",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Stay on Recent Task for one minute",
+          "expect": "New task is still in the list"
+        },
+        {
+          "action": "Tap home button",
+          "expect": "Back to launcher"
+        },
+        {
+          "action": "Tap \"Image to Video\"",
+          "expect": "Enter \"Image to Video\"",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Wait for one minute",
+          "expect": "\"Image to Video\" stays open",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to launcher"
+        },
+        {
+          "action": "Tap \"AI Magic\" tab",
+          "expect": "Enter \"AI Magic\" tab"
+        },
+        {
+          "action": "Tap \"My Artwork\"",
+          "expect": "Enter \"My Artwork\""
+        },
+        {
+          "action": "Check credit button",
+          "expect": "Balance is lower by the price",
+          "cases": [
+            "TC-057",
+            "TC-059",
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Tap the \"Reel Creator\" block",
+          "expect": "Enter Recent Task",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Check the new task",
+          "expect": "Same task is processing or finished",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Check the number of tasks",
+          "expect": "No extra task",
+          "cases": [
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to launcher"
+        },
+        {
+          "action": "Wait for the completion notice",
+          "expect": "Notice is shown on the launcher",
+          "cases": [
+            "TC-074"
+          ]
+        },
+        {
+          "action": "Check the text of the notice",
+          "expect": "Show the \"Reel Creator task has been completed\" message",
+          "cases": [
+            "TC-074"
+          ]
+        },
+        {
+          "action": "Check the picture of the notice",
+          "expect": "Picture is shown",
+          "cases": [
+            "TC-074"
+          ]
+        },
+        {
+          "action": "Check the buttons of the notice",
+          "expect": "Show \"Close\" and \"View\"",
+          "cases": [
+            "TC-074"
+          ]
+        },
+        {
+          "action": "Tap \"View\" on the notice",
+          "expect": "Enter result page",
+          "cases": [
+            "TC-074"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to Recent Task"
+        },
+        {
+          "action": "Check the new task",
+          "expect": "Show \"View\"",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Tap \"View\"",
+          "expect": "Enter result page",
+          "cases": [
+            "TC-072"
+          ]
+        },
+        {
+          "action": "Tap \"Save\"",
+          "expect": "Show \"Saved to Gallery\"",
+          "cases": [
+            "TC-078"
+          ]
+        },
+        {
+          "action": "Check the gallery",
+          "expect": "New video is saved",
+          "cases": [
+            "TC-078"
+          ]
+        },
+        {
+          "action": "Check the length of the saved video",
+          "expect": "Same length as the template",
+          "cases": [
+            "TC-078",
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Check the ratio of the saved video",
+          "expect": "Ratio is 9:16",
+          "cases": [
+            "TC-078",
+            "TC-057"
+          ]
+        },
+        {
+          "action": "Go back to launcher",
+          "expect": "Launcher is shown"
+        },
+        {
+          "action": "Tap \"AI Magic\" tab",
+          "expect": "Enter \"AI Magic\" tab"
+        },
+        {
+          "action": "Tap \"My Artwork\"",
+          "expect": "Enter \"My Artwork\""
+        },
+        {
+          "action": "Check credit button",
+          "expect": "Price was charged only once",
+          "cases": [
+            "TC-057",
+            "TC-068"
+          ]
+        },
+        {
+          "action": "Check the time left on the new task",
+          "expect": "Card showed \"N minutes left\"",
+          "cases": [
+            "TC-067"
+          ]
+        },
+        {
+          "action": "Check the progress of the new task",
+          "expect": "Card never stood still over 10 seconds",
+          "cases": [
+            "TC-067"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator Opus from launcher My Artwork",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher"
+        },
+        {
+          "action": "Tap \"AI Magic\" tab",
+          "expect": "Enter \"AI Magic\" tab"
+        },
+        {
+          "action": "Tap \"My Artwork\"",
+          "expect": "Enter \"My Artwork\""
+        },
+        {
+          "action": "Scroll to \"Reel Creator\"",
+          "expect": "Show \"Reel Creator\" block"
+        },
+        {
+          "action": "Check the name of the block",
+          "expect": "Show \"Reel Creator\"",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Check the number of tiles",
+          "expect": "Thumbnails are shown",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Check the last tile",
+          "expect": "Show \"+N\" for the rest",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Check the pictures of the tiles",
+          "expect": "No tile is blank",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Tap the \"Reel Creator\" block",
+          "expect": "Enter Recent Task",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Check the title",
+          "expect": "Show \"Reel Creator\"",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Tap \"View\" on a finished task",
+          "expect": "Enter result page",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to Recent Task",
+          "cases": [
+            "TC-089"
+          ]
+        },
+        {
+          "action": "Tap back button",
+          "expect": "Back to \"My Artwork\"",
+          "cases": [
+            "TC-089"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reel Creator Opus first entry",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher"
+        },
+        {
+          "action": "Check shortcut \"Reel Creator\"",
+          "expect": "Show \"Reel Creator\"",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check shortcut \"Cinematic Reel Creator\"",
+          "expect": "Old name is not shown",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the badge of \"Reel Creator\"",
+          "expect": "Show \"NEW\" badge",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Tap \"Reel Creator\"",
+          "expect": "Demo page opens",
+          "cases": [
+            "TC-001",
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check the area above the Demo page",
+          "expect": "Dimmed area is shown above the panel",
+          "cases": [
+            "TC-001",
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check close button",
+          "expect": "Close button is shown",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check the title",
+          "expect": "Show \"What is Reel Creator?\"",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check the text",
+          "expect": "Show \"Pick a template, add your media, and AI turns it into a reel.\"",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check the demo video",
+          "expect": "Video starts by itself",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Don't show again\"",
+          "expect": "Not shown",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Each template tells you what to add\"",
+          "expect": "Not shown",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Wait for the demo video to end",
+          "expect": "Video plays again without a tap",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": "Enter Reel Creator Home",
+          "cases": [
+            "TC-002",
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Open the first template of \"Trending\"",
+          "expect": "Enter template preview"
+        },
+        {
+          "action": "Check the swipe hint",
+          "expect": "Show \"Swipe up and down to switch templates\"",
+          "cases": [
+            "TC-009"
+          ]
+        },
+        {
+          "action": "Check the hint after 3 seconds",
+          "expect": "Hint is gone by itself",
+          "cases": [
+            "TC-009"
+          ]
+        },
+        {
+          "action": "Check the example video",
+          "expect": "Video started to play",
+          "cases": [
+            "TC-009"
+          ]
+        },
+        {
+          "action": "Check the example video after the hint",
+          "expect": "Video kept playing",
+          "cases": [
+            "TC-009"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-001",
+      "why": "That the shortcut's icon is the Reel Creator icon is a look at the picture; the name, the 「NEW」 badge and what opens are checked"
+    },
+    {
+      "case": "TC-002",
+      "why": "That the Home is dimmed behind the panel is checked as the dimmed area above it and the Home shown once it is closed, not as a picture; the demo video's full width is a design matter"
+    },
+    {
+      "case": "TC-005",
+      "why": "Only the first card is checked to play its example video and to be 9:16 (the app plays only a row's first card); the templates of each row have no name on the cards, so only the theme names are recorded in the log (Q-4)"
+    },
+    {
+      "case": "TC-009",
+      "why": "The hint is checked by its text; the drawn hand is a picture inside it with no element of its own"
+    },
+    {
+      "case": "TC-013",
+      "why": "Not checked: the still cover in the first moments (no black frame, read from a recording), that the sound is heard, and the blue of 「Use」 and of the timeline. The length is checked to be shown, its value is the CMS's"
+    },
+    {
+      "case": "TC-024",
+      "why": "「Recents」 and 「My Cloud」 are not asserted: Android's Add Media has none by design (KP-195)"
+    },
+    {
+      "case": "TC-025",
+      "why": "Step 1 (tapping 「Next」 with nothing selected) cannot be done: the app shows no 「Next」 at 0 files, which is checked instead; the blue frame and the two digits of 「01」 are left to the design check (Q-8)"
+    },
+    {
+      "case": "TC-026",
+      "why": "That all ten are listed in the bottom panel is judged on the preview page (ten files), since the panel shows about four at a time; the two digits of 「01」 are left to the design check (Q-8)"
+    },
+    {
+      "case": "TC-030",
+      "why": "Disabled thumbnails read enabled in the page source (KF-009), so the fading is not seen: one photo and one video that are not selected are tapped and refused, not every thumbnail"
+    },
+    {
+      "case": "TC-031",
+      "why": "That two toasts never overlap is not seen (a script reads one toast at a time); the count and the toast going away are checked after the two quick taps"
+    },
+    {
+      "case": "TC-033",
+      "why": "Disabled videos are judged by a refused tap (05:00, 6-second and a third 5-second video), not by their fading (KF-009); the 3-second and shorter videos are not picked; 「Next」 at 3 files is not judged, because this template needs 10 files (KF-013)"
+    },
+    {
+      "case": "TC-037",
+      "why": "Disabled thumbnails are judged by refused taps (a 5-second video, a photo, the 3-second video), not by their fading (KF-009)"
+    },
+    {
+      "case": "TC-046",
+      "why": "Removed from 13 files (12, then 11) instead of 10 (9, then 8): every template on Stage needs 10 files, so below that the app disables 「Generate」 by design (KF-013)"
+    },
+    {
+      "case": "TC-047",
+      "why": "「Generate」 at 1/40 is not judged and ten files are added back instead of one, because the template needs 10 files (KF-013); the red of the counter is a colour with no value in the page source"
+    },
+    {
+      "case": "TC-057",
+      "why": "Not checked: that the reel's texts and narration are English (seen and heard only), and the single line in Credit Details (the balance is checked twice to be lower by the price once)"
+    },
+    {
+      "case": "TC-059",
+      "why": "「Generate」 is tapped once, in English (TC-057), so the Traditional Chinese of the reel's texts and narration is not checked; the run's failure (English captions mixed in, ISS-RCO-38) is in the picture of the reel, which no script reads. The price and 「Generate」 are checked with Traditional Chinese set; the charge and the result's ratio and length are the one generation's"
+    },
+    {
+      "case": "TC-067",
+      "why": "「Downloading...」 on the card is not watched for: the one reel finishes while the walk waits on the launcher (TC-074), so only its 「View」 afterwards is checked. Movement and time left are read in the first minute"
+    },
+    {
+      "case": "TC-074",
+      "why": "That the picture on the notice is the Reel Creator icon is a look at the picture (a picture is checked to be there)"
+    },
+    {
+      "case": "TC-078",
+      "why": "The saved video is read from the phone's media list (new file, length, 9:16) instead of being opened and played in the gallery app"
+    }
+  ],
+  "left_out": [
+    {
+      "case": "TC-076",
+      "why": "The push notification needs a reel that finishes with the app in the background; this checklist's one generation finishes with the app in front (TC-074). The same push is checked on the one generation of the AI Transition checklist (TC-071 of pdr/reel-creator-ai-transition)"
+    }
+  ]
+}

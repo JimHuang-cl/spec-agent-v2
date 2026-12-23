@@ -1,0 +1,764 @@
+[
+ {
+  "bug": "DRA262611P0076",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "Cannot reproduce on the current build: Pixel 9a prices the attached clips correctly, so I'm suspecting the Galaxy A53's longer video track. I'm adding PiP 1 to the -0201 Pixel run next, and please retest on a different device, ideally also on that Galaxy A53.",
+   "Solution": "N/A",
+   "Function": "AI Video Enhance only.",
+   "Changeset": "N/A"
+  },
+  "resolveCount": 1,
+  "comments": [
+   {
+    "by": "SAM_CHANG",
+    "time": "2026-11-11T11:52",
+    "text": "Action ID\nhttps://ecl.cyberlink.com/IF3/eclcom/BPM/FormView/22061491221"
+   },
+   {
+    "by": "YUTUNG_LEE",
+    "time": "2026-11-26T19:38",
+    "text": "The price is (selected seconds, rounded up) × rate, based on the file's container duration. Please attach the 1.000 s, 3.000 s, 30.000 s and 3:00 source videos to this ticket; without them RD cannot verify whether the files are exactly whole seconds or slightly longer (e.g. the audio track runs past the video)."
+   },
+   {
+    "by": "SAM_CHANG",
+    "time": "2026-12-01T10:46",
+    "text": "Hi Ethan\nPlease provide the source clip."
+   },
+   {
+    "by": "SAM_CHANG",
+    "time": "2026-12-01T10:53",
+    "text": "Source clip\n2026-12-01_P0076_source-clips.zip"
+   },
+   {
+    "by": "YUTUNG_LEE",
+    "time": "2026-12-01T15:36",
+    "text": "Pixel 9a 用附檔影片無法重現（1 秒收 1 點、3 秒 3 點、30 秒 30 點、3 分鐘 180 點）。這些影片檔頭長度是整秒，但影像軌比檔頭多一格（約 0.033 秒），懷疑 A53 回報的是較長的影像軌長度，進位後多算  1 秒。\n請用同一台 A53、最新 16.9.0 版本，分別開啟 source_1s 與 control_1s_no-padding，記錄 Selected Length 與按鈕價格；若方便，也請用非 Samsung 手機再測一次。"
+   },
+   {
+    "by": "ECYBERLINK",
+    "time": "2026-12-04T18:30",
+    "text": "Moved from - Generic v16.9"
+   }
+  ]
+ },
+ {
+  "bug": "DRA262611P0403",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "2612011",
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "The earlier fix (PR #3894) changed only the feature row titles; the \"Recent\" header on My Artwork still used bold text, while the design uses Semibold.",
+   "Solution": "The \"Recent\" header now uses the same medium (Semibold) font as the feature row titles; its size, color and position are unchanged.",
+   "Function": "My Artwork screen, the text weight of the \"Recent\" header only.",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4354"
+  },
+  "resolveCount": 2,
+  "comments": [
+   {
+    "by": "ECYBERLINK",
+    "time": "2026-12-04T18:30",
+    "text": "Moved from - Generic v16.9"
+   }
+  ]
+ },
+ {
+  "bug": "DRA262612P0081",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [],
+  "resolve": null,
+  "resolveCount": 0,
+  "comments": [
+   {
+    "by": "SAM_CHANG",
+    "time": "2026-12-07T10:37",
+    "text": "Update:\nCMS issue"
+   },
+   {
+    "by": "JASMINE_HUANG",
+    "time": "2026-12-15T16:15",
+    "text": "update cms data"
+   }
+  ]
+ },
+ {
+  "bug": "DRA262612P0143",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612111"
+  ],
+  "resolve": {
+   "RootCause": "The Reel Creator Home shelf title had a fixed 22dp height taken from the design's line height, which is shorter than an 18sp bold title needs, so the bottom of the text was clipped in every language.",
+   "Solution": "The shelf title height now follows its text, so titles show in full in every language while the text size, single line and spacing to the cards stay the same.",
+   "Function": "Reel Creator Home theme shelves (section titles above each template row) in every language; other screens are unchanged.",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4334"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0145",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "The fixed-photo Add Media title used a newly added English-only resource, so it fell back to English when the app language was German. The other reported Reel Creator strings already had translations on the current development branch.",
+   "Solution": "Compose the fixed-photo title from the existing translated photo prompt and selection counter, and remove the unused English-only resource.",
+   "Function": "Reel Creator fixed-photo Add Media panel title when selecting photos in a non-English app language.",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4417"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0146",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[Why ] in values-ar and values-tr, the tag that colours the asterisk was stored as escaped text (&lt;font color=\\\"#F44056\\\"&gt;*), and the closing </font> was missing. Android showed it as plain text.",
+   "Solution": "[How ] Fix it, and don't store the strings as escaped text.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ara/trk",
+   "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/56fc7dcbc242cb7dd4387a127cbf35980ae9ebeb"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0147",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[Why ]The 7 newer languages lost the color=\"#F44056\" attribute: their files have a bare <font>*</font>, so the asterisk falls back to white.",
+   "Solution": "[How ]Restored the red asterisk on the feedback form for all 7 languages.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): 7L",
+   "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/e1d6d405cbdb8288075ad420f85f26c795470c1e"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0148",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[Why ] Different terms used for \"you\" in Chs",
+   "Solution": "[How ]Updated Chs\n\n    <string name=\"feedback_wrong_account_desc\">您已登录到错误帐户。需要帮助找回包含您点数/文件的原始帐户吗？</string>\n    <string name=\"feedback_ai_issue_hint\">请描述您的问题，然后逐步向我们说明您所做的操作。\\n例如：1. 我做了 [A] &#8230;&#8230; 2. 我点击了 [B] &#8230;&#8230; 3. 在 [C] 处失败&#8230;&#8230;</string>\n    <string name=\"feedback_ai_prompt_label\">3. 您使用了什么叙述文字？</string>\n    <string name=\"feedback_ai_prompt_hint\">例如：在此粘贴您使用的确切提示文字或文本&#8230;&#8230;</string>\n    <string name=\"feedback_order_manage_desc\">您可以通过 <b>Google Play 商店</b>管理订阅并申请退款。</string>\n    <string name=\"feedback_cancel_faq_title\">如果您想取消订阅，请点击下方的订阅管理常见问题 （FAQ）链接以快速自助。</string>\n    <string name=\"feedback_cancel_description_hint\">在取消过程中，请告诉我们如何为您提供帮助。</string>\n    <string name=\"feedback_refund_faq_title\">如果您的扣费发生在 48 小时内，请点击下方的退款常见问题解答链接，快速自助处理。</string>\n    <string name=\"feedback_refund_order_number_help\">不知道您的订单号？您可以在</string>\n    <string name=\"feedback_refund_description_hint\">请在此提供有关您的问题或建议的详细信息&#8230;</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): chs",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0149",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0149\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated ESP\n\n&lt;html&gt;&lt;body&gt;Al enviar, aceptas que tus comentarios, la información del sistema y tu dirección de correo electrónico se envíen a CyberLink Corp. y aceptas nuestra &lt;u&gt;&lt;a href=\"https://www.cyberlink.com/prog/ap/app-privacy-redirect.jsp\"&gt;Política de privacidad&lt;/a&gt;&lt;/u&gt;.&lt;/body&gt;&lt;/html&gt;\n    <string name=\"intro_video_exit_message\">¿Seguro que quieres salir?\\nSe perderán todos los cambios existentes.</string>\n    <string name=\"tti_history_cloud_notice\">Las tareas se almacenan en la nube durante un año. Descarga las que quieras guardar en el almacenamiento local.</string>\n    <string name=\"ai_video_anime_recent_task_message\">Las tareas se almacenan en la nube durante un año. Descarga las que quieras guardar en el almacenamiento local.</string>\n    <string name=\"ai_art_history_hint_description\">Tus creaciones se guardarán en la nube durante un año. Descarga a tiempo las que te gusten.</string>\n    <string name=\"image_to_video_recent_cloud_notice\">Las tareas se almacenan en la nube durante un año. Descarga las que quieras guardar en el almacenamiento local.</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): esp",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0150",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "The official KOR name is 시네마 릴 크리에이터, the name in the KOR glossary. This should've been fixed already. Check again.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): kor",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0152",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "Updated the 3 strings in FRA\n    <string name=\"feedback_ai_prompt_label\">3. Quel prompt avez-vous utilisé ?</string>\n    <string name=\"annual_auto_pass_discount\">Réduction annuelle Auto Pass</string>\n    <string name=\"cine_story_tutorial_title\">Qu\\'est-ce que le Créateur de Reels ?</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): FRA",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0153",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "This should've been updated in newer builds already. Current strings are:\n\t\t7242\t\"cine_story_tutorial_title\"\t192\tWhat is Reel Creator?\tCos\\&apos;è il Creatore di Reel?\n\t\t7243\t\"cine_story_tutorial_content\"\t192\tPick a template, add your media, and AI turns it into a reel.\tScegli un modello, aggiungi i tuoi contenuti e l\\&apos;AI li trasforma in un reel.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ita",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0154",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "[How ]String updates and translation maintenance.\n    <string name=\"project_item_select\">Выбрать</string>\n    <string name=\"feedback_ai_prompt_label\">3. Какую подсказку вы использовали?</string>\n    <string name=\"ai_style_history_select\">Выбрать</string>\n    <string name=\"image_to_video_my_prompt\">Моя подсказка</string>\n\nNote: for the string 'Сдвиг При Ходьбе', it could be in CMS. Please separate the issue and new create to PM.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): rus",
+   "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/b1cedd0016f85b062f46cb0bc1d7ce36459cb0dc"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0155",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated NLD\n\n    <string name=\"send_feedback\">Feedback verzenden</string>\n    <string name=\"ai_video_anime_retry_failed_task_content\"><![CDATA[Maak een <font color=\"#77D3FF\">schermafbeelding</font> van deze pagina en neem contact op met de klantenservice via de onderstaande link:<br/>Launcher Menu > Feedback verzenden<br/><br/>]]></string>\n    <string name=\"error_dialog_title_try_different_content\">Probeer andere inhoud</string>\n    <string name=\"btn_view_details\">Details bekijken</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nld",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0156",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "Updated the related strings in IND",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ind",
+   "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/7cbfbdf3789a9ab82ae0a5c6d57a75d67d3ae995"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0157",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "[How ]\"Order Problems\" is now ปัญหาคำสั่งซื้อ, the shorter version, rather than your ปัญหาเกี่ยวกับคำสั่งซื้อ.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): tha",
+   "Changeset": "https://github.com/CyberLink-Team/doc-powerdirector-android/commit/96094fa405e62f877ad11ac91940d659f52fcfac"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0159",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated esm:\n&lt;html&gt;&lt;body&gt;Al enviar, aceptas que tus comentarios, la información del sistema y tu dirección de correo electrónico se envíen a CyberLink Corp. y aceptas nuestra &lt;u&gt;&lt;a href=\"https://www.cyberlink.com/prog/ap/app-privacy-redirect.jsp\"&gt;Política de privacidad&lt;/a&gt;&lt;/u&gt;.&lt;/body&gt;&lt;/html&gt;\n    <string name=\"feedback_ai_feature_name_label\">1. Nombre de la función de IA<font color=\"#F44056\">*</font></string>\n    <string name=\"tti_history_cloud_notice\">Las tareas se almacenan en la nube durante un año. Descarga las que quieras conservar en el almacenamiento local.</string>\n    <string name=\"image_to_video_recent_cloud_notice\">Las tareas se almacenan en la nube durante un año. Descarga las que quieras conservar en el almacenamiento local.</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): esm",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0160",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0160\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]String updates and translation maintenance.\n\n    <string name=\"btn_no\">لا</string>\n        <item quantity=\"one\">ستنتهي خلال %1$d أيام: %2$d رصيد</item>\n        <item quantity=\"other\">ستنتهي خلال %1$d أيام: %2$d رصيد</item>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ara",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0161",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0161\n[Why ]The VIT consent string's wrapper tag was translated to <Dữ> instead of <Data>",
+   "Solution": "[How ]Fixed Vit:\n    <string name=\"btn_no\">Không</string>\n    <string name=\"see_all_short\">Tất cả</string>\n    <string name=\"feedback_policy_message\" formatted=\"false\"><Data>\n&lt;html&gt;&lt;body&gt;Bằng cách gửi, bạn đồng ý cung cấp phản hồi, thông tin hệ thống và địa chỉ e-mail của bạn cho CyberLink Corp. và chấp nhận &lt;u&gt;&lt;a href=\"https://www.cyberlink.com/prog/ap/app-privacy-redirect.jsp\"&gt;Chính Sách Bảo Mật&lt;/a&gt;&lt;/u&gt; của chúng tôi.&lt;/body&gt;&lt;/html&gt;\n</Data></string>\n    <string name=\"shutter_stock_music_tab_all\">Tất cả</string>\n    <string name=\"all\">Tất cả</string>\n    <string name=\"category_name_all\">Tất cả</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): Vit",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0162",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0162\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Fixed PLK strings:\n\n    <string name=\"leave_produce_dialog_content\">Czy na pewno chcesz wyjść?</string>\n    <string name=\"intro_video_exit_message\">Czy na pewno chcesz wyjść?\\nWszystkie wprowadzone zmiany zostaną utracone.</string>\n    <string name=\"mini_drama_stop_generating_description\">Generowanie nadal trwa. Jeśli wyjdziesz teraz, zostanie przerwane, a wydane kredyty nie zostaną zwrócone.</string>\n    <string name=\"video_enhance_v2_leave_title\">Czy na pewno chcesz wyjść?</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): plk",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0163",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0163\n[Why ]Wrong translation",
+   "Solution": "[How ]The TRK No button now reads \"Hayır\"",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): trk",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0164",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0178, DRA262612P0164\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated DAN\n\n    <string name=\"video_enhance\">Videoforbedring</string>\n    <string name=\"menu_video_enhancer\">Videoforbedring</string>\n    <string name=\"premiumIAPDlg_iap_item_removeWaterMark\">Ingen\\nvandmærke</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kreditter om måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kreditter om måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoforbedring</string>\n    <string name=\"error_dialog_title_try_different_content\">Prøv andet indhold</string>\n\nNote: 'Selfie Rystelse' and 'Gående Forskydning' aren't in the Android string file. They're template names that probably come from CMS server. Please separate and new create to PM.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): DAN",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0165",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0179, DRA262612P0165\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Fixed NOR:\n\n    <string name=\"video_enhance\">Videoforbedring</string>\n    <string name=\"menu_video_enhancer\">Videoforbedring</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kreditter i måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kreditter i måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoforbedring</string>\n    <string name=\"error_dialog_title_try_different_content\">Prøv annet innhold</string>\n\nNote: the two template names come probably from CMS server, so they're not in our files. Please separate and new create to PM.",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nor",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0166",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "[How ]fixed UKR\n\n    <string name=\"video_enhance\">Покращення\\nвідео</string>\n    <string name=\"menu_video_enhancer\">Покращення\\nвідео</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 кредитів щомісяця</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d кредитів щомісяця</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Покращення\\nвідео</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ukr",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0167",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0167\n[Why ]Used Cht characters",
+   "Solution": "[How ]Fixed Chs:\n\n    <string name=\"convert_description_hd\">此全高清视频超出此设备上可编辑的最大支持分辨率。您要制作高清版本用于编辑吗？</string>\n    <string name=\"convert_description_fhd\">此超高清视频超出此设备上可编辑的最大支持分辨率。您要制作全高清版本用于编辑吗？</string>\n    <string name=\"convert_completed\">转换完成。文件位于: %1$s</string>\n    <string name=\"help_video_speed_view_mute\">如果您喜欢更改后的音调，则可以启用视频的音频。</string>\n    <string name=\"text_cross_promotion_ycp\">玩美相机 - 媲美万元自拍神器,内置多种拼图、圣诞边框及滤镜特效</string>\n    <string name=\"premiumIAPDlg_popular\">热门</string>\n    <string name=\"quota_hint\">您今天已达到生成贴图的次数上限。 请明天再试试.</string>\n    <string name=\"voice_over_cancel_dialog_content\">确认后将删除此作业阶段内的所有录音片段。 </string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): chs",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0168",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0168\n[Why ]Typos in DEU",
+   "Solution": "[How ]Fixed DEU:\n\n    <string name=\"premiumIAPDlg_subtitle\">Ohne Wasserzeichen. Unbegrenzte Assets. Keine Werbung.\\n50% Rabatt für alle Credit-Pakete.</string>\n    <string name=\"premiumIAPDlg_promotion_subtitle\">Ohne Wasserzeichen. Unbegrenzte Assets. Keine Werbung. 50% Rabatt für alle Credit-Pakete.</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): deu",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0169",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "Updated the wording as below, and fixed the article-missing issue. Note: our ITA rule from the native linguist says short labels use Title Case or follow the English capitalisation.\n\n    <string name=\"ad_free\">Senza Pubblicità</string>\n    <string name=\"premiumIAPDlg_subtitle\">Senza Filigrana. Risorse Illimitate. Senza Pubblicità.\\n50% di sconto su tutti i pacchetti di crediti.</string>\n    <string name=\"premiumIAPDlg_promotion_subtitle\">Senza Filigrana. Risorse Illimitate. Senza Pubblicità. 50% di sconto su tutti i pacchetti di crediti.</string>\n    <string name=\"inspiredList_premium_iap_title_no_ads\">Senza Pubblicità</string>\n    <string name=\"my_credit_premium_benefit_2\"><![CDATA[<b><font>50%</font></b> di sconto su tutti i pacchetti di crediti]]></string>\n    <string name=\"credit_iap_premium_benefit_5\"><![CDATA[<b>50% di sconto</b> su tutti i pacchetti di crediti]]></string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ita",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0170",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0170\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Corrected to the discount 'off'.\n    <string name=\"premiumIAPDlg_price_promotion_html\"><![CDATA[<big>%s</big> korting]]></string>\n    <string name=\"obon_off\">KORTING</string>\n    <string name=\"summer_discount_off\">korting</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nld",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0171",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What] DRA262612P0171\n[Why ] String updates and translation maintenance.",
+   "Solution": "[How ]Updated Hin:\n\n    <string name=\"premiumIAPDlg_subtitle\">कोई वॉटरमार्क नहीं। असीमित एसेट्स। विज्ञापन नहीं।\\nसभी क्रेडिट पैक पर 50% की छूट।</string>\n    <string name=\"premiumIAPDlg_promotion_subtitle\">कोई वॉटरमार्क नहीं। असीमित एसेट्स। विज्ञापन नहीं। सभी क्रेडिट पैक पर 50% की छूट।</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): hin",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0172",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0172\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated ESM and the other languages.\n\n    <string name=\"menu_video_enhancer\">Mejora de\\nvideo</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Mejora de\\nvideo</string>\n    <string name=\"obon_off\">DE DESCUENTO</string>\n    <string name=\"summer_discount_off\">de descuento</string>\n\nFixed the \"off\" badge in all 10 languages, so the summer-sale badge now says \"discount\" instead of \"switched off\".\n\nLang Now reads (upper / lower)\nARA خصم\nDAN RABAT / rabat\nFAR تخفیف\nHEB הנחה\nNOR RABATT / rabatt\nSVE RABATT / rabatt\nPLK TANIEJ / taniej\nTRK İNDİRİM / indirim\nUKR ЗНИЖКА / знижка\nVIT GIẢM GIÁ / giảm giá",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): esm",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0173",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What] DRA262612P0173\n[Why ] String updates and translation maintenance.",
+   "Solution": "[How ]Fixed the translations\n\n    <string name=\"premiumIAPDlg_price_difference\">%s\\nخصم</string>",
+   "Function": "[Risk]Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ara, esm, nor, nld, trk, vit",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0174",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0174\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Affected strings in Vit:\n\n    <string name=\"btn_shutterstock\">Shutterstock</string>\n    <string name=\"btn_gettyimages\">Getty Images</string>\n    <string name=\"btn_gettyimages_premium\">Getty Images Cao cấp</string>\n    <string name=\"video_enhance\">Cải thiện\\nvideo</string>\n    <string name=\"store_library_transition\">Chuyển cảnh</string>\n    <string name=\"menu_video_enhancer\">Cải thiện\\nvideo</string>\n    <string name=\"disclaimer_of_shutterstock_title\">Điều Khoản Sử Dụng Shutterstock</string>\n    <string name=\"premiumIAPDlg_iap_item_removeWaterMark\">Không\\ndấu chìm</string>\n    <string name=\"premiumIAPDlg_iap_item_HD_output\">Xuất HD</string>\n    <string name=\"premiumIAPDlg_iap_item_4K_output\">Xuất 4K</string>\n    <string name=\"premiumIAPDlg_iap_item_over100Transition\">Chuyển cảnh</string>\n    <string name=\"premiumIAPDlg_iap_item_over94KStuckVideo\">3M+\\nShutterstock\\nVideo</string>\n    <string name=\"premiumIAPDlg_iap_item_over550KStuckPhoto\">2M+\\nShutterstock\\nẢnh</string>\n    <string name=\"premiumIAPDlg_iap_item_GettyImageVideo\">900K+\\nGetty Images\\nVideo</string>\n    <string name=\"premiumIAPDlg_iap_item_GettyImagePhoto\">1M+\\nGetty Images\\nẢnh</string>\n    <string name=\"premiumIAPDlg_iap_item_noAds\">Không\\nquảng cáo</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Cải thiện\\nvideo</string>\n    <string name=\"purchase_pay_stock_media_dialog_header\">Mua nội dung stock cao cấp của Getty Images</string>\n    <string name=\"try_pay_stock_media_dialog_header\">Dự án của bạn có nội dung Cao cấp($) từ thư viện Getty Images mở rộng</string>\n    <string name=\"getty_images_premium_upsell_dialog_title\">Nhận Nội Dung Stock Cao Cấp Của Getty Images</string>\n    <string name=\"getty_images_premium_upsell_dialog_button\">Mở Khóa Getty Images Cao cấp</string>\n    <string name=\"getty_images_premium_upsell_dialog_text\">Getty Images Cao cấp</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): vit",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0175",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0175\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Fixed PLK:\n\n    <string name=\"video_enhance\">Ulepszanie\\nwideo</string>\n    <string name=\"menu_video_enhancer\">Ulepszanie\\nwideo</string>\n    <string name=\"description_remove_watermark_ads\">Usuń\\nznak wodny i reklamy</string>\n    <string name=\"premiumIAPDlg_subtitle\">Brak znaku wodnego. Nielimitowane zasoby. Brak reklam.\\n50% zniżki na pakiet kredytów.</string>\n    <string name=\"premiumIAPDlg_iap_item_removeWaterMark\">Brak\\nznaku wodnego</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kredytów miesięcznie</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kredytów miesięcznie</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Ulepszanie\\nwideo</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): plk",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0176",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0176\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated TRK:\n\n    <string name=\"video_enhance\">Video\\nİyileştirme</string>\n    <string name=\"menu_video_enhancer\">Video\\nİyileştirme</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Video\\nİyileştirme</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): trk",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0177",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0177\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Fixed SVE:\n\n    <string name=\"video_enhance\">Videoförbättring</string>\n    <string name=\"menu_video_enhancer\">Videoförbättring</string>\n    <string name=\"description_remove_watermark_ads\">Ta bort\\nvattenstämpel och annonser</string>\n    <string name=\"premiumIAPDlg_subtitle\">Ingen vattenstämpel. Obegränsade resurser. Ingen reklam.\\n50% rabatt på kreditpaket.</string>\n    <string name=\"premiumIAPDlg_promotion_subtitle\">Ingen vattenstämpel. Obegränsade resurser. Ingen reklam. 50 % rabatt på kreditpaket.</string>\n    <string name=\"premiumIAPDlg_iap_item_removeWaterMark\">Ingen\\nvattenstämpel</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 krediter per månad</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d krediter per månad</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoförbättring</string>\n    <string name=\"credit_iap_premium_benefit_4_v2\"><![CDATA[<b>Obegränsade resurser, oändlig kreativitet:</b> effektövergångar, titelmallar, miljontals musikspår på begäran.]]></string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): sve",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0178",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "[What]DRA262612P0178, DRA262612P0164\n[Why ]String updates and translation maintenance.",
+   "Solution": "[How ]Updated DAN\n\n    <string name=\"video_enhance\">Videoforbedring</string>\n    <string name=\"menu_video_enhancer\">Videoforbedring</string>\n    <string name=\"premiumIAPDlg_iap_item_removeWaterMark\">Ingen\\nvandmærke</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kreditter om måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kreditter om måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoforbedring</string>\n    <string name=\"error_dialog_title_try_different_content\">Prøv andet indhold</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): dan",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0179",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "[How ]Fixed NOR:\n\n    <string name=\"video_enhance\">Videoforbedring</string>\n    <string name=\"menu_video_enhancer\">Videoforbedring</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 kreditter i måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d kreditter i måneden</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Videoforbedring</string>\n    <string name=\"error_dialog_title_try_different_content\">Prøv annet innhold</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): nor",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0180",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "String updates and translation maintenance.",
+   "Solution": "[How ]fixed UKR\n\n    <string name=\"video_enhance\">Покращення\\nвідео</string>\n    <string name=\"menu_video_enhancer\">Покращення\\nвідео</string>\n    <string name=\"premiumIAPDlg_iap_item_credits\">100 кредитів щомісяця</string>\n    <string name=\"premiumIAPDlg_iap_item_n_credits\">%d кредитів щомісяця</string>\n    <string name=\"premiumIAPDlg_iap_item_video_enhancer\">Покращення\\nвідео</string>",
+   "Function": "Please help check if the fixing matches the expectation. Thanks a lot!\nAffected language(s): ukr",
+   "Changeset": ""
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0181",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "The New Year Sales change set the three portrait footer links on the PowerDirector Pro page to equal widths, so a long single word (Nutzungsbedingungen, конфиденциальности, Personvernerklæring) no longer fits its column and is broken in the middle\nIn Japanese the column is wide enough for each word, but the line breaker may break between katakana, so 「プライバシーポリシー」 fills the first line and wraps before 「ー」\nFixed weights cannot fit every language: the long German word is in the Terms column, while the long Japanese, Russian and Norwegian text is in the Privacy column",
+   "Solution": "After each footer layout, lay out each link's text with the link's own paint, break strategy, hyphenation and line limit, and check that it shows whole and wraps only after a space (or at a line-break opportunity of the language when the text has no space)\nKeep the equal split when every link lays out well; otherwise give a failing link the narrowest width at which it does (one line, or wrapped at one allowed point), preferring one no narrower than its equal share, and let the other links share the rest; keep the equal split when they cannot all fit\nAdd PremiumIAPFooterLinkWidthFitter (layout check) and PremiumIAPFooterLinkWidthResolver (width choice) with unit tests, and per-language plus all-language footer UI tests at 360dp",
+   "Function": "same issue: DRA262612P0181, DRA262612P0182, DRA262612P0183, DRA262612P0185",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4400"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0182",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "The New Year Sales change set the three portrait footer links on the PowerDirector Pro page to equal widths, so a long single word (Nutzungsbedingungen, конфиденциальности, Personvernerklæring) no longer fits its column and is broken in the middle\nIn Japanese the column is wide enough for each word, but the line breaker may break between katakana, so 「プライバシーポリシー」 fills the first line and wraps before 「ー」\nFixed weights cannot fit every language: the long German word is in the Terms column, while the long Japanese, Russian and Norwegian text is in the Privacy column",
+   "Solution": "After each footer layout, lay out each link's text with the link's own paint, break strategy, hyphenation and line limit, and check that it shows whole and wraps only after a space (or at a line-break opportunity of the language when the text has no space)\nKeep the equal split when every link lays out well; otherwise give a failing link the narrowest width at which it does (one line, or wrapped at one allowed point), preferring one no narrower than its equal share, and let the other links share the rest; keep the equal split when they cannot all fit\nAdd PremiumIAPFooterLinkWidthFitter (layout check) and PremiumIAPFooterLinkWidthResolver (width choice) with unit tests, and per-language plus all-language footer UI tests at 360dp",
+   "Function": "same issue: DRA262612P0181, DRA262612P0182, DRA262612P0183, DRA262612P0185",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4400"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0183",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "The New Year Sales change set the three portrait footer links on the PowerDirector Pro page to equal widths, so a long single word (Nutzungsbedingungen, конфиденциальности, Personvernerklæring) no longer fits its column and is broken in the middle\nIn Japanese the column is wide enough for each word, but the line breaker may break between katakana, so 「プライバシーポリシー」 fills the first line and wraps before 「ー」\nFixed weights cannot fit every language: the long German word is in the Terms column, while the long Japanese, Russian and Norwegian text is in the Privacy column",
+   "Solution": "After each footer layout, lay out each link's text with the link's own paint, break strategy, hyphenation and line limit, and check that it shows whole and wraps only after a space (or at a line-break opportunity of the language when the text has no space)\nKeep the equal split when every link lays out well; otherwise give a failing link the narrowest width at which it does (one line, or wrapped at one allowed point), preferring one no narrower than its equal share, and let the other links share the rest; keep the equal split when they cannot all fit\nAdd PremiumIAPFooterLinkWidthFitter (layout check) and PremiumIAPFooterLinkWidthResolver (width choice) with unit tests, and per-language plus all-language footer UI tests at 360dp",
+   "Function": "same issue: DRA262612P0181, DRA262612P0182, DRA262612P0183, DRA262612P0185",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4400"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0185",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "The New Year Sales change set the three portrait footer links on the PowerDirector Pro page to equal widths, so a long single word (Nutzungsbedingungen, конфиденциальности, Personvernerklæring) no longer fits its column and is broken in the middle\nIn Japanese the column is wide enough for each word, but the line breaker may break between katakana, so 「プライバシーポリシー」 fills the first line and wraps before 「ー」\nFixed weights cannot fit every language: the long German word is in the Terms column, while the long Japanese, Russian and Norwegian text is in the Privacy column",
+   "Solution": "After each footer layout, lay out each link's text with the link's own paint, break strategy, hyphenation and line limit, and check that it shows whole and wraps only after a space (or at a line-break opportunity of the language when the text has no space)\nKeep the equal split when every link lays out well; otherwise give a failing link the narrowest width at which it does (one line, or wrapped at one allowed point), preferring one no narrower than its equal share, and let the other links share the rest; keep the equal split when they cannot all fit\nAdd PremiumIAPFooterLinkWidthFitter (layout check) and PremiumIAPFooterLinkWidthResolver (width choice) with unit tests, and per-language plus all-language footer UI tests at 360dp",
+   "Function": "same issue: DRA262612P0181, DRA262612P0182, DRA262612P0183, DRA262612P0185",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4400"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0191",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "Returning from a Reel Creator result could leave the original five-second editor at 00:07/00:05. The editor's playhead and timeline were receiving preview scroll events from another Activity through the global message bus.",
+   "Solution": "Scope preview scroll events to their owning Activity and ignore foreign events, including delayed events received after the editor resumes.\nIgnore playhead and timeline scroll updates while the owning Activity is not resumed.\nAdd device regression coverage for paused and delayed foreign events, plus controls for the editor's own preview events. Use a unique project name per test run so cleanup only removes test data.",
+   "Function": "Editor preview.",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4345"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0217",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "When a Reel Creator task finishes, the app starts downloading the result video in the background. If the result page opens before that download is done (tapping View right away, or tapping the completion notification), the repository returns the path of a video file that is not written yet. The page cannot load it, shows \"An error has occurred\" and closes.",
+   "Solution": "ImageToVideoRepository.getTaskResult now waits up to 5 minutes for a running download of the same task, then opens the downloaded file. If the wait times out, it returns an error. Unit tests are added.",
+   "Function": "Opening a result (Reel Creator, and Image to Video, which shares this code) while its download is still running. It may show the loading spinner longer instead of failing.",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4422"
+  },
+  "resolveCount": 1,
+  "comments": []
+ },
+ {
+  "bug": "DRA262612P0218",
+  "status": "TRCreated",
+  "creator": "ETHAN_HSU",
+  "resolvedIn": [
+   "17.0.0.2612151"
+  ],
+  "resolve": {
+   "RootCause": "When a Reel Creator task finishes, the app starts downloading the result video in the background. If the result page opens before that download is done (tapping View right away, or tapping the completion notification), the repository returns the path of a video file that is not written yet. The page cannot load it, shows \"An error has occurred\" and closes.",
+   "Solution": "ImageToVideoRepository.getTaskResult now waits up to 5 minutes for a running download of the same task, then opens the downloaded file. If the wait times out, it returns an error. Unit tests are added.",
+   "Function": "Opening a result (Reel Creator, and Image to Video, which shares this code) while its download is still running. It may show the loading spinner longer instead of failing.",
+   "Changeset": "https://github.com/CyberLink-Team/df-android-product-powerdirectorandroid/pull/4422"
+  },
+  "resolveCount": 1,
+  "comments": []
+ }
+]

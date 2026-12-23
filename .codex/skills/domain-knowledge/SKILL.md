@@ -125,7 +125,9 @@ warns about a committed file over 200 KB. A brief that grows past what a segment
 lists the open items. Run this in a fresh subagent at the phase wrap-up, or when the user asks:
 
 1. Each open item: take it in (above), then `knowledge.ts <id> inbox done <I-nnn> <entry ids>` (or `inbox done
-   <I-nnn> "dropped: <why>"`).
+   <I-nnn> "dropped: <why>"`). `done` keeps only the start of the item's text (the fact is in the entries it names,
+   the full wording in git history), so the inbox stays under the 200 KB `--check` allows; `inbox compact`
+   shortens items closed before 2026-12-21.
 2. The run's `observations.md`: every observation naming an entry corrects it (new text and `verified`, or a
    superseding entry); every entry the run used and found true gets `verified: <build> (<date>)`.
 3. Promote facts that two features now share; `--check`; report in at most 10 lines (ids written, superseded,

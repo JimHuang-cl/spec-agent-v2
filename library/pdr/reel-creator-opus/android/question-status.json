@@ -33,16 +33,16 @@
     "state": "determined",
     "by": "R2 (2026-12-09-r2-full, 17.0.0.2612041)",
     "at": "2026-12-10",
-    "note": "Determined on photo templates (REQ-017; no Photos & Videos template on Stage, O-3), same pages: ‹ on Add Media → template preview (R1); Back on Recent Task opened by 「Generate」 → the preview page with the picks kept (TC-137); 「Select」 → selection mode, 「Cancel」 keeps every task (TC-073); the Recent Task home icon → the PowerDirector Launcher Home, not the Reel Creator Home of the assumption (TC-073: change the row at the next draft); ‹ on the result page → Recent Task (TC-082). Credit page: on a Free account 「Generate」 with too few credits opens the 「PowerDirector Pro」 page, whose ‹ and system Back return to the preview page with the media kept (TC-066, TC-136); My Credits opened from the pill returns to the preview page with one Back (TC-065). Whether Free should get the Pro page at all is filed to PM (R2 draft ISS-RCO-15, TC-064)."
+    "note": "Determined on photo templates (REQ-017; no Photos & Videos template on Stage, O-3), same pages: ‹ on Add Media → template preview (R1); Back on Recent Task opened by 「Generate」 → the preview page with the picks kept (TC-137); 「Select」 → selection mode, 「Cancel」 keeps every task (TC-073); the Recent Task home icon → the PowerDirector Launcher Home, not the Reel Creator Home of the assumption (TC-073: change the row at the next draft); ‹ on the result page → Recent Task (TC-082). Credit page: on a Free account 「Generate」 with too few credits opens the 「PowerDirector Pro」 page, whose ‹ and system Back return to the preview page with the media kept (TC-066, TC-136); My Credits opened from the pill returns to the preview page with one Back (TC-065). Whether Free should get the Pro page at all is filed to PM (R2 draft ISS-RCO-15, TC-064). R4 (2612151): the same for ‹ and Back from My Credits opened with the pill, and for the Recent Task home icon (TC-073, O-12); the page 「Generate」 opens with too few credits was not reached (25610 credits; TC-064, TC-066, TC-136, TC-065 Blocked test-data). Sony R4 (2026-12-15, 17.0.0.2612101, Sony, acda.test7): the same Pro page now offers a 7-day free trial (「Receive 35 credits during free trial」), against R-086's 「沒有免費試用」: drafted as ISS-RCO-18 (ebugs/2026-12-15-r4, RD), which takes over R2's ISS-RCO-15. ‹ and system Back on it again return to the preview page with the media kept (TC-066, TC-136)."
   },
   "Q-7": {
-    "state": "filed",
-    "by": "R3 (2026-12-10-r3-full, 17.0.0.2612041)",
-    "at": "2026-12-10",
+    "state": "determined",
+    "by": "R4 (2026-12-16-r4-full, 17.0.0.2612151)",
+    "at": "2026-12-16",
     "codes": [
       "DRA262612P0091"
     ],
-    "note": "R1 (Photos & Videos clip): the drag showed the handle's frame with no visible lag; R2 (20-s Photos & Videos clip): the frame changed only at keyframes (~every 4 s). R3 (photo template One-Take Shot, 0:08): one dimmed still frame for the whole drag, forward and back, until release (TC-016 Fail). Same as DRA262612P0091 (same OS, filed 2026-12-07 from Reel Creator AI Transition R1 as Q-7, NeedCodeReview: scrubbing mode while dragging, all templates). Past either end of a theme row the preview stays on that template (TC-014). Recheck TC-016, and the dimming, on the fix build."
+    "note": "R1 (Photos & Videos clip): the drag showed the handle's frame with no visible lag; R2 (20-s Photos & Videos clip): the frame changed only at keyframes (~every 4 s). R3 (photo template One-Take Shot, 0:08): one dimmed still frame for the whole drag, forward and back, until release (TC-016 Fail). Same as DRA262612P0091 (same OS, filed 2026-12-07 from Reel Creator AI Transition R1 as Q-7, NeedCodeReview: scrubbing mode while dragging, all templates). Past either end of a theme row the preview stays on that template (TC-014). Recheck TC-016, and the dimming, on the fix build. R4 (2612151): settled, DRA262612P0091 is closed and the preview frame follows the drag both ways on a 20-s Photos & Videos example, at most about 0.3 s behind (TC-016 Pass)."
   },
   "Q-8": {
     "state": "determined",
@@ -108,13 +108,13 @@
     "state": "determined",
     "by": "R1 (2026-12-04-r1-full, 17.0.0.2612041)",
     "at": "2026-12-04",
-    "note": "The Language menu lists 28 languages in their own wording with region, English (United States) first (TC-051); a zh-Hant app opens on 中文 (台灣) (TC-056). Narration and text in the result not reached (Generate fails)."
+    "note": "The Language menu lists 28 languages in their own wording with region, English (United States) first (TC-051); a zh-Hant app opens on 中文 (台灣) (TC-056). Narration and text in the result not reached (Generate fails). R4 (2612151): reels generated in 中文 (台灣) have Traditional Chinese main lines with English titles and labels (TC-059, TC-060, draft ISS-RCO-38); nobody listened to the narration."
   },
   "Q-18": {
-    "state": "not-reached",
-    "by": "R3 (2026-12-10-r3-full, 17.0.0.2612041)",
-    "at": "2026-12-10",
-    "note": "No Photos & Videos template on Stage since 2026-12-09 18:48 (O-3, R2 draft ISS-RCO-16), so no ◆70 photos & videos reel could be charged and the media-mix question stays open. On photo templates the price shown is charged once (Snap & Sway ◆54: 58 → 4, TC-057; Selfie Shake ◆36 ×9, One-Take Shot ◆48) and failed tasks are refunded (O-10, O-11). R3: still no Photos & Videos template at any segment start (11:53 – 14:25); photo templates charged the shown ◆36 once per task (12 tasks) and refunded both moderation failures (O-6, O-7). Recheck when the templates return."
+    "state": "determined",
+    "by": "R4 (2026-12-16-r4-full, 17.0.0.2612151)",
+    "at": "2026-12-16",
+    "note": "Every photos & videos template reads ◆90 on Stage 2612151 whatever the mix (4 clips + 6 photos, clips only, photos only, 8 photos + 2 clips), and the price shown is charged once per task: 17 Paper Play reels, 17 × -90 in the ledger, no refund, no double charge (TC-055, TC-057 – TC-063, TC-084, TC-088, TC-092, TC-095, TC-098). Server value: was ◆70 before 2026-12-15 (KP-189). R5 (2026-12-16-r5-full): the same, 17 reels × -90."
   },
   "Q-19": {
     "state": "determined",
@@ -138,7 +138,7 @@
     "codes": [
       "DRA262612P0088"
     ],
-    "note": "Filed to PM as DRA262612P0088 (ISS-RCO-09, 2026-12-07, NewCreated). Determined part: the editor entries read 「Reel Creator」, open the new Home directly, bring nothing in, ‹ returns to the editor (TC-090 – TC-097). Filed part: on the Photo and PIP Photo toolbars it is a first-layer button, not under Effects (TC-093, TC-096; again in R2 and R3)."
+    "note": "Filed to PM as DRA262612P0088 (ISS-RCO-09, 2026-12-07, NewCreated). Determined part: the editor entries read 「Reel Creator」, open the new Home directly, bring nothing in, ‹ returns to the editor (TC-090 – TC-097). Filed part: on the Photo and PIP Photo toolbars it is a first-layer button, not under Effects (TC-093, TC-096; again in R2 to R5)."
   },
   "Q-22": {
     "state": "determined",
@@ -150,7 +150,7 @@
     "state": "determined",
     "by": "R2 (2026-12-09-r2-full, 17.0.0.2612041)",
     "at": "2026-12-10",
-    "note": "The in-app notice comes when the task is done on the server, before the download: Selfie Shake 01 notice 09:45:47, download only after 「View」 (09:45:57–59) (TC-074); the push notice likewise (TC-076, where the result page then waited ~85 s for the download, O-9). Seen on photo templates (O-3); the notice is the same Reel Creator notice."
+    "note": "The in-app notice comes when the task is done on the server, before the download: Selfie Shake 01 notice 09:45:47, download only after 「View」 (09:45:57–59) (TC-074); the push notice likewise (TC-076, where the result page then waited ~85 s for the download, O-9). Seen on photo templates (O-3); the notice is the same Reel Creator notice. R4 (2612151): the app now downloads the reel itself right after the task finishes; 「View」 shows before the download ends (O-13, O-16, draft ISS-RCO-39)."
   },
   "Q-24": {
     "state": "determined",

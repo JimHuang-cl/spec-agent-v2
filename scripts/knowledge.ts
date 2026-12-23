@@ -6,11 +6,11 @@
 //        [--ids] [--out <file>]       print the brief (--ids: one line per entry; --out: also write it, e.g. a draft's knowledge.md)
 //   node scripts/knowledge.ts <product>[/<feature>] --check          validate every entry in the three scopes
 //   node scripts/knowledge.ts <product>[/<feature>] --next company|product|feature   the next free id of that scope
-//   node scripts/knowledge.ts <product>[/<feature>] inbox [add "<text>" --from "<who, where>" [--now] | done <I-nnn> <result>]
+//   node scripts/knowledge.ts <product>[/<feature>] inbox [add "<text>" --from "<who, where>" [--now] | done <I-nnn> <result> | compact]
 //        park knowledge given mid-run, list the open items, or close one with the entries it became
 import { writeFileSync } from 'node:fs';
 import { PLATFORMS, arg } from './lib/library.ts';
-import { USES, USE_ALIAS, addInbox, applicable, closeInbox, inboxPath, loadKnowledge, nextId, nowItems, oversized, readInbox, render, staleness, type Scope } from './lib/knowledge.ts';
+import { USES, USE_ALIAS, addInbox, applicable, closeInbox, compactInbox, inboxPath, loadKnowledge, nextId, nowItems, oversized, readInbox, render, staleness, type Scope } from './lib/knowledge.ts';
 
 const [id, maybePlatform] = process.argv.slice(2);
 if (!id || !/^[a-z0-9]+(-[a-z0-9]+)*(\/[a-z0-9]+(-[a-z0-9]+)*)?$/.test(id)) {
@@ -28,6 +28,8 @@ if (maybePlatform === 'inbox') {
     if (!a || !result) { console.error('inbox done <I-nnn> <entry ids | "dropped: why">'); process.exit(2); }
     if (!closeInbox(id, a, result)) { console.error(`${a} is not an open item`); process.exit(1); }
     console.log(`${a} → ${result}`);
+  } else if (verb === 'compact') {
+    console.log(`${compactInbox(id)} processed item(s) shortened in ${inboxPath(id)}`);
   } else {
     const open = readInbox(id).filter(i => !i.done);
     for (const i of open) console.log(`${i.id} ${i.date} · ${i.from} · ${i.about}${i.now ? ' · now' : ''} · ${i.text}`);

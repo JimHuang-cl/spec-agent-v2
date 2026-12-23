@@ -1,0 +1,94 @@
+TC-009 try 4, 2026-12-16, SM-A5360, 17.0.0.2612151, Wi-Fi 17F-QAAPP-2.4G. No app log line marks the stop.
+Card tapped 18:06:57; recording started 18:06:56.
+
+Playback position read from the timeline in the recording (recording time, position, picture change):
+ 0.00s  bar  0.00s  picture change   0.0
+ 0.50s  bar  0.00s  picture change  68.4
+ 1.00s  bar  0.00s  picture change   0.4
+ 1.50s  bar  0.00s  picture change  43.7
+ 2.00s  bar  0.00s  picture change   0.0
+ 2.50s  bar  0.00s  picture change   0.0
+ 3.00s  bar  0.00s  picture change   0.5
+ 3.50s  bar  0.67s  picture change  89.8
+ 4.00s  bar  1.19s  picture change  30.4
+ 4.50s  bar  1.63s  picture change  47.9
+ 5.00s  bar  1.63s  picture change   0.1
+ 5.50s  bar  1.63s  picture change   0.0
+ 6.00s  bar  1.63s  picture change   0.0
+ 6.50s  bar  1.63s  picture change   0.0
+ 7.00s  bar  1.63s  picture change   0.0
+ 7.50s  bar  1.63s  picture change   0.0
+ 8.00s  bar  1.63s  picture change   0.0
+ 8.50s  bar  1.63s  picture change   0.0
+ 9.00s  bar  1.63s  picture change   0.0
+ 9.50s  bar  1.63s  picture change  49.1
+10.00s  bar  2.07s  picture change  80.4
+10.50s  bar  2.56s  picture change   2.9
+11.00s  bar  3.04s  picture change   3.0
+11.50s  bar  3.56s  picture change  54.7
+12.00s  bar  4.07s  picture change  58.6
+12.50s  bar  4.59s  picture change  50.6
+13.00s  bar  4.67s  picture change   0.4
+
+Phone download rate (wlan0 bytes received; Reel Creator Home opened 18:06:46):
+18:06:46 13.5 Mbps
+18:06:47 9.4 Mbps
+18:06:48 11.2 Mbps
+18:06:48 17.2 Mbps
+18:06:49 12.2 Mbps
+18:06:50 18.7 Mbps
+18:06:50 17.2 Mbps
+18:06:51 15.3 Mbps
+18:06:51 16.2 Mbps
+18:06:52 15.8 Mbps
+18:06:53 12.1 Mbps
+18:06:53 18.2 Mbps
+18:06:54 18.8 Mbps
+18:06:55 20.3 Mbps
+18:06:55 11.6 Mbps
+18:06:56 17.4 Mbps
+18:06:56 20.4 Mbps
+18:06:57 13.1 Mbps
+18:06:58 13.7 Mbps
+18:06:58 17.2 Mbps
+18:06:59 17.4 Mbps
+18:06:59 19.3 Mbps
+18:07:00 19.3 Mbps
+18:07:01 15.8 Mbps
+18:07:01 17.4 Mbps
+18:07:02 18.8 Mbps
+18:07:03 15.6 Mbps
+18:07:03 17.5 Mbps
+18:07:04 17.0 Mbps
+18:07:05 12.1 Mbps
+18:07:05 17.8 Mbps
+18:07:06 16.8 Mbps
+18:07:06 16.2 Mbps
+18:07:07 10.2 Mbps
+18:07:08 16.7 Mbps
+18:07:08 14.5 Mbps
+18:07:09 16.0 Mbps
+18:07:10 11.7 Mbps
+18:07:10 13.9 Mbps
+18:07:11 10.9 Mbps
+18:07:12 14.2 Mbps
+18:07:12 16.3 Mbps
+18:07:13 17.0 Mbps
+18:07:14 13.1 Mbps
+18:07:14 8.4 Mbps
+18:07:15 8.6 Mbps
+18:07:15 9.6 Mbps
+18:07:16 9.0 Mbps
+18:07:17 8.6 Mbps
+18:07:17 10.4 Mbps
+18:07:18 9.9 Mbps
+18:07:19 7.8 Mbps
+18:07:19 9.0 Mbps
+18:07:20 7.8 Mbps
+18:07:21 6.9 Mbps
+18:07:21 8.9 Mbps
+18:07:22 9.8 Mbps
+18:07:22 7.1 Mbps
+18:07:23 6.0 Mbps
+
+The example file: 16.4 MB, 20 s, 1080 x 1920, about 6.6 Mbps.

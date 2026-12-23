@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "creator": "ETHAN_HSU",
+    "creators_read_back": [
+      "ETHAN_HSU"
+    ],
+    "token_owner": "",
+    "method": "api",
+    "tr": "TR261210-0057",
+    "server": "Stage",
+    "version": "17.0.0",
+    "build": "2612101",
+    "filed_on": "2026-12-15"
+  },
+  "bugs": [
+    {
+      "bugcode": "DRA262612P0216",
+      "short": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Memory Quest fails after ten uploads and View Details only offers support",
+      "status": "BugNeedReview",
+      "severity": 3,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-15T15:29:20",
+      "build": "2612101",
+      "tr": "TR261210-0057",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "1/6",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Open Reel Creator on Stage\n3. Tap Memory Quest in Year-End Recap\n4. Tap Use\n5. Tap Photo\n6. Select ten photos\n7. Tap Next\n8. Tap Generate\n9. Wait for processing to finish\n10. Tap View Details\n\nResult:\nMemory Quest fails after upload and View Details shows only Need Help?\n摘要：上傳完成後 Memory Quest 生成失敗，點選 View Details 只顯示求助對話框。\n{17.0.0_memory_error.jpg} {17.0.0_memory_log.txt}\n\nExpect Result:\nA valid ten-photo selection should produce a playable reel accessible through View.\n摘要：選取十張有效照片後應生成影片，可點選 View 播放。\n\nNote:\nDevice: Samsung SM-A5360 / Android 15\nSpec Link: Design, Main Flow board (Generate through View) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1423-38244\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_memory_error.jpg",
+        "17.0.0_memory_log.txt"
+      ],
+      "key": "Reel-Creator-AI-Transition-R6-01",
+      "iss": "ISS-RCAT6-01",
+      "feature": "Reel-Creator-AI-Transition-R6",
+      "problem_type": "Functional"
+    },
+    {
+      "bugcode": "DRA262612P0217",
+      "short": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Opening the Micro Cinema completion notification drops back to Launcher",
+      "status": "BugNeedReview",
+      "severity": 2,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-15T15:29:39",
+      "build": "2612101",
+      "tr": "TR261210-0057",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "2/2",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Allow notifications\n3. Open Reel Creator on Stage\n4. Tap Micro Cinema\n5. Tap Use\n6. Select a photo\n7. Tap Generate\n8. Press Android Home while the task is processing\n9. Wait for the completion notification\n10. Tap the notification\n11. Wait for the result to load\n\nResult:\nThe result closes during loading and the Launcher shows “An error has occurred”.\n摘要：結果頁載入時自動關閉，回到首頁並顯示「An error has occurred」。\n{17.0.0_push_error.jpg} {17.0.0_push_log.txt}\n\nExpect Result:\nOpening the completion notification should show the playable result.\n摘要：點選完成通知後應顯示可播放影片的結果頁。\n\nNote:\nDevice: Samsung SM-A5360 / Android 15\nSpec Link: Design, Alternative & Exception board (background notification opens the result) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1427-45278\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_push_error.jpg",
+        "17.0.0_push_log.txt"
+      ],
+      "key": "Reel-Creator-AI-Transition-R6-02",
+      "iss": "ISS-RCAT6-02",
+      "feature": "Reel-Creator-AI-Transition-R6",
+      "problem_type": "Functional"
+    },
+    {
+      "bugcode": "DRA262612P0218",
+      "short": "PDR-A 17.0.0 - [AIAgent] Reel Creator: First View of a completed Travel Recap closes during loading",
+      "status": "BugNeedReview",
+      "severity": 2,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-15T15:29:44",
+      "build": "2612101",
+      "tr": "TR261210-0057",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "2/3",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Open a project on Stage\n3. Select a main-track photo\n4. Tap Reel Creator\n5. Scroll to Transitions\n6. Tap Travel Recap\n7. Tap Use\n8. Tap Photo\n9. Select three photos\n10. Tap Next\n11. Tap Generate\n12. Wait for the task card to show View\n13. Tap View on the card immediately\n14. Wait for playback to become available\n\nResult:\nThe loading page closes and Recent Task shows “An error has occurred”.\n摘要：載入頁面自動關閉，回到最近任務並顯示「An error has occurred」。\n{17.0.0_view_error.jpg} {17.0.0_view_log.txt}\n\nExpect Result:\nTapping View should open the result page and allow playback on the first attempt.\n摘要：首次點選 View 就應開啟結果頁並能播放影片。\n\nNote:\nDevice: Samsung SM-A5360 / Android 15\nSpec Link: Design, Main Flow board (Recent Task View opens result) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1423-41324\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_view_error.jpg",
+        "17.0.0_view_log.txt"
+      ],
+      "key": "Reel-Creator-AI-Transition-R6-03",
+      "iss": "ISS-RCAT6-03",
+      "feature": "Reel-Creator-AI-Transition-R6",
+      "problem_type": "Functional"
+    }
+  ],
+  "dispositions": {}
+}

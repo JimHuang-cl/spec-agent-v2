@@ -5,17 +5,23 @@
 //   node scripts/summary.ts <product> <platform> save <draft.json> --by "Claude"
 //                                                            check the draft against today's facts and publish it
 //   node scripts/summary.ts <product> <platform> show        the summary as saved
+//   node scripts/summary.ts <product> <platform> owner <feature> ["<Name>, <Name>"]
+//                                                            who tests that table on this platform. With no names: who it is
+//                                                            now and how that is known (named by hand, or the people who filed
+//                                                            its eBugs). With names: sets them (kept in its feature.json; they
+//                                                            win over the filers; "" clears them)
 //
 // How to write one: the whats-next skill (.claude/skills/whats-next/SKILL.md), run at the end of every completed run. The page (pages.ts, first tab of the Dashboard)
 // shows the saved summary beside the live figures and says so when the facts have moved on (lib/summary.ts).
 import { readFileSync } from 'node:fs';
 import { PLATFORMS } from './lib/library.ts';
-import { changesSince, dueSummaries, fingerprint, isStale, readSummary, readThread, saveSummary, stepMarks, summaryFacts, summaryFile } from './lib/summary.ts';
+import { kickPush } from './lib/hub.ts';
+import { changesSince, dueSummaries, fingerprint, isStale, ownersFrom, readSummary, readThread, saveSummary, setOwners, stepMarks, summaryFacts, summaryFile } from './lib/summary.ts';
 
 const args = process.argv.slice(2), flag = (name: string) => { const i = args.indexOf(name); return i < 0 ? '' : args.splice(i, 2)[1] ?? ''; };
 const by = flag('--by');
 const [a, b, cmd, file] = args;
-const usage = () => { console.error('Usage: node scripts/summary.ts due | <product> <platform> facts | save <draft.json> --by "<Claude|Codex>" | show'); process.exit(2); };
+const usage = () => { console.error('Usage: node scripts/summary.ts due | <product> <platform> facts | save <draft.json> --by "<Claude|Codex>" | show | owner <feature> "<Name>, <Name>"'); process.exit(2); };
 
 if (a === 'due' && args.includes('--hook')) {
   // a session-start hook (.claude/settings.json): silent when nothing is due, never an error, never an instruction
@@ -31,7 +37,18 @@ if (a === 'due') {
   if (due.length) console.log(`\nWrite each: node scripts/summary.ts <product> <platform> facts → a draft → save (the whats-next skill).`);
   process.exit(0);
 }
-if (!a || !PLATFORMS.includes(b) || !['facts', 'save', 'show'].includes(cmd)) usage();
+if (!a || !PLATFORMS.includes(b) || !['facts', 'save', 'show', 'owner'].includes(cmd)) usage();
+if (cmd === 'owner') {
+  if (!file) usage();
+  const feature = file.includes('/') ? file : `${a}/${file}`;
+  if (args[4] == null) { const o = ownersFrom(feature, b);
+    console.log(o.from === 'none' ? `${feature} on ${b}: nobody yet (no eBug filed from it and no name given). Ask who is running it and set it: node scripts/summary.ts ${a} ${b} owner ${file} "<Name>"` : `${feature} on ${b}: ${o.names.join(' / ')} (${o.from === 'named' ? 'named by hand' : 'filed its eBugs'}).`);
+    process.exit(0); }
+  try { const names = setOwners(feature, b, args[4].split(/[,/、，]/));
+    console.log(names.length ? `${feature} on ${b}: ${names.join(' / ')}. Kept in library/${feature}/feature.json.` : `${feature} on ${b}: nobody is named any more.`); }
+  catch (e) { console.error(`Error: ${(e as Error).message}`); process.exit(1); }
+  process.exit(0);
+}
 
 try {
   if (cmd === 'facts') {
@@ -53,6 +70,7 @@ try {
   } else if (cmd === 'save') {
     if (!file) usage();
     const s = saveSummary(a, b, JSON.parse(readFileSync(file, 'utf8')), by);
+    kickPush({ scope: a, tier: 'light', gapMs: 60_000 });   // the hub's To do shows it without waiting for the hourly push
     console.log(`Saved ${summaryFile(a, b)}: ${s.agentic.versions.length} ${s.agentic.versions.length === 1 ? 'version' : 'versions'} (${s.agentic.versions.reduce((n, v) => n + v.next.length, 0)} steps), ${s.at.next.length} AT steps, by ${s.by}.`);
   } else {
     const s = readSummary(a, b); if (!s) throw new Error(`No summary for ${a} ${b} yet`);

@@ -13,7 +13,8 @@ Spec: <file names>
 - R-002 [...] <statement> — NOT TESTABLE: <reason>   (server-only, analytics, legal text, etc.)
 
 ## Open questions
-- Q-1 <ambiguity or conflict between spec files; which requirement IDs it affects>
+- Q-1 [PM] <one self-contained product decision, including context and options, with no TC id>
+- Q-2 <device observation, the requirement and its observing TC id>
 
 ## Added <date> — coverage passes and standing inputs      (or fold these into the sections above)
 ### Job states            one grid, rows = jobs, columns = states; cells = TC IDs or "n/a (<reason>)"
@@ -93,7 +94,7 @@ Writing rules (the table must be usable by a tester who has not read the spec):
   testable requirement needs at least one row.
 - Notes: platform specifics, conflicts resolved, data needed. Leave empty otherwise.
 - Do not invent behavior the spec does not state. If the spec is silent on something a tester will hit,
-  add an open question instead of a case.
+  write a `[PM]` question for a product decision (`pm-questions.md`).
 - Cover per requirement: the positive path, each stated limit/boundary (exact numbers), each stated error or
   empty state, and each stated confirmation/cancel branch.
 

@@ -1,0 +1,12 @@
+{
+ "tr": "TR261215-0049",
+ "build": "2612151",
+ "trNote": "TR whose build this run tested (17.0.0 build 2612151); confirm its header before filing.",
+ "lede": "Fifth full run (R5) of Reel Creator (Opus5.5 templates) on 17.0.0.2612151, Samsung SM-A5360, Stage, Free account. One new card. Four failed rows repeat R4's drafts ISS-RCO-37 to 39, which wait on R4's own review page; the other failures repeat same-OS tickets (P0088, P0098, P0188 to P0190): dedupe.txt and Not raised.",
+ "why": {
+  "ISS-RCO-41": "RD, Functional, S3: the first example a new user opens stops for 4 to 5 s with no loading sign, 3 of 4. It is at or under the team's 5-s wait rule, so you may judge it minor."
+ },
+ "related": {
+  "ISS-RCO-41": "DRA262612P0137 (Close, verified OK on 2612151): the preview stayed on its cover until swiped; a different symptom."
+ }
+}

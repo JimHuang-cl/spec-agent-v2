@@ -105,7 +105,7 @@ a.spec:hover{background:var(--edit-soft)}
 .xl{display:flex;flex-wrap:wrap;gap:4px}
 /* Open questions (user, 2026-11-04): one plain panel above the table, and a marker on each row a question touches */
 /* the summary keeps the browser's own marker, like the other panels; the wrapping layout is on the span inside */
-details.qs>summary>.qsum{display:inline-flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;vertical-align:top}
+details.qs>summary>.qsum{display:inline-flex;max-width:calc(100% - 1.5em);flex-wrap:wrap;gap:6px 12px;align-items:baseline;vertical-align:top}
 details.qs>summary .qhint{font-weight:400;font-size:var(--fs-sm);color:var(--muted)}
 .qwrap{padding:0 14px 14px;display:grid;gap:10px}
 .qname{display:flex;gap:8px;align-items:center;font-size:var(--fs-sm);color:var(--muted)}
@@ -174,7 +174,8 @@ const REVIEW=D.mode==='review';
 const PAGES=window.SPEC_AGENT_V2?.pages??(location.protocol==='file:'?{coverage:'coverage.html'}:{});
 // an edit of the approved table gets a new id each time its server starts (pages.ts stops idle ones): edits are kept per
 // approved version, so they are still here after that
-const KEY='spec-agent-v2:'+D.feature+':'+D.platform+':'+(/^edit-/.test(D.draft)?'edit-v'+D.version:D.draft);
+const keyOf=()=>'spec-agent-v2:'+D.feature+':'+D.platform+':'+(/^edit-/.test(D.draft)?'edit-v'+D.version:D.draft);
+let KEY=keyOf();
 // English / 中文 (user, 2026-10-30): the page chrome in Traditional Chinese (Taiwan wording) and, when the table has a
 // Chinese reading copy (D.zh, review.ts), each row's Chinese text above its English fields. Rows stay English: edits,
 // Copy and Save use the English text. The choice follows pages.ts's tab bar (window.SPEC_AGENT_V2.lang, 'spec-agent-v2-lang'
@@ -191,7 +192,7 @@ const I18N={zh:{plan:'更新計畫',req:'從規格整理出的需求',ID:'編號
   remove:'移除',removeConfirm:'要移除這則說明和它的內容嗎？',notePh:'例如：產生大綱時點點數按鈕，應跳出離開對話框，離開後對話仍保留',
   counts:(f,k,e,a,d,n)=>`最終表格 <b>${f}</b> 筆 · 保留 ${k} · 已修改 ${e} · 已新增 ${a} · 已刪除 ${d}${n?` · 下一版草稿有 <b>${n}</b> 則新案例說明`:''}`,countsView:n=>`<b>${n}</b> 筆案例`,
   copied:l=>`已複製${l}。`,copyFail:'複製失敗，請手動選取文字。',csvLabel:'最終 CSV',decLabel:'審查決定',csvNotes:'已複製最終 CSV。新案例說明還不是正式的列：請用「複製審查決定」或「儲存」交給 agent。',
-  fillFirst:ids=>`儲存前請先填寫 ${ids} 的操作步驟與預期結果。`,saved:(v,c,p)=>`已儲存為核准版本 ${v}：${c} 筆案例。${p}`,savedNotes:(n,f)=>` · ${n} 則新案例說明已存到 ${f}：請 agent 把它們寫進下一版草稿。`,saveFail:'儲存失敗：',
+  fillFirst:ids=>`儲存前請先填寫 ${ids} 的操作步驟與預期結果。`,staleAsk:'確定：捨棄我的修改並顯示目前的案例。\n取消：保留我的修改（可用「複製審查決定」交給 agent）。',saved:(v,c,p)=>`已儲存為核准版本 ${v}：${c} 筆案例。${p}`,savedNotes:(n,f)=>` · ${n} 則新案例說明已存到 ${f}：請 agent 把它們寫進下一版草稿。`,saveFail:'儲存失敗：',
   noSave:'請透過 scripts/review.ts 開啟這個頁面才能儲存。',
   qTitle:'給團隊的問題',qOpen:'待回答',qAnswered:'已回答',qHint:'規格不清楚的地方，表格先依假設撰寫。知道答案的請填寫，其他的可以先跳過。',qName:'您的名字',qOpt:'選填',
   qRows:'相關案例：',qAssume:'目前表格的假設：',qPh:'如果您知道答案，請填在這裡',qStOpen:'待回答',qStDone:'已套用',qStWait:'已回答 · 等待 agent 處理',qSaveBtn:'儲存回答',qUnsaved:n=>`${n} 則未儲存`,qNoZh:'這題還沒有中文翻譯。'}};
@@ -211,9 +212,12 @@ let rows=D.rows.map((r,i)=>({orig:{...r},cur:{...r},dec:r.Change==='removed'?'de
 // new-case notes (user, 2026-10-28): + Add case opens a free-text box under the section header instead of a blank row;
 // Save and Copy decisions hand the text to the agent, which writes the rows (section, precondition, spec ref) in a new draft
 let notes=[];
-try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(REVIEW&&s&&s.rows){rows=s.rows;notes=s.notes||[];}}catch(e){}
+// editSrc: the rows on disk these edits were started on (D.src, review.ts). Edits kept in this browser keep theirs, so
+// edits made on an older draft are still shown after a reload but cannot be saved over the newer one.
+let editSrc=D.src??'';
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(REVIEW&&s&&s.rows){rows=s.rows;notes=s.notes||[];if(s.src)editSrc=s.src}}catch(e){}
 const F={q:'',section:'',change:'',state:'',prio:''};
-const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify({rows,notes}))}catch(e){}};
+const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify({rows,notes,src:editSrc}))}catch(e){}};
 const liveNotes=()=>notes.filter(n=>n.text.trim());
 const edited=r=>!r.added&&FIELDS.some(f=>(r.cur[f]??'')!==(r.orig[f]??''));
 const state=r=>r.dec==='delete'?'deleted':r.added?'added':edited(r)?'edited':'kept';
@@ -236,9 +240,9 @@ function md(src){
   flush();return out.join('');
 }
 // Open questions (user, 2026-11-04): each question of requirements.md with the assumption its rows use and a box for
-// anyone who knows the answer. Answers are saved on their own (POST answers, shared by iOS and Android) and the agent
+// anyone who knows the answer. Answers are saved on their own (POST answers, scoped to this platform) and the agent
 // applies them; they do not need the table to be saved, and typing one is kept in this browser until it is saved.
-const QKEY=KEY+':answers';let qEdits={};try{qEdits=JSON.parse(localStorage.getItem(QKEY)||'{}')}catch(e){}
+let QKEY=KEY+':answers';let qEdits={};try{qEdits=JSON.parse(localStorage.getItem(QKEY)||'{}')}catch(e){}
 const qSaved=id=>(D.answers||{})[id];
 // a question nobody answered but a filed eBug carries to its owner is 'filed' (user, 2026-11-25), not open
 const qBugs=id=>[...new Set([...((D.question_bugs||{})[id]||[]),...(((D.question_settled||{})[id]||{}).codes||[])])];
@@ -254,7 +258,8 @@ function questions(){
   const qs=D.questions||[];if(!qs.length)return;
   const open=qs.filter(q=>qState(q.id)==='open').length,filed=qs.filter(q=>qSettled(q.id)).length,ans=qs.length-open-filed;
   $('#qBox').hidden=false;
-  const qsumText=L==='zh'?`${T('qTitle')} <span class="note">（${T('qOpen')} ${open}${filed?` · 已處理 ${filed}`:''}${ans?` · ${T('qAnswered')} ${ans}`:''}）</span><span class="qhint">${T('qHint')}</span>`:`Questions for the team <span class="note">(${open} open${filed?` · ${filed} settled`:''}${ans?` · ${ans} answered`:''})</span><span class="qhint">Where the spec is unclear the rows follow an assumption. Answer any question you know; leave the rest.</span>`;
+  const pmHint=qs.some(q=>q.kc)?(L==='zh'?'PM 問題由知識中心追蹤。儲存回答不會送出問題。':'PM questions are tracked separately. Saving answers does not send anything to Knowledge Center.'):'';
+  const qsumText=L==='zh'?`${T('qTitle')} <span class="note">（${T('qOpen')} ${open}${filed?` · 已處理 ${filed}`:''}${ans?` · ${T('qAnswered')} ${ans}`:''}）</span><span class="qhint">${pmHint||T('qHint')}</span>`:`Questions for the team <span class="note">(${open} open${filed?` · ${filed} settled`:''}${ans?` · ${ans} answered`:''})</span><span class="qhint">${pmHint||'Where the spec is unclear the rows follow an assumption. Answer any question you know; leave the rest.'}</span>`;
   $('#qSum').innerHTML=`<span class="qsum">${qsumText}</span>`;
   const unsaved=Object.keys(qEdits).filter(id=>(qEdits[id]||'').trim()!==((qSaved(id)||{}).answer||'')).length;
   let by='';try{by=localStorage.getItem('spec-agent-v2-q-by')||''}catch(e){}
@@ -265,7 +270,8 @@ function questions(){
     const zhHtml=L!=='zh'?'':z?`<div class="qtext zh">${esc(zq)}</div>${za?`<div class="qassume zh"><b>${T('qAssume')}</b>${esc(za)}</div>`:''}`:`<div class="qassume">${T('qNoZh')}</div>`;
     const rowsHtml=q.rows.length?`<div class="qrows"><span>${(T('qRows')??'Rows:').trim()}</span>${q.rows.map(id=>{const r=find(id),pl=r&&!r.added?pageLinks(id):[];
       return `<span class="qrow"><a class="qcase" href="#${esc(id)}" data-case="${esc(id)}">${esc(id)}</a>${pl.join('')}</span>`}).join('')}</div>`:'';
-    return `<div class="qitem" id="q-${esc(q.id)}"><div class="qhead">${esc(q.id)} <span class="qstate ${st}">${st==='open'?T('qStOpen')??'Open':st==='done'?T('qStDone')??'Applied':T('qStWait')??'Answered · waiting for the agent'}</span>${qSet(q.id)?`<span class="qstate answered" title="${esc(qSet(q.id).note)}">${qSet(q.id).state==='filed'?'':qSet(q.id).state==='to-file'?(L==='zh'?'待開單給 PM':'To be filed to PM'):(L==='zh'?'執行未觸及':'Not reached by the run')} · ${esc(qSet(q.id).by)}</span>`:''}</div>
+    const kcLabel=!q.kc?'':q.kc.state==='pm-submitted'?q.kc.reference:st!=='open'?'':q.kc.state==='pm-check'?(L==='zh'?'知識中心 · 請核對紀錄':'Knowledge Center · Verify delivery'):(L==='zh'?'知識中心 · 尚未送出':'Knowledge Center · Unsent');
+    return `<div class="qitem" id="q-${esc(q.id)}"><div class="qhead">${esc(q.id)} <span class="qstate ${st}">${st==='open'?T('qStOpen')??'Open':st==='done'?T('qStDone')??'Applied':T('qStWait')??'Answered · waiting for the agent'}</span>${kcLabel?`<span class="qstate answered">${esc(kcLabel)}</span>`:!q.kc&&qSet(q.id)?`<span class="qstate answered" title="${esc(qSet(q.id).note)}">${qSet(q.id).state==='filed'?'':qSet(q.id).state==='to-file'?(L==='zh'?'待開單給 PM':'To be filed to PM'):(L==='zh'?'執行未觸及':'Not reached by the run')} · ${esc(qSet(q.id).by)}</span>`:''}</div>
       ${zhHtml}<div class="qtext">${esc(text)}</div>${assume?`<div class="qassume"><b>For now the rows assume:</b> ${esc(assume)}</div>`:''}${rowsHtml}
       <textarea data-qa="${esc(q.id)}" placeholder="${T('qPh')??'Your answer, if you know it'}">${esc(v)}</textarea>
       ${a?`<div class="qmeta">Answered ${esc(a.at.slice(0,16).replace('T',' '))}${a.by?' by '+esc(a.by):''} (${esc(a.platform==='ios'?'iOS':'Android')} page)${a.question!==q.text?' · the question has changed since':''}</div>`:''}${a&&a.resolution?`<div class="qres">${esc(a.resolution)}</div>`:''}</div>`}).join('')+
@@ -383,7 +389,7 @@ function body(){
       const st=state(r);
       // only drawn while shown: a hidden row under a rowspan pulls the next case's cells sideways
       const meta=wide?metaRow(r):'',span=meta?' rowspan="2"':'';
-      h+=`<tr data-row="${esc(r.cur.ID)}" class="${st==='deleted'?'deleted':''}${r.cur.ID===focusId?' focus':''}${meta?'':' nometa'}"><td class="id"${span}>${idCell(r)}</td>
+      h+=`<tr id="r-${esc(r.cur.ID)}" data-row="${esc(r.cur.ID)}" class="${st==='deleted'?'deleted':''}${r.cur.ID===focusId?' focus':''}${meta?'':' nometa'}"><td class="id"${span}>${idCell(r)}</td>
       ${cell(r,'Precondition')}${cell(r,'Action')}${cell(r,'Expected Result')}
       ${REVIEW?`<td class="dec"${span}><span class="seg"><button class="k" data-id="${esc(r.cur.ID)}" data-d="keep" aria-pressed="${r.dec==='keep'}">${T('keep')??'Keep'}</button><button class="d" data-id="${esc(r.cur.ID)}" data-d="delete" aria-pressed="${r.dec==='delete'}">${T('delete')??'Delete'}</button></span></td>`:''}</tr>${meta}`;
     }
@@ -452,9 +458,16 @@ $('#save').onclick=async()=>{
   const empty=finalRows().filter(r=>!r.Action||!r['Expected Result']);
   if(empty.length){const ids=empty.map(r=>r.ID).join(', ');toast(T('fillFirst',ids)??`Fill in Action and Expected Result for ${ids} before saving.`);return}
   $('#save').disabled=true;
-  try{const res=await fetch('save',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({rows:finalRows(),decisions:decisions(),summary:decisionText(),notes:liveNotes()})});
-    const j=await res.json();if(!res.ok)throw new Error(j.error||res.statusText);
+  try{const res=await fetch('save',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({rows:finalRows(),decisions:decisions(),summary:decisionText(),notes:liveNotes(),base:{version:D.version??null,src:editSrc}})});
+    const j=await res.json();
+    // the table moved on since this page was opened: nothing was written. When the rows themselves changed the edits
+    // cannot be saved over them: they stay here for Copy decisions, or are dropped for the current table
+    if(res.status===409&&j.stale){toast(j.error);
+      if(j.rows_changed)setTimeout(()=>{if(confirm(j.error+'\n\n'+(T('staleAsk')??'OK: drop my edits and show the current cases.\nCancel: keep my edits here (Copy decisions hands them to the agent).'))){try{localStorage.removeItem(KEY)}catch(e){}location.reload()}},50);
+      return}
+    if(!res.ok)throw new Error(j.error||res.statusText);
     try{localStorage.removeItem(KEY)}catch(e){}
+    D.version=j.version;if(j.src){D.src=j.src;editSrc=j.src}
     const nn=liveNotes().length;notes=[];body();savedVer=j.version;savedSig=sig();counts();
     toast((T('saved',j.version,j.cases,j.csv)??`Saved as approved version ${j.version}: ${j.cases} cases. ${j.csv}`)+(nn?T('savedNotes',nn,j.notes_file)??` · ${nn} new-case note${nn>1?'s':''} saved to ${j.notes_file}: ask the agent to turn them into the next draft.`:''));
   }catch(e){toast((T('saveFail')??'Save failed: ')+e.message)}finally{$('#save').disabled=false;saveState()}
@@ -481,6 +494,33 @@ document.addEventListener('click',e=>{const m=e.target.closest?.('a.qmark');if(!
 document.addEventListener('click',e=>{const a=e.target.closest?.('a.qcase');if(!a)return;e.preventDefault();
   if(location.hash!=='#'+a.dataset.case)history.pushState(null,'','#'+encodeURIComponent(a.dataset.case));focusRow()});
 applyLang();header();questions();filters();body();counts();focusRow();if(/^#q-Q-\d+$/.test(location.hash))openQuestion(location.hash.slice(3));
+// The page follows its files (user, 2026-12-18), served by scripts/pages.ts: with nothing unsaved it takes the new
+// data in place (the row being read stays where it is: SPEC_AGENT_V2.keep); with unsaved edits it answers false and
+// the tab bar shows its Reload button, as before. Its own Save coming back is not a change: a draft's rows on disk
+// are not rewritten by a Save, so then only the version shown moves on.
+const untouched=()=>rows.every(r=>state(r)==='kept')&&!liveNotes().length;
+const unsaved=()=>!untouched()&&!(savedVer!=null&&savedSig!=null&&sig()===savedSig);
+function applyData(d){
+  const save=D.save;for(const k of Object.keys(D))delete D[k];Object.assign(D,d);D.save=save;
+  const q=QKEY;KEY=keyOf();QKEY=KEY+':answers';if(q!==QKEY&&Object.keys(qEdits).length)try{localStorage.setItem(QKEY,JSON.stringify(qEdits))}catch(e){}
+  rows=D.rows.map((r,i)=>({orig:{...r},cur:{...r},dec:r.Change==='removed'?'delete':'keep',added:false,i}));notes=[];editSrc=D.src??'';
+  savedSig=null;savedVer=D.saved_from_draft?D.version:null;
+  header();questions();filters();body();counts();
+}
+if(REVIEW&&window.SPEC_AGENT_V2){
+  SPEC_AGENT_V2.busy=unsaved;
+  SPEC_AGENT_V2.onData=d=>{
+    if(unsaved())return false;
+    if(!untouched()){   // saved from this page
+      if(d.version!==savedVer)return false;
+      if(JSON.stringify(d.rows.map(r=>Object.fromEntries(COLS.map(c=>[c,(r[c]??'').trim()]))))!==JSON.stringify(finalRows())){
+        Object.assign(D,{version:d.version,based_on_version:d.based_on_version,approved_at:d.approved_at,src:d.src});editSrc=D.src??'';header();return}
+    }
+    // its own Save, now the table on disk: the button goes on saying which version it saved (user, 2026-11-12)
+    const mine=!untouched();
+    SPEC_AGENT_V2.keep(()=>{applyData(d);if(mine){savedVer=d.version;savedSig=sig();saveState()}},'#tbl tr');
+  };
+}
 // #questions (the Dashboard's Questions figure): the panel opened and in view
 if(location.hash==='#questions'&&!$('#qBox').hidden){$('#qBox').open=true;$('#qBox').scrollIntoView({block:'start'})}
 </script>

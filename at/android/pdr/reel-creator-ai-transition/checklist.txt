@@ -1,0 +1,230 @@
+Reel Creator AI Transition from launcher
+	Launch AP → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home
+	Tap back button → Back to launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home with no Demo page
+	Tap back button → Back to launcher
+	Close AP and launch it again → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home with no Demo page
+	Check back button → Back button is shown
+	Check credit button → Show the balance
+	Check help button → '?' is shown
+	Check recent task button → Recent task button is shown
+	Check the tabs → No tab is shown
+	Check the first theme → Theme name is above a row of cards
+	Check the template cards → Cards are 9:16
+	Check the first card → Example video is playing
+	Check the labels on the cards → No input label on the cards
+	Scroll to the last theme → Every theme has a name
+	Check 'See all' → 'See all' is not shown on any theme
+	Open template 'Paper Play' → Enter template preview
+	Check the example video → Video is playing
+	Check the video size → Video fills the screen
+	Check back button → Back button is shown
+	Check credit button → Show the balance
+	Check help button → '?' is shown
+	Check recent task button → Recent task button is shown
+	Check the template name → Show 'Paper Play'
+	Check the description → Description is shown
+	Check the input label → Show 'Photos & Videos' with its icon
+	Check the output length → Show the length with the clock icon
+	Check volume button → Volume button is shown
+	Check 'Use' → Show 'Use'
+	Check the timeline → Timeline runs along the bottom of the video
+	Go back to Reel Creator Home → Reel Creator Home is shown
+	Open template 'Micro Cinema' → Enter template preview
+	Check the input label → Show '1 Photo' with its icon
+	Check the output length → Show '0:08'
+	Check the template name → Show 'Micro Cinema'
+	Check the description → Description is shown
+	Check 'Use' → Show 'Use'
+	Tap 'Use' → Enter 'Add Media'
+	Check the type tabs → Show only 'Photo'
+	Check 'Next' → 'Next' is not shown
+	Check the bottom panel → No bottom panel
+	Select the test album → Test album is shown
+	Check the list → No video is shown
+	Select a photo → Enter preview page
+	Check for a toast → No toast was shown
+	Check 'Your media' → Show '1/1'
+	Check the photo → One photo is shown
+	Check '+' → '+' is not shown
+	Check 'Language' → 'Language' is not shown
+	Check the price → Price is shown
+	Check 'Generate' → 'Generate' is enabled
+	Tap remove button on the photo → Enter 'Add Media'
+	Check 'Add Media' → 'Add Media' is open to choose again
+	Select another photo → Enter preview page
+	Check 'Your media' → Show '1/1'
+	Go back to Reel Creator Home → Reel Creator Home is shown
+	Open template 'Snap & Sway' → Enter template preview
+	Check the input label → Show '6 Photos'
+	Tap 'Use' → Enter 'Add Media'
+	Check the type tabs → Show only 'Photo'
+	Select the test album → Test album is shown
+	Check the list → No video is shown
+	Select a photo → One photo is selected
+	Check the number on the photo → Number 1 is shown
+	Check the bottom panel → Photo is shown with a remove button
+	Tap 'Next' → Stay on 'Add Media'
+	Check the toast → Showed 'At least 6 photos are required.'
+	Check 'Add Media' → Stay on 'Add Media'
+	Select a second photo → Two photos are selected
+	Check the number on the photo → Number 2 is shown
+	Select four more photos → Six photos are selected
+	Check the number on the last photo → Number 6 is shown
+	Tap a seventh photo → Show 'Up to 6 photos for this template.'
+	Check the number of photos → Still six photos
+	Tap two more photos quickly → Still six photos
+	Wait for the toast to go → Toast is gone by itself
+	Tap 'Next' → Enter preview page
+	Check 'Your media' → Show '6/6'
+	Check the photos → Six photos are shown
+	Check back button → Back button is shown
+	Check credit button → Show the balance
+	Check help button → '?' is shown
+	Check recent task button → Recent task button is shown
+	Check the template picture → Picture card is shown
+	Check the template name → Show 'Snap & Sway'
+	Check the input label → Show '6 Photos'
+	Check the output length → Show '0:06'
+	Check '+' → '+' is the first cell
+	Check remove button on the photos → Every photo has a remove button
+	Check the numbers on the photos → No order number
+	Check 'Auto Arrange' → 'Auto Arrange' is not shown
+	Check the price → 'Generate' shows the price
+	Tap remove button on a photo → Show '5/6'
+	Check the toast → Showed 'At least 6 photos are required.'
+	Check 'Generate' → 'Generate' is disabled
+	Tap 'Generate' → Stay on the preview page
+	Check credit button → Balance is unchanged
+	Tap '+' → Enter 'Add Media'
+	Select one more photo → Six photos are selected
+	Tap 'Next' → Show '6/6' on the preview page
+	Check 'Generate' → 'Generate' is enabled
+	Tap remove button on two photos → Show '4/6'
+	Tap '+' → Enter 'Add Media'
+	Check the number of photos → Four photos are still selected
+	Select two more photos → Six photos are selected
+	Tap 'Next' → Show '6/6' on the preview page
+	Check the photos → Six photos are shown
+	Go back to Reel Creator Home → Reel Creator Home is shown
+	Open template 'Memory Quest' → Enter template preview
+	Tap 'Use' → Enter 'Add Media'
+	Select the test album → Test album is shown
+	Select 12 photos → 12 photos are selected
+	Tap 'Next' → Show '12/40' on the preview page
+	Tap remove button on a photo → Show '11/40'
+	Check 'Generate' → 'Generate' is enabled
+	Check for a toast → No toast was shown
+	Tap 'Language' → Language menu opens
+	Check the menu → Menu is above the field
+	Check the selected language → English is ticked
+	Scroll the menu to its end → More than six languages
+	Select 'Traditional Chinese' → Menu closes
+	Check 'Language' → Selected language is shown in the field
+	Tap 'Language' → Language menu opens
+	Tap outside the menu → Menu closes
+	Check 'Language' → Field is unchanged
+	Check the price → Price is shown
+	Check 'Generate' → 'Generate' is enabled
+	Check the panel with no photo selected → Showed 'Select 6 photos (0/6)'
+	Check 'Next' with no photo selected → 'Next' was shown
+	Check the panel with one photo selected → Showed 'Select 6 photos (1/6)'
+	Check the panel with two photos selected → Showed 'Select 6 photos (2/6)'
+	Check the panel with six photos selected → Showed 'Select 6 photos (6/6)'
+	Check 'Language' of 'Snap & Sway' → 'Language' was shown
+	Check 'Aspect Ratio' of 'Snap & Sway' → 'Aspect Ratio' was shown
+	Check 'Aspect Ratio' of 'Micro Cinema' → 'Aspect Ratio' was shown
+	Check the languages of the menu → Show 'English' and 'Traditional Chinese'
+	Check the field after the selection → Showed 'Traditional Chinese'
+Reel Creator AI Transition generation
+	Launch AP → Enter launcher
+	Tap 'Reel Creator' → Enter Reel Creator Home
+	Open template 'Memory Quest' → Enter template preview
+	Tap 'Use' → Enter 'Add Media'
+	Select the test album → Test album is shown
+	Select ten photos → Ten photos are selected
+	Tap 'Next' → Enter preview page
+	Check the output length → Length is shown
+	Check 'Language' → Show 'English (United States)'
+	Check the price → Price is shown
+	Check credit button → Show the balance
+	Tap 'Generate' → Enter Recent Task
+	Check for a toast after 'Generate' → No toast was shown
+	Check for a leave message → No 'View later' or 'Create another one'
+	Check the new task → Show 'Processing...'
+	Check the title → Show 'Reel Creator'
+	Check 'Select' → Show 'Select'
+	Check the notice → Show the one-year cloud storage notice
+	Check the thumbnail of the new task → Thumbnail is shown
+	Check the date of the new task → Show today's date
+	Check the name of the new task → Show 'Memory Quest'
+	Check the length of the new task → Show the length of the template
+	Stay on Recent Task for one minute → New task is still in the list
+	Tap home button → Back to launcher
+	Tap 'Image to Video' → Enter 'Image to Video'
+	Wait for one minute → 'Image to Video' stays open
+	Tap back button → Back to launcher
+	Tap 'AI Magic' tab → Enter 'AI Magic' tab
+	Tap 'My Artwork' → Enter 'My Artwork'
+	Check credit button → Balance is lower by the price
+	Tap the 'Reel Creator' block → Enter Recent Task
+	Check the new task → Same task is processing or finished
+	Check the number of tasks → No extra task
+	Tap back button → Back to launcher
+	Press the home key → PowerDirector is in the background
+	Wait for the push notification → Notification is shown
+	Check the notification → Show the 'Reel Creator task has been completed' message
+	Tap the notification → PowerDirector opens
+	Go back to launcher → Launcher is shown
+	Tap 'Reel Creator' → Enter Reel Creator Home
+	Tap recent task button → Enter Recent Task
+	Wait for the new task to show 'View' → Task is finished
+	Check the finished task → It is the same task
+	Tap 'View' → Enter result page
+	Tap 'Save' → Show 'Saved to Gallery'
+	Check the gallery → New video is saved
+	Check the length of the saved video → Same length as the template
+	Check the ratio of the saved video → Ratio is 9:16
+	Go back to launcher → Launcher is shown
+	Tap 'AI Magic' tab → Enter 'AI Magic' tab
+	Tap 'My Artwork' → Enter 'My Artwork'
+	Check credit button → Price was charged only once
+	Check the time left on the new task → Card showed 'N minutes left'
+	Check the progress of the new task → Card never stood still over 10 seconds
+	Check where the notification led → Result page opened
+Reel Creator AI Transition from launcher My Artwork
+	Launch AP → Enter launcher
+	Tap 'AI Magic' tab → Enter 'AI Magic' tab
+	Tap 'My Artwork' → Enter 'My Artwork'
+	Scroll to 'Reel Creator' → Show 'Reel Creator' block
+	Check the name of the block → Show 'Reel Creator'
+	Check the number of tiles → Thumbnails are shown
+	Check the last tile → Show '+N' for the rest
+	Check the pictures of the tiles → No tile is blank
+	Tap the 'Reel Creator' block → Enter Recent Task
+	Check the title → Show 'Reel Creator'
+	Tap 'View' on a finished task → Enter result page
+	Tap back button → Back to Recent Task
+	Tap back button → Back to 'My Artwork'
+Reel Creator AI Transition first entry
+	Launch AP → Enter launcher
+	Check shortcut 'Reel Creator' → Show 'Reel Creator'
+	Check shortcut 'Cinematic Reel Creator' → Old name is not shown
+	Check the badge of 'Reel Creator' → Show 'NEW' badge
+	Tap 'Reel Creator' → Demo page opens
+	Check the area above the Demo page → Dimmed area is shown above the panel
+	Check close button → Close button is shown
+	Check the title → Show 'What is Reel Creator?'
+	Check the text → Show 'Pick a template, add your media, and AI turns it into a reel.'
+	Check the demo video → Video starts by itself
+	Check 'Don't show again' → Not shown
+	Check 'Each template tells you what to add' → Not shown
+	Wait for the demo video to end → Video plays again without a tap
+	Tap close button → Enter Reel Creator Home
+	Open the first template of 'Trending' → Enter template preview
+	Check the swipe hint → Show 'Swipe up and down to switch templates'
+	Check the hint after 3 seconds → Hint is gone by itself
+	Check the example video → Video started to play
+	Check the example video after the hint → Video kept playing

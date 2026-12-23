@@ -89,7 +89,7 @@ library/*/*/*/runs/*/*/.devices.json
 library/*/*/*/runs/*/*/.serial
 library/*/*/*/runs/*/*/.uia2-started
 # QR review pages carry the run's screenshots inline (2026-11-30), so they stay local like the screenshots
-library/*/*/*/runs/*/qr-review.html
+library/*/*/*/runs/**/qr-review.html
 # Full pulled app logs attached to eBugs (may hold tokens) stay local; excerpts in ebugs/*/logs are checked first
 library/*/*/*/ebugs/*/full_logs/
 # Unpacked eBug log extracts (generators write them, may hold full session logs); the reviewed ZIP beside them is shared
@@ -155,11 +155,23 @@ config/*
 
 # at-conversion (scripts/at.ts): the per-case and per-step briefs are generated from the runs each time; the selection,
 # flow, checklist and code are kept
-at/*/*/material.md
-at/*/*/steps.md
+at/*/*/*/material.md
+at/*/*/*/steps.md
 
 # combo-row recipe outputs (one per row, rewritten every run); a run moves the ones it keeps into its run folder (2026-12-02)
 library/**/recipes/**/*.out
 
 # AT test material made for a conversion (videos, zipped for the AT album): never committed (user, 2026-12-07)
-at/*/*/material/
+at/*/*/*/material/
+
+# A segment's brief (scripts/segment-brief.ts) is rebuilt from committed files before each segment: local only (2026-12-14)
+library/*/*/*/runs/*/briefs/
+
+# Small copies of a run's screenshots for the hub (scripts/lib/hub.ts makeThumbs), made again from the originals: local only (2026-12-17)
+library/*/*/*/runs/*/.thumbs/
+
+# WebDriverAgent build logs in a debug folder are large Xcode output, of use only on the computer that built it: local only (2026-12-17)
+library/*/*/*/runs/_*/wda-build*.log
+
+# Keep the Hub SSH private key local on this fork.
+/hub-key/push_ed25519

@@ -1,0 +1,16 @@
+# A53 signed-in fresh Launcher. $1 case prefix, $2 gesture (tap or swipe substituted as one full line).
+lbl Reel Creator
+waitfor What is Reel Creator --timeout 20
+id iv_close
+waitfor Trending --timeout 10
+wait 3
+wait 10
+shot $1-shelf
+record start
+tap 210 585 --on image_template_card
+wait 0.55
+$2
+wait 3
+shot $1-result
+record stop TC-$1
+texts

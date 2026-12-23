@@ -61,9 +61,9 @@ export const productDir = (feature: string) => join(LIBRARY, productOf(feature))
 export const featureDir = (feature: string) => join(LIBRARY, feature);
 export const tableDir = (feature: string, platform: string) => join(LIBRARY, feature, platform);
 export const draftsDir = (feature: string, platform: string) => join(tableDir(feature, platform), 'drafts');
-/** A table's AT conversion (at-conversion skill, scripts/at.ts): at/<platform>/<feature>/ at the repo root, apart from
- *  the library (user, 2026-12-04). The product is not in the path; at.ts refuses a folder another product's feature holds. */
-export const atDir = (feature: string, platform: string) => join(ROOT, 'at', platform, feature.split('/').slice(1).join('/'));
+/** A table's AT conversion (at-conversion skill, scripts/at.ts): at/<platform>/<product>/<feature>/ at the repo root,
+ *  apart from the library (user, 2026-12-04; the product in the path, user, 2026-12-18). */
+export const atDir = (feature: string, platform: string) => join(ROOT, 'at', platform, productOf(feature), feature.split('/').slice(1).join('/'));
 
 export function sha256File(path: string): string {
   return createHash('sha256').update(readFileSync(path)).digest('hex');
@@ -125,4 +125,14 @@ export function stamp(d = new Date()): string {
 export function arg(name: string, argv = process.argv): string | undefined {
   const i = argv.indexOf(`--${name}`);
   return i >= 0 ? argv[i + 1] : undefined;
+}
+
+/** The run plan of a run folder: the RUN-PLAN*.md beside it whose `Run folder:` line names it, else the oldest that
+ *  names it. A later run's plan names the runs it follows (a recheck names the full run it rechecks), so the newest
+ *  plan that names a run is often another run's (2026-12-15: a brief or a check of R4 took the recheck's plan). */
+export function runPlanFile(runDir: string): string | undefined {
+  const dir = resolve(runDir), runs = dirname(dir), name = basename(dir), text = (f: string) => { try { return readFileSync(f, 'utf8'); } catch { return ''; } };
+  const plans = (existsSync(runs) ? readdirSync(runs) : []).filter(f => /^RUN-PLAN.*\.md$/.test(f)).sort().map(f => join(runs, f)).filter(f => text(f).includes(name));
+  const esc = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return plans.find(f => new RegExp(`^Run folder:.*${esc}`, 'm').test(text(f))) ?? plans[0];
 }

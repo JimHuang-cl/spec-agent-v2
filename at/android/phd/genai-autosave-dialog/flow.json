@@ -1,0 +1,107 @@
+{
+ "feature": "genai_autosave_dialog",
+ "title": "GenAI Autosave Dialog",
+ "scenario": {
+  "id": "G03_02",
+  "suite": "gai",
+  "sibling": "test_aPHD_SFT_Scenario_G01_01_09_ai_headshot.py"
+ },
+ "classes": [
+  {
+   "title": "AI Headshot result page on a fresh install",
+   "steps": [
+    {
+     "action": "Launch AP",
+     "expect": "Enter launcher",
+     "title": "Enter Launcher"
+    },
+    {
+     "action": "Tap \"AI Photos\""
+    },
+    {
+     "action": "Tap \"AI Headshot\""
+    },
+    {
+     "action": "Tap \"Try now\"",
+     "expect": "Enter AI Headshot page",
+     "title": "Enter AI Headshot"
+    },
+    {
+     "action": "Tap \"Import\""
+    },
+    {
+     "action": "Tap \"Continue\" on the photo guide",
+     "expect": "Enter photo picker",
+     "title": "Enter Photo Picker"
+    },
+    {
+     "action": "Select a portrait photo",
+     "expect": "The photo is imported",
+     "title": "Import a Photo"
+    },
+    {
+     "action": "Tap \"Generate\"",
+     "expect": "The new item shows \"Processing...\"",
+     "title": "Generate"
+    },
+    {
+     "action": "Wait for the generation to finish",
+     "expect": "The result thumbnail shows",
+     "title": "Wait for Generation Finish"
+    },
+    {
+     "action": "Tap the result",
+     "expect": "Enter result page",
+     "title": "Enter Result Page"
+    },
+    {
+     "action": "Check the Home button on the result page",
+     "expect": "Home button shows",
+     "title": "Home Button",
+     "cases": [
+      "TC-001"
+     ]
+    },
+    {
+     "action": "Tap the Home button",
+     "expect": "Pop up \"Results Are Saved Automatically\" dialog",
+     "title": "Auto Save Dialog",
+     "cases": [
+      "TC-001"
+     ]
+    },
+    {
+     "action": "Check the dialog text",
+     "expect": "Show \"Your generated results are saved in My AI Artwork for 1 year. Download them to keep them permanently.\"",
+     "title": "Dialog Text",
+     "cases": [
+      "TC-001"
+     ]
+    },
+    {
+     "action": "Check the dialog button",
+     "expect": "\"Ok\" is the only button",
+     "title": "Dialog Ok Button",
+     "cases": [
+      "TC-001"
+     ]
+    },
+    {
+     "action": "Check the dialog for a check box",
+     "expect": "\"Don't show again\" is not shown",
+     "title": "No Check Box",
+     "cases": [
+      "TC-001"
+     ]
+    }
+   ]
+  }
+ ],
+ "partial": [],
+ "left_out": [
+  {
+   "case": "TC-009",
+   "why": "its expected result (no auto-save dialog on Home) needs two more finished generations, one in AI Try-On and one in AI Art, after the dialog has shown once; the checklist generates once, for TC-001"
+  }
+ ]
+}

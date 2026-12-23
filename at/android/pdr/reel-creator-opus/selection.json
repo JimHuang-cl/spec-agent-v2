@@ -1,0 +1,282 @@
+{
+  "feature": "pdr/reel-creator-opus",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 1,
+  "order_from": "2026-12-16-r5-full",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Entry points",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-002",
+      "priority": "P1",
+      "section": "Demo page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-005",
+      "priority": "P1",
+      "section": "Home (theme shelf)",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-009",
+      "priority": "P1",
+      "section": "Template preview",
+      "result": "Fail",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-004",
+      "priority": "P1",
+      "section": "Demo page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-024",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-025",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-026",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-030",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-031",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-033",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-034",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-037",
+      "priority": "P1",
+      "section": "Add Media · Photos & Videos",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-013",
+      "priority": "P1",
+      "section": "Template preview",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-045",
+      "priority": "P1",
+      "section": "Preview page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-046",
+      "priority": "P1",
+      "section": "Preview page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-051",
+      "priority": "P1",
+      "section": "Preview page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-047",
+      "priority": "P1",
+      "section": "Preview page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-057",
+      "priority": "P1",
+      "section": "Generate and credits",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-067",
+      "priority": "P1",
+      "section": "Recent Task",
+      "result": "Fail",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-072",
+      "priority": "P1",
+      "section": "Recent Task",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-078",
+      "priority": "P1",
+      "section": "Result page",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-074",
+      "priority": "P1",
+      "section": "Completion notice",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-059",
+      "priority": "P1",
+      "section": "Generate and credits",
+      "result": "Fail",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-076",
+      "priority": "P1",
+      "section": "Completion notice",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-068",
+      "priority": "P1",
+      "section": "Recent Task",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-089",
+      "priority": "P1",
+      "section": "Entry › My Artwork › Reel Creator",
+      "result": "Pass",
+      "run": "2026-12-16-r5-full",
+      "segment": "R5-e",
+      "ebugs": []
+    }
+  ],
+  "not_ready": [
+    {
+      "case": "TC-043",
+      "why": "Blocked in 2026-12-16-r5-full: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-052",
+      "why": "Blocked in 2026-12-16-r5-full: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-077",
+      "why": "Blocked in 2026-12-16-r5-full: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-058",
+      "why": "Blocked in 2026-12-16-r5-full: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-064",
+      "why": "Blocked in 2026-12-16-r5-full: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-065",
+      "why": "Blocked in 2026-12-16-r5-full: the run did not walk it, so nothing is recorded"
+    }
+  ]
+}

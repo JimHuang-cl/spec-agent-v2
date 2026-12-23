@@ -1,0 +1,162 @@
+{
+ "tr": "TR261216-0056",
+ "product": "PowerDirector Mobile for Android",
+ "tester": "ETHAN_HSU",
+ "template": "Standard Report",
+ "testingDate": "2026/12/17",
+ "version": "17.0.0",
+ "build": "2612161",
+ "buildDay": "1216",
+ "os": "Android 15",
+ "env": {
+  "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+  "server": "Stage",
+  "account": "cltqauiap2@gmail.com (Pro)",
+  "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+  "install": "APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612151",
+  "scope": "the eBugs created by ETHAN_HSU in this TR's verify list; RD's newest resolve note on each bug was read first"
+ },
+ "observations": [
+  "German: the video length toast on a Photos & Videos template is cut off before the limit: 「Videos dürfen für diese Vorlage insgesamt bis zu 05:…」.",
+  "Dutch: the 「Probeer andere inhoud」 dialog text lacks its verb: 「Je inhoud kan onze servicevoorwaarden.」 (English: 「Your content may violate our terms of service.」)."
+ ],
+ "rows": [
+  {
+   "bug": "DRA262611P0076",
+   "title": "PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Videos of exactly 1 s, 3 s, 30 s or 3:00 are billed one extra second",
+   "severity": "2",
+   "result": "Fail",
+   "summary": "on the Galaxy A53 the ticket's 1 s, 3 s, 30 s and 3:00 clips still cost 2, 4, 31 and 181 credits; the 30 s clip was charged 31",
+   "observed": "The attached source clips still cost one extra second: 1 s = 2, 3 s = 4, 30 s = 31 (charged 31), 3:00 = 181. control_1s_no-padding costs 1. The A53's media library lists each source clip 33 ms too long, the control clip as exactly 1000 ms.",
+   "expected": "At 1 credit per second, 1 s costs 1, 3 s costs 3, 30 s costs 30 and 3:00 costs 180.",
+   "images": [
+    "screenshots/17.0.0.2612161_DRA262611P0076_01_source_1s.png",
+    "screenshots/17.0.0.2612161_DRA262611P0076_03_source_30s.png",
+    "screenshots/17.0.0.2612161_DRA262611P0076_05_control_1s.png",
+    "screenshots/17.0.0.2612161_DRA262611P0076_06_ledger.png"
+   ],
+   "logs": [
+    "17.0.0.2612161_DRA262611P0076_log.txt"
+   ],
+   "creator": "ETHAN_HSU",
+   "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+  },
+  {
+   "bug": "DRA262612P0145",
+   "title": "PDR-A 17.0.0 - [AIAgent][MUI] Reel Creator: 「Use」, 「Your media」, Add Media titles and toasts are not translated",
+   "severity": "2",
+   "result": "OK",
+   "summary": "「Use」, the photo counts, Add Media titles, 「Your media」, both photo toasts and the 「?」 text are translated",
+   "note": "Checked on screen in German, Japanese, Korean and Arabic; for the other 22 languages the strings were checked in the APK, none is missing.",
+   "images": [
+    "screenshots/17.0.0.2612161_DRA262612P0145_01_deu-use-6-fotos.png",
+    "screenshots/17.0.0.2612161_DRA262612P0145_02_deu-add-media-min-toast.png",
+    "screenshots/17.0.0.2612161_DRA262612P0145_03_deu-max-toast.png",
+    "screenshots/17.0.0.2612161_DRA262612P0145_04_deu-your-media.png"
+   ],
+   "logs": [],
+   "creator": "ETHAN_HSU",
+   "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+  },
+  {
+   "bug": "DRA262612P0148",
+   "title": "PDR-A 17.0.0 - [AIAgent][CHS] Reel Creator: Send Feedback mixes 「你」 and 「您」",
+   "severity": "3",
+   "result": "OK",
+   "summary": "all three Send Feedback tabs, the order forms and the leave dialog use 「您」",
+   "images": [
+    "screenshots/17.0.0.2612161_DRA262612P0148_01_chs-ai-tab.png",
+    "screenshots/17.0.0.2612161_DRA262612P0148_02_chs-order-refund.png",
+    "screenshots/17.0.0.2612161_DRA262612P0148_03_chs-order-cancel.png",
+    "screenshots/17.0.0.2612161_DRA262612P0148_04_chs-leave-dialog.png"
+   ],
+   "logs": [],
+   "creator": "ETHAN_HSU",
+   "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+  },
+  {
+   "bug": "DRA262612P0155",
+   "title": "PDR-A 17.0.0 - [AIAgent][NLD] Reel Creator: English title case in three strings",
+   "severity": "3",
+   "result": "OK",
+   "summary": "「Details bekijken」, 「Probeer andere inhoud」 and 「Feedback verzenden」 are in sentence case",
+   "note": "The button and the dialog were checked on a failed Image to Video task, which uses the same texts; no Reel Creator task failed on this build.",
+   "images": [
+    "screenshots/17.0.0.2612161_DRA262612P0155_01_nld-feedback-title.png",
+    "screenshots/17.0.0.2612161_DRA262612P0155_03_details_pill.png",
+    "screenshots/17.0.0.2612161_DRA262612P0155_04_dialog_title.png"
+   ],
+   "logs": [],
+   "creator": "ETHAN_HSU",
+   "device": "Samsung Galaxy A53 (SM-A5360) / Android 15"
+  },
+  {
+   "bug": "DRA262612P0164",
+   "title": "PDR-A 17.0.0 - [AIAgent][DAN] Reel Creator: English title case on the failed-task dialog and template names",
+   "severity": "3",
+   "result": "OK",
+   "summary": "the dialog title is fixed (「Prøv andet indhold」); the template names are CMS text and go to PM in a separate ticket",
+   "images": [
+    "screenshots/17.0.0.2612161_DRA262612P0164_01_dan-selfie-rystelse.png",
+    "screenshots/17.0.0.2612161_DRA262612P0164_02_dan-gaaende-forskydning.png",
+    "screenshots/17.0.0.2612161_DRA262612P0164_04_dialog_title.png"
+   ],
+   "logs": [],
+   "creator": "ETHAN_HSU",
+   "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+   "note": "The dialog title is fixed. The template names are CMS text, not in the app; as RD's note asks, they go to PM in a separate ticket."
+  },
+  {
+   "bug": "DRA262612P0165",
+   "title": "PDR-A 17.0.0 - [AIAgent][NOR] Reel Creator: English title case on the failed-task dialog and template names",
+   "severity": "3",
+   "result": "OK",
+   "summary": "the dialog title is fixed (「Prøv annet innhold」); the template names are CMS text and go to PM in a separate ticket",
+   "images": [
+    "screenshots/17.0.0.2612161_DRA262612P0165_01_nor-selfie-rystelse.png",
+    "screenshots/17.0.0.2612161_DRA262612P0165_02_nor-gaaende-forskyvning.png",
+    "screenshots/17.0.0.2612161_DRA262612P0165_04_dialog_title.png"
+   ],
+   "logs": [],
+   "creator": "ETHAN_HSU",
+   "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+   "note": "The dialog title is fixed. The template names are CMS text, not in the app; as RD's note asks, they go to PM in a separate ticket."
+  }
+ ],
+ "uploaded": {
+  "DRA262611P0076": [
+   "17.0.0.2612161_DRA262611P0076_01_source_1s.png",
+   "17.0.0.2612161_DRA262611P0076_03_source_30s.png",
+   "17.0.0.2612161_DRA262611P0076_05_control_1s.png",
+   "17.0.0.2612161_DRA262611P0076_06_ledger.png",
+   "17.0.0.2612161_DRA262611P0076_log.txt"
+  ],
+  "DRA262612P0145": [
+   "17.0.0.2612161_DRA262612P0145_01_deu-use-6-fotos.png",
+   "17.0.0.2612161_DRA262612P0145_02_deu-add-media-min-toast.png",
+   "17.0.0.2612161_DRA262612P0145_03_deu-max-toast.png",
+   "17.0.0.2612161_DRA262612P0145_04_deu-your-media.png"
+  ],
+  "DRA262612P0148": [
+   "17.0.0.2612161_DRA262612P0148_01_chs-ai-tab.png",
+   "17.0.0.2612161_DRA262612P0148_02_chs-order-refund.png",
+   "17.0.0.2612161_DRA262612P0148_03_chs-order-cancel.png",
+   "17.0.0.2612161_DRA262612P0148_04_chs-leave-dialog.png"
+  ],
+  "DRA262612P0155": [
+   "17.0.0.2612161_DRA262612P0155_01_nld-feedback-title.png",
+   "17.0.0.2612161_DRA262612P0155_03_details_pill.png",
+   "17.0.0.2612161_DRA262612P0155_04_dialog_title.png"
+  ],
+  "DRA262612P0164": [
+   "17.0.0.2612161_DRA262612P0164_01_dan-selfie-rystelse.png",
+   "17.0.0.2612161_DRA262612P0164_02_dan-gaaende-forskydning.png",
+   "17.0.0.2612161_DRA262612P0164_04_dialog_title.png"
+  ],
+  "DRA262612P0165": [
+   "17.0.0.2612161_DRA262612P0165_01_nor-selfie-rystelse.png",
+   "17.0.0.2612161_DRA262612P0165_02_nor-gaaende-forskyvning.png",
+   "17.0.0.2612161_DRA262612P0165_04_dialog_title.png"
+  ]
+ }
+}

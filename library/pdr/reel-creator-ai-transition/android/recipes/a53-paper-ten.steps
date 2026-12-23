@@ -1,0 +1,14 @@
+# A53 Paper Play empty picker, All active. Select the first ten Photo fixtures. $1 is the screenshot name.
+id photo_switch
+wait 1
+tap 190 758
+tap 540 758
+tap 880 758
+tap 190 1098
+tap 540 1098
+tap 880 1098
+tap 190 1438
+tap 540 1438
+tap 880 1438
+tap 190 1778
+shot $1

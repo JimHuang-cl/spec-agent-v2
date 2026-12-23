@@ -35,9 +35,7 @@ Pointers: *overlay* = `ebug-tr-filer/references/spec-agent-v2-overlay.md`; `conf
 - **Better translations are filed (2026-11-30).** A translation doubt with a confidently better wording, seen on a
   walked screen, is filed to PC-Doc without asking, one bug per language; a possible brand or short form, or one no
   walk showed, stays on the review page (`mui.md` §4).
-- **Visible defects and open questions are filed (2026-11-11).** A plainly wrong screen is filed even when its
-  expected wording is only a proposal; a question the run cannot settle is filed to PM, not held; one already
-  answered is cited instead (`ebugs.md` step 1, overlay rule 5).
+- **Defects and PM clarifications (2026-12-22).** File plainly wrong behaviour even when wording is undecided. Route a clarification alone to Knowledge Center and cite existing answers (`ebugs.md` step 1, overlay rule 5).
 - **PM decisions propose a solution (2026-11-27).** A PM-decision eBug's Expect Result proposes the behaviour
   (`Proposal: … (PM to confirm).`), never only 「PM to decide whether …」 (`entry.md` › *Expect Result*).
 - **PM decisions on user experience are `[UX]` (2026-11-11).** Filed only to PM and about user experience →

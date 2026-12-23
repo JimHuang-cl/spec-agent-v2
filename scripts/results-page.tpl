@@ -73,7 +73,7 @@ label.only { font-size: var(--fs-sm); color: var(--muted); display: inline-flex;
 .found.Fail { --tone: var(--fail) } .found.Blocked { --tone: var(--blocked) } .found.Pass { --tone: var(--pass) } .found.Inconclusive { --tone: var(--inc) }
 .found > h4, .problem > h4 { color: var(--tone); font-size: var(--fs-xs); font-weight: 700; margin-bottom: 6px }
 .problem { --tone: var(--fail); border: 1px solid color-mix(in srgb, var(--tone) 55%, var(--line)); border-left: 4px solid var(--tone); background: color-mix(in srgb, var(--tone) 12%, var(--panel)); border-radius: var(--r-md); padding: 10px 12px }
-.problem.Blocked { --tone: var(--blocked) }
+.problem.Blocked { --tone: var(--blocked) } .problem.Pass { --tone: var(--pass) } .problem.Ruled { --tone: var(--notrun) }
 .problem > h4 { margin: 0 0 6px; font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.06em; display: flex; gap: 6px; align-items: center }
 .problem > h4 svg { width: 14px; height: 14px }
 .problem .pt { font-weight: 650; font-size: var(--fs-md) }
@@ -133,7 +133,13 @@ const T = {
     review: 'cases', plan: 'progress', runPlan: 'Progress of this run', spec: 'coverage', report: 'report.md in the run folder', at: 'recorded', prio: 'priority', needs: 'needs', shot: 'screenshots',
     problem: 'Problem', problems: 'Problems', seen: 'What the run recorded', ebug: 'eBug', kind: { filed: 'filed from this run', known: 'existing ticket', mentioned: 'named in the result' }, noBug: 'No eBug linked', held: 'PM question · not filed', withBug: 'With an eBug',
     kindT: { filed: 'Filed from this run: the eBug draft names this case as a report step.', known: 'An existing ticket this failure repeats (the batch\'s dedupe list), so no new eBug was filed.', mentioned: 'An eBug code named in the recorded result.' },
-    noBugT: 'No filed batch names this case and its result names no eBug code.' },
+    noBugT: 'No filed batch names this case and its result names no eBug code.',
+    closedH: { fixed: 'eBug closed: counted as Pass', ruled: 'eBug ruled not a bug: counted as Pass' }, closedTag: { fixed: 'eBug closed', ruled: 'eBug ruled not a bug' },
+    ruledH: { fixed: 'Fixed and verified again: counted as Pass', ruled: 'Ruled not a bug: counted as Pass' }, ruledTag: { fixed: 'fixed, verified', ruled: 'ruled not a bug' },
+    closedP: { fixed: (was, run) => `${run} recorded ${was}, and the case has not been run since. Every eBug it failed on is closed in eCL (the fix was verified), so it counts as Pass.`,
+      ruled: (was, run) => `${run} recorded ${was}, and the case has not been run since. Every eBug it failed on is finished in eCL and at least one was ruled not a bug (NAB), so it counts as Pass.` },
+    ruledP: { fixed: (was, run) => `${run} recorded ${was}, and the case has not been run since. The eBug review marked its finding fixed and verified again, so no eBug was filed and it counts as Pass.`,
+      ruled: (was, run) => `${run} recorded ${was}, and the case has not been run since. The eBug review ruled that this is not a bug, so it counts as Pass.` } },
   zh: { eyebrow: '測試表執行結果', title: f => `${f} · 結果`, run: '執行', build: '版本', cases: '個案例', recorded: '記錄時間', all: '全部',
     latest: '最新結果', latestOpt: '最新結果（各案例的最新一次）', runsGroup: n => `各次執行，由新到舊（${n}）`, latestMeta: '各案例取最新一次的結果', fromRuns: '來自', from: '來自', anyEv: '全部證據',
     allSeg: '全部段落', allDisp: '全部歸類', search: '搜尋 ID、區段、操作、結果或 eBug', only: '只看有截圖的',
@@ -143,13 +149,21 @@ const T = {
     review: '案例', plan: '進度', runPlan: '這次執行的進度', spec: '覆蓋率', report: '執行資料夾內的 report.md', at: '記錄於', prio: '優先度', needs: '需要', shot: '張截圖',
     problem: '問題', problems: '問題', seen: '執行紀錄', ebug: 'eBug', kind: { filed: '本次執行開立', known: '既有單', mentioned: '結果中提及' }, noBug: '未連結 eBug', held: 'PM 問題 · 未開單', withBug: '有 eBug 的',
     kindT: { filed: '本次執行開立：eBug 草稿把此案例列為報告步驟。', known: '此失敗重複的既有單（該批的去重清單），因此沒有另開新單。', mentioned: '記錄的結果中提到的 eBug 編號。' },
-    noBugT: '沒有任何已開立的批次列出此案例，結果中也沒有 eBug 編號。' },
+    noBugT: '沒有任何已開立的批次列出此案例，結果中也沒有 eBug 編號。',
+    closedH: { fixed: 'eBug 已關閉：計為通過', ruled: 'eBug 判定非 bug：計為通過' }, closedTag: { fixed: 'eBug 已關閉', ruled: 'eBug 判定非 bug' },
+    ruledH: { fixed: '已修正並重驗：計為通過', ruled: '判定非 bug：計為通過' }, ruledTag: { fixed: '已修正重驗', ruled: '判定非 bug' },
+    ruledP: { fixed: (was, run) => `${run} 記錄為${RES_ZH[was] ?? was}，之後沒有再執行。eBug 審核時此問題已修正並重驗，因此沒有開單，計為通過。`,
+      ruled: (was, run) => `${run} 記錄為${RES_ZH[was] ?? was}，之後沒有再執行。eBug 審核時判定這不是 bug，因此計為通過。` },
+    closedP: { fixed: (was, run) => `${run} 記錄為${RES_ZH[was] ?? was}，之後沒有再執行。此案例失敗所對應的 eBug 在 eCL 都已關閉（修正已驗證），因此計為通過。`,
+      ruled: (was, run) => `${run} 記錄為${RES_ZH[was] ?? was}，之後沒有再執行。此案例失敗所對應的 eBug 在 eCL 都已結案，且至少一張判定非 bug（NAB），因此計為通過。` } },
 };
 const t = k => T[L][k] ?? T.en[k];
-const RES = ['Pass', 'Fail', 'Blocked', 'Inconclusive', 'Not run'];   // the order of Progress's bar and legend too
+// Ruled: no longer given (user, 2026-12-17: a case ruled not a bug counts as Pass, lib/closed-bugs.ts); kept so an old
+// link with res=Ruled still opens
+const RES = ['Pass', 'Fail', 'Ruled', 'Blocked', 'Inconclusive', 'Not run'];   // the order of Progress's bar and legend too
 const ATTN = ['Fail', 'Blocked', 'Inconclusive'], IMG = /\.(png|jpe?g|webp)$/i;
-const RES_ZH = { Pass: '通過', Fail: '失敗', Blocked: '受阻', Inconclusive: '無法判定', 'Not run': '未執行' };
-const resName = r => L === 'zh' ? RES_ZH[r] ?? r : r;
+const RES_ZH = { Pass: '通過', Fail: '失敗', Ruled: '非 bug', Blocked: '受阻', Inconclusive: '無法判定', 'Not run': '未執行' };
+const resName = r => L === 'zh' ? RES_ZH[r] ?? r : r === 'Ruled' ? 'Not a bug' : r;
 const COLOR = r => `var(--${({ Pass: 'pass', Fail: 'fail', Blocked: 'blocked', Inconclusive: 'inc' })[r] ?? 'notrun'})`;
 const PAGES = window.SPEC_AGENT_V2?.pages ?? {};
 // served (not a results.html file): the list asks for small copies; the viewer always opens the original
@@ -166,6 +180,11 @@ const BUG_ICON = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" str
 // recorded (run.md: a Fail's text opens with the problem). A blocked case says why.
 const firstSentence = x => { const s = String(x || '').replace(/\s+/g, ' ').trim(), m = s.match(/^.{40,}?[.。](?=\s|$)/); return m ? m[0] : s.length > 260 ? `${s.slice(0, 259)}…` : s; };
 function problems(c) {
+  // Latest results: a Fail counted by what eCL says about its eBugs, with what was recorded and each eBug's status
+  if (c.closed) { const x = c.closed, by = x.bugs.length ? 'closed' : 'ruled';   // by its eBugs, or by the eBug review's ruling alone
+    const li = [...x.bugs.map(b => { const e = c.ebugs.find(y => y.code === b.code); return `<li>${e?.title ? `<span class="pt">${esc(e.title)}</span> ` : ''}<a class="bug" href="${ECL(b.code)}" target="_blank" rel="noopener noreferrer">${esc(b.code)}</a> <span class="kd">${esc(b.status)}</span></li>`; }),
+      ...(x.rulings ?? []).map(r => `<li><span class="pt">${bugs(r.text)}</span>${r.entry ? ` <span class="kd">${esc(r.entry)}</span>` : ''}</li>`)];
+    return `<div class="problem Pass"><h4>${BUG_ICON}${t(`${by}H`)[x.state]}</h4><p>${esc(t(`${by}P`)[x.state](x.was, c.fromName ?? ''))}</p><ul class="prob">${li.join('')}</ul></div>`; }
   if (c.result === 'Blocked' && c.why) return `<div class="problem Blocked"><h4>${t('why')}</h4><p>${esc(c.why)}${c.group ? ` <span class="disp">${esc(c.group)}</span>` : ''}</p></div>`;
   if (c.result !== 'Fail') return '';
   const li = c.ebugs.map(b => `<li title="${esc(t('kindT')[b.kind])}">${b.title ? `<span class="pt">${esc(b.title)}</span> ` : ''}<a class="bug" href="${ECL(b.code)}" target="_blank" rel="noopener noreferrer">${esc(b.code)}</a> <span class="kd">${esc(t('kind')[b.kind])}</span></li>`);
@@ -243,7 +262,7 @@ function cardBody(c) {
   return `${problems(c)}<div class="grid">
     <div>${c.pre ? `<h4>${t('pre')}</h4><p class="small">${esc(ZT(c, 'pre'))}</p>` : ''}<h4>${t('action')}</h4><p>${esc(ZT(c, 'action'))}</p></div>
     <div><h4>${t('expected')}</h4><p>${esc(ZT(c, 'expected'))}</p></div>
-    <div class="found ${esc(c.result.replace(' ', ''))}"><h4>${t('actual')}</h4>${recorded(c)}${c.files.length ? `<div class="small" style="margin-top:6px">${t('files')}: ${c.files.map(esc).join(' ')}${!c.shots.length && c.files.some(f => IMG.test(f)) ? ` (${t('notHere')})` : ''}</div>` : ''}</div>
+    <div class="found ${esc((c.closed?.was ?? c.result).replace(' ', ''))}"><h4>${t('actual')}</h4>${recorded(c)}${c.files.length ? `<div class="small" style="margin-top:6px">${t('files')}: ${c.files.map(esc).join(' ')}${!c.shots.length && c.files.some(f => IMG.test(f)) ? ` (${t('notHere')})` : ''}</div>` : ''}</div>
   </div>
   ${c.shots.length ? `<div class="shots">${c.shots.map((s, i) => `<button type="button" data-c="${esc(c.id)}" data-i="${i}" title="${esc(s.name)}"><img loading="lazy" src="${esc(s.src)}${THUMB}" alt="${esc(c.id)} ${esc(s.name)}"><span>${esc(s.name)}</span></button>`).join('')}</div>` : ''}
   <div class="xl">${links}<span class="disp" style="margin-left:auto">${esc(c.seg)} · ${t('at')} ${fmt(c.at)}</span></div>`;
@@ -252,11 +271,11 @@ function cardBody(c) {
 // its eBug can be scanned down the page
 // the table's Chinese reading copy of a case field in 中文 mode (cases.zh-Hant.csv, fresh rows only), else the English
 const ZT = (c, k) => (L === 'zh' && c.zh?.[k]) || c[k];
-const oneLine = c => { const s = String((c.result === 'Fail' && c.ebugs.find(b => b.title)?.title) || (c.result === 'Blocked' && c.why) || c.actual || c.why || '').replace(/\s+/g, ' ').trim(), m = s.match(/^.{40,}?[.。](?=\s|$)/);
+const oneLine = c => { const s = String(((c.result === 'Fail' || c.closed) && c.ebugs.find(b => b.title)?.title) || (c.result === 'Blocked' && c.why) || c.actual || c.why || '').replace(/\s+/g, ' ').trim(), m = s.match(/^.{40,}?[.。](?=\s|$)/);
   const x = m ? m[0] : s; return x.length > 170 ? `${x.slice(0, 169)}…` : x; };
 function card(c) {
   const k = esc(c.result.replace(' ', '')), on = isOpen(c.id), bug = c.ebugs[0];
-  return `<details class="case ${k}${c.id === focus ? ' focus' : ''}" id="c-${esc(c.id)}" data-id="${esc(c.id)}"${on ? ' open' : ''}><summary><span class="cid">${esc(c.id)}</span><span class="res ${k}">${esc(resName(c.result))}</span><span class="one">${esc(oneLine(c))}</span><span class="facts">${c.from ? `<span class="disp" title="${esc(c.from)}">${t('from')} ${esc(c.fromName)}</span>` : ''}<span class="sec">${esc(ZT(c, 'section'))}</span>${c.prio ? `<span class="disp">${t('prio')} ${esc(c.prio)}</span>` : ''}${c.needs ? `<span class="disp">${t('needs')} ${esc(c.needs)}</span>` : ''}${c.disp ? `<span class="disp">${esc(c.disp)}</span>` : ''}</span>${bug ? `<a class="bug" href="${ECL(bug.code)}" target="_blank" rel="noopener noreferrer">${esc(bug.code)}</a>${c.ebugs.length > 1 ? `<span class="disp">+${c.ebugs.length - 1}</span>` : ''}` : ''}</summary><div class="cbody">${on ? cardBody(c) : ''}</div></details>`;
+  return `<details class="case ${k}${c.id === focus ? ' focus' : ''}" id="c-${esc(c.id)}" data-id="${esc(c.id)}"${on ? ' open' : ''}><summary><span class="cid">${esc(c.id)}</span><span class="res ${k}">${esc(resName(c.result))}</span><span class="one">${esc(oneLine(c))}</span><span class="facts">${c.from ? `<span class="disp" title="${esc(c.from)}">${t('from')} ${esc(c.fromName)}</span>` : ''}<span class="sec">${esc(ZT(c, 'section'))}</span>${c.prio ? `<span class="disp">${t('prio')} ${esc(c.prio)}</span>` : ''}${c.needs ? `<span class="disp">${t('needs')} ${esc(c.needs)}</span>` : ''}${c.disp ? `<span class="disp">${esc(c.disp)}</span>` : ''}${c.closed ? `<span class="disp">${esc(t(c.closed.bugs.length ? 'closedTag' : 'ruledTag')[c.closed.state])}</span>` : ''}</span>${bug ? `<a class="bug" href="${ECL(bug.code)}" target="_blank" rel="noopener noreferrer">${esc(bug.code)}</a>${c.ebugs.length > 1 ? `<span class="disp">+${c.ebugs.length - 1}</span>` : ''}` : ''}</summary><div class="cbody">${on ? cardBody(c) : ''}</div></details>`;
 }
 function list() {
   if (!run) { $('list').innerHTML = `<p class="empty">${t('noRuns')}</p>`; $('count').textContent = ''; return; }

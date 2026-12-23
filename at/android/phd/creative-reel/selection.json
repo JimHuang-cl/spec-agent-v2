@@ -1,0 +1,397 @@
+{
+  "feature": "phd/creative-reel",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 4,
+  "order_from": "2026-11-17-r1",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-128",
+      "priority": "P1",
+      "section": "Room",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-130",
+      "priority": "P1",
+      "section": "Room",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-005",
+      "priority": "P1",
+      "section": "Room",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-006",
+      "priority": "P1",
+      "section": "Room",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-023",
+      "priority": "P1",
+      "section": "Preview",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-026",
+      "priority": "P1",
+      "section": "Preview",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-033",
+      "priority": "P1",
+      "section": "View photo tips",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-010",
+      "priority": "P1",
+      "section": "Entry from Edit Room",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-012",
+      "priority": "P1",
+      "section": "Entry from Edit Room",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-013",
+      "priority": "P1",
+      "section": "Entry from Edit Room",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-037",
+      "priority": "P1",
+      "section": "Photo picker",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-038",
+      "priority": "P1",
+      "section": "Photo picker",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-040",
+      "priority": "P1",
+      "section": "Photo picker",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-042",
+      "priority": "P1",
+      "section": "Photo picker",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-053",
+      "priority": "P1",
+      "section": "Photo picker",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-054",
+      "priority": "P1",
+      "section": "Picker memory",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-055",
+      "priority": "P1",
+      "section": "Picker memory",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-057",
+      "priority": "P1",
+      "section": "Picker memory",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-058",
+      "priority": "P1",
+      "section": "Picker memory",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-134",
+      "priority": "P1",
+      "section": "Picker memory",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-063",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-064",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-065",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-066",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-067",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-068",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-075",
+      "priority": "P1",
+      "section": "Text language",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-e",
+      "ebugs": []
+    },
+    {
+      "id": "TC-074",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-085",
+      "priority": "P1",
+      "section": "Generation and My AI Artwork",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-086",
+      "priority": "P1",
+      "section": "Generation and My AI Artwork",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-118",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-117",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-f",
+      "ebugs": []
+    },
+    {
+      "id": "TC-092",
+      "priority": "P1",
+      "section": "Cinematic Styles",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-094",
+      "priority": "P1",
+      "section": "Cinematic Styles",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-096",
+      "priority": "P1",
+      "section": "Cinematic Styles",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-098",
+      "priority": "P1",
+      "section": "AI Transition",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-099",
+      "priority": "P1",
+      "section": "AI Transition",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-100",
+      "priority": "P1",
+      "section": "AI Transition",
+      "result": "Fail",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-101",
+      "priority": "P1",
+      "section": "AI Transition",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-090",
+      "priority": "P1",
+      "section": "Generation and My AI Artwork",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-g",
+      "ebugs": []
+    },
+    {
+      "id": "TC-072",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-h",
+      "ebugs": []
+    },
+    {
+      "id": "TC-073",
+      "priority": "P1",
+      "section": "Confirm page",
+      "result": "Pass",
+      "run": "2026-11-17-r1",
+      "segment": "R1-h",
+      "ebugs": []
+    }
+  ],
+  "not_ready": [
+    {
+      "case": "TC-081",
+      "why": "Blocked in 2026-11-17-r1: the run did not walk it, so nothing is recorded"
+    }
+  ]
+}

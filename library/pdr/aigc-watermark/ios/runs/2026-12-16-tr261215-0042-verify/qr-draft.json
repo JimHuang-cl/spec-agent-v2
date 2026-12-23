@@ -1,0 +1,48 @@
+{
+  "tr": "TR261215-0042",
+  "product": "PowerDirector Mobile for iOS",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/16",
+  "version": "16.9.0",
+  "build": "190146",
+  "buildDay": "1215",
+  "os": "iOS 18.5",
+  "env": {
+    "device": "iPhone 16 Plus / iOS 18.5",
+    "server": "Developer Server",
+    "account": "Not signed in (Free)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "TestFlight 16.9.0 (190146), installed over 16.9.0 (189872)",
+    "scope": "the eBug created by ETHAN_HSU in this TR's verify list; RD's newest resolve note was tested (the task-done notification path and the result's View / Save)"
+  },
+  "observations": [
+    "Image to Video: no task-done banner shows while the user is in the editor; it shows on the Launcher about 45 s after Generate."
+  ],
+  "rows": [
+    {
+      "bug": "DRI261900P0005",
+      "title": "PDR-I 16.8.6 - [AIAgent][UX] Image to Video: Finished results are written to Photos without tapping Save",
+      "creator": "ETHAN_HSU",
+      "severity": "3",
+      "result": "OK",
+      "note": "The camera roll's newest file stayed the one from before the test through all 11 generations; only tapping Save added the video (「Saved to Photos」).",
+      "summary": "finished Image to Video results (Vidu Q3, 11 generations) are no longer written to Photos without Save: not while waiting in the editor, not from the task-done banner's View, not while staying on the task list; Save writes the video to Photos",
+      "images": [
+        "screenshots/16.9.0.190146_DRI261900P0005_01-editor-after.png",
+        "screenshots/16.9.0.190146_DRI261900P0005_02-notification.png",
+        "screenshots/16.9.0.190146_DRI261900P0005_02-from-banner.png",
+        "screenshots/16.9.0.190146_DRI261900P0005_03-save.png"
+      ],
+      "logs": []
+    }
+  ],
+  "uploaded": {
+    "DRI261900P0005": [
+      "16.9.0.190146_DRI261900P0005_01-editor-after.png",
+      "16.9.0.190146_DRI261900P0005_02-notification.png",
+      "16.9.0.190146_DRI261900P0005_02-from-banner.png",
+      "16.9.0.190146_DRI261900P0005_03-save.png"
+    ]
+  }
+}

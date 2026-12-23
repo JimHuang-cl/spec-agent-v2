@@ -1,0 +1,12 @@
+{
+ "tr": "TR261210-0057",
+ "build": "2612101",
+ "trNote": "TR of the build this run tested (17.0.0 build 2612101, fresh install on the Sony); confirm its header before filing.",
+ "lede": "Fourth full run (R4) of Reel Creator (Opus5.5 templates) on 17.0.0.2612101, Sony Xperia 10 III, Stage, Free account (acda.test7): 86 Pass, 15 Fail, 11 Blocked. One card: a Free account with too few credits gets a Pro page that now offers a 7-day free trial (spec: the credit page, no free trial); it takes over R2's unfiled PM question ISS-RCO-15. Every other Fail is a same-OS ticket: the photos & videos generation failure is DRA262612P0216; TC-013 / TC-067 / TC-077 / TC-081 / TC-083 are tickets fixed in 2612111 (newer than tested, recheck there); TC-024 is the unfixed rest of the closed DRA262612P0083 (reviewer: file it or not).",
+ "why": {
+  "ISS-RCO-18": "RD, Functional, S3: Generate at 37 < ◆70 on Free opens the Christmas Pro page with a 7-day free trial; R-086 states the credit page and 「沒有免費試用」. Flip to PM / UX if the Pro upsell is product policy."
+ },
+ "related": {
+  "ISS-RCO-18": "R2 draft ISS-RCO-15 (ebugs/2026-12-10-r2, not filed): same row without the trial. File one of the two. TC-066 / TC-136 Pass on the same page."
+ }
+}

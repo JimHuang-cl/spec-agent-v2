@@ -1,0 +1,13 @@
+# PDR-I 16.9.0 (190163), iPhone Air iOS 26.2.1. cl_myedit, local time (UTC+8). Session tokens and signed URL queries removed.
+2026-12-19 01:04:44:751 [MyEditServerAPI] [#2314] queryServerStatus, category: tti
+2026-12-19 01:04:44:864 [MyEditServerAPI] [#144] createSession, category: tti, pTokenPresent: false, param: [:]
+2026-12-19 01:04:44:984 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+2026-12-19 01:04:44:985 [MyEditServerAPI] [#1040] 28755230 apply, category: tti, session: MyEditServerSession(sToken: <removed>, pToken: nil, sID: Optional("28755230"), aesKey: <removed>, mediaId: Optional(0), pKeyStr: nil, pIvStr: nil, pKey: nil, pIv: nil, mediaInfo: nil, encryptAlgo: nil), params: ["aspect_ratio": "16:9", "user_prompt": "Yellow sunflower in blue ceramic pot on white table", "ver
+2026-12-19 01:04:45:730 [MyEditServerAPI] [#1126] 28755230 apply, httpResponse: 200
+2026-12-19 01:04:45:731 [MyEditServerAPI] [#1145] 28755230 apply result, taskId=1, consumeTaskId=91806379, estimatedTime=nil, pollingDelay=5.0, pollingFreq=2.0
+2026-12-19 01:04:53:028 [MyEditServerAPI] [#1279] 28755230 get status result, status=Waiting, progress=nil, files=nil, detail=nil
+... 600 more 'get status result, status=Waiting' lines every 2 s ...
+2026-12-19 01:16:48:762 [MyEditServerAPI] [#1279] 28755230 get status result, status=Waiting, progress=nil, files=nil, detail=nil
+2026-12-19 01:16:48:970 [MyEditServerAPI] [#1711] 28755230 get task status result, status=Waiting, progress=nil, files=nil, detail=nil
+# Last line of the session log: the server task is still Waiting at 01:16:48; the page then shows Error. No status=Done / Error / refund line follows.
+# Credits > Details read 2026-12-19 01:24, 01:38 and 2026-12-21 12:24-12:27: 'Text to Image -3' 2026-12-19 01:04, no 'Generation failed, credits returned' row.

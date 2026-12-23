@@ -1,0 +1,29 @@
+All Categories
+	Launch AP → Enter launcher
+	Tap 'AI Photos'
+	Tap 'My Artwork' → Enter 'My AI Artwork'
+	Check the selected tab → 'Recent' is selected
+	Check the first tab of the tab bar → It is 'Recent'
+	Check all categories button → At the far right of the tab bar
+	Tap all categories button → Pop up 'All categories' sheet
+	Check the close button → At the top right of the sheet
+	Check the first row of the sheet → It is 'Recent'
+	Scroll the sheet to its last row
+	Check the order of the rows → 'Recent' first, the others from A to Z
+	Tap the close button → The sheet closes
+	Swipe the tab bar to its last tab
+	Check the tabs against the rows of the sheet → Same names in the same order
+	Tap all categories button
+	Tap 'Recent' in the sheet (before 'AI Creative Studio') → 'Recent' is selected
+	Tap all categories button
+	Tap 'AI Creative Studio' in the sheet → The sheet closes
+	Check the selected tab after 'AI Creative Studio' → 'AI Creative Studio' is selected
+	Check the tab bar after 'AI Creative Studio' → 'AI Creative Studio' tab is in view
+	Check the works of 'AI Creative Studio' → The works are listed
+	Tap all categories button
+	Tap 'Recent' in the sheet (before 'AI Art') → 'Recent' is selected
+	Tap all categories button
+	Tap 'AI Art' in the sheet → The sheet closes
+	Check the selected tab after 'AI Art' → 'AI Art' is selected
+	Check the tab bar after 'AI Art' → 'AI Art' tab is in view
+	Check the works of 'AI Art' → The works are listed

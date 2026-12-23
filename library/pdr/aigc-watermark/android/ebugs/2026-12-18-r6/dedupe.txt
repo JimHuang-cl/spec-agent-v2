@@ -1,0 +1,32 @@
+# AIGC Watermark Android, round R6 (17.0.0 2612161), dedupe, Android pool only (per OS, user 2026-10-28), 2026-12-18
+# `ecl_query.py dedupe upload/bodies.json --product "PowerDirector Mobile for Android"` (dedupe-query.txt): 8 candidate entries searched (AI Storytelling 386, Text to Video 123, Video Edit by Chat 77, AI Voice Changer 161, AI Music Generator 87, My AI Music 3, Pro tab 1, toolbar entry 0);
+# the 8 open tickets on 17.0.0 (of 831) read against every entry; plus `bugs --text` My Artwork, thumbnail, Text to Image, My AI Music, playing, Effects, first layer, C2PA, manifest, Content Credentials, Voice Changer.
+# Statuses read 2026-12-18 with `ecl_query.py bug`. Nothing commented on.
+
+# Drafted (no same-OS duplicate):
+# ISS-AWA-42 (TC-368, Pro tab My Artwork blank Text to Image tiles): no thumbnail / My Artwork ticket on it; DRA262611P0351 (Pro tab margin) is another point.
+# ISS-AWA-44 (O-4, VEC result page from the task list has no Save): DRA262607-0259 (before/after compare, NewFeature) and DRA262611P0203 (Template V2V title) are other points.
+# ISS-AWA-32 (TC-126, Voice Changer file no C2PA): no Voice Changer C2PA ticket; DRA262611P0349 is the selection after closing; DRA262611P0322 is the export manifest (Q-13).
+# ISS-AWA-45 (O-14, My AI Music stale playing rows): no My AI Music ticket (3 candidates).
+# ISS-AWA-31 (Q-22, Video Edit by Chat on the first layer): DRA262611P0341 Cancelled for its AI Remove part only; DRA262612P0088 is the Reel Creator half (photo toolbars).
+# ISS-AWA-17 (songs no C2PA): DRA262607-0285 (Favorite tab, Won't Fix) and DRA252502-0112 (file names) are other points; DRA262611P0229 / P0222 Won't Fix named in the entry.
+
+# Left off the drafts (same-OS ticket, open):
+DRA262612P0225	AI Storytelling Stage generation fails with Need Help (RDResolved; RD root cause: 0.5 s My Creation polling gets 429); still 2/2 on 2612161; R5 draft ISS-AWA-33 dropped	TC-032, TC-033, TC-034, TC-110
+DRA262612P0140	AI Storytelling charged tasks open support instead of a playable video (Assigned); covers the 2 x 25 kept	TC-032, TC-033, TC-034, TC-110
+DRA262612P0227	Text to Video: selecting HappyWan Prime leaves HappyWan selected and highlights both (O-10)	TC-228
+DRA262612P0226	Text to Video: HappyWan shows no credit cost (O-10)	TC-228
+DRA262612P0088	Q-22 Reel Creator on the Photo / PIP Photo first layer, not under Effects (NewCreated, PM)	TC-202, TC-208
+DRA262611P0224	Q-10 no AI label in the editor preview (NewCreated, PM)	TC-064, TC-067, TC-070, TC-073, TC-076, TC-295, TC-301, TC-307, TC-313, TC-319, TC-325, TC-331, TC-337
+DRA262611P0322	Q-13 editor exports carry one CyberLink manifest Off and On (NewCreated, PM)	TC-157
+DRA262611P0227	Q-1 switch On after a reset, now also on Free (NewCreated, PM)	TC-008
+DRA262611P0345	Text to Image from Photo / PIP Photo Tools drops the photo selection (NewCreated)	TC-272, TC-273, TC-278, TC-279
+DRA262611P0346	AI Cartoon / AI Sketch results not in My Artwork (NewCreated, PM)	TC-283, TC-289
+DRA262611P0347	Leaving AI Cartoon / AI Sketch at the photo step opens an empty editor (NewCreated, PM)	TC-284, TC-285, TC-290, TC-291
+DRA262611P0348	Leaving Text to Speech keeps the added title (NewCreated, PM)	TC-296, TC-297, TC-302, TC-303
+DRA262611P0349	Leaving Global Audio AI Voice Changer leaves the clip selected (NewCreated, PM)	TC-314, TC-315
+DRA262611P0350	Back from Menu My Artwork lands on Home (NewCreated, PM)	TC-367
+DRA262611P0229	Music Generate opens no AIGC dialog: QA Propose Won't Fix, a ruling (KF-011); dropped	TC-054, TC-057, TC-343, TC-351, TC-359, TC-055, TC-056, TC-128, TC-344, TC-345, TC-352, TC-353, TC-360, TC-361
+DRA262611P0342	Clip-toolbar entries do not take the selected clip: Cancelled as expected (ruling, KP-171); dropped	TC-173, TC-179, TC-203, TC-209
+
+# Judged not duplicates: DRA262602-0252 (Storytelling voice-over hint text, closed), DRA262612P0231 (HappyWan custom duration, PM), DRA262609P0058 (image-only model limits, closed), DRA262607-0259, DRA262611P0203, DRA262607-0285, DRA252502-0112.

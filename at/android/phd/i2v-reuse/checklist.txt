@@ -1,0 +1,108 @@
+Reuse on prepared videos
+	Launch AP → Enter launcher
+	Tap 'AI Photos'
+	Tap 'My Artwork' → Enter 'My AI Artwork'
+	Tap 'Video' filter of 'Recent'
+	Tap video A in 'Recent' → Enter 'Save & Share' page
+	Check the settings section (from 'Recent') → Show 'Prompts & Settings'
+	Check the settings card (from 'Recent') → Show 'Reuse'
+	Tap back button
+	Tap 'Image to Video' tab → 'Image to Video' is selected
+	Tap video A → Enter 'Save & Share' page
+	Check the settings section → Show 'Prompts & Settings'
+	Check the model → Show 'Kling 2.6'
+	Check 'Reuse' in the card → At the right of the model, in the same row
+	Check the number of 'Reuse' → Only one 'Reuse' on the page
+	Check the duration chip → Show '10s'
+	Check the quality chip → Show 'Pro'
+	Check the sound chip → Show 'Sound on'
+	Check the prompt of the card → Show the prompt of video A
+	Tap 'Reuse' → Enter 'Custom' tab of 'Image to Video'
+	Check the toast after 'Reuse' → Show 'Settings applied'
+	Check the model of the room → Show 'Kling 2.6'
+	Check 'Specify Video Start / End' → It is Off
+	Check 'Add your image' → It is empty
+	Check the prompt box → Show the prompt of video A
+	Check the prompt counter → Show the length of the prompt ('78/2,500')
+	Scroll to the settings of the model
+	Check 'Duration' → '10' is selected
+	Check 'Video Quality' → 'Pro' is selected
+	Check 'Generate Background Sound' → 'On' is selected
+	Check the price on 'Generate' → Show the credits
+	Tap credit button → Show the balance on 'My Credits' page
+	Tap 'Detail' → Show 'Credits Details'
+	Tap back button twice
+	Tap back button of the room → Back to the 'Save & Share' page of video A
+	Go back to 'My AI Artwork' (when 'Save & Share' page shows)
+	Tap video B → Enter 'Save & Share' page
+	Check the model of video B → Show 'Kling 2.5 Turbo'
+	Check the duration chip of video B → Show '5s'
+	Check the quality chip of video B → Show the Standard quality
+	Check the sound chip of video B → Show 'Sound off'
+	Tap 'Reuse' of video B → The model of the room is 'Kling 2.5 Turbo'
+	Scroll to the settings of the model
+	Check 'Duration' of video B → '5' is selected
+	Check 'Video Quality' of video B → 'Standard' is selected
+	Check 'Generate Background Sound' of video B → 'Off' is selected
+	Tap back button of the room
+	Go back to 'My AI Artwork' (when 'Save & Share' page shows)
+	Tap video C → Enter 'Save & Share' page
+	Tap 'Reuse' of video C → Enter 'Custom' tab of 'Image to Video'
+	Check the toast after 'Reuse' of video C → Show 'Settings applied'
+	Check 'Specify Video Start / End' of video C → It is On
+	Check the start photo slot → Show 'Add a first frame image'
+	Check the end photo slot → Show 'Add a last frame image'
+	Check the model of video C → Show 'Kling 3.0'
+	Check the prompt box of video C → Show the prompt of video C
+	Tap credit button after two more 'Reuse' → The balance is unchanged
+	Tap 'Detail' after two more 'Reuse' → No new entry is listed
+	Tap back button twice
+	Tap back button of the room
+	Go back to 'My AI Artwork' (when 'Save & Share' page shows)
+	Tap the Template video → Enter 'Save & Share' page with 'Save'
+	Check the share row of the Template video → Show 'Share to'
+	Check the settings section of the Template video → No 'Prompts & Settings'
+	Check 'Reuse' of the Template video → No 'Reuse'
+	Scroll down 'Save & Share' page
+	Check the recommendations of the Template video → Show 'You might also like'
+	Tap back button
+	Tap 'Create More'
+	Tap 'Try now' and 'Continue' of the intro (when shown) → Enter 'Custom' tab of 'Image to Video'
+	Check the default model → Show 'Kling 3.0'
+	Check the empty prompt box → Show the placeholder 'Describe the subject, action, and overall scene, …'
+	Check the counter of the empty prompt box → Show '0/2,500'
+	Check the toast after 'Create More' → No 'Settings applied'
+	Check the room after 'Create More' → No list of videos to reuse
+	Select model 'Kling 2.6' → 'Kling 2.6' is selected
+	Tap '10' of 'Duration' → '10' is selected
+	Tap 'On' of 'Generate Background Sound' → 'On' is selected
+	Check the price in the fresh room → Same price as in the reused room
+Generate from Reuse
+	Launch AP → Enter launcher
+	Tap 'AI Photos'
+	Tap 'My Artwork' → Enter 'My AI Artwork'
+	Tap 'Image to Video' tab → 'Image to Video' is selected
+	Tap video A
+	Tap 'Reuse' → Enter 'Custom' tab of 'Image to Video'
+	Tap credit button → Show the balance on 'My Credits' page
+	Tap back button
+	Tap 'Add your image'
+	Select a photo of 'Sample Photos' → The photo is added
+	Check the price on 'Generate' → Show the credits
+	Tap 'Generate' → Enter 'My AI Artwork'
+	Check the new video → Show 'Processing...'
+	Check video A in the list → Video A is still listed
+	Tap 'Create More'
+	Tap 'Try now' and 'Continue' of the intro (when shown)
+	Tap credit button of the room → The balance dropped by the price of 'Generate'
+	Tap back button
+	Tap artwork button
+	Wait for the video to finish → 'Processing...' disappears
+	Tap the new video → Enter 'Save & Share' page
+	Check the model of the new video → Show 'Kling 2.6'
+	Check the duration chip of the new video → Show '10s'
+	Check the quality chip of the new video → Show 'Pro'
+	Check the sound chip of the new video → Show 'Sound on'
+	Check the prompt of the new video → Show the prompt of video A
+	Tap play button of the new video → The player shows the length '00:10'
+	Tap back button of the player → Back to 'Save & Share' page

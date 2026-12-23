@@ -1,0 +1,60 @@
+# Video Edit by Chat page: press every control once, model sheet excepted (entry-point UI pass rows, AIGC Watermark
+# TC-162 / TC-168 / TC-174 / TC-180). SM-A5560 (1080 x 2340), 17.0.0 (2612161), written 2026-12-18 (R6-i).
+# Starts: the Video Edit by Chat page with a source picked (00:07 clip), prompt empty, the page scrolled to the top.
+# Ends: the same page, prompt holding an inspiration (178/2000). Screenshots <$1>-play/-mute/-unmute/-typed/-more/-end.
+# $1 = screenshot prefix (the case ID). No credits are taken.
+# Fixed 2026-12-21 (R8-i): prompt set with setval (stray key events from type, R8-g O-6); a longer wait after the
+# reference-photo Add Media; the inspirations scrolled into view with fingerdrag (scrollto did not move the page) and
+# the first inspiration tapped at 259,1550 after the scroll (259,1757 lay under the bottom bar on the SM-A5560; its
+# label cannot be used: 「lbl Remove Passersby」 matches the prompt hint first, KP-134).
+id iv_play_video
+wait 2
+shot $1-play
+id btn_video_sound
+wait 1
+shot $1-mute
+id btn_video_sound
+wait 1
+shot $1-unmute
+id iv_replace_video
+wait 3
+expect "Add Media"
+back
+wait 2
+expect "00:07"
+setval etv_input "Make it snow outside"
+hidekb
+wait 1
+texts $1-typed
+id tv_clear
+wait 1
+expect "0/2000"
+id btn_add_reference_photo
+wait 3
+expect "Add Media"
+wait 2
+back
+wait 3
+expect "Add up to 3 reference photos"
+fingerdrag 150 1000 150 300 12
+wait 1
+?hidekb
+tap 259 1550
+wait 2
+expect "178/2000"
+id tv_more_inspirations
+wait 3
+texts $1-more
+id iv_close
+wait 2
+id iv_history
+wait 3
+texts $1-history
+back
+wait 2
+id layout_credit
+wait 3
+texts $1-credits
+back
+wait 2
+texts $1-end

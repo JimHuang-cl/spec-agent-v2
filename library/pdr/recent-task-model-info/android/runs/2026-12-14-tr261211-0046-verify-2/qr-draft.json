@@ -1,0 +1,206 @@
+{
+  "tr": "TR261211-0046",
+  "product": "PowerDirector Mobile for Android",
+  "tester": "ETHAN_HSU",
+  "template": "Standard Report",
+  "testingDate": "2026/12/14",
+  "version": "17.0.0",
+  "build": "2612111",
+  "buildDay": "1211",
+  "os": "Android 15",
+  "env": {
+    "device": "Samsung Galaxy A53 (SM-A5360) / Android 15",
+    "server": "Stage",
+    "account": "cltqauiap2@gmail.com (Free; Pro test subscription for the Video Enhance check)",
+    "testedBy": "AI agent (Claude Opus 5.5) driving the phone over Appium; verdicts and evidence reviewed by ETHAN_HSU",
+    "install": "APK from the TR's OneDrive folder (MD5 checked), installed over 17.0.0.2612081",
+    "scope": "the 9 eBugs created by ETHAN_HSU attached to this TR after QR261214-0028 (second round)"
+  },
+  "observations": [
+    "Reel Creator Photos templates: Add Media shows no bottom panel at 0 picks (the bug's spec string reads 「Select 2–10 photos (0/10)」).",
+    "AI Mini Drama: after a Wi-Fi drop the storyboard narration failed silently and its 1 credit was not refunded.",
+    "AI Mini Drama: a failed scene's Regenerate button reads 7 credits while the line under it says 「Charge 3 credits per image」.",
+    "AI Mini Drama: 「1 characters isn't set yetThey need a look before you can continue.」 (plural and a missing space)."
+  ],
+  "rows": [
+    {
+      "bug": "DRA262610P0388",
+      "title": "PDR-A 16.8.0 - [AIAgent] AI Mini Drama: Failed scene images in a chat update show no 「!」 and keep their 6 credits",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "after Wi-Fi drops during a chat image update, failed scenes show 「Couldn't create image / Something went wrong. Give it another try.」 with Edit and no refund claim; the chat does not claim success; failed images were not charged",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262610P0388_chat_card_failed_scenes.png",
+        "screenshots/17.0.0.2612111_DRA262610P0388_scene1_message.png",
+        "screenshots/17.0.0.2612111_DRA262610P0388_details.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262610P0388_log.txt"
+      ],
+      "note": "Held to RD's solution (refund promised only on a server error code). In three tries, images already charged finished after Wi-Fi returned; the two that failed were never charged."
+    },
+    {
+      "bug": "DRA262610P0415",
+      "title": "PDR-A 16.8.0 - [AIAgent] AI Mini Drama: Failed storyboard images claim a refund, but the 15 credits never return",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "storyboard images that fail after Wi-Fi drops show the new message with no refund claim; Credit Details shows no charge for them",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262610P0415_storyboard_failed_bottom.png",
+        "screenshots/17.0.0.2612111_DRA262610P0415_scene1_message.png",
+        "screenshots/17.0.0.2612111_DRA262610P0415_details.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262610P0415_log.txt"
+      ],
+      "note": "Held to RD's solution (refund promised only on a server error code)."
+    },
+    {
+      "bug": "DRA262611P0080",
+      "title": "PDR-A 16.9.0 - [AIAgent] AI Video Enhance: Completion banner's View opens a black Result page that never loads or plays",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "View on the completion banner opens that task's Result, which plays, Original included (2/2)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262611P0080_banner.png",
+        "screenshots/17.0.0.2612111_DRA262611P0080_result_playing.png",
+        "screenshots/17.0.0.2612111_DRA262611P0080_original_playing.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262611P0080_log.txt"
+      ]
+    },
+    {
+      "bug": "DRA262612P0090",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Add Media panel reads 「N clips selected」, not 「Select … photos (n/max)」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the Photos template panel reads 「Select 6 photos (1/6)」 … 「(6/6)」 with a live count; the top bar reads 「Add Media」",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0090_zero_picked.png",
+        "screenshots/17.0.0.2612111_DRA262612P0090_one_of_six.png",
+        "screenshots/17.0.0.2612111_DRA262612P0090_six_of_six.png",
+        "screenshots/17.0.0.2612111_DRA262612P0090_limit_toast.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0092",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Template preview flashes a black page before the cover picture",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "Template Preview shows the cover in its first frame, with no dark page, cold and warm (6 opens)",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0092_open_frames.jpg"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0093",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: New task card shows 「Retry」 for about 1 s before 「Processing…」",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "the new task card shows 「Processing…」 from its first frame; Retry never appears",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0093_first_frames.jpg",
+        "screenshots/17.0.0.2612111_DRA262612P0093_processing_at_once.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0094",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Task card stays at 「7 minutes left…」 and half progress for 9.5 min",
+      "severity": "2",
+      "creator": "ETHAN_HSU",
+      "result": "Fail",
+      "summary": "the card still stays at 「7 minutes left…」 with the bar at half for 4 min 39 s, then turns View",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0094_1308_7min_half.png",
+        "screenshots/17.0.0.2612111_DRA262612P0094_1311_7min_half.png",
+        "screenshots/17.0.0.2612111_DRA262612P0094_1312_done.png"
+      ],
+      "logs": [
+        "logs/17.0.0.2612111_DRA262612P0094_log.txt"
+      ],
+      "observed": "The card stays at 「7 minutes left…」 with the bar at half for 4 min 39 s, then turns straight to View; the server repeats 「Applying 50」 and the time estimate never passes it.",
+      "expected": "The time left and the progress bar keep moving until 「Downloading...」 and 「View」."
+    },
+    {
+      "bug": "DRA262612P0099",
+      "title": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Send Feedback from the result page attaches no result screenshot",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "OK",
+      "summary": "feedback from the result page opens Send Feedback on 「AI Issues」 with the result still attached",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0099_result_page.png",
+        "screenshots/17.0.0.2612111_DRA262612P0099_microcinema_attached.png",
+        "screenshots/17.0.0.2612111_DRA262612P0099_paperplay_attached_0.3MB.png"
+      ],
+      "logs": []
+    },
+    {
+      "bug": "DRA262612P0097",
+      "title": "PDR-A 17.0.0 - [AIAgent][UI] Reel Creator: Result page 「Share to」 lacks 「IG Reels」 and 「Instagram」",
+      "severity": "3",
+      "creator": "ETHAN_HSU",
+      "result": "Hold",
+      "summary": "IG Reels needs Instagram installed on the phone",
+      "images": [
+        "screenshots/17.0.0.2612111_DRA262612P0097_share_to_no_instagram.png"
+      ],
+      "logs": [],
+      "note": "Not checked with Instagram installed."
+    }
+  ],
+  "uploaded": {
+    "DRA262610P0388": [
+      "17.0.0.2612111_DRA262610P0388_chat_card_failed_scenes.png",
+      "17.0.0.2612111_DRA262610P0388_scene1_message.png",
+      "17.0.0.2612111_DRA262610P0388_details.png",
+      "17.0.0.2612111_DRA262610P0388_log.txt"
+    ],
+    "DRA262610P0415": [
+      "17.0.0.2612111_DRA262610P0415_storyboard_failed_bottom.png",
+      "17.0.0.2612111_DRA262610P0415_scene1_message.png",
+      "17.0.0.2612111_DRA262610P0415_details.png",
+      "17.0.0.2612111_DRA262610P0415_log.txt"
+    ],
+    "DRA262611P0080": [
+      "17.0.0.2612111_DRA262611P0080_banner.png",
+      "17.0.0.2612111_DRA262611P0080_result_playing.png",
+      "17.0.0.2612111_DRA262611P0080_original_playing.png",
+      "17.0.0.2612111_DRA262611P0080_log.txt"
+    ],
+    "DRA262612P0090": [
+      "17.0.0.2612111_DRA262612P0090_zero_picked.png",
+      "17.0.0.2612111_DRA262612P0090_one_of_six.png",
+      "17.0.0.2612111_DRA262612P0090_six_of_six.png",
+      "17.0.0.2612111_DRA262612P0090_limit_toast.png"
+    ],
+    "DRA262612P0092": [
+      "17.0.0.2612111_DRA262612P0092_open_frames.jpg"
+    ],
+    "DRA262612P0093": [
+      "17.0.0.2612111_DRA262612P0093_first_frames.jpg",
+      "17.0.0.2612111_DRA262612P0093_processing_at_once.png"
+    ],
+    "DRA262612P0094": [
+      "17.0.0.2612111_DRA262612P0094_1308_7min_half.png",
+      "17.0.0.2612111_DRA262612P0094_1311_7min_half.png",
+      "17.0.0.2612111_DRA262612P0094_1312_done.png",
+      "17.0.0.2612111_DRA262612P0094_log.txt"
+    ],
+    "DRA262612P0099": [
+      "17.0.0.2612111_DRA262612P0099_result_page.png",
+      "17.0.0.2612111_DRA262612P0099_microcinema_attached.png",
+      "17.0.0.2612111_DRA262612P0099_paperplay_attached_0.3MB.png"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+2026-12-15 14:40:07.302  6332  6332 D ImageToVideoRepository: applyEffect status: Done null
+2026-12-15 14:40:07.595  6332  7115 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-15 14:40:22.437  6332  6332 I Toast   : show: caller = gtl.a:27 
+2026-12-15 14:40:22.890  6332  6332 I VRI[CineStoryProduceActivity]@24e8505: dispatchDetachedFromWindow
+2026-12-15 14:40:34.001  6332  7115 D DownloadUriTask: call mCallback.complete()
+2026-12-15 15:00:37.897  6332  6332 D ImageToVideoRepository: applyEffect status: Done null
+2026-12-15 15:00:38.282  6332  7115 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-15 15:00:53.662  6332  6332 I Toast   : show: caller = gtl.a:27 
+2026-12-15 15:00:54.110  6332  6332 I VRI[CineStoryProduceActivity]@6837e59: dispatchDetachedFromWindow
+2026-12-15 15:01:19.180  6332  7115 D DownloadUriTask: call mCallback.complete()
+2026-12-15 15:13:07.971  6332  6332 D ImageToVideoRepository: applyEffect status: Done null
+2026-12-15 15:13:08.585  6332  7115 E DownloadUriTask: java.lang.IllegalArgumentException: URI is not absolute
+2026-12-15 15:13:52.482  6332  6332 I Toast   : show: caller = gtl.a:27 
+2026-12-15 15:13:52.923  6332  6332 I VRI[CineStoryProduceActivity]@d91a61c: dispatchDetachedFromWindow
+2026-12-15 15:14:23.517  6332  6332 I Toast   : show: caller = gtl.a:27 
+2026-12-15 15:14:23.970  6332  6332 I VRI[CineStoryProduceActivity]@de47d77: dispatchDetachedFromWindow
+2026-12-15 15:14:58.981  6332  6332 I Toast   : show: caller = gtl.a:27 
+2026-12-15 15:14:59.420  6332  6332 I VRI[CineStoryProduceActivity]@a1cec77: dispatchDetachedFromWindow
+2026-12-15 15:16:49.940  6332  7115 D DownloadUriTask: call mCallback.complete()

@@ -8,11 +8,14 @@
 //   - an item the sheet rewrote (no longer matched, so the next read left it behind);
 //   - a feature split over two items in two versions, linked to the later one while its build came for the earlier
 //     (AIGC Watermark iOS: 「Add AIGC (C2PA)…」 in 16.8.6, the visible watermark in 17.0.0; TR for 16.8.6).
+//   - a table saved on the review page with nobody writing the entry afterwards, and two items that differ only in a
+//     bracket (「… (Portrait)」, 「… (Landscape)」) read as a tie (AI Music Generator Android, 2026-12-22). `autoLink` now
+//     writes the entry itself: when a draft is created, on Save, and after a roadmap read.
 // Read by `roadmap.ts <product|all> links`, after every roadmap read, and by check.ts for the table it checks.
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { LIBRARY, PLATFORMS, listFeatures, tableDir } from './library.ts';
-import { findItem, likeness, roadmapConfig, type Release } from './roadmap.ts';
+import { LIBRARY, PLATFORMS, draftsDir, listFeatures, tableDir } from './library.ts';
+import { findItem, likeness, roadmapConfig, wordsOf, type Release } from './roadmap.ts';
 import { planned, testedVersion } from './boards.ts';
 
 export type LinkProblem = {
@@ -34,6 +37,63 @@ export function storedReleases(product: string): Release[] {
   return (json(join(LIBRARY, product, 'releases.json'))?.releases ?? []).map((r: any) => ({ ...r, items: r.items ?? [], trimmed: !r.items }));
 }
 
+/** A title without its brackets: items that differ only there are parts of one feature. */
+const bare = (t: string) => t.replace(/\s*[(\[（][^)\]）]*[)\]）]/g, '').trim().toLowerCase();
+
+/** The roadmap items a table surely covers, or undefined: the items its Jira tickets are named after, else the items
+ *  holding every telling word of the feature's folder name (2 or more), when all of them are one title apart from a
+ *  bracket. All must sit in one release; anything less sure is left to a person. */
+export function sureItems(slug: string, tickets: string[], mine: Release[]): { version: string; items: string[] } | undefined {
+  const one = (hits: { rel: Release; item: { title: string } }[]) => {
+    const versions = new Set(hits.map(h => h.rel.version));
+    return versions.size === 1 ? { version: hits[0].rel.version, items: [...new Set(hits.map(h => h.item.title))] } : undefined;
+  };
+  const named = tickets.map(t => findItem(t, mine, ''));
+  if (named.length && named.every(Boolean)) return one(named as NonNullable<(typeof named)[number]>[]);
+  const words = [...wordsOf(slug.replace(/-/g, ' '))];
+  if (words.length < 2) return undefined;
+  const hits = mine.flatMap(rel => rel.items.map(item => ({ rel, item }))).filter(h => { const w = wordsOf(h.item.title); return words.every(x => w.has(x)); });
+  return new Set(hits.map(h => bare(h.item.title))).size === 1 ? one(hits) : undefined;
+}
+
+/** Titles of the Jira tickets in the feature's newest spec set (「# <KEY>-<n>: <title>」 headings). They are looked up
+ *  in one platform's releases only, so another platform's ticket never links this one to the other's items. */
+function ticketTitles(feature: string): string[] {
+  const root = join(LIBRARY, feature, 'specs');
+  const set = existsSync(root) ? readdirSync(root).filter(d => /^\d{4}-/.test(d)).sort().at(-1) : undefined;
+  if (!set) return [];
+  return readdirSync(join(root, set)).filter(f => /jira.*\.md$/i.test(f)).flatMap(f =>
+    [...readFileSync(join(root, set, f), 'utf8').matchAll(/^# [A-Z]+-\d+:? +(.+)$/gm)]
+      .map(m => m[1].replace(/^\((?:UX|UI|MX)\)\s*/, '').trim()));
+}
+
+/** Write the platform's entry in the feature's release.json when it has none and the roadmap surely has its items.
+ *  Never changes an entry that is there. Returns what was written. */
+export function autoLink(feature: string, platform: string, rels?: Release[]): { version: string; items: string[] } | null {
+  const product = feature.split('/')[0], file = join(LIBRARY, feature, 'release.json');
+  if (!roadmapConfig(product)) return null;
+  const rj = existsSync(file) ? json(file) : {};
+  if (!rj || rj[platform]) return null;   // unreadable, or linked already
+  const all = rels ?? storedReleases(product);
+  const hit = sureItems(feature.split('/')[1], ticketTitles(feature), all.filter(r => r.platform === platform));
+  if (!hit) return null;
+  const cfg = roadmapConfig(product)!;
+  const head = Object.keys(rj).length ? rj : {
+    _note: 'Where the Kanban roadmap puts this feature, per platform (user, 2026-11-26): the app version and the roadmap items it covers (titles as on the sheet). The Dashboard lists the feature under that version.',
+    source: `Kanban App Compiled Roadmap (Google Sheets ${cfg.sheet_id})`, tab: cfg.tab };
+  const read = json(join(LIBRARY, product, 'releases.json'))?.read;
+  writeFileSync(file, JSON.stringify({ ...head, ...(read ? { read } : {}), [platform]: hit }, null, 2) + '\n');
+  return hit;
+}
+
+/** Link every table and open first draft of a product that has no entry yet. */
+export const autoLinkAll = (product: string, rels?: Release[]) => listFeatures().filter(f => f.startsWith(`${product}/`)).flatMap(feature =>
+  PLATFORMS.filter(p => listed(feature, p)).flatMap(platform => { const hit = autoLink(feature, platform, rels); return hit ? [{ feature, platform, ...hit }] : []; }));
+
+/** On the Dashboard: a saved table, or a first draft with its rows written. */
+const listed = (feature: string, platform: string) => existsSync(join(tableDir(feature, platform), 'cases.csv'))
+  || existsSync(draftsDir(feature, platform)) && readdirSync(draftsDir(feature, platform)).some(d => existsSync(join(draftsDir(feature, platform), d, 'draft.csv')));
+
 /** The best roadmap item on this platform for a table that has none: the other platform's items under the same title,
  *  else the item sharing the most words with the table's title and items (at least 2, and no tie). */
 function suggestFor(feature: string, platform: string, mine: Release[], rj: any): LinkProblem['suggest'] {
@@ -45,6 +105,8 @@ function suggestFor(feature: string, platform: string, mine: Release[], rj: any)
   };
   if (same.length) return pickOne(same);
   const key = [titleOf(feature, platform), feature.split('/')[1].replace(/-/g, ' '), ...others].join(' ');
+  const sure = sureItems(feature.split('/')[1], ticketTitles(feature), mine);
+  if (sure) return sure;
   const scored = mine.flatMap(rel => rel.items.map(item => ({ rel, item, l: likeness(key, item.title) }))).filter(x => x.l.shared >= 2)
     .sort((a, b) => b.l.shared - a.l.shared || b.rel.gm.localeCompare(a.rel.gm));
   if (!scored.length || (scored[1] && scored[1].l.shared === scored[0].l.shared && scored[1].item.title !== scored[0].item.title)) return undefined;
@@ -60,7 +122,7 @@ export function linkProblems(product: string, only?: { feature: string; platform
     const rj = json(join(LIBRARY, feature, 'release.json'));
     for (const platform of PLATFORMS) {
       if (only && only.platform !== platform) continue;
-      if (!existsSync(join(tableDir(feature, platform), 'cases.csv'))) continue;
+      if (!listed(feature, platform)) continue;
       const mine = all.filter(r => r.platform === platform), at = { feature, platform };
       const link = planned(feature, platform);
       if (!link) {

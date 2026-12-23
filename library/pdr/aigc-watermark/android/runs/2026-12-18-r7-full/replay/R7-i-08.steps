@@ -1,0 +1,16 @@
+# Replay flow R7-i-08: TC-195 … TC-194 (2 rows: TC-195, TC-194), the commands that passed them in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-195
+page action_bar_root,btnClear,btnCredit,btnGenerate,btnMyPrompt,content,contentScroll,customRoot,etPrompt,fragment_container,generateBar,hostRoot,importTile,itvBodyContainer,ivBack,ivCredit,ivGenerateCredit,ivHistory,ivHistoryRedDot,ivImportBadge,ivImportedImage,ivInspiration,ivModelChevron,ivModelLogo,ivModelNewTag,ivQualityInfo,modelRow,qualityChips,qualityGroup,rvInspirations,tabSwitch,topNav,tvCounter,tvCredit,tvGenerateAmount,tvGenerateLabel,tvModelName,tvTabCustom,tvTabTemplate
+back
+shot TC-195-replay-1 --settle
+case TC-194
+page action_bar_root,btn_show_more,card_view,content,displayed_img,download_button,export_area,feedback_button,fragment_container,iv_close,iv_credit,iv_home,iv_image,iv_sticker,layout_credit,layout_normal,layout_toolbar,ll_button_container,rv_image,share_button,share_layout,toI2v_button,tv_credit,tv_generate_more,tv_prompt,tv_select,view_is_selected
+id toI2v_button
+page action_bar_root,btnClear,btnCredit,btnGenerate,btnMyPrompt,content,contentScroll,customRoot,etPrompt,fragment_container,generateBar,hostRoot,importTile,itvBodyContainer,ivBack,ivCredit,ivGenerateCredit,ivHistory,ivHistoryRedDot,ivImportBadge,ivImportedImage,ivInspiration,ivModelChevron,ivModelLogo,ivModelNewTag,ivQualityInfo,modelRow,qualityChips,qualityGroup,rvInspirations,tabSwitch,topNav,tvCounter,tvCredit,tvGenerateAmount,tvGenerateLabel,tvModelName,tvTabCustom,tvTabTemplate
+id ivBack
+shot TC-194-replay-1 --settle
+shot TC-194-replay-2 --settle

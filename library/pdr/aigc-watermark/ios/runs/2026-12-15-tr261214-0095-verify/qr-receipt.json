@@ -1,0 +1,15 @@
+{
+  "qr": "QR261215-0015",
+  "url": "https://ecl.cyberlink.com/IF3/qr/BPM/FormView/QR261215-0015",
+  "tr": "TR261214-0095",
+  "template": "Standard Report",
+  "qrTemplateId": 19038,
+  "filed": "2026-12-15",
+  "rows": {"DRI261900P0008": "OK"},
+  "counts_after": {"verified": 1, "not_verified": 22, "attached": 23},
+  "bug_status_after": {"DRI261900P0008": "Close"},
+  "files_on_bug": {"DRI261900P0008": ["16.9.0.190130_DRI261900P0008_menu_settings.png", "16.9.0.190130_DRI261900P0008_topleft_190090_vs_190130.png", "16.9.0.190130_DRI261900P0008_saved_image.jpg"]},
+  "readback": "every field, State and Reason equal to qr-text.txt; only the one row set",
+  "mismatch": "none; Operation System left unticked (form offers iOS 15-18 only, Details names iOS 26.2.1); OS Language unticked",
+  "note": "Before Create the fill script first set the wrong row (DRI261900P0039) by matching a too-large container; caught in the read-back and reset to Not Yet Verified with an empty Reason before saving."
+}

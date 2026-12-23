@@ -1,0 +1,39 @@
+# PDR-I 16.9.0 (190163), iPhone Air iOS 26.2.1. cl_myedit, local time (UTC+8). Signed URL queries removed.
+2026-12-19 01:51:18:391 [MyEditServerAPI] [#2336] queryServerStatus result, category: photo, busy: false
+2026-12-19 01:51:18:393 [MyEditServerAPI] [#144] createSession, category: photo, pTokenPresent: false, param: ["filename": "pdrios_CelebrityChecker.jpg", "filesize": "2266725"]
+2026-12-19 01:51:18:642 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+2026-12-19 01:51:18:760 [MyEditServerAPI] [#2129] uploadFile, category: nil, dstUrl: https://cl-aol-media-demo.s3-accelerate.amazonaws.com/source/Photo/1sxmc304nht9q/input.1.jpg?<signed query removed> name: pdrios_CelebrityChecker.jpg
+2026-12-19 01:51:19:145 [MyEditServerAPI] [#2189] upload file, httpResponse: 200
+2026-12-19 01:51:27:310 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=checkFailed, reason=serverFailed
+2026-12-19 01:51:44:747 [MyEditServerAPI] [#2314] queryServerStatus, category: photo
+2026-12-19 01:51:44:823 [MyEditServerAPI] [#2336] queryServerStatus result, category: photo, busy: false
+2026-12-19 01:51:44:823 [MyEditServerAPI] [#144] createSession, category: photo, pTokenPresent: false, param: ["filename": "pdrios_CelebrityChecker.jpg", "filesize": "2266725"]
+2026-12-19 01:51:44:980 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+2026-12-19 01:51:45:131 [MyEditServerAPI] [#2129] uploadFile, category: nil, dstUrl: https://cl-aol-media-demo.s3-accelerate.amazonaws.com/source/Photo/8panljhtgxlj/input.1.jpg?<signed query removed> name: pdrios_CelebrityChecker.jpg
+2026-12-19 01:51:45:495 [MyEditServerAPI] [#2189] upload file, httpResponse: 200
+2026-12-19 01:51:54:381 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=checkFailed, reason=serverFailed
+2026-12-19 01:54:35:312 [MyEditServerAPI] [#144] createSession, category: photo, pTokenPresent: false, param: ["filename": "pdrios_CelebrityChecker.jpg", "filesize": "2266725"]
+2026-12-19 01:54:35:460 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+2026-12-19 01:54:35:592 [MyEditServerAPI] [#2129] uploadFile, category: nil, dstUrl: https://cl-aol-media-demo.s3-accelerate.amazonaws.com/source/Photo/22nze85tdat1s/input.1.jpg?<signed query removed> name: pdrios_CelebrityChecker.jpg
+2026-12-19 01:54:35:965 [MyEditServerAPI] [#2189] upload file, httpResponse: 200
+2026-12-19 01:54:51:423 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=checkFailed, reason=serverFailed
+2026-12-19 01:55:15:383 [MyEditServerAPI] [#2314] queryServerStatus, category: photo
+2026-12-19 01:55:15:462 [MyEditServerAPI] [#2336] queryServerStatus result, category: photo, busy: false
+2026-12-19 01:55:15:463 [MyEditServerAPI] [#144] createSession, category: photo, pTokenPresent: false, param: ["filename": "pdrios_CelebrityChecker.jpg", "filesize": "2266725"]
+2026-12-19 01:55:15:588 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+2026-12-19 01:55:15:707 [MyEditServerAPI] [#2129] uploadFile, category: nil, dstUrl: https://cl-aol-media-demo.s3-accelerate.amazonaws.com/source/Photo/2cjt56cxbgh36/input.1.jpg?<signed query removed> name: pdrios_CelebrityChecker.jpg
+2026-12-19 01:55:16:139 [MyEditServerAPI] [#2189] upload file, httpResponse: 200
+2026-12-19 01:55:30:131 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=checkFailed, reason=serverFailed
+2026-12-19 01:55:54:505 [MyEditServerAPI] [#2314] queryServerStatus, category: photo
+2026-12-19 01:55:54:604 [MyEditServerAPI] [#2336] queryServerStatus result, category: photo, busy: false
+2026-12-19 01:55:54:605 [MyEditServerAPI] [#144] createSession, category: photo, pTokenPresent: false, param: ["filename": "pdrios_CelebrityChecker.jpg", "filesize": "2266725"]
+2026-12-19 01:55:54:804 [MyEditServerAPI] [#308] createSession, httpResponse: 200
+2026-12-19 01:55:54:947 [MyEditServerAPI] [#2129] uploadFile, category: nil, dstUrl: https://cl-aol-media-demo.s3-accelerate.amazonaws.com/source/Photo/2gue31uc8eyey/input.1.jpg?<signed query removed> name: pdrios_CelebrityChecker.jpg
+2026-12-19 01:55:55:299 [MyEditServerAPI] [#2189] upload file, httpResponse: 200
+2026-12-19 01:56:03:942 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=checkFailed, reason=serverFailed
+2026-12-19 01:57:58:659 [MyEditServerAPI] [#2314] queryServerStatus, category: photo
+2026-12-19 01:57:58:752 [MyEditServerAPI] [#2336] queryServerStatus result, category: photo, busy: false
+# Each checkFailed is followed by the dialog 'Your image may violate our Terms...'; pressing the same style again later gives verdict=safe and the style applies.
+2026-12-19 01:58:07:432 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=safe, reason=
+2026-12-19 01:58:36:542 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=safe, reason=
+2026-12-19 01:59:14:370 [GenerativeImageSafetyChecker] [#146] [GenAI][moderation] phase=result, verdict=safe, reason=

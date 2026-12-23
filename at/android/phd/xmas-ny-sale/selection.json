@@ -1,0 +1,198 @@
+{
+  "feature": "phd/xmas-ny-sale",
+  "platform": "android",
+  "priorities": [
+    "P1"
+  ],
+  "table_version": 1,
+  "order_from": "2026-11-20-r1",
+  "failed": "include",
+  "made": "2026-12-17",
+  "cases": [
+    {
+      "id": "TC-001",
+      "priority": "P1",
+      "section": "Sale period",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-030",
+      "priority": "P1",
+      "section": "Launcher IAP icon",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-012",
+      "priority": "P1",
+      "section": "IAP page",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-060",
+      "priority": "P1",
+      "section": "Credit IAP page",
+      "result": "Fail",
+      "run": "2026-11-20-r1",
+      "segment": "R1-a",
+      "ebugs": []
+    },
+    {
+      "id": "TC-018",
+      "priority": "P1",
+      "section": "IAP page",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-b",
+      "ebugs": []
+    },
+    {
+      "id": "TC-033",
+      "priority": "P1",
+      "section": "Launcher IAP icon",
+      "result": "Fail",
+      "run": "2026-11-20-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-004",
+      "priority": "P1",
+      "section": "Sale period",
+      "result": "Fail",
+      "run": "2026-11-20-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-036",
+      "priority": "P1",
+      "section": "Launcher IAP icon",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-c",
+      "ebugs": []
+    },
+    {
+      "id": "TC-031",
+      "priority": "P1",
+      "section": "Launcher IAP icon",
+      "result": "Fail",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-061",
+      "priority": "P1",
+      "section": "Credit IAP page",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-035",
+      "priority": "P1",
+      "section": "Launcher IAP icon",
+      "result": "Fail",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-037",
+      "priority": "P1",
+      "section": "Launcher IAP icon",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-005",
+      "priority": "P1",
+      "section": "Sale period",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-023",
+      "priority": "P1",
+      "section": "IAP page",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    },
+    {
+      "id": "TC-066",
+      "priority": "P1",
+      "section": "Credit IAP page",
+      "result": "Pass",
+      "run": "2026-11-20-r1",
+      "segment": "R1-d",
+      "ebugs": []
+    }
+  ],
+  "not_ready": [
+    {
+      "case": "TC-002",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-010",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-045",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-048",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-051",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-040",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-043",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-054",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-063",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-011",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-044",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    },
+    {
+      "case": "TC-067",
+      "why": "Blocked in 2026-11-20-r1: the run did not walk it, so nothing is recorded"
+    }
+  ]
+}

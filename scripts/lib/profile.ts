@@ -10,6 +10,7 @@ import { join } from 'node:path';
 import { LIBRARY, RESERVED } from './library.ts';
 
 export type PlatformSettings = {
+  kc_project?: string;       // Exact Knowledge Center project, never inferred from another platform.
   ecl_product?: string;
   short_prefix?: string;      // eBug Short Description prefix, e.g. PDR-A
   qr_prefix?: string;         // QA Report Test Result prefix (defaults to short_prefix)

@@ -1,0 +1,1138 @@
+{
+  "feature": "cutout",
+  "title": "Cutout",
+  "scenario": {
+    "id": "06_01_02",
+    "suite": "sft",
+    "sibling": "test_aPHD_SFT_Scenario_06_01_02.py",
+    "prefix": "test_sce_"
+  },
+  "classes": [
+    {
+      "title": "Cutout Undo and Redo",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "Enter photo picker",
+          "title": "Enter Photo Picker"
+        },
+        {
+          "action": "Select photo 1 of the test album",
+          "expect": "Enter Edit room",
+          "title": "Enter Edit Room"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room shows \"Background\" and \"Stroke\" tabs",
+          "title": "Enter Cutout Room",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the canvas",
+          "expect": "Person is cut out of the photo",
+          "title": "Cutout on Canvas",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check \"Background\" tab",
+          "expect": "\"Background\" is selected",
+          "title": "Background Tab Selected",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the edit button on the canvas",
+          "expect": "Edit button is displayed",
+          "title": "Edit Button",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the category chips",
+          "expect": "\"Solid\" is the first chip",
+          "title": "First Category Chip",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the item row",
+          "expect": "Background items are displayed",
+          "title": "Background Item Row",
+          "cases": [
+            "TC-001"
+          ]
+        },
+        {
+          "action": "Check the bottom bar",
+          "expect": "Show close, Reset, Undo, Redo, apply in this order",
+          "title": "Bottom Bar Order",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "All three are disabled",
+          "title": "Buttons on Entry",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Check close and apply buttons",
+          "expect": "Both are enabled",
+          "title": "Close and Apply Enabled",
+          "cases": [
+            "TC-002"
+          ]
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap the first template",
+          "expect": "Template is applied to the canvas",
+          "title": "Apply Template",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Check \"Undo\"",
+          "expect": "\"Undo\" is enabled",
+          "title": "Undo Enabled (Template)",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Entry background is back",
+          "title": "Undo Template",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Template is applied again",
+          "title": "Redo Template",
+          "cases": [
+            "TC-013"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for White"
+        },
+        {
+          "action": "Tap \"White\" in the \"Solid\" row",
+          "expect": "Background changes to white",
+          "title": "Select White",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "\"Reset\" and \"Undo\" are enabled, \"Redo\" is disabled",
+          "title": "Buttons after White",
+          "cases": [
+            "TC-004"
+          ]
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap the first template",
+          "expect": "Second background is applied",
+          "title": "Select Second Background"
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Background is white again",
+          "title": "Undo to White",
+          "cases": [
+            "TC-005",
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "All three are enabled",
+          "title": "Buttons after Undo",
+          "cases": [
+            "TC-005"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Second background is back",
+          "title": "Redo Second Background",
+          "cases": [
+            "TC-012"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\""
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Canvas is back to the entry state",
+          "title": "Undo to Entry",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "Only \"Redo\" is enabled",
+          "title": "Buttons at Entry after Undo",
+          "cases": [
+            "TC-006"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\""
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Second background is back",
+          "title": "Redo Both Steps"
+        },
+        {
+          "action": "Tap \"Reset\"",
+          "expect": "Canvas is back to the entry state",
+          "title": "Reset Two Steps",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "Only \"Undo\" is enabled",
+          "title": "Buttons after Reset",
+          "cases": [
+            "TC-007"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Second background is back",
+          "title": "Undo Reset",
+          "cases": [
+            "TC-008"
+          ]
+        },
+        {
+          "action": "Check \"Reset\"",
+          "expect": "\"Reset\" is enabled again",
+          "title": "Reset Enabled after Undo",
+          "cases": [
+            "TC-008"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Canvas is back to the entry state",
+          "title": "Redo Reset",
+          "cases": [
+            "TC-008"
+          ]
+        },
+        {
+          "action": "Check \"Reset\" and \"Undo\"",
+          "expect": "\"Reset\" is disabled, \"Undo\" is enabled",
+          "title": "Buttons after Redo Reset",
+          "cases": [
+            "TC-008"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\""
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "White background with \"Redo\" enabled",
+          "title": "Prepare Redo History"
+        },
+        {
+          "action": "Tap \"Reset\"",
+          "expect": "Canvas is back to the entry state",
+          "title": "Reset with Redo History",
+          "cases": [
+            "TC-009"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "Only \"Undo\" is enabled",
+          "title": "Redo Cleared by Reset",
+          "cases": [
+            "TC-009"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "White background with \"Redo\" enabled",
+          "title": "Prepare Redo History Again"
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap the first template",
+          "expect": "New background is applied",
+          "title": "New Step after Undo",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Check \"Undo\" and \"Redo\"",
+          "expect": "\"Undo\" is enabled, \"Redo\" is disabled",
+          "title": "Redo Cleared by New Step",
+          "cases": [
+            "TC-010"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Import"
+        },
+        {
+          "action": "Tap the import photo item"
+        },
+        {
+          "action": "Select photo 2 of the test album",
+          "expect": "Photo shows on the canvas",
+          "title": "Import Background Photo",
+          "cases": [
+            "TC-015"
+          ]
+        },
+        {
+          "action": "Check \"Undo\"",
+          "expect": "\"Undo\" is enabled",
+          "title": "Undo Enabled (Import)",
+          "cases": [
+            "TC-015"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Entry background is back",
+          "title": "Undo Import",
+          "cases": [
+            "TC-015"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Photo shows on the canvas again",
+          "title": "Redo Import",
+          "cases": [
+            "TC-015"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Palette"
+        },
+        {
+          "action": "Tap the colour palette item",
+          "expect": "Colour palette opens",
+          "title": "Open Colour Palette",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Drag across several colours",
+          "expect": "\"Undo\" cannot be tapped while picking",
+          "title": "No Step while Dragging",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap \"Done\"",
+          "expect": "\"Undo\" is enabled",
+          "title": "Confirm Colour",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Entry background is back",
+          "title": "Undo Colour",
+          "cases": [
+            "TC-017"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Stroke"
+        },
+        {
+          "action": "Tap \"Stroke\"",
+          "expect": "\"Stroke\" is selected",
+          "title": "Select Stroke Tab"
+        },
+        {
+          "action": "Tap the first stroke style",
+          "expect": "Stroke shows around the cutout",
+          "title": "Select Stroke Style",
+          "cases": [
+            "TC-020"
+          ]
+        },
+        {
+          "action": "Check \"Undo\"",
+          "expect": "\"Undo\" is enabled",
+          "title": "Undo Enabled (Stroke Style)",
+          "cases": [
+            "TC-020"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Stroke is gone",
+          "title": "Undo Stroke Style",
+          "cases": [
+            "TC-020"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\""
+        },
+        {
+          "action": "Tap another stroke colour",
+          "expect": "Stroke colour changes",
+          "title": "Select Stroke Colour",
+          "cases": [
+            "TC-019"
+          ]
+        },
+        {
+          "action": "Check \"Undo\" and \"Redo\"",
+          "expect": "\"Undo\" is enabled, \"Redo\" is disabled",
+          "title": "Undo Enabled (Stroke Colour)",
+          "cases": [
+            "TC-019"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Previous stroke colour is back",
+          "title": "Undo Stroke Colour",
+          "cases": [
+            "TC-019"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "New stroke colour is back",
+          "title": "Redo Stroke Colour",
+          "cases": [
+            "TC-019"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\""
+        },
+        {
+          "action": "Drag the thickness slider and hold",
+          "expect": "\"Redo\" stays enabled, no step is recorded",
+          "title": "No Step while Holding Slider",
+          "cases": [
+            "TC-021"
+          ]
+        },
+        {
+          "action": "Release the thickness slider",
+          "expect": "\"Undo\" is enabled, \"Redo\" is disabled",
+          "title": "Step on Slider Release",
+          "cases": [
+            "TC-021"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Thickness is back to its entry value",
+          "title": "Undo Thickness",
+          "cases": [
+            "TC-021"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Rotation"
+        },
+        {
+          "action": "Rotate the cutout with two fingers and hold",
+          "expect": "\"Undo\" stays disabled",
+          "title": "No Step while Rotating",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Release the fingers",
+          "expect": "\"Undo\" is enabled",
+          "title": "Step on Rotation Release",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Cutout is back to its entry angle",
+          "title": "Undo Rotation",
+          "cases": [
+            "TC-023"
+          ]
+        },
+        {
+          "action": "Tap the cutout on the canvas"
+        },
+        {
+          "action": "Check the canvas controls",
+          "expect": "Flip button is displayed",
+          "title": "Flip Button",
+          "cases": [
+            "TC-024"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Mixed Steps"
+        },
+        {
+          "action": "Tap \"White\" in the \"Solid\" row"
+        },
+        {
+          "action": "Tap \"Stroke\""
+        },
+        {
+          "action": "Tap the first stroke style"
+        },
+        {
+          "action": "Tap another stroke colour"
+        },
+        {
+          "action": "Drag the thickness slider and release"
+        },
+        {
+          "action": "Rotate the cutout with two fingers and release",
+          "expect": "Cutout is rotated",
+          "title": "Apply Mixed Steps"
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Rotation is reverted",
+          "title": "Mixed Undo Rotation",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Thickness is reverted",
+          "title": "Mixed Undo Thickness",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Stroke colour is reverted",
+          "title": "Mixed Undo Colour",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Stroke style is reverted",
+          "title": "Mixed Undo Style",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "White background is reverted",
+          "title": "Mixed Undo White",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "Only \"Redo\" is enabled",
+          "title": "Buttons after Mixed Undo",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "White background is back",
+          "title": "Mixed Redo White",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Stroke style is back",
+          "title": "Mixed Redo Style",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Stroke colour is back",
+          "title": "Mixed Redo Colour",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Thickness is back",
+          "title": "Mixed Redo Thickness",
+          "cases": [
+            "TC-025"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Rotation is back",
+          "title": "Mixed Redo Rotation",
+          "cases": [
+            "TC-025"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cutout Undo across tabs and Reset",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "Enter photo picker",
+          "title": "Enter Photo Picker"
+        },
+        {
+          "action": "Select photo 1 of the test album",
+          "expect": "Enter Edit room",
+          "title": "Enter Edit Room"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens",
+          "title": "Enter Cutout Room"
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap the first template"
+        },
+        {
+          "action": "Tap \"Stroke\""
+        },
+        {
+          "action": "Tap the second stroke style",
+          "expect": "Stroke shows around the cutout",
+          "title": "Template and Stroke"
+        },
+        {
+          "action": "Tap \"Background\"",
+          "expect": "\"Background\" is selected",
+          "title": "Select Background Tab"
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Stroke is reverted",
+          "title": "Undo Stroke from Background",
+          "cases": [
+            "TC-029"
+          ]
+        },
+        {
+          "action": "Check \"Stroke\" tab",
+          "expect": "\"Stroke\" is selected",
+          "title": "Panel Switches to Stroke",
+          "cases": [
+            "TC-029"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Template is reverted to the entry background",
+          "title": "Undo Template from Stroke",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Check \"Background\" tab",
+          "expect": "\"Background\" is selected",
+          "title": "Panel Switches to Background",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Check \"Reset\", \"Undo\" and \"Redo\"",
+          "expect": "Only \"Redo\" is enabled",
+          "title": "Buttons after Both Undo",
+          "cases": [
+            "TC-030"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Template is back",
+          "title": "Redo Template",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Check \"Background\" tab",
+          "expect": "\"Background\" stays selected",
+          "title": "Panel Stays on Background",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap \"Redo\"",
+          "expect": "Stroke is back",
+          "title": "Redo Stroke",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Check \"Stroke\" tab",
+          "expect": "\"Stroke\" is selected",
+          "title": "Panel Switches on Redo",
+          "cases": [
+            "TC-031"
+          ]
+        },
+        {
+          "action": "Tap another stroke colour"
+        },
+        {
+          "action": "Drag the thickness slider and release",
+          "expect": "Thickness value changes",
+          "title": "Change Stroke Settings"
+        },
+        {
+          "action": "Tap \"Reset\"",
+          "expect": "\"Background\" is selected",
+          "title": "Reset from Stroke Tab",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Check the canvas",
+          "expect": "Canvas is in the entry state",
+          "title": "Entry State after Reset",
+          "cases": [
+            "TC-033"
+          ]
+        },
+        {
+          "action": "Tap \"White\" in the \"Solid\" row",
+          "expect": "Background changes to white",
+          "title": "Select White"
+        },
+        {
+          "action": "Tap \"Reset\"",
+          "expect": "Canvas shows the cutout, not the original photo",
+          "title": "Reset Shows Cutout",
+          "cases": [
+            "TC-034"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Edit Cutout"
+        },
+        {
+          "action": "Tap the edit button on the canvas",
+          "expect": "Edit cutout page opens",
+          "title": "Open Edit Cutout Page"
+        },
+        {
+          "action": "Brush an extra area"
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Cutout room opens again",
+          "title": "Return from Edit Cutout Page"
+        },
+        {
+          "action": "Check the canvas",
+          "expect": "Cutout shows the edited shape",
+          "title": "Edited Cutout Shape",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Check \"Reset\"",
+          "expect": "\"Reset\" is enabled",
+          "title": "Reset Enabled after Edit",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Check \"Undo\" and \"Redo\"",
+          "expect": "Both are disabled",
+          "title": "Edit Is No Step",
+          "cases": [
+            "TC-035"
+          ]
+        },
+        {
+          "action": "Tap \"Stroke\""
+        },
+        {
+          "action": "Tap \"Reset\"",
+          "expect": "Cutout is back to its entry shape",
+          "title": "Reset Cutout Shape",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Check \"Background\" tab",
+          "expect": "\"Background\" is selected",
+          "title": "Panel after Shape Reset",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Check \"Reset\" and \"Undo\"",
+          "expect": "\"Reset\" is disabled, \"Undo\" is enabled",
+          "title": "Buttons after Shape Reset",
+          "cases": [
+            "TC-036"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Edited cutout shape is back",
+          "title": "Undo Shape Reset",
+          "cases": [
+            "TC-037"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Leaving the Cutout room",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "Enter photo picker",
+          "title": "Enter Photo Picker"
+        },
+        {
+          "action": "Select photo 1 of the test album",
+          "expect": "Enter Edit room",
+          "title": "Enter Edit Room"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens",
+          "title": "Enter Cutout Room"
+        },
+        {
+          "action": "Tap \"White\" in the \"Solid\" row"
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap the first template",
+          "expect": "Two steps are made",
+          "title": "Make Two Steps"
+        },
+        {
+          "action": "Tap close button",
+          "expect": "Room closes and Edit room opens",
+          "title": "Close Room",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Check the photo in Edit room",
+          "expect": "Photo is as it was before the room",
+          "title": "Edits Not Kept",
+          "cases": [
+            "TC-040"
+          ]
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "\"Reset\", \"Undo\" and \"Redo\" are all disabled",
+          "title": "Fresh History after Close",
+          "cases": [
+            "TC-041"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Canvas stays in the entry state",
+          "title": "Nothing to Undo after Close",
+          "cases": [
+            "TC-041"
+          ]
+        },
+        {
+          "action": "Tap \"White\" in the \"Solid\" row"
+        },
+        {
+          "action": "Tap \"Stroke\""
+        },
+        {
+          "action": "Tap the fourth stroke style",
+          "expect": "Stroke shows around the cutout",
+          "title": "White with Stroke"
+        },
+        {
+          "action": "Tap apply button",
+          "expect": "Room closes and Edit room opens",
+          "title": "Apply Room",
+          "cases": [
+            "TC-042"
+          ]
+        },
+        {
+          "action": "Check the photo in Edit room",
+          "expect": "Photo shows the applied cutout",
+          "title": "Edits Flattened",
+          "cases": [
+            "TC-042"
+          ]
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "\"Reset\", \"Undo\" and \"Redo\" are all disabled",
+          "title": "Fresh History after Apply",
+          "cases": [
+            "TC-043"
+          ]
+        },
+        {
+          "action": "Tap \"Undo\"",
+          "expect": "Canvas does not change",
+          "title": "Nothing to Undo after Apply",
+          "cases": [
+            "TC-043"
+          ]
+        },
+        {
+          "action": "Tap close button",
+          "expect": "Edit room still shows the applied photo",
+          "title": "Flattened Photo Kept",
+          "cases": [
+            "TC-043"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cutout template download",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Edit\"",
+          "expect": "Enter photo picker",
+          "title": "Enter Photo Picker"
+        },
+        {
+          "action": "Select photo 1 of the test album",
+          "expect": "Enter Edit room",
+          "title": "Enter Edit Room"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens",
+          "title": "Enter Cutout Room"
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap a template with the download arrow",
+          "expect": "\"Undo\" stays disabled while it downloads",
+          "title": "Undo Disabled while Downloading",
+          "cases": [
+            "TC-014"
+          ]
+        },
+        {
+          "action": "Wait for the template to be applied",
+          "expect": "\"Undo\" is enabled",
+          "title": "Undo Enabled after Download",
+          "cases": [
+            "TC-014"
+          ]
+        },
+        {
+          "action": "Tap close button"
+        },
+        {
+          "action": "Tap \"Cutout\"",
+          "expect": "Cutout room opens again",
+          "title": "Reenter for Undo in Download"
+        },
+        {
+          "action": "Tap \"White\" in the \"Solid\" row",
+          "expect": "Background changes to white",
+          "title": "Select White"
+        },
+        {
+          "action": "Tap \"Trending\""
+        },
+        {
+          "action": "Tap a template with the download arrow"
+        },
+        {
+          "action": "Tap \"Undo\" while it downloads",
+          "expect": "White background stays",
+          "title": "White Stays after Undo",
+          "cases": [
+            "TC-044"
+          ]
+        },
+        {
+          "action": "Check the canvas after the download",
+          "expect": "Template is not applied",
+          "title": "Download Cancelled",
+          "cases": [
+            "TC-044"
+          ]
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-001",
+      "why": "Steps 2 and 3 (\"Auto\", then \"Cutout\" on a Cutout page) are not walked: the build has no such page and \"Cutout\" opens the room directly (run note O-1). The cut-out person is checked as a changed picture, not by its transparent background, which has no element."
+    },
+    {
+      "case": "TC-010",
+      "why": "\"Blue\" is not tapped: no locator was recorded for its tile, so the new step is the first \"Trending\" template and the blue background itself is not checked."
+    },
+    {
+      "case": "TC-012",
+      "why": "The orange selection frame on the item is not checked: no run recorded an element or attribute for it. The second background is the first \"Trending\" template, not \"Black\": no run or suite locator shows the \"Black\" tile. The Undo / Redo / Reset rule checked is the same."
+    },
+    {
+      "case": "TC-013",
+      "why": "The orange selection frame on the item is not checked: no run recorded an element or attribute for it. \"Wall\" is not on the build; the first \"Trending\" template stands in, as in the run."
+    },
+    {
+      "case": "TC-019",
+      "why": "That the new stroke colour is orange is not checked: the swatches carry no name; another swatch than the default is tapped."
+    },
+    {
+      "case": "TC-024",
+      "why": "Only the presence of a Flip button is checked. Tapping it, Undo and Redo of the flip have no step, because the build has no such button to record a locator from."
+    },
+    {
+      "case": "TC-040",
+      "why": "The return to a Cutout page (\"Auto\", \"Box\", \"Circle\", \"Brush\", \"Eraser\") is checked as a return to Edit room: the build has no Cutout page (run note O-1)."
+    },
+    {
+      "case": "TC-042",
+      "why": "The return to the Cutout page is checked as a return to Edit room (no Cutout page on the build). That background, cutout and stroke are one image is only checked as a changed photo here and by the empty history in TC-043."
+    },
+    {
+      "case": "TC-043",
+      "why": "Step 1 \"Make a selection\" is not walked: the build has no Cutout page to select on."
+    },
+    {
+      "case": "TC-014",
+      "why": "Undo disabled while a template downloads is not checked yet: no source shows a template tile that still needs downloading (TODO in the code)."
+    },
+    {
+      "case": "TC-044",
+      "why": "Not checked yet: no source shows a template tile that still needs downloading, so both its checks are unwritten (TODO in the code)."
+    }
+  ],
+  "left_out": []
+}

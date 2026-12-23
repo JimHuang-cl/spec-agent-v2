@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "creator": "ETHAN_HSU",
+    "creators_read_back": [
+      "ETHAN_HSU"
+    ],
+    "token_owner": "",
+    "method": "api",
+    "tr": "TR261210-0057",
+    "server": "Stage",
+    "version": "17.0.0",
+    "build": "2612101",
+    "filed_on": "2026-12-15"
+  },
+  "bugs": [
+    {
+      "bugcode": "DRA262612P0212",
+      "short": "PDR-A 17.0.0 - [AIAgent] Reel Creator: Memory Quest leaves one of ten selected photos out of the reel and repeats others",
+      "status": "BugNeedReview",
+      "severity": 3,
+      "priority": 5,
+      "belong": "RD",
+      "creator": "ETHAN_HSU",
+      "created": "2026-12-15T11:27:01",
+      "build": "2612101",
+      "tr": "TR261210-0057",
+      "product": "PowerDirector Mobile for Android",
+      "template": "Generic v17.0",
+      "assignee": null,
+      "handler": "ALBERT_CHANG, BALLY_HSU, MIKE_LU, NICKLOUS_CHEN, SAM_CHANG, WILLY_WU",
+      "version": "17.0.0",
+      "bug_source": "QA",
+      "reproduce": "2/2",
+      "happened": "Unknown",
+      "desc": "Repro Steps:\n1. Launch the APP\n2. Open Reel Creator from the Launcher\n3. Tap Memory Quest under Year-End Recap\n4. Tap Use\n5. Tap Photo\n6. Select four distinct photos\n7. Select a color-bar test image as the fifth photo\n8. Select five more distinct photos\n9. Tap Next\n10. Tap Generate\n11. Wait for completion\n12. Tap View\n13. Play the entire reel\n\nResult:\nThe color-bar image never appears; three other photos are shown twice and the final grid has nine photos.\n摘要：彩條圖全程未出現，另有三張照片重複出現，片尾只顯示九張照片。\n{17.0.0_re1_pick5.jpg} {17.0.0_re1_preview.jpg} {17.0.0_re1_grid.jpg}\n\nExpect Result:\nAI determines the order and uses all ten selected photos.\n摘要：素材順序由 AI 決定，所有素材都會用到。\n\nNote:\nDevice: Samsung SM-A5560 / Android 17\nSpec Link: Reel Creator Design spec, Preview board (common rules for all three template types) -\nhttps://www.figma.com/design/w2cTi3WTU9vGDE3laY1H1t/Reel-Creator?node-id=1427-42078\n<Claude Reviewed>",
+      "attachments": [
+        "17.0.0_re1_pick5.jpg",
+        "17.0.0_re1_preview.jpg",
+        "17.0.0_re1_grid.jpg"
+      ],
+      "key": "Reel-Creator-AI-Transition-RE1-01",
+      "iss": "ISS-RCATRE1-01",
+      "feature": "Reel-Creator-AI-Transition-RE1",
+      "problem_type": "Functional"
+    }
+  ],
+  "dispositions": {}
+}

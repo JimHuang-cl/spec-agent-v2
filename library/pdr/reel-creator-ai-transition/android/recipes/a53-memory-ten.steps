@@ -1,0 +1,27 @@
+# A53, English Reel Creator Home, Trending then Year-End Recap. $1 evidence prefix.
+expect Trending
+tap 935 1310
+waitfor Use --timeout 8
+expect Memory Quest
+shot $1-template
+lbl Use
+wait 1
+expect Select photos
+id photo_switch
+wait 1
+tap 190 758
+tap 540 758
+tap 880 758
+tap 190 1098
+tap 540 1098
+tap 880 1098
+tap 190 1438
+tap 540 1438
+tap 880 1438
+tap 190 1778
+shot $1-picks
+expect 10/40 files
+id mediaPickerStoryboardOK
+waitfor Generate --timeout 15
+expect English
+shot $1-preview

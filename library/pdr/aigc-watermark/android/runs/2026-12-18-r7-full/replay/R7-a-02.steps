@@ -1,0 +1,28 @@
+# Replay flow R7-a-02: TC-002, the commands that passed it in 2026-12-18-r6-full,
+# played back with `do` in the order that run did them (run.md step 3, *Replay*). Before a press the screen is checked
+# against the page it was pressed on then (`page`, where that run recorded it) and the press against the element it
+# hit (--on). It stops at the first step that does not find them, pressing nothing: look at the screen, then carry on
+# with `do <this file> --from N` as the stop says. Judge each row from its own screenshots (<ID>-replay-1 …).
+case TC-002
+page action_bar_root,btn_demo_videos,btn_my_artwork,btn_notification,btn_preference,btn_produced_video,btn_tutorial,cl_account_email,cl_account_entry,cl_account_name,content,crown_icon,feature_ad_free,feature_advanced_cutout,feature_premium_assets,feature_video_enhance,get_free_trial_button,iv_back,layout_container,layout_premium,log_out_entry,remove_aigc_watermark,remove_aigc_watermark_icon,remove_aigc_watermark_info,remove_aigc_watermark_splitter,remove_aigc_watermark_switch,remove_aigc_watermark_title,remove_watermark,remove_watermark_splitter,remove_watermark_switch,scrollView,title_text_view,top_bar,tv_title
+id get_free_trial_button
+shot TC-002-replay-1 --settle
+page action_bar_root,btn_demo_videos,btn_my_artwork,btn_notification,btn_preference,btn_produced_video,btn_tutorial,cl_account_email,cl_account_entry,cl_account_name,content,crown_icon,feature_ad_free,feature_advanced_cutout,feature_premium_assets,feature_video_enhance,get_free_trial_button,iv_back,layout_container,layout_premium,log_out_entry,remove_aigc_watermark,remove_aigc_watermark_icon,remove_aigc_watermark_info,remove_aigc_watermark_splitter,remove_aigc_watermark_switch,remove_aigc_watermark_title,remove_watermark,remove_watermark_splitter,remove_watermark_switch,scrollView,title_text_view,top_bar,tv_title
+lbl Upgrade
+shot TC-002-replay-2 --settle
+page btnCancel,content,continueBtn,continueBtn_text,continue_layout,dialog_premium_iap,dialog_subtitle,dialog_title,ghost_icon_yearly,iap_intro_price_yearly,iap_monthly_layout,iap_plan_monthly,iap_plan_yearly,iap_radioBtn_monthly,iap_radioBtn_monthly_layout,iap_radioBtn_yearly,iap_radioBtn_yearly_layout,iap_tag,iap_yearly_layout,iap_yearly_save_percentage,item_recycler_view,iv_banner,pdr_pro_title,percentage_splitter,policy_description_a,policy_scroller,premium_item_layout,privatePolicyBtn,pumpkin_icon_yearly,restorePurchaseBtn,splitter_privatePolicy_restorePurchase,splitter_termOfService_privatePolicy,subscription_layout,termOfServiceBtn,term_of_use_layout,text_layout,text_view,thumbnail,title_layout,tv_xmas_banner_title
+lbl Continue
+shot TC-002-replay-3 --settle
+page 0_resource_name_obfuscated,button_group,content
+tap 540 2114 --on 訂閱
+shot TC-002-replay-4 --settle
+page about_pdr,action_bar_root,btn_demo_videos,btn_my_artwork,btn_notification,btn_preference,btn_produced_video,btn_tutorial,cl_account_email,cl_account_entry,cl_account_name,content,faq_send_feedback,iv_about,iv_about_arrow,iv_back,iv_feedback,iv_feedback_arrow,join_organization,join_organization_arrow,layout_container,log_out_entry,remove_aigc_watermark,remove_aigc_watermark_icon,remove_aigc_watermark_info,remove_aigc_watermark_splitter,remove_aigc_watermark_switch,remove_aigc_watermark_title,scrollView,top_bar,tv_title
+scrollto "Remove AIGC Watermark"
+shot TC-002-replay-5 --settle
+page about_pdr,action_bar_root,btn_demo_videos,btn_my_artwork,btn_notification,btn_preference,btn_produced_video,btn_tutorial,cl_account_email,cl_account_entry,cl_account_name,content,faq_send_feedback,iv_about,iv_about_arrow,iv_back,iv_feedback,iv_feedback_arrow,join_organization,join_organization_arrow,layout_container,log_out_entry,remove_aigc_watermark,remove_aigc_watermark_icon,remove_aigc_watermark_info,remove_aigc_watermark_splitter,remove_aigc_watermark_switch,remove_aigc_watermark_title,scrollView,top_bar,tv_title
+id iv_back
+shot TC-002-replay-6 --settle
+page action_bar_root,appbar,card_container,content,content_view,first_section_layout,full_layout_container,image_style,iv_ai_magic,iv_banner_tagline_chevron,iv_home,iv_hot,iv_icon,iv_menu,iv_new,iv_notification,iv_premium,iv_thumb_frame,iv_trending_icon,iv_trending_view_more_arrow,layout_ai_magic,layout_banner_overlay,layout_container,layout_edit_entry,layout_home,layout_instant_edits_indicator,layout_premium,layout_project,layout_template,layout_trending_view_more,nested_scroll_view,project_main,rv_instant_edits,rv_trending,shortcut_entry_item,tl_instant_edits,toolbar,trending_section,tv_ai_magic,tv_banner_tagline,tv_home,tv_name,tv_premium,tv_stage_server_badge,tv_title,tv_trending,tv_trending_view_more,view_bottom_bg,view_bottom_divider,vp_instant_edits
+id layout_premium
+shot TC-002-replay-7 --settle
+shot TC-002-replay-8 --settle

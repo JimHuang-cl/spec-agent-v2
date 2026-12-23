@@ -12,9 +12,20 @@
 // Set it with `node scripts/regression.ts <feature> <platform> --jenkins <job URL> …` or the Dashboard's 「Link job」.
 //
 // Linked by itself (user, 2026-12-04): a converted table with no link whose AT code has one tests folder
-// (at/<platform>/<feature>/code/tests/<folder>, the at-conversion skill's output) is linked at a refresh to the suite folder of
+// (at/<platform>/<product>/<feature>/code/tests/<folder>, the at-conversion skill's output) is linked at a refresh to the suite folder of
 // exactly that name, when the product's suite launch has one; never by a similar name (KP-138). Unlinking writes
 // { "auto": false }, which keeps it unlinked.
+//
+// Allure suites (user, 2026-12-18: PhotoDirector Android's SFT job): a product whose suite reports to Allure on Jenkins
+// names the job once and its Allure suites under it,
+//   "at": { "<platform>": [ { "id": …, "jenkins": "<job URL>", "source": "allure",
+//                            "suites": [ { "id": "gai", "name": …, "allure_suite": "SFT Scenario GAI" }, … ] } ] }
+// and each of those is a line of its own (readSuites). The build's report gives the figures: its suite tree
+// (allure/data/suites.json: suite › sub-suite › tests) is the suite's folders, one per sub-suite (the scenario file's
+// id), and its behaviours (allure/data/behaviors.json) give each test's story. A converted table is the sub-suite its
+// one scenario file names (@allure.sub_suite), counted by the stories that are its checklist's scenarios (flow.json
+// classes): a table whose blocks were merged into a file the team already had shares its sub-suite with their tests,
+// and only its own stories are its figures.
 //
 // Credentials stay on this computer: config/at-credentials.json in the repo folder (git-ignored; copy
 // config/at-credentials.example.json), else ~/.spec-agent-v2/at-credentials.json
@@ -34,11 +45,18 @@ import { join } from 'node:path';
 import { LIBRARY, assertIds, atDir, readManifest, tableDir, writeJson } from './library.ts';
 import { eclSearch, isOpenStatus, token as eclToken } from './ebug-status.ts';
 
-export type AtSource = { auto?: false; jenkins?: string; suite?: string; folder?: string; source?: 'allure' | 'reportportal' | 'junit' | 'pytest'; reportportal?: { url?: string; project?: string; launch?: string }; ebugs?: string };
+export type AtSource = { auto?: false; jenkins?: string; suite?: string; folder?: string; allure_suite?: string; source?: 'allure' | 'reportportal' | 'junit' | 'pytest'; reportportal?: { url?: string; project?: string; launch?: string }; ebugs?: string };
 export type AtResult = { build: number; build_url: string; when: string; status: string; kind: 'allure' | 'reportportal' | 'junit' | 'pytest'; total: number; pass: number; fail: number; blocked: number | null; skip: number; report: string;
   version?: string; note?: string; warn?: string; report_kind?: 'reportportal';
   // a ReportPortal launch: where it is, and each top-level folder of its tests (tests/<folder>) counted on its own
-  launch?: { url: string; project: string; id: number; name: string }; folders?: Record<string, { id: number; total: number; pass: number; fail: number; skip: number }>; folder?: string };
+  launch?: { url: string; project: string; id: number; name: string }; folders?: Record<string, AtFolder>; folder?: string;
+  // an Allure report: where it is and, for one Allure suite of it, the suite's name and node; `stories` on a table's
+  // result are the stories counted (its own scenarios in a sub-suite it shares)
+  allure?: { url: string; suite?: string; uid?: string }; stories?: string[] };
+type Tally = { total: number; pass: number; fail: number; skip: number; blocked?: number };
+/** One folder of a suite: a ReportPortal top-level folder (id: its item), or an Allure sub-suite (id: its node; blocked:
+ *  its broken tests; stories: its tests counted per story, '' for a test with none). */
+export type AtFolder = Tally & { id: number | string; stories?: Record<string, Tally> };
 export type AtBug = { code: string; status: string; short: string; created?: string; build?: string };
 // The tag the team's AT filings carry is 「[AT Found]」 (eCL, e.g. 「PDR-A 16.3.5 - [AT Found] VIP Benefits: …」); 「[AT]」
 // is kept for older or shorter filings (user, 2026-12-02: the Dashboard read 0 while 70 [AT Found] tickets existed).
@@ -54,8 +72,9 @@ export function atBugFigures(bugs: AtBug[] | undefined, result: AtResult | null 
 /** One test of the latest launch (ReportPortal, user 2026-12-04): its class and name (Test_<section>::test_NNN, the
  *  at-conversion skill's names), P / F / S (skipped: pytest-dependency skips every step after a failure) / B (stopped),
  *  its docstring (d), how long it took, a failure's assertion lines and the eBug codes its code names (「# Fails on …: <code>」), and its
- *  status in the older launches of the same name, newest first (h, up to 9). */
-export type AtTest = { c: string; n: string; d?: string; s: 'P' | 'F' | 'S' | 'B'; id: number; path: string; ms?: number; msg?: string; bugs?: string[]; h?: string };
+ *  status in the older launches of the same name, newest first (h, up to 9). From an Allure report: the class and method
+ *  of its full name, its title (d) and story (st), its node (id) and the report's own history. */
+export type AtTest = { c: string; n: string; d?: string; st?: string; s: 'P' | 'F' | 'S' | 'B'; id: number | string; path: string; ms?: number; msg?: string; bugs?: string[]; h?: string };
 export type AtTests = { launch: number; scope: string; at: number; items: AtTest[]; logs_capped?: boolean };
 type Entry = { at: number; result?: AtResult; error?: string; bugs?: AtBug[]; bugs_at?: number; bugs_error?: string; tests?: AtTests; tests_error?: string };
 
@@ -73,7 +92,7 @@ const cleanUrl = (u: string) => { const x = new URL(u.trim()); if (!/^https?:$/.
 export function atLink(feature: string, platform: string): AtSource | undefined {
   const s = readAtSources(feature)[platform]; return s?.folder || s?.jenkins ? s : undefined;
 }
-/** The one tests folder of the table's converted AT code (at/<platform>/<feature>/code/tests/<folder>), or null. */
+/** The one tests folder of the table's converted AT code (at/<platform>/<product>/<feature>/code/tests/<folder>), or null. */
 export function convertedTestsFolder(feature: string, platform: string): string | null {
   const dir = join(atDir(feature, platform), 'code', 'tests');
   try {
@@ -82,17 +101,52 @@ export function convertedTestsFolder(feature: string, platform: string): string 
   } catch { return null; }
 }
 
+/** The scenario file of a table converted for a suite of scenario files (code/<suite's tests folder>/test_*.py): the
+ *  suite and the sub-suite its one file names (@allure.sub_suite("<id>")), or null. */
+function convertedScenario(feature: string, platform: string): { suite: string; folder: string } | null {
+  const product = feature.split('/')[0];
+  let entries: any[] = []; try { entries = JSON.parse(readFileSync(join(LIBRARY, product, 'product.json'), 'utf8'))?.at?.[platform] ?? []; } catch {}
+  const found: { suite: string; folder: string }[] = [];
+  for (const e of Array.isArray(entries) ? entries : []) for (const su of Array.isArray(e?.suites) ? e.suites : []) {
+    if (!su?.id || !su?.tests) continue;
+    const dir = join(atDir(feature, platform), 'code', String(su.tests));
+    let files: string[] = []; try { files = readdirSync(dir).filter(f => /^test_.+\.py$/.test(f)); } catch { continue; }
+    for (const f of files) for (const m of readFileSync(join(dir, f), 'utf8').matchAll(/^@allure\.sub_suite\(\s*["']([\w.-]+)["']\s*\)/gm)) found.push({ suite: String(su.id), folder: m[1] });
+  }
+  return found.length === 1 ? found[0] : null;
+}
+/** Where a converted table's tests are in its product's suite: the suite and the folder, or null. */
+export function convertedLink(feature: string, platform: string): { suite: string; folder: string } | null {
+  const folder = convertedTestsFolder(feature, platform);
+  return folder ? { suite: 'core', folder } : convertedScenario(feature, platform);
+}
+/** The scenarios of the table's converted checklist (flow.json classes): the stories of its tests in an Allure report. */
+function tableStories(feature: string, platform: string): string[] {
+  try { return (JSON.parse(readFileSync(join(atDir(feature, platform), 'flow.json'), 'utf8'))?.classes ?? []).map((c: any) => String(c?.title ?? '')).filter(Boolean); } catch { return []; }
+}
+const addTally = (a: Tally, b: Tally): Tally => ({ total: a.total + b.total, pass: a.pass + b.pass, fail: a.fail + b.fail, skip: a.skip + b.skip, blocked: (a.blocked ?? 0) + (b.blocked ?? 0) });
+/** A table's share of a suite folder: the whole folder, or (an Allure sub-suite, a table with scenarios) the tests of
+ *  its own stories; null when the folder has none of them (its code is not in the suite yet). */
+export function folderShare(f: AtFolder, stories: string[]): { tally: Tally; stories?: string[] } | null {
+  if (!f.stories || !stories.length) return { tally: f };
+  const mine = stories.filter(s => f.stories![s]);
+  if (!mine.length) return null;
+  return { tally: mine.reduce((a, s) => addTally(a, f.stories![s]), { total: 0, pass: 0, fail: 0, skip: 0, blocked: 0 } as Tally), ...(Object.keys(f.stories).some(s => !stories.includes(s)) ? { stories: mine } : {}) };
+}
+
 /** Where the table's AT runs; null removes it (and keeps it from being linked by itself). */
 export function setAtSource(feature: string, platform: string, src: Partial<AtSource> | null): AtSource | null {
   assertIds(feature, platform);
   if (!existsSync(tableDir(feature, platform))) throw new Error(`No ${platform} table for ${feature}`);
   const all = readAtSources(feature);
-  if (!src) { if (convertedTestsFolder(feature, platform)) all[platform] = { auto: false }; else delete all[platform]; }
+  if (!src) { if (convertedLink(feature, platform)) all[platform] = { auto: false }; else delete all[platform]; }
   else {
     // the table's tests as one folder of the product's suite (product.json › at): no job of its own
     if (src.folder) {
       if (!/^[\w.-]+$/.test(src.folder)) throw new Error('A suite folder is a name like ai_video_upscaler');
-      all[platform] = { suite: src.suite ?? 'core', folder: src.folder, ...(src.ebugs ?? all[platform]?.ebugs ? { ebugs: (src.ebugs ?? all[platform]!.ebugs)!.trim() } : {}) };
+      // the suite: the one named, else the product's suite whose last reading has the folder, else the core suite
+      const product = feature.split('/')[0], suite = src.suite ?? readSuites(product, platform).find(x => load()[suiteKey(product, platform, x.id)]?.result?.folders?.[src.folder!])?.id ?? 'core';
+      all[platform] = { suite, folder: src.folder, ...(src.ebugs ?? all[platform]?.ebugs ? { ebugs: (src.ebugs ?? all[platform]!.ebugs)!.trim() } : {}) };
       writeJson(fileOf(feature), all); return all[platform];
     }
     const was = all[platform], jenkins = src.jenkins ? cleanUrl(src.jenkins) : was?.jenkins;
@@ -171,6 +225,63 @@ async function reportPortal(src: AtSource, build: any, consoleText: () => Promis
   return { total, pass, fail, skip, blocked: Math.max(0, total - pass - fail - skip), report: `${url}/ui/#${project}/launches/all/${launch.id}`, launch: { url, project, id: n(launch.id), name: String(launch.name ?? '') + (launch.number ? ` #${launch.number}` : '') }, folders };
 }
 
+// ---- an Allure report on Jenkins (<build>/allure/)
+type Leaf = { uid: string; name: string; status: string; ms: number };
+type AllureTree = { suites: { name: string; uid: string; leaves: Leaf[]; folders: { name: string; uid: string; leaves: Leaf[] }[] }[]; story: Map<string, string> };
+const trees = new Map<string, { at: number; tree: Promise<AllureTree> }>();
+const leafTally = (l: Leaf[]): Required<Tally> => { const c = (...s: string[]) => l.filter(x => s.includes(x.status)).length; const pass = c('passed'), fail = c('failed'), skip = c('skipped'); return { total: l.length, pass, fail, skip, blocked: l.length - pass - fail - skip }; };
+/** The report's tests by suite and sub-suite, and each test's story. One read serves every line of the build (kept a minute). */
+function allureTree(report: string): Promise<AllureTree> {
+  const was = trees.get(report); if (was && Date.now() - was.at < 60_000) return was.tree;
+  const leaves = (x: any): Leaf[] => Array.isArray(x?.children) ? x.children.flatMap(leaves) : x?.uid ? [{ uid: String(x.uid), name: String(x.name ?? ''), status: String(x.status ?? ''), ms: n(x.time?.duration) }] : [];
+  const tree = (async () => {
+    const [su, be] = await Promise.all([get(`${report}data/suites.json`, 'jenkins'), get(`${report}data/behaviors.json`, 'jenkins').catch(() => null)]);
+    const story = new Map<string, string>();
+    // behaviours: (epic ›) feature › story › test; a test straight under a feature has no story
+    const walk = (x: any, depth: number) => { for (const k of x?.children ?? []) { if (Array.isArray(k?.children)) walk(k, depth + 1); else if (k?.uid && depth >= 2) story.set(String(k.uid), String(x.name ?? '')); } };
+    walk(be, 0);
+    const suites = (su?.children ?? []).filter((x: any) => Array.isArray(x?.children)).map((x: any) => ({ name: String(x.name ?? ''), uid: String(x.uid ?? ''), leaves: leaves(x),
+      folders: x.children.filter((k: any) => Array.isArray(k?.children)).map((k: any) => ({ name: String(k.name ?? ''), uid: String(k.uid ?? ''), leaves: leaves(k) })) }));
+    return { suites, story };
+  })();
+  trees.set(report, { at: Date.now(), tree }); tree.catch(() => trees.delete(report));
+  return tree;
+}
+/** The folders of an Allure report (or of one suite of it): one per sub-suite, each with its tests per story. */
+async function allureFolders(report: string, suite?: string): Promise<{ tally?: Required<Tally>; uid?: string; folders: Record<string, AtFolder> } | null> {
+  const t = await allureTree(report), list = suite ? t.suites.filter(x => x.name === suite) : t.suites;
+  if (suite && !list.length) throw new Error(`The Allure report has no suite "${suite}" (suites: ${t.suites.map(x => x.name).join(', ')})`);
+  const folders: Record<string, AtFolder> = {};
+  for (const s of list) for (const f of s.folders) {
+    const by = new Map<string, Leaf[]>(); for (const l of f.leaves) { const k = t.story.get(l.uid) ?? ''; by.set(k, [...(by.get(k) ?? []), l]); }
+    folders[f.name] = { id: f.uid, ...leafTally(f.leaves), stories: Object.fromEntries([...by].map(([k, l]) => [k, leafTally(l)])) };
+  }
+  return { ...(suite ? { tally: leafTally(list.flatMap(x => x.leaves)), uid: list[0].uid } : {}), folders };
+}
+const ALLURE_STAT = (x: unknown): AtTest['s'] => x === 'passed' ? 'P' : x === 'failed' ? 'F' : x === 'skipped' ? 'S' : 'B';
+const MAX_CASES = 600;
+/** The tests of one sub-suite of an Allure report (of the stories named, when given), each read from its own file
+ *  (data/test-cases/<uid>.json): class and method, message, and the report's history of it, newest first. */
+export async function readAllureTests(r: AtResult, folder: string, stories: string[] | undefined): Promise<AtTests> {
+  const report = r.allure!.url, t = await allureTree(report);
+  const f = t.suites.filter(x => !r.allure!.suite || x.name === r.allure!.suite).flatMap(x => x.folders).find(x => x.name === folder);
+  if (!f) throw new Error(`No sub-suite "${folder}" in the Allure report`);
+  const leaves = f.leaves.filter(l => !stories || stories.includes(t.story.get(l.uid) ?? ''));
+  const items: AtTest[] = leaves.map(l => ({ c: '', n: l.name, d: l.name.replace(/\s*\[UUID:[^\]]*\]\s*$/, ''), ...(t.story.get(l.uid) ? { st: t.story.get(l.uid) } : {}), s: ALLURE_STAT(l.status), id: l.uid, path: f.uid, ...(l.ms ? { ms: l.ms } : {}) }));
+  const some = items.slice(0, MAX_CASES);
+  for (let k = 0; k < some.length; k += 8) await Promise.all(some.slice(k, k + 8).map(async x => {
+    const c = await get(`${report}data/test-cases/${encodeURIComponent(String(x.id))}.json`, 'jenkins').catch(() => null); if (!c) return;
+    const m = /^(?:.*\.)?([^.#]+)#(.+)$/.exec(String(c.fullName ?? '')); if (m) { x.c = m[1]; x.n = m[2]; }
+    const h = (c.extra?.history?.items ?? []).slice(0, 9).map((i: any) => ALLURE_STAT(i?.status)).join(''); if (h) x.h = h;
+    if (x.s === 'F' || x.s === 'B') {
+      const msg = String(c.statusMessage ?? '').split('\n').map(v => v.trimEnd()).filter(v => v.trim() && !/^assert (?:False|None)$/.test(v.trim())).join('\n').trim();
+      if (msg) x.msg = msg.slice(0, 600);
+      const bugs = [...new Set(`${c.statusMessage ?? ''}\n${c.statusTrace ?? ''}`.match(BUG_CODE) ?? [])]; if (bugs.length) x.bugs = bugs;
+    }
+  }));
+  return { launch: r.build, scope: `${folder}${stories ? `|${stories.join('|')}` : ''}`, at: Date.now(), items, ...(items.length > MAX_CASES ? { logs_capped: true } : {}) };
+}
+
 const STAT = (x: unknown): AtTest['s'] => x === 'PASSED' ? 'P' : x === 'FAILED' ? 'F' : x === 'SKIPPED' ? 'S' : 'B';
 const when = (v: unknown) => typeof v === 'number' ? v : Date.parse(String(v ?? ''));
 // an eBug code as the team writes them (DRA262611P0115)
@@ -208,11 +319,20 @@ export async function readTests(launch: NonNullable<AtResult['launch']>, folderI
   return { launch: launch.id, scope, at: Date.now(), items, ...(fails.length > MAX_LOGS ? { logs_capped: true } : {}) };
 }
 /** The tests of an entry's result, read again only when the launch or the folder changed. */
-async function withTests(e: Entry, folderId: number | null) {
-  const r = e.result, scope = r?.folder ?? '';
+async function withTests(e: Entry, folderId: number | string | null) {
+  const r = e.result;
+  // an Allure sub-suite (a table's folder): from the build's report, read again only for another build or other stories
+  if (r?.allure && r.folder) {
+    const scope = `${r.folder}${r.stories ? `|${r.stories.join('|')}` : ''}`;
+    if (e.tests?.launch === r.build && e.tests.scope === scope && !e.tests_error) return;
+    try { e.tests = await readAllureTests(r, r.folder, r.stories); delete e.tests_error; }
+    catch (err: any) { e.tests_error = String(err?.message ?? err).slice(0, 200); }
+    return;
+  }
+  const scope = r?.folder ?? '';
   if (!r?.launch || r.kind !== 'reportportal' && !r.folder) { delete e.tests; delete e.tests_error; return; }
   if (e.tests?.launch === r.launch.id && e.tests.scope === scope && !e.tests_error) return;
-  try { e.tests = await readTests(r.launch, folderId, scope); delete e.tests_error; }
+  try { e.tests = await readTests(r.launch, typeof folderId === 'number' ? folderId : null, scope); delete e.tests_error; }
   catch (err: any) { e.tests_error = String(err?.message ?? err).slice(0, 200); }
 }
 
@@ -233,9 +353,9 @@ export function pytestTally(text: string): { total: number; pass: number; fail: 
   }
   return best;
 }
-// the app version a build tested, from its parameters ("16.9.0.2611251"); a daily build names only its number
+// the app version a build tested, from its parameters ("16.9.0.2611251", "20.19.5.v202612081552"); a daily build names only its number
 const versionOf = (build: any) => {
-  for (const a of build.actions ?? []) for (const p of a?.parameters ?? []) { const m = String(p?.value ?? '').match(/\b(\d+\.\d+\.\d+)\.\d{5,}\b/); if (m) return m[1]; }
+  for (const a of build.actions ?? []) for (const p of a?.parameters ?? []) { const m = String(p?.value ?? '').match(/\b(\d+\.\d+\.\d+)\.v?\d{5,}\b/); if (m) return m[1]; }
   return undefined;
 };
 
@@ -263,11 +383,19 @@ export async function readJenkins(src: AtSource): Promise<AtResult> {
   const viaRp = <T extends AtResult>(r: T): T => rpWarn && rpCfg ? { ...r, warn: `ReportPortal not read (${rpWarn}); figures from the console`, report: `${rpCfg.url}/ui/#${rpCfg.project}/launches/all`, report_kind: 'reportportal' } : r;
   const consoleText = () => text ??= get(`${url}consoleText`, 'jenkins', 'text').catch(() => '');
   const hasAllure = (build.actions ?? []).some((a: any) => a?.urlName === 'allure' || /allure/i.test(a?._class ?? ''));
-  const order = src.source ? [src.source] : [...(hasAllure ? ['allure'] : []), 'reportportal', 'junit', 'pytest'] as const;
+  // Allure is asked for even when the build does not announce it (a pipeline that publishes the report itself lists
+  // no Allure action): a build without the report answers 404 and the next source counts
+  const order = src.source ? [src.source] : ['allure', 'reportportal', 'junit', 'pytest'] as const;
   for (const kind of order) {
     if (kind === 'allure') {
-      const s = (await get(`${url}allure/widgets/summary.json`, 'jenkins'))?.statistic ?? {};
-      return { ...base, kind, total: n(s.total), pass: n(s.passed), fail: n(s.failed), blocked: n(s.broken) + n(s.unknown), skip: n(s.skipped), report: `${url}allure/` };
+      const sum = await get(`${url}allure/widgets/summary.json`, 'jenkins').catch((e: any) => !src.source && !hasAllure && e.status === 404 ? null : Promise.reject(e));
+      if (!sum) continue;
+      const s = sum.statistic ?? {}, report = `${url}allure/`;
+      const whole = { total: n(s.total), pass: n(s.passed), fail: n(s.failed), blocked: n(s.broken) + n(s.unknown), skip: n(s.skipped) };
+      // its sub-suites as folders; one Allure suite of the report (a suite line of its own) counts only its tests
+      const parts = await allureFolders(report, src.allure_suite).catch((e: any) => { if (src.allure_suite) throw e; return null; });
+      return { ...base, kind, ...(parts?.tally ?? whole), report: parts?.uid ? `${report}#suites/${parts.uid}` : report, allure: { url: report, ...(src.allure_suite ? { suite: src.allure_suite, uid: parts?.uid } : {}) },
+        ...(parts && Object.keys(parts.folders).length ? { folders: parts.folders } : {}) };
     }
     if (kind === 'reportportal') {
       // configured but not readable (no token on this computer): the next source counts, the report still links the
@@ -316,11 +444,13 @@ export async function readAtBugs(feature: string, platform: string, words: strin
 /** A converted table with no link: link it to the suite folder named exactly as its AT code's tests folder, when the
  *  suite's latest launch has that folder (user, 2026-12-04). Writes at.json as 「Link AT results」 would. */
 async function autoLink(feature: string, platform: string): Promise<AtSource | null> {
-  const folder = convertedTestsFolder(feature, platform); if (!folder) return null;
-  const product = feature.split('/')[0], suite = readSuites(product, platform).find(x => x.id === 'core'); if (!suite) return null;
+  const link = convertedLink(feature, platform); if (!link) return null;
+  const folder = link.folder, product = feature.split('/')[0], suite = readSuites(product, platform).find(x => x.id === link.suite); if (!suite) return null;
   const sk = suiteKey(product, platform, suite.id), was = load()[sk];
   if (!was?.result || Date.now() - was.at > 300_000) await readSuite(product, platform, suite, []);
-  if (!load()[sk]?.result?.folders?.[folder]) return null;
+  // the folder is in the latest build, and (a sub-suite shared with other tests) so is one of the table's scenarios
+  const f = load()[sk]?.result?.folders?.[folder];
+  if (!f || !folderShare(f, tableStories(feature, platform))) return null;
   return setAtSource(feature, platform, { folder, suite: suite.id });
 }
 
@@ -340,11 +470,15 @@ export async function refreshAt(tables: [string, string][]): Promise<{ asked: nu
         const want = src.suite ?? 'core', product = feature.split('/')[0], suite = readSuites(product, platform).find(x => x.id === want);
         const sk = suiteKey(product, platform, suite?.id ?? ''), was = load()[sk];
         if (suite && (!was?.result || Date.now() - was.at > 300_000)) await readSuite(product, platform, suite, []);
-        const r = load()[sk]?.result, folder = src.folder, f = r?.folders?.[folder];
+        const r = load()[sk]?.result, folder = src.folder, f = r?.folders?.[folder], share = f ? folderShare(f, tableStories(feature, platform)) : null;
         if (!suite) { e.error = `No suite "${want}" in ${product}/product.json › at.${platform}`; delete e.result; }
         else if (!r) { e.error = load()[sk]?.error ?? 'The suite was not read'; delete e.result; }
-        else if (!f) { e.error = r.folders ? `No folder "${folder}" in ${r.launch?.name ?? 'the launch'} (folders: ${Object.keys(r.folders).join(', ')})` : 'The suite\'s results have no folders (ReportPortal not read)'; delete e.result; }
-        else { e.result = { ...r, folders: undefined, folder, total: f.total, pass: f.pass, fail: f.fail, skip: f.skip, blocked: Math.max(0, f.total - f.pass - f.fail - f.skip), report: `${r.launch!.url}/ui/#${r.launch!.project}/launches/all/${r.launch!.id}/${f.id}`, note: undefined, warn: undefined }; delete e.error; read++; await withTests(e, f.id); }
+        else if (!f) { e.error = r.folders ? `No folder "${folder}" in ${r.launch?.name ?? 'the launch'} (folders: ${Object.keys(r.folders).join(', ')})` : `The suite's results have no folders: ${r.warn?.replace(/; figures from the console$/, '') ?? 'ReportPortal not read'}`; delete e.result; }
+        else if (!share) { e.error = `None of the table's scenarios is in ${folder} of Jenkins #${r.build} yet (its stories: ${Object.keys(f.stories ?? {}).filter(Boolean).join(', ') || 'none'})`; delete e.result; }
+        else { const c = share.tally;
+          e.result = { ...r, folders: undefined, folder, stories: share.stories, total: c.total, pass: c.pass, fail: c.fail, skip: c.skip, blocked: Math.max(0, c.total - c.pass - c.fail - c.skip),
+            report: r.launch ? `${r.launch.url}/ui/#${r.launch.project}/launches/all/${r.launch.id}/${f.id}` : r.allure ? `${r.allure.url}#suites/${f.id}` : r.report, note: undefined, warn: undefined };
+          delete e.error; read++; await withTests(e, f.id); }
         if (e.error) errors.push(`${feature} ${platform}: ${e.error}`);
       } else if (src?.jenkins) {
         try { e.result = await readJenkins(src); delete e.error; read++; await withTests(e, null); }
@@ -369,29 +503,39 @@ export async function refreshAt(tables: [string, string][]): Promise<{ asked: nu
 // The job's latest build gives the figures and the report. Only the SFT results are shown (user, 2026-12-03): BFT and
 // other jobs of the suite are not listed.
 export type AtSuite = AtSource & { id: string; name: string; jenkins: string };
+/** The product's suites on a platform. A job that reports several Allure suites (its entry's `suites`, each with an
+ *  `allure_suite`) is one suite per Allure suite, under that sub-entry's id; else the entry itself. */
 export function readSuites(product: string, platform: string): AtSuite[] {
-  try { const v = JSON.parse(readFileSync(join(LIBRARY, product, 'product.json'), 'utf8'))?.at?.[platform]; return Array.isArray(v) ? v.filter((x: any) => x?.id && x?.jenkins) : []; } catch { return []; }
+  try {
+    const v = JSON.parse(readFileSync(join(LIBRARY, product, 'product.json'), 'utf8'))?.at?.[platform];
+    return (Array.isArray(v) ? v.filter((x: any) => x?.id && x?.jenkins) : []).flatMap((x: any): AtSuite[] => {
+      const parts = (Array.isArray(x.suites) ? x.suites : []).filter((su: any) => su?.id && su?.allure_suite);
+      return parts.length ? parts.map((su: any) => ({ id: String(su.id), name: String(su.name ?? su.allure_suite), jenkins: x.jenkins, source: 'allure' as const, allure_suite: String(su.allure_suite), ...(su.ebugs ?? x.ebugs ? { ebugs: su.ebugs ?? x.ebugs } : {}) })) : [x];
+    });
+  } catch { return []; }
 }
 const suiteKey = (product: string, platform: string, id: string, label = '') => `suite|${product}|${platform}|${id}${label ? `|${label}` : ''}`;
 /** A suite as the Dashboard shows it: its latest build (this computer's last reading). */
 export function suiteOf(product: string, platform: string, s: AtSuite) {
   const r: Entry | undefined = load()[suiteKey(product, platform, s.id)];
   const bugs = atBugFigures(r?.bugs, r?.result);
-  return { id: s.id, name: s.name, platform, job: s.jenkins, result: r?.result ?? null, error: r?.error ?? null, read: r?.at ?? 0, bugs };
+  return { id: s.id, name: s.name, platform, job: s.jenkins, ...(s.allure_suite ? { part: s.allure_suite } : {}), result: r?.result ?? null, error: r?.error ?? null, read: r?.at ?? 0, bugs };
 }
 /** Read the product's suites on this platform now (one refresh at a time with the tables'). */
 export async function refreshSuites(product: string, platform: string): Promise<{ asked: number; read: number; errors: string[] }> {
   while (busy) await busy.catch(() => {});
   let read = 0, asked = 0; const errors: string[] = [];
+  // several Allure suites of one job share the job's [AT] eBugs: counted on the first of them only
+  const jobs = new Set<string>();
   const run = (async () => { for (const s of readSuites(product, platform)) {
-    const r = await readSuite(product, platform, s, errors); asked += r.asked; read += r.read;
+    const r = await readSuite(product, platform, s, errors, !jobs.has(s.jenkins)); jobs.add(s.jenkins); asked += r.asked; read += r.read;
   } })();
   busy = run;
   try { await run; } finally { busy = null; save(); }
   return { asked, read, errors };
 }
 /** One suite: its job (with its ReportPortal folders) and its [AT] eBugs. */
-async function readSuite(product: string, platform: string, s: AtSuite, errors: string[]): Promise<{ asked: number; read: number }> {
+async function readSuite(product: string, platform: string, s: AtSuite, errors: string[], bugs: boolean | null = null): Promise<{ asked: number; read: number }> {
   let read = 0, asked = 0;
   const one = async (k: string, src: AtSource, name: string) => {
     asked++; const e: Entry = { ...load()[k], at: Date.now() };
@@ -402,7 +546,9 @@ async function readSuite(product: string, platform: string, s: AtSuite, errors: 
   {
     await one(suiteKey(product, platform, s.id), s, s.name);
     // its [AT] eBugs: every [AT] ticket of the product on this platform (or those holding the suite's `ebugs` words)
-    if (eclToken()) { const e = load()[suiteKey(product, platform, s.id)]!;
+    // bugs null: a read for a table's folder, the suite's eBugs left as they were
+    if (bugs === false) { const e = load()[suiteKey(product, platform, s.id)]!; delete e.bugs; delete e.bugs_at; delete e.bugs_error; }
+    else if (bugs !== null && eclToken()) { const e = load()[suiteKey(product, platform, s.id)]!;
       try { e.bugs = await readAtBugs(`${product}/_`, platform, s.ebugs ?? ''); e.bugs_at = Date.now(); delete e.bugs_error; } catch (err: any) { e.bugs_error = String(err?.message ?? err).slice(0, 200); } }
   }
   save();

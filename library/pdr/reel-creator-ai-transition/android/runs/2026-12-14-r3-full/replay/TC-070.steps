@@ -1,0 +1,12 @@
+# Replay of TC-070: the commands that passed it in 2026-12-11-r2-full, played back with `do` (run.md step 3, *Replay*).
+# Each press is checked against the element it hit then (--on), each wait against the same text. It stops at the
+# first step that does not find it: run the case by hand from there. When it ends with ✓, judge the Expected Result
+# from its 2 screenshot(s) (`look TC-070-replay-1 TC-070-replay-2`) and record the result.
+case TC-070
+id btnHome
+shot TC-070-replay-1
+?tapif Close
+lbl Reel Creator
+id iv_history
+id btnBack
+shot TC-070-replay-2

@@ -40,7 +40,25 @@ or confirmation), per-entry unread state, multi-open accordions, refresh frequen
 
 ## KP-229 Grouped PowerDirector pushes open only on their own row
 - kind: quirk · platform: android · use: run · tags: notification, push, shade, automation
-- source: Reel Creator Opus Android run 2026-12-10-r3-full R3-d TC-074, TC-076, TC-081, TC-083 (SM-A5560; inbox I-164); Reel Creator AI Transition Android run 2026-12-11-r2-full TC-074 · verified: 17.0.0 build 2612101 (2026-12-11)
+- source: Reel Creator Opus Android run 2026-12-10-r3-full R3-d TC-074, TC-076, TC-081, TC-083 (SM-A5560; inbox I-164); Reel Creator AI Transition Android run 2026-12-11-r2-full TC-074; Reel Creator AI Transition Android run 2026-12-15-r5-full TC-071; Reel Creator Opus Android run 2026-12-15-r4-full · verified: 17.0.0 build 2612101 (2026-12-15)
 
 With several PowerDirector completion pushes in the shade they are grouped (a count shows); a tap on the group's text
 only expands the group. Tap the wanted notification's own row (find it by its time) to open its result.
+
+## KP-252 The app asks for notification permission at launch
+- kind: howto · platform: android · use: run · tags: notification, permission, launch, adb
+- source: TR261211-0046 verify S1, A53, Android 15 (inbox I-199; parked for AI Mini Drama) · verified: 17.0.0 build 2612111 (2026-12-14)
+
+When POST_NOTIFICATIONS is neither granted nor asked, the app shows the system 「Allow PowerDirector to send you
+notifications?」 at launch; system Back does not dismiss it. To reach a feature's own notification pre-prompt, answer
+「Don't allow」 at launch, then `adb shell pm clear-permission-flags <pkg> android.permission.POST_NOTIFICATIONS user-set
+user-fixed` (no relaunch): the next request shows the system dialog again.
+
+## KP-264 Stage marketing pushes can catch a tap on the top bar
+- kind: quirk · platform: android · use: run · tags: notification, push, banner, deep-link, vip, automation
+- source: Reel Creator AI Transition Android run 2026-12-14-r3-full O-8, settled from the R3-c logcat (inbox I-225); Reel Creator AI Transition Android run 2026-12-16-r8-full O-9; AIGC Watermark Android run 2026-12-18-r7-full O-23; AIGC Watermark Android run 2026-12-21-r8-full O-5 (a push caught the editor's Export tap, TC-086) · verified: 17.0.0 build 2612161 (2026-12-21)
+
+Stage sends marketing pushes during runs (2026-12-14 12:20: 「Check out new VIP exclusive content just for you!👉」,
+`pdr://click_vip_room`). A tap on the top bar (‹ at top-left) while the heads-up banner shows opens the deep link: VIP
+Benefits and a Launcher stacked over the current page, where system Back does nothing. Not an app defect: check for a
+banner before tapping the top bar (logcat FCM line, KP-114).

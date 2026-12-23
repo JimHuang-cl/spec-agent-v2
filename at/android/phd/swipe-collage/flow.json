@@ -1,0 +1,2461 @@
+{
+  "feature": "swipe_collage",
+  "title": "Swipe Collage",
+  "scenario": {
+    "id": "06_03",
+    "suite": "sft",
+    "sibling": "test_aPHD_SFT_Scenario_06_03.py"
+  },
+  "classes": [
+    {
+      "title": "Swipe Collage from Collage",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\"",
+          "expect": "Enter Collage room",
+          "title": "Enter Collage Room"
+        },
+        {
+          "action": "Check the banner title",
+          "expect": "Show \"Try Swipe Collage!\"",
+          "cases": [
+            "TC-001"
+          ],
+          "title": "Banner Title"
+        },
+        {
+          "action": "Check the banner description",
+          "expect": "Show \"Create the perfect year-end recap post.\"",
+          "cases": [
+            "TC-001"
+          ],
+          "title": "Banner Description"
+        },
+        {
+          "action": "Check the banner position",
+          "expect": "Between the layout tabs and the first category",
+          "cases": [
+            "TC-001"
+          ],
+          "title": "Banner Position"
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Title is \"Swipe Collage\"",
+          "cases": [
+            "TC-003"
+          ],
+          "title": "Template Page Title"
+        },
+        {
+          "action": "Check the category tabs",
+          "expect": "Show \"Year-end Recap\" and \"Minimalist Aesthetic\"",
+          "cases": [
+            "TC-003"
+          ],
+          "title": "Category Tabs"
+        },
+        {
+          "action": "Tap the \"3 photos · 1 page\" template",
+          "expect": "Enter Template Preview",
+          "cases": [
+            "TC-020"
+          ],
+          "title": "Open Template Preview"
+        },
+        {
+          "action": "Check the previewed template",
+          "expect": "Show \"3 photos · 1 page\"",
+          "cases": [
+            "TC-020"
+          ],
+          "title": "Previewed Template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "cases": [
+            "TC-024"
+          ],
+          "title": "Use Template"
+        },
+        {
+          "action": "Tap \"+\" in an empty frame",
+          "expect": "Enter photo picker",
+          "cases": [
+            "TC-024",
+            "TC-040"
+          ],
+          "title": "Open Photo Picker"
+        },
+        {
+          "action": "Check \"Photo\" and \"Stock\" tabs",
+          "expect": "Tabs are not shown",
+          "cases": [
+            "TC-040"
+          ],
+          "title": "No Photo Stock Tabs"
+        },
+        {
+          "action": "Check the tray",
+          "expect": "Show \"Select 1 to 3 photos to continue.\"",
+          "cases": [
+            "TC-040"
+          ],
+          "title": "Tray Text"
+        },
+        {
+          "action": "Check the tray count",
+          "expect": "Show \"(0/3)\"",
+          "cases": [
+            "TC-040"
+          ],
+          "title": "Tray Count"
+        },
+        {
+          "action": "Check the albums",
+          "expect": "Show \"Recents\" and \"Favorites\"",
+          "cases": [
+            "TC-040"
+          ],
+          "title": "Albums Recents Favorites"
+        },
+        {
+          "action": "Check the other albums",
+          "expect": "Show \"Sample Photos\" and \"Instagram\"",
+          "cases": [
+            "TC-040"
+          ],
+          "title": "Albums Sample Instagram"
+        },
+        {
+          "action": "Select 3 photos",
+          "expect": "Tray count is \"(3/3)\"",
+          "title": "Select Photos"
+        },
+        {
+          "action": "Tap a 4th photo",
+          "expect": "Tray count stays \"(3/3)\"",
+          "cases": [
+            "TC-042"
+          ],
+          "title": "Select Over Limit"
+        },
+        {
+          "action": "Tap \"x\" of the 3rd photo in the tray",
+          "expect": "Tray count is \"(2/3)\"",
+          "cases": [
+            "TC-043"
+          ],
+          "title": "Remove Tray Photo"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Return to Canvas",
+          "cases": [
+            "TC-043"
+          ],
+          "title": "Apply Photos"
+        },
+        {
+          "action": "Tap \"+\" in the last empty frame",
+          "expect": "Tray count is \"(0/1)\"",
+          "cases": [
+            "TC-043"
+          ],
+          "title": "One Empty Frame Left"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage Canvas view",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"20 photos · 6 pages\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Check the top left",
+          "expect": "Show \"<\" button",
+          "cases": [
+            "TC-026"
+          ],
+          "title": "Back Button"
+        },
+        {
+          "action": "Check the rest of the top bar",
+          "expect": "No other control is shown",
+          "cases": [
+            "TC-026"
+          ],
+          "title": "No Other Top Controls"
+        },
+        {
+          "action": "Check the left of the tool bar",
+          "expect": "Show \"Background\" and \"Layers\"",
+          "cases": [
+            "TC-026"
+          ],
+          "title": "Tool Bar Left"
+        },
+        {
+          "action": "Check the right of the tool bar",
+          "expect": "Show \"Ratio\" and \"Pages\"",
+          "cases": [
+            "TC-026"
+          ],
+          "title": "Tool Bar Right"
+        },
+        {
+          "action": "Check the \"+\" button",
+          "expect": "\"+\" is in the middle of the tool bar",
+          "cases": [
+            "TC-026"
+          ],
+          "title": "Add Layer Button"
+        },
+        {
+          "action": "Check the bottom row",
+          "expect": "Show \"x\", undo, redo and \"v\" in this order",
+          "cases": [
+            "TC-026"
+          ],
+          "title": "Bottom Row"
+        },
+        {
+          "action": "Pinch out on the canvas",
+          "expect": "View zooms in",
+          "cases": [
+            "TC-027"
+          ],
+          "title": "Zoom In"
+        },
+        {
+          "action": "Pinch in on the canvas",
+          "expect": "View zooms out",
+          "cases": [
+            "TC-027"
+          ],
+          "title": "Zoom Out"
+        },
+        {
+          "action": "Swipe left on the canvas",
+          "expect": "View scrolls to the next pages",
+          "cases": [
+            "TC-027"
+          ],
+          "title": "Scroll Left"
+        },
+        {
+          "action": "Swipe right on the canvas",
+          "expect": "View scrolls back",
+          "cases": [
+            "TC-027"
+          ],
+          "title": "Scroll Right"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage Canvas editing",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"3 photos · 1 page\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Tap \"+\" in an empty frame",
+          "expect": "Enter photo picker",
+          "title": "Open Photo Picker"
+        },
+        {
+          "action": "Select 3 photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Image tool bar shows",
+          "title": "Fill Frames"
+        },
+        {
+          "action": "Check the image tool bar",
+          "expect": "Show \"Replace\", \"Horizontal Flip\" and \"Vertical Flip\"",
+          "cases": [
+            "TC-056"
+          ],
+          "title": "Image Tools Start"
+        },
+        {
+          "action": "Check the next image tools",
+          "expect": "Show \"Adjustments\", \"Filter\" and \"Removal\"",
+          "cases": [
+            "TC-056"
+          ],
+          "title": "Image Tools Middle"
+        },
+        {
+          "action": "Scroll the image tool bar to its end",
+          "expect": "Show \"AI Enhance\", \"Lock\" and \"Delete\"",
+          "cases": [
+            "TC-056"
+          ],
+          "title": "Image Tools End"
+        },
+        {
+          "action": "Drag the photo inside its frame",
+          "expect": "Photo moves inside its frame",
+          "cases": [
+            "TC-030"
+          ],
+          "title": "Move Photo"
+        },
+        {
+          "action": "Check the photo after leaving the focus",
+          "expect": "Photo stays where it was left",
+          "cases": [
+            "TC-030"
+          ],
+          "title": "Moved Photo Stays"
+        },
+        {
+          "action": "Tap a filled frame",
+          "expect": "Show \"Frame Selected\"",
+          "cases": [
+            "TC-048"
+          ],
+          "title": "Select Frame"
+        },
+        {
+          "action": "Check the floating icons",
+          "expect": "3 icons show, \"Lock\" is the last",
+          "cases": [
+            "TC-048"
+          ],
+          "title": "Floating Icons"
+        },
+        {
+          "action": "Check the frame tool bar",
+          "expect": "Show \"Duplicate\", \"Opacity\" and \"Shadow\"",
+          "cases": [
+            "TC-048"
+          ],
+          "title": "Frame Tools Start"
+        },
+        {
+          "action": "Check the flip tools",
+          "expect": "Show \"Horizontal Flip\" and \"Vertical Flip\"",
+          "cases": [
+            "TC-048"
+          ],
+          "title": "Frame Flip Tools"
+        },
+        {
+          "action": "Scroll the frame tool bar to its end",
+          "expect": "Show \"Lock\" and \"Delete\"",
+          "cases": [
+            "TC-048"
+          ],
+          "title": "Frame Tools End"
+        },
+        {
+          "action": "Tap the frame again",
+          "expect": "Show \"Image Selected\"",
+          "cases": [
+            "TC-049"
+          ],
+          "title": "Switch to Image Focus"
+        },
+        {
+          "action": "Tap the frame once more",
+          "expect": "Frame tool bar shows again",
+          "cases": [
+            "TC-049"
+          ],
+          "title": "Return to Frame Focus"
+        },
+        {
+          "action": "Tap the photo to focus it"
+        },
+        {
+          "action": "Tap \"Replace\"",
+          "expect": "Enter photo picker",
+          "cases": [
+            "TC-057"
+          ],
+          "title": "Replace Photo"
+        },
+        {
+          "action": "Select another photo"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Chosen photo replaces the image in the frame",
+          "cases": [
+            "TC-057"
+          ],
+          "title": "Replaced Photo"
+        },
+        {
+          "action": "Tap the photo to focus it"
+        },
+        {
+          "action": "Tap \"Delete\"",
+          "expect": "Photo is removed",
+          "cases": [
+            "TC-060"
+          ],
+          "title": "Delete Photo"
+        },
+        {
+          "action": "Tap \"+\" in the emptied frame",
+          "expect": "Tray count is \"(0/1)\"",
+          "cases": [
+            "TC-060"
+          ],
+          "title": "Emptied Frame Stays"
+        },
+        {
+          "action": "Select a photo"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Frame is filled again",
+          "title": "Refill Frame"
+        },
+        {
+          "action": "Tap the frame to focus it"
+        },
+        {
+          "action": "Tap the floating \"Delete\" icon",
+          "expect": "Whole frame is removed",
+          "cases": [
+            "TC-051"
+          ],
+          "title": "Floating Delete"
+        },
+        {
+          "action": "Tap undo",
+          "expect": "Frame is back",
+          "title": "Undo Delete"
+        },
+        {
+          "action": "Tap the 3-photo frame to focus it"
+        },
+        {
+          "action": "Tap \"Replace\""
+        },
+        {
+          "action": "Tap the first 1-photo frame style",
+          "expect": "Frame sheet closes with the style applied",
+          "cases": [
+            "TC-075"
+          ],
+          "title": "Switch to Single Frame"
+        },
+        {
+          "action": "Check the frame",
+          "expect": "The 3-photo frame is replaced",
+          "cases": [
+            "TC-075"
+          ],
+          "title": "Single Frame Applied"
+        },
+        {
+          "action": "Tap undo",
+          "expect": "3-photo frame is back",
+          "title": "Undo Frame Style"
+        },
+        {
+          "action": "Move a photo in its frame",
+          "expect": "Photo moves",
+          "cases": [
+            "TC-031"
+          ],
+          "title": "Edit One Move"
+        },
+        {
+          "action": "Tap a frame"
+        },
+        {
+          "action": "Tap \"Horizontal Flip\"",
+          "expect": "Frame is flipped",
+          "cases": [
+            "TC-031"
+          ],
+          "title": "Edit Two Flip"
+        },
+        {
+          "action": "Tap \"Background\""
+        },
+        {
+          "action": "Tap a color swatch"
+        },
+        {
+          "action": "Tap the collapse button",
+          "expect": "Background changes",
+          "cases": [
+            "TC-031"
+          ],
+          "title": "Edit Three Background"
+        },
+        {
+          "action": "Tap \"+\""
+        },
+        {
+          "action": "Tap \"Sticker\""
+        },
+        {
+          "action": "Tap a sticker"
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "Sticker is added",
+          "cases": [
+            "TC-031"
+          ],
+          "title": "Edit Four Sticker"
+        },
+        {
+          "action": "Tap undo 4 times",
+          "expect": "Each tap undoes the last edit",
+          "cases": [
+            "TC-031"
+          ],
+          "title": "Undo in Reverse Order"
+        },
+        {
+          "action": "Tap redo 4 times",
+          "expect": "Each tap redoes the edit",
+          "cases": [
+            "TC-031"
+          ],
+          "title": "Redo in Order"
+        },
+        {
+          "action": "Press system Back",
+          "expect": "\"Discard changes?\" dialog pops up",
+          "cases": [
+            "TC-158"
+          ],
+          "title": "Back Shows Dialog"
+        },
+        {
+          "action": "Tap \"Keep\"",
+          "expect": "Dialog closes",
+          "cases": [
+            "TC-033"
+          ],
+          "title": "Keep"
+        },
+        {
+          "action": "Check the Canvas",
+          "expect": "Every edit is kept",
+          "cases": [
+            "TC-033"
+          ],
+          "title": "Edits Kept"
+        },
+        {
+          "action": "Tap \"x\"",
+          "expect": "\"Discard changes?\" dialog pops up",
+          "cases": [
+            "TC-032"
+          ],
+          "title": "Close Shows Dialog"
+        },
+        {
+          "action": "Check the dialog buttons",
+          "expect": "Show \"Keep\" and \"Discard\"",
+          "cases": [
+            "TC-032"
+          ],
+          "title": "Dialog Buttons"
+        },
+        {
+          "action": "Tap \"Discard\"",
+          "expect": "Return to Template Preview",
+          "cases": [
+            "TC-034"
+          ],
+          "title": "Discard"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Canvas shows the untouched template",
+          "cases": [
+            "TC-034"
+          ],
+          "title": "Untouched Template"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage frames and locks as a subscriber",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Turn on \"Set to subscriber\" in the debug settings",
+          "expect": "Mine shows \"Hello VIP!\"",
+          "title": "Set Subscriber"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"20 photos · 6 pages\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Tap \"+\" in a frame"
+        },
+        {
+          "action": "Select 5 photos"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Image tool bar shows",
+          "title": "Fill Frames"
+        },
+        {
+          "action": "Check \"Removal\" and \"AI Enhance\"",
+          "expect": "No \"PRO\" tag is shown",
+          "cases": [
+            "TC-056"
+          ],
+          "title": "No PRO Tag"
+        },
+        {
+          "action": "Long-press a photo and drag it over another frame",
+          "expect": "Show \"Long press & drag to swap\"",
+          "cases": [
+            "TC-069"
+          ],
+          "title": "Swap Hint"
+        },
+        {
+          "action": "Release the photo",
+          "expect": "The two photos swap frames",
+          "cases": [
+            "TC-069"
+          ],
+          "title": "Swap Photos"
+        },
+        {
+          "action": "Tap a 1-photo frame"
+        },
+        {
+          "action": "Tap \"Replace\"",
+          "expect": "Frame sheet opens",
+          "cases": [
+            "TC-073"
+          ],
+          "title": "Open Frame Sheet"
+        },
+        {
+          "action": "Check the thumbnails",
+          "expect": "Thumbnails are square",
+          "cases": [
+            "TC-073"
+          ],
+          "title": "Square Thumbnails"
+        },
+        {
+          "action": "Check the labels of the thumbnails",
+          "expect": "Show \"1 photo\" and \"3 photos\"",
+          "cases": [
+            "TC-073"
+          ],
+          "title": "Photo Count Labels"
+        },
+        {
+          "action": "Tap a \"3 photos\" frame",
+          "expect": "Frame becomes the 3-photo frame",
+          "cases": [
+            "TC-074"
+          ],
+          "title": "Switch to Triple Frame"
+        },
+        {
+          "action": "Close the Frame sheet",
+          "expect": "Return to Canvas",
+          "title": "Close Frame Sheet"
+        },
+        {
+          "action": "Tap the floating \"Lock\" icon",
+          "expect": "Show \"Frame locked\"",
+          "cases": [
+            "TC-079"
+          ],
+          "title": "Lock Frame"
+        },
+        {
+          "action": "Check the floating \"Delete\" icon",
+          "expect": "\"Delete\" is disabled",
+          "cases": [
+            "TC-079"
+          ],
+          "title": "Locked Frame Delete"
+        },
+        {
+          "action": "Check the floating \"Duplicate\" icon",
+          "expect": "\"Duplicate\" is enabled",
+          "cases": [
+            "TC-079"
+          ],
+          "title": "Locked Frame Duplicate"
+        },
+        {
+          "action": "Check the last floating icon",
+          "expect": "\"Unlock\" shows",
+          "cases": [
+            "TC-079"
+          ],
+          "title": "Locked Frame Unlock"
+        },
+        {
+          "action": "Drag the locked frame",
+          "expect": "Frame does not move",
+          "cases": [
+            "TC-080"
+          ],
+          "title": "Drag Locked Frame"
+        },
+        {
+          "action": "Tap the floating \"Unlock\" icon",
+          "expect": "\"Lock\" shows again",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Unlock Frame Floating"
+        },
+        {
+          "action": "Check \"Delete\" of the unlocked frame",
+          "expect": "\"Delete\" is enabled",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Unlocked Frame Delete"
+        },
+        {
+          "action": "Drag the unlocked frame",
+          "expect": "Frame moves",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Drag Unlocked Frame"
+        },
+        {
+          "action": "Lock the frame again"
+        },
+        {
+          "action": "Tap \"Unlock\" on the tool bar",
+          "expect": "\"Lock\" shows again",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Unlock Frame Tool Bar"
+        },
+        {
+          "action": "Tap a photo to focus it"
+        },
+        {
+          "action": "Tap \"Lock\" on the image tool bar",
+          "expect": "Show \"Image locked\"",
+          "cases": [
+            "TC-085"
+          ],
+          "title": "Lock Image"
+        },
+        {
+          "action": "Check the floating \"Delete\" icon of the photo",
+          "expect": "\"Delete\" is disabled",
+          "cases": [
+            "TC-085"
+          ],
+          "title": "Locked Image Delete"
+        },
+        {
+          "action": "Check the floating \"Duplicate\" icon of the photo",
+          "expect": "\"Duplicate\" is enabled",
+          "cases": [
+            "TC-085"
+          ],
+          "title": "Locked Image Duplicate"
+        },
+        {
+          "action": "Check the last floating icon of the photo",
+          "expect": "\"Unlock\" shows",
+          "cases": [
+            "TC-085"
+          ],
+          "title": "Locked Image Unlock"
+        },
+        {
+          "action": "Drag the locked photo",
+          "expect": "Photo does not move",
+          "cases": [
+            "TC-086"
+          ],
+          "title": "Drag Locked Image"
+        },
+        {
+          "action": "Long-press the locked photo and drag it to another frame",
+          "expect": "Photos do not swap",
+          "cases": [
+            "TC-086"
+          ],
+          "title": "Swap Locked Image"
+        },
+        {
+          "action": "Tap the floating \"Unlock\" icon of the photo",
+          "expect": "\"Lock\" shows again",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Unlock Image Floating"
+        },
+        {
+          "action": "Drag the unlocked photo",
+          "expect": "Photo moves in its frame",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Drag Unlocked Image"
+        },
+        {
+          "action": "Lock the photo again"
+        },
+        {
+          "action": "Tap \"Unlock\" on the image tool bar",
+          "expect": "\"Lock\" shows again",
+          "cases": [
+            "TC-089"
+          ],
+          "title": "Unlock Image Tool Bar"
+        },
+        {
+          "action": "Tap \"Removal\"",
+          "expect": "Object Removal room opens with \"Generate\"",
+          "cases": [
+            "TC-064"
+          ],
+          "title": "Open Removal"
+        },
+        {
+          "action": "Check the IAP page",
+          "expect": "No IAP page shows",
+          "cases": [
+            "TC-064"
+          ],
+          "title": "No IAP at Removal"
+        },
+        {
+          "action": "Tap \"x\" of the Removal room",
+          "expect": "Return to Canvas",
+          "title": "Close Removal"
+        },
+        {
+          "action": "Tap \"AI Enhance\"",
+          "expect": "AI Enhance panel opens with \"Enhance\"",
+          "cases": [
+            "TC-065"
+          ],
+          "title": "Open AI Enhance"
+        },
+        {
+          "action": "Check the IAP page of AI Enhance",
+          "expect": "No IAP page shows",
+          "cases": [
+            "TC-065"
+          ],
+          "title": "No IAP at Enhance"
+        },
+        {
+          "action": "Tap \"Enhance\"",
+          "expect": "Processing starts",
+          "cases": [
+            "TC-065"
+          ],
+          "title": "Generate"
+        },
+        {
+          "action": "Wait for the enhance to finish",
+          "expect": "\"Enhance\" button is disabled",
+          "cases": [
+            "TC-065"
+          ],
+          "title": "Wait for Generation Finish"
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "Return to Canvas with no IAP page",
+          "cases": [
+            "TC-065",
+            "TC-064"
+          ],
+          "title": "Apply Enhance"
+        },
+        {
+          "action": "Check the photo of the frame",
+          "expect": "Enhanced photo replaces it",
+          "cases": [
+            "TC-065"
+          ],
+          "title": "Enhanced Photo"
+        },
+        {
+          "action": "Turn off \"Set to subscriber\" in the debug settings",
+          "expect": "Mine shows \"Upgrade to Premium!\"",
+          "title": "Restore Free User"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage background and layers",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"20 photos · 6 pages\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Tap \"Background\"",
+          "expect": "Background sheet opens with \"SOLID\" and \"TEXTURE\"",
+          "cases": [
+            "TC-090"
+          ],
+          "title": "Open Background"
+        },
+        {
+          "action": "Check the collapse button",
+          "expect": "Collapse button shows",
+          "cases": [
+            "TC-090"
+          ],
+          "title": "Collapse Button"
+        },
+        {
+          "action": "Check the bottom of the sheet",
+          "expect": "No \"x\" and \"v\" of the sheet",
+          "cases": [
+            "TC-090"
+          ],
+          "title": "No Apply Button"
+        },
+        {
+          "action": "Check the color swatches",
+          "expect": "Show 32 color swatches",
+          "cases": [
+            "TC-090"
+          ],
+          "title": "Swatch Count"
+        },
+        {
+          "action": "Check the \"Custom color\" swatch",
+          "expect": "\"Custom color\" comes first",
+          "cases": [
+            "TC-090"
+          ],
+          "title": "Custom Color First"
+        },
+        {
+          "action": "Tap a color swatch",
+          "expect": "Swatch is selected",
+          "cases": [
+            "TC-091"
+          ],
+          "title": "Select Swatch"
+        },
+        {
+          "action": "Tap another color swatch",
+          "expect": "Swatch is selected",
+          "cases": [
+            "TC-091"
+          ],
+          "title": "Select Another Swatch"
+        },
+        {
+          "action": "Tap the collapse button",
+          "expect": "Background sheet closes",
+          "cases": [
+            "TC-091"
+          ],
+          "title": "Close Background"
+        },
+        {
+          "action": "Check page 1 with its background slot",
+          "expect": "Page 1 keeps showing the slot",
+          "cases": [
+            "TC-091"
+          ],
+          "title": "Slot Stays"
+        },
+        {
+          "action": "Tap an empty spot of page 1",
+          "expect": "Tool bar shows \"Unlock\"",
+          "title": "Select Background Slot"
+        },
+        {
+          "action": "Tap \"Unlock\""
+        },
+        {
+          "action": "Tap \"Delete\"",
+          "expect": "Background slot is deleted",
+          "title": "Delete Background Slot"
+        },
+        {
+          "action": "Check the color of page 1",
+          "expect": "Page 1 shows the last swatch",
+          "cases": [
+            "TC-091"
+          ],
+          "title": "Swatch as Background"
+        },
+        {
+          "action": "Tap \"Background\""
+        },
+        {
+          "action": "Tap \"TEXTURE\"",
+          "expect": "Textures are listed",
+          "title": "Open Texture"
+        },
+        {
+          "action": "Tap a texture"
+        },
+        {
+          "action": "Tap the collapse button",
+          "expect": "Texture becomes the background",
+          "cases": [
+            "TC-092"
+          ],
+          "title": "Apply Texture"
+        },
+        {
+          "action": "Tap \"Background\""
+        },
+        {
+          "action": "Tap \"SOLID\""
+        },
+        {
+          "action": "Tap \"Custom color\"",
+          "expect": "Custom color picker opens",
+          "title": "Open Custom Color"
+        },
+        {
+          "action": "Tap a color"
+        },
+        {
+          "action": "Tap \"Done\"",
+          "expect": "Custom color picker closes",
+          "cases": [
+            "TC-097"
+          ],
+          "title": "Apply Custom Color"
+        },
+        {
+          "action": "Tap the collapse button of the sheet",
+          "expect": "Page 1 shows the chosen color",
+          "cases": [
+            "TC-097"
+          ],
+          "title": "Custom Color as Background"
+        },
+        {
+          "action": "Tap \"+\"",
+          "expect": "Add Layer card opens with 5 items",
+          "cases": [
+            "TC-099"
+          ],
+          "title": "Open Add Layer"
+        },
+        {
+          "action": "Check the items",
+          "expect": "Show only Image, Text, Sticker, Frame, Text Bubble",
+          "cases": [
+            "TC-099"
+          ],
+          "title": "Add Layer Items"
+        },
+        {
+          "action": "Tap \"Image\"",
+          "expect": "Enter photo picker",
+          "cases": [
+            "TC-100"
+          ],
+          "title": "Open Image Picker"
+        },
+        {
+          "action": "Select a photo"
+        },
+        {
+          "action": "Tap \"Next\"",
+          "expect": "Photo is added and selected",
+          "cases": [
+            "TC-100"
+          ],
+          "title": "Add Image"
+        },
+        {
+          "action": "Tap \"+\""
+        },
+        {
+          "action": "Tap \"Text\"",
+          "expect": "Text style sheet opens",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Add Text"
+        },
+        {
+          "action": "Check the text style sheet",
+          "expect": "\"v\" of the sheet shows",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Text Sheet Apply"
+        },
+        {
+          "action": "Check the page",
+          "expect": "\"Add text\" box is added",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Text Box Added"
+        },
+        {
+          "action": "Tap the \"Add text\" box",
+          "expect": "Text editor opens",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Open Text Editor"
+        },
+        {
+          "action": "Check the keyboard",
+          "expect": "Keyboard shows",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Keyboard Shows"
+        },
+        {
+          "action": "Input \"Hello 2026\"",
+          "expect": "Field reads \"Hello 2026\"",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Input Text"
+        },
+        {
+          "action": "Clear the field"
+        },
+        {
+          "action": "Input \"Hello 2026\" again",
+          "expect": "Field reads \"Hello 2026\"",
+          "title": "Input Text After Clear"
+        },
+        {
+          "action": "Tap \"v\" of the editor",
+          "expect": "Keyboard closes",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Confirm Text"
+        },
+        {
+          "action": "Tap the text on the Canvas",
+          "expect": "Text editor opens with the keyboard",
+          "cases": [
+            "TC-029"
+          ],
+          "title": "Reopen Text Editor"
+        },
+        {
+          "action": "Check the text of the element",
+          "expect": "Field reads \"Hello 2026\"",
+          "cases": [
+            "TC-101"
+          ],
+          "title": "Text on Canvas"
+        },
+        {
+          "action": "Change the words to \"Happy\""
+        },
+        {
+          "action": "Tap \"v\" of the editor",
+          "expect": "Canvas text shows the new words",
+          "cases": [
+            "TC-029"
+          ],
+          "title": "Change Words"
+        },
+        {
+          "action": "Tap \"v\" of the style sheet"
+        },
+        {
+          "action": "Tap \"Text\" on the tool bar",
+          "expect": "Text style sheet opens",
+          "cases": [
+            "TC-029"
+          ],
+          "title": "Open Text Style"
+        },
+        {
+          "action": "Tap \"STYLE\""
+        },
+        {
+          "action": "Tap a color",
+          "expect": "Canvas text shows the new color",
+          "cases": [
+            "TC-029"
+          ],
+          "title": "Change Text Color"
+        },
+        {
+          "action": "Tap \"FONT\""
+        },
+        {
+          "action": "Tap a font",
+          "expect": "Canvas text shows the new font",
+          "cases": [
+            "TC-029"
+          ],
+          "title": "Change Text Font"
+        },
+        {
+          "action": "Tap \"v\" of the sheet",
+          "expect": "Style sheet closes",
+          "title": "Close Text Style"
+        },
+        {
+          "action": "Tap \"+\""
+        },
+        {
+          "action": "Tap \"Sticker\"",
+          "expect": "Show \"Favorites\" and \"Trending\" tabs",
+          "cases": [
+            "TC-103"
+          ],
+          "title": "Open Sticker"
+        },
+        {
+          "action": "Check the Sticker sheet",
+          "expect": "\"v\" of the sheet shows",
+          "cases": [
+            "TC-103"
+          ],
+          "title": "Sticker Sheet Apply"
+        },
+        {
+          "action": "Check the store entries",
+          "expect": "No \"AI Sticker\" tab and no \"More\" tile",
+          "cases": [
+            "TC-103"
+          ],
+          "title": "No Store Entries"
+        },
+        {
+          "action": "Tap another category tab",
+          "expect": "Stickers of the category are listed",
+          "cases": [
+            "TC-103"
+          ],
+          "title": "Switch Sticker Category"
+        },
+        {
+          "action": "Tap a sticker"
+        },
+        {
+          "action": "Tap \"v\" of the Sticker sheet",
+          "expect": "Sticker stays on the Canvas",
+          "cases": [
+            "TC-103"
+          ],
+          "title": "Add Sticker"
+        },
+        {
+          "action": "Tap \"+\""
+        },
+        {
+          "action": "Tap \"Text Bubble\"",
+          "expect": "Bubble styles are listed",
+          "cases": [
+            "TC-106"
+          ],
+          "title": "Open Text Bubble"
+        },
+        {
+          "action": "Check the Text Bubble sheet",
+          "expect": "\"v\" of the sheet shows",
+          "cases": [
+            "TC-106"
+          ],
+          "title": "Bubble Sheet Apply"
+        },
+        {
+          "action": "Tap a bubble style"
+        },
+        {
+          "action": "Tap \"v\" of the Text Bubble sheet",
+          "expect": "Bubble is added to the Canvas",
+          "cases": [
+            "TC-106"
+          ],
+          "title": "Add Text Bubble"
+        },
+        {
+          "action": "Tap \"+\""
+        },
+        {
+          "action": "Tap \"Frame\"",
+          "expect": "Frame sheet opens",
+          "cases": [
+            "TC-104"
+          ],
+          "title": "Open Frame"
+        },
+        {
+          "action": "Check the Frame sheet",
+          "expect": "\"v\" of the sheet shows",
+          "cases": [
+            "TC-104"
+          ],
+          "title": "Frame Sheet Apply"
+        },
+        {
+          "action": "Check the labels of the frames",
+          "expect": "Show \"1 photo\" and \"3 photos\"",
+          "cases": [
+            "TC-104"
+          ],
+          "title": "Frame Count Labels"
+        },
+        {
+          "action": "Tap a frame thumbnail",
+          "expect": "Frame is added to the Canvas",
+          "cases": [
+            "TC-104"
+          ],
+          "title": "Add Frame"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage ratio",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"3 photos · 1 page\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Fill the 3 frames with photos",
+          "expect": "Image tool bar shows",
+          "title": "Fill Frames"
+        },
+        {
+          "action": "Tap \"Ratio\"",
+          "expect": "Ratio bar opens",
+          "cases": [
+            "TC-114"
+          ],
+          "title": "Open Ratio"
+        },
+        {
+          "action": "Check the named ratios",
+          "expect": "Show \"Custom\", \"Original\" and \"Square\"",
+          "cases": [
+            "TC-114"
+          ],
+          "title": "Named Ratios"
+        },
+        {
+          "action": "Check the number ratios",
+          "expect": "Show \"2:3\", \"3:2\" and \"3:4\"",
+          "cases": [
+            "TC-114"
+          ],
+          "title": "Number Ratios"
+        },
+        {
+          "action": "Check the AI Expand promotion",
+          "expect": "No \"AI Expand\" is shown",
+          "cases": [
+            "TC-114"
+          ],
+          "title": "No AI Expand"
+        },
+        {
+          "action": "Tap \"1:1\"",
+          "expect": "Page ratio is 1:1",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio One to One"
+        },
+        {
+          "action": "Tap \"4:5\"",
+          "expect": "Page ratio is 4:5",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio Four to Five"
+        },
+        {
+          "action": "Tap \"5:4\"",
+          "expect": "Page ratio is 5:4",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio Five to Four"
+        },
+        {
+          "action": "Tap \"3:4\"",
+          "expect": "Page ratio is 3:4",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio Three to Four"
+        },
+        {
+          "action": "Tap \"4:3\"",
+          "expect": "Page ratio is 4:3",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio Four to Three"
+        },
+        {
+          "action": "Tap \"16:9\"",
+          "expect": "Page ratio is 16:9",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio Sixteen to Nine"
+        },
+        {
+          "action": "Tap \"9:16\"",
+          "expect": "Page ratio is 9:16",
+          "cases": [
+            "TC-115"
+          ],
+          "title": "Ratio Nine to Sixteen"
+        },
+        {
+          "action": "Tap \"1:1\""
+        },
+        {
+          "action": "Tap \"x\"",
+          "expect": "Ratio bar closes",
+          "cases": [
+            "TC-114"
+          ],
+          "title": "Close Ratio"
+        },
+        {
+          "action": "Tap \"Ratio\""
+        },
+        {
+          "action": "Tap \"4:5\""
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "Ratio bar closes",
+          "cases": [
+            "TC-114"
+          ],
+          "title": "Apply Ratio"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage pages",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"20 photos · 6 pages\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Tap \"Pages\""
+        },
+        {
+          "action": "Tap \"-\" 3 times"
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "Return to Canvas",
+          "title": "Cut to Three Pages"
+        },
+        {
+          "action": "Swipe to page 2 on the Canvas"
+        },
+        {
+          "action": "Tap \"Pages\"",
+          "expect": "Pages opens with the \"-\" and \"+\" stepper",
+          "cases": [
+            "TC-118"
+          ],
+          "title": "Open Pages"
+        },
+        {
+          "action": "Check the selection",
+          "expect": "No page is selected",
+          "cases": [
+            "TC-118"
+          ],
+          "title": "No Page Selected"
+        },
+        {
+          "action": "Tap the thumbnail of page 2",
+          "expect": "Show \"Page 2 / 3\"",
+          "cases": [
+            "TC-118"
+          ],
+          "title": "Select Page Two"
+        },
+        {
+          "action": "Hold the move button under page 1"
+        },
+        {
+          "action": "Drag it after page 3",
+          "expect": "\"drag to reorder\" hint shows",
+          "cases": [
+            "TC-121"
+          ],
+          "title": "Reorder Hint"
+        },
+        {
+          "action": "Release page 1",
+          "expect": "Page 1 is last",
+          "cases": [
+            "TC-121"
+          ],
+          "title": "Reorder Pages"
+        },
+        {
+          "action": "Tap \"...\" under page 2"
+        },
+        {
+          "action": "Tap \"Duplicate page\"",
+          "expect": "Show \"Page 3 / 4\"",
+          "cases": [
+            "TC-122"
+          ],
+          "title": "Duplicate Page"
+        },
+        {
+          "action": "Tap \"x\"",
+          "expect": "\"Discard changes?\" dialog pops up",
+          "cases": [
+            "TC-131"
+          ],
+          "title": "Close Shows Dialog"
+        },
+        {
+          "action": "Check the dialog buttons",
+          "expect": "Show \"Keep\" and \"Discard\"",
+          "cases": [
+            "TC-131"
+          ],
+          "title": "Dialog Buttons"
+        },
+        {
+          "action": "Tap \"Keep\""
+        },
+        {
+          "action": "Press system Back",
+          "expect": "\"Discard changes?\" dialog pops up",
+          "cases": [
+            "TC-165"
+          ],
+          "title": "Back Shows Dialog"
+        },
+        {
+          "action": "Tap \"Discard\"",
+          "expect": "Return to Canvas",
+          "cases": [
+            "TC-133"
+          ],
+          "title": "Discard Pages"
+        },
+        {
+          "action": "Tap \"Pages\""
+        },
+        {
+          "action": "Tap the thumbnail of page 2",
+          "expect": "Show \"Page 2 / 3\"",
+          "cases": [
+            "TC-133"
+          ],
+          "title": "Page Changes Dropped"
+        },
+        {
+          "action": "Tap \"...\" under page 2"
+        },
+        {
+          "action": "Tap \"Delete page\"",
+          "expect": "Show \"Page 2 / 2\"",
+          "cases": [
+            "TC-123"
+          ],
+          "title": "Delete Page"
+        },
+        {
+          "action": "Check the confirmation",
+          "expect": "No dialog popped up",
+          "cases": [
+            "TC-123"
+          ],
+          "title": "No Confirm Dialog"
+        },
+        {
+          "action": "Tap \"-\"",
+          "expect": "Show \"Page 1 / 1\"",
+          "cases": [
+            "TC-127"
+          ],
+          "title": "Remove to One Page"
+        },
+        {
+          "action": "Check the \"-\" button",
+          "expect": "\"-\" is disabled",
+          "cases": [
+            "TC-127"
+          ],
+          "title": "Remove Disabled"
+        },
+        {
+          "action": "Tap \"-\" again",
+          "expect": "Show \"Page 1 / 1\"",
+          "cases": [
+            "TC-127"
+          ],
+          "title": "Remove Does Nothing"
+        },
+        {
+          "action": "Tap \"...\" under page 1"
+        },
+        {
+          "action": "Tap \"Delete page\"",
+          "expect": "Show \"Page 1 / 1\"",
+          "cases": [
+            "TC-127"
+          ],
+          "title": "Delete Last Page"
+        },
+        {
+          "action": "Tap \"x\""
+        },
+        {
+          "action": "Tap \"Discard\""
+        },
+        {
+          "action": "Tap \"Pages\""
+        },
+        {
+          "action": "Tap the thumbnail of page 1",
+          "expect": "Show \"Page 1 / 3\"",
+          "title": "Reopen Pages"
+        },
+        {
+          "action": "Tap \"+\" at the end of the strip",
+          "expect": "Show \"Page 4 / 4\"",
+          "cases": [
+            "TC-124"
+          ],
+          "title": "Add Page at End"
+        },
+        {
+          "action": "Tap \"+\" of the stepper 5 times",
+          "expect": "Show \"Page 9 / 9\"",
+          "title": "Add to Nine Pages"
+        },
+        {
+          "action": "Tap \"+\" of the stepper",
+          "expect": "Show \"Page 10 / 10\"",
+          "cases": [
+            "TC-126"
+          ],
+          "title": "Add Last Page"
+        },
+        {
+          "action": "Check the \"+\" of the stepper",
+          "expect": "\"+\" is disabled",
+          "cases": [
+            "TC-126"
+          ],
+          "title": "Add Disabled"
+        },
+        {
+          "action": "Tap \"+\" of the stepper again",
+          "expect": "Show \"Page 10 / 10\"",
+          "cases": [
+            "TC-126"
+          ],
+          "title": "Add Does Nothing"
+        },
+        {
+          "action": "Tap the end of the strip",
+          "expect": "Still 10 pages",
+          "cases": [
+            "TC-126"
+          ],
+          "title": "Strip Add Does Nothing"
+        },
+        {
+          "action": "Tap \"...\" under page 2"
+        },
+        {
+          "action": "Tap \"Duplicate page\"",
+          "expect": "Show \"Page 2 / 10\"",
+          "cases": [
+            "TC-126"
+          ],
+          "title": "Duplicate Does Nothing"
+        },
+        {
+          "action": "Tap \"x\""
+        },
+        {
+          "action": "Tap \"Discard\""
+        },
+        {
+          "action": "Tap \"Pages\""
+        },
+        {
+          "action": "Tap the thumbnail of page 3",
+          "expect": "Show \"Page 3 / 3\"",
+          "title": "Select Page Three"
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "Return to Canvas",
+          "cases": [
+            "TC-129"
+          ],
+          "title": "Apply Pages"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage export as a subscriber",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Turn on \"Set to subscriber\" in the debug settings",
+          "expect": "Mine shows \"Hello VIP!\"",
+          "title": "Set Subscriber"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"20 photos · 6 pages\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Tap \"Pages\""
+        },
+        {
+          "action": "Tap \"-\""
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "Return to Canvas with 5 pages",
+          "title": "Cut to Five Pages"
+        },
+        {
+          "action": "Tap \"v\" of the Canvas",
+          "expect": "Enter \"Save & Share\" page",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Open Save Share"
+        },
+        {
+          "action": "Check the image count",
+          "expect": "Show \"5 images in this set\"",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Image Count"
+        },
+        {
+          "action": "Check the swipe hint",
+          "expect": "Show \"Swipe to view\"",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Swipe Hint"
+        },
+        {
+          "action": "Check the page number",
+          "expect": "Show \"1/5\"",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Page Number"
+        },
+        {
+          "action": "Check the page indicator",
+          "expect": "Page indicator shows",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Page Indicator"
+        },
+        {
+          "action": "Check the buttons",
+          "expect": "Show \"Save\" and \"Save this image only\"",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Save Buttons"
+        },
+        {
+          "action": "Check the share area",
+          "expect": "Show \"Share to\"",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Share Area"
+        },
+        {
+          "action": "Check the saved images",
+          "expect": "Nothing is saved yet",
+          "cases": [
+            "TC-136"
+          ],
+          "title": "Nothing Saved Yet"
+        },
+        {
+          "action": "Tap \"Save\"",
+          "expect": "5 new images are saved",
+          "cases": [
+            "TC-137"
+          ],
+          "title": "Save All"
+        },
+        {
+          "action": "Check the names of the new images",
+          "expect": "One image per page, numbered 1 to 5",
+          "cases": [
+            "TC-137"
+          ],
+          "title": "One Image per Page"
+        },
+        {
+          "action": "Swipe to image 3",
+          "expect": "Show \"3/5\"",
+          "cases": [
+            "TC-178"
+          ],
+          "title": "Swipe to Third Image"
+        },
+        {
+          "action": "Tap \"Save this image only\"",
+          "expect": "One new image is saved",
+          "cases": [
+            "TC-178"
+          ],
+          "title": "Save This Image"
+        },
+        {
+          "action": "Check the name of the new image",
+          "expect": "It is page 3",
+          "cases": [
+            "TC-178"
+          ],
+          "title": "Third Image Saved"
+        },
+        {
+          "action": "Tap back button"
+        },
+        {
+          "action": "Tap \"x\""
+        },
+        {
+          "action": "Tap \"Discard\""
+        },
+        {
+          "action": "Tap back button of the preview",
+          "expect": "Return to Template Page",
+          "title": "Return to Template Page"
+        },
+        {
+          "action": "Tap the \"10 photos · 1 page\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter PRO Template Canvas"
+        },
+        {
+          "action": "Tap \"+\""
+        },
+        {
+          "action": "Tap \"Frame\""
+        },
+        {
+          "action": "Tap a frame thumbnail",
+          "expect": "Frame sheet closes",
+          "title": "Add Frame"
+        },
+        {
+          "action": "Tap \"Background\""
+        },
+        {
+          "action": "Tap \"TEXTURE\""
+        },
+        {
+          "action": "Tap a texture"
+        },
+        {
+          "action": "Tap the collapse button",
+          "expect": "Background sheet closes",
+          "title": "Apply Texture"
+        },
+        {
+          "action": "Tap \"v\" of the Canvas",
+          "expect": "Enter \"Save & Share\" page with no IAP page",
+          "cases": [
+            "TC-153"
+          ],
+          "title": "Export PRO Template"
+        },
+        {
+          "action": "Tap \"Save\"",
+          "expect": "Image is saved",
+          "cases": [
+            "TC-153"
+          ],
+          "title": "Save PRO Template"
+        },
+        {
+          "action": "Check the IAP page after \"Save\"",
+          "expect": "No IAP page shows",
+          "cases": [
+            "TC-153"
+          ],
+          "title": "No IAP after Save"
+        },
+        {
+          "action": "Turn off \"Set to subscriber\" in the debug settings",
+          "expect": "Mine shows \"Upgrade to Premium!\"",
+          "title": "Restore Free User"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage as a Free user",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Turn off \"Set to subscriber\" in the debug settings",
+          "expect": "Mine shows \"Upgrade to Premium!\"",
+          "title": "Set Free User"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"10 photos · 1 page\" template",
+          "expect": "Template Preview shows a \"PRO\" icon",
+          "cases": [
+            "TC-025"
+          ],
+          "title": "PRO Icon in Preview"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "cases": [
+            "TC-025"
+          ],
+          "title": "Use PRO Template"
+        },
+        {
+          "action": "Check the IAP page",
+          "expect": "No IAP page shows",
+          "cases": [
+            "TC-025"
+          ],
+          "title": "No IAP at Use Template"
+        },
+        {
+          "action": "Tap \"v\"",
+          "expect": "IAP page \"PhotoDirector Premium\" shows",
+          "cases": [
+            "TC-149"
+          ],
+          "title": "Export Shows IAP"
+        },
+        {
+          "action": "Check the saved images",
+          "expect": "No new image is saved",
+          "cases": [
+            "TC-149"
+          ],
+          "title": "Nothing Saved"
+        },
+        {
+          "action": "Relaunch AP"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Reenter Template Page"
+        },
+        {
+          "action": "Tap the \"3 photos · 1 page\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Free Template Canvas"
+        },
+        {
+          "action": "Fill the 3 frames with photos",
+          "expect": "Image tool bar shows",
+          "title": "Fill Frames"
+        },
+        {
+          "action": "Tap \"Removal\"",
+          "expect": "Object Removal room opens with \"Remove\"",
+          "cases": [
+            "TC-061"
+          ],
+          "title": "Open Removal"
+        },
+        {
+          "action": "Check the removal modes",
+          "expect": "Show \"Smart Select\", \"Manual\" and \"One-Tap\"",
+          "cases": [
+            "TC-061"
+          ],
+          "title": "Removal Modes"
+        },
+        {
+          "action": "Tap \"x\" of the Removal room",
+          "expect": "Return to Canvas",
+          "title": "Close Removal"
+        },
+        {
+          "action": "Tap \"AI Enhance\"",
+          "expect": "Show \"Standard\" and \"Advanced\"",
+          "cases": [
+            "TC-062"
+          ],
+          "title": "Open AI Enhance"
+        },
+        {
+          "action": "Check the \"Enhance\" button",
+          "expect": "\"Enhance\" is enabled",
+          "cases": [
+            "TC-062"
+          ],
+          "title": "Enhance Button"
+        },
+        {
+          "action": "Tap \"Advanced\"",
+          "expect": "Show \"General\", \"Portrait\" and \"Anime\"",
+          "cases": [
+            "TC-062"
+          ],
+          "title": "Enhance Types"
+        },
+        {
+          "action": "Check \"Product\" and \"Scenery\"",
+          "expect": "Both types are listed",
+          "cases": [
+            "TC-062"
+          ],
+          "title": "Product and Scenery"
+        },
+        {
+          "action": "Check \"Pets\" and \"Concert\"",
+          "expect": "Both types are listed",
+          "cases": [
+            "TC-062"
+          ],
+          "title": "Pets and Concert"
+        },
+        {
+          "action": "Tap \"x\" of the AI Enhance room",
+          "expect": "Return to Canvas",
+          "cases": [
+            "TC-062"
+          ],
+          "title": "Close AI Enhance"
+        }
+      ]
+    },
+    {
+      "title": "Swipe Collage restore after force stop",
+      "steps": [
+        {
+          "action": "Launch AP",
+          "expect": "Enter launcher",
+          "title": "Enter Launcher"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "Enter Template Page",
+          "title": "Enter Template Page"
+        },
+        {
+          "action": "Tap the \"3 photos · 1 page\" template"
+        },
+        {
+          "action": "Tap \"Use Template\"",
+          "expect": "Enter Canvas",
+          "title": "Enter Canvas"
+        },
+        {
+          "action": "Fill the 3 frames with photos",
+          "expect": "Image tool bar shows",
+          "title": "Fill Frames"
+        },
+        {
+          "action": "Tap \"Horizontal Flip\""
+        },
+        {
+          "action": "Tap \"Background\""
+        },
+        {
+          "action": "Tap a color swatch"
+        },
+        {
+          "action": "Tap the collapse button",
+          "expect": "Canvas shows the edits",
+          "title": "Make Edits"
+        },
+        {
+          "action": "Press Home"
+        },
+        {
+          "action": "Force-stop AP"
+        },
+        {
+          "action": "Launch AP",
+          "expect": "No dialog pops up at launch",
+          "cases": [
+            "TC-036"
+          ],
+          "title": "No Dialog at Launch"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner",
+          "expect": "\"Do you want to continue editing?\" dialog pops up",
+          "cases": [
+            "TC-036"
+          ],
+          "title": "Continue Editing Dialog"
+        },
+        {
+          "action": "Check the dialog message",
+          "expect": "Show \"You have an unsaved image from a previous edit.\"",
+          "cases": [
+            "TC-036"
+          ],
+          "title": "Dialog Message"
+        },
+        {
+          "action": "Check the dialog buttons",
+          "expect": "Show \"Cancel\" and \"Continue\"",
+          "cases": [
+            "TC-036"
+          ],
+          "title": "Dialog Buttons"
+        },
+        {
+          "action": "Tap \"Continue\"",
+          "expect": "Canvas shows the edits made before Home",
+          "cases": [
+            "TC-037"
+          ],
+          "title": "Continue Editing"
+        },
+        {
+          "action": "Tap a frame"
+        },
+        {
+          "action": "Tap \"Vertical Flip\"",
+          "expect": "Frame is flipped",
+          "title": "Edit After Restore"
+        },
+        {
+          "action": "Force-stop AP"
+        },
+        {
+          "action": "Launch AP"
+        },
+        {
+          "action": "Tap \"Collage\""
+        },
+        {
+          "action": "Tap the Swipe Collage banner"
+        },
+        {
+          "action": "Tap \"Continue\"",
+          "expect": "Canvas shows only the edits made before Home",
+          "cases": [
+            "TC-037"
+          ],
+          "title": "Later Edits Not Restored"
+        },
+        {
+          "action": "Tap \"x\""
+        },
+        {
+          "action": "Tap \"Discard\"",
+          "expect": "Leave the Canvas",
+          "title": "Discard Draft"
+        }
+      ]
+    }
+  ],
+  "partial": [
+    {
+      "case": "TC-024",
+      "why": "the \"+\" of each empty frame is drawn inside the canvas with no element; only one frame's \"+\" is tried, by the photo picker it opens"
+    },
+    {
+      "case": "TC-043",
+      "why": "the selection order of the two photos in the frames is not read (drawn on the canvas); the picker's \"(0/1)\" shows that exactly one frame stayed empty"
+    },
+    {
+      "case": "TC-048",
+      "why": "the orange outline and its corner handles are drawn inside the canvas with no element"
+    },
+    {
+      "case": "TC-056",
+      "why": "a crown on \"Removal\" / \"AI Enhance\" has no recorded element; only a \"PRO\" text in the tool bar is looked for"
+    },
+    {
+      "case": "TC-061",
+      "why": "needs a second generation (Remove), so the IAP page when applying is not reached; \"Box\", \"Circle\", \"Swipe\" appeared only in the upsell dialog, not as tools"
+    },
+    {
+      "case": "TC-062",
+      "why": "needs a second generation on a Free account, so the IAP page when applying is not reached"
+    },
+    {
+      "case": "TC-064",
+      "why": "needs a second generation (Removal costs 2 credits): that the removal result replaces the photo is not checked; no IAP page after applying is checked on the one Enhance"
+    },
+    {
+      "case": "TC-073",
+      "why": "\"Dragging a frame onto another does not change its style\" is not checked: the style is only drawn on the canvas"
+    },
+    {
+      "case": "TC-075",
+      "why": "that the photo kept is A and that B and C are gone is drawn on the canvas; only the change of the frame is compared"
+    },
+    {
+      "case": "TC-080",
+      "why": "rotating and scaling are not tried: a two-finger gesture zooms the view for good, and the next steps press by position"
+    },
+    {
+      "case": "TC-086",
+      "why": "the pinch is not tried, as TC-080"
+    },
+    {
+      "case": "TC-089",
+      "why": "scaling after the unlock is not tried, as TC-080"
+    },
+    {
+      "case": "TC-090",
+      "why": "that no swatch is a gradient is not checked: a swatch has no readable value"
+    },
+    {
+      "case": "TC-092",
+      "why": "seams at the page lines are a judgement of the picture; only that the texture replaces the background is compared"
+    },
+    {
+      "case": "TC-104",
+      "why": "the empty \"+\" cell of the added frame is drawn inside the canvas with no element"
+    },
+    {
+      "case": "TC-106",
+      "why": "the missing \"no bubble\" item has no text or element to look for"
+    },
+    {
+      "case": "TC-114",
+      "why": "the look of the icons (crop style) has no readable value"
+    },
+    {
+      "case": "TC-115",
+      "why": "\"no frame is stretched\" and the unchanged short side are drawn on the canvas (the view rescales); \"Custom\" and \"Original\" do not exist in the app; the page's ratio is measured for each ratio offered"
+    },
+    {
+      "case": "TC-118",
+      "why": "the joined strip, the move and \"...\" buttons and the strip's \"+\" are drawn inside the canvas with no element"
+    },
+    {
+      "case": "TC-121",
+      "why": "both checks are steps without a locator yet (TODO): the move button is drawn inside the canvas and its press was not recorded"
+    },
+    {
+      "case": "TC-129",
+      "why": "the new page order is not checked: the reorder has no recorded press (TC-121); which page the Canvas shows is drawn"
+    },
+    {
+      "case": "TC-137",
+      "why": "each image matching its page in the preview is not compared; the count, the numbering and the common time stamp are"
+    },
+    {
+      "case": "TC-153",
+      "why": "whether the frame and the texture used are PRO cannot be read on Premium (no crown); the PRO template is exported"
+    },
+    {
+      "case": "TC-074",
+      "why": "Not checked yet: no source shows the 3-photo frame thumbnail, so its one check is unwritten (TODO in the code)."
+    },
+    {
+      "case": "TC-029",
+      "why": "The font change is not checked yet: no source shows a font in the FONT list (TODO in the code)."
+    }
+  ],
+  "left_out": [
+    {
+      "case": "TC-138",
+      "why": "a missing watermark is a judgement of the picture with no element or value behind it, and the album holds no reference picture of the export"
+    },
+    {
+      "case": "TC-145",
+      "why": "needs a fresh free-export counter (new install or cleared app data); no script of this suite resets it and earlier scenarios may already have used it"
+    }
+  ]
+}
