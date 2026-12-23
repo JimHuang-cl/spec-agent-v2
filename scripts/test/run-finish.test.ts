@@ -1,3 +1,4 @@
+import { PYTHON } from '../lib/python.ts';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
@@ -105,7 +106,7 @@ test('the storage step is asked of a run started 2026-12-17 or later, and done i
   assert.match(lacks(now), /wrap-up steps not recorded[^\n]*: storage:/);
   const pull = join(now, 'logs', 'R2-a'); mkdirSync(join(pull, 'unzipped'), { recursive: true });
   writeFileSync(join(pull, 'unzipped', 'app.txt'), 'log line\n');
-  execFileSync('zip', ['-q', '-j', join(pull, 'Logs.zip'), join(pull, 'unzipped', 'app.txt')]);
+  execFileSync(PYTHON, ['-I', '-m', 'zipfile', '-c', join(pull, 'Logs.zip'), join(pull, 'unzipped', 'app.txt')]);
   setWrapup(now, 'storage', 'done', '');
   assert.match(lacks(now), /wrap-up step storage: recorded done, but 1 log pull\(s\) still hold an unzipped copy/);
   rmSync(join(pull, 'unzipped'), { recursive: true });

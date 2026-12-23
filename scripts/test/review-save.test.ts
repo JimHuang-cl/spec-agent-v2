@@ -13,7 +13,7 @@ const COLS = ['ID', 'Section', 'Precondition', 'Action', 'Expected Result', 'Pri
 test('Save: a page older than the table is refused, and nothing is written', async () => {
   const root = mkdtempSync(join(tmpdir(), 'review-save-')), dir = join(root, 'library', 'zz', 'demo', 'android');
   cpSync(join(repo, 'scripts'), join(root, 'scripts'), { recursive: true }); cpSync(join(repo, 'templates'), join(root, 'templates'), { recursive: true });
-  cpSync(join(repo, 'package.json'), join(root, 'package.json')); symlinkSync(join(repo, 'node_modules'), join(root, 'node_modules'));
+  cpSync(join(repo, 'package.json'), join(root, 'package.json')); symlinkSync(join(repo, 'node_modules'), join(root, 'node_modules'), process.platform === 'win32' ? 'junction' : 'dir');
   mkdirSync(dir, { recursive: true });
   writeFileSync(join(dir, 'cases.csv'), [COLS, ['TC-001', 'S', 'App open', 'Tap', 'Opens', 'P1', 'PM', '']].map(r => r.join(',')).join('\n') + '\n');
   writeFileSync(join(dir, 'manifest.json'), JSON.stringify({ feature: 'zz/demo', platform: 'android', title: 'Demo', version: 1, approved_at: '2026-12-01T00:00:00Z', draft: 'd1', spec_files: [], spec_set_sha256: 'x', cases: 1, history: [] }));

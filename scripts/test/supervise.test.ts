@@ -14,12 +14,12 @@ test('importClosure: a script and everything it imports, however the import is w
   writeFileSync(join(dir, 'main.ts'), `import { a } from './lib/a.ts';\nimport {\n  b,\n} from "./lib/b.ts";\nimport './lib/side.ts';\nconst c = await import('./lib/c.ts');\nimport { x } from 'node:fs';\n`);
   writeFileSync(join(dir, 'lib', 'a.ts'), `export { d } from './d.ts';\nimport { main } from '../main.ts';\n`);   // a cycle ends
   for (const f of ['b', 'c', 'd', 'side', 'unused']) writeFileSync(join(dir, 'lib', `${f}.ts`), 'export {};\n');
-  assert.deepEqual([...importClosure(join(dir, 'main.ts'))].map(f => relative(dir, f)).sort(), ['lib/a.ts', 'lib/b.ts', 'lib/c.ts', 'lib/d.ts', 'lib/side.ts', 'main.ts']);
+  assert.deepEqual([...importClosure(join(dir, 'main.ts'))].map(f => relative(dir, f).replaceAll('\\', '/')).sort(), ['lib/a.ts', 'lib/b.ts', 'lib/c.ts', 'lib/d.ts', 'lib/side.ts', 'main.ts']);
   rmSync(dir, { recursive: true });
 });
 
 test('the pages server restarts for every lib file it holds, and only those', () => {
-  const own = new Set([...importClosure(join(scripts, 'pages.ts'))].map(f => relative(scripts, f)));
+  const own = new Set([...importClosure(join(scripts, 'pages.ts'))].map(f => relative(scripts, f).replaceAll('\\', '/')));
   // what it imports by name, and what those import in turn
   for (const f of ['pages.ts', 'lib/boards.ts', 'lib/hub.ts', 'lib/quality.ts', 'lib/summary.ts', 'lib/known-bugs.ts', 'lib/supervise.ts', 'lib/csv.ts']) assert.ok(own.has(f), `${f} is held in memory by the server`);
   // each page is its own process, started again on its next visit; templates are read on every view

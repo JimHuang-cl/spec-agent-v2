@@ -54,6 +54,7 @@ const slots:Record<string,string> = {
   LIST:links.join(''), CARDS:cards.join(''),
   LOG:required(source, /(<details class="execution">[\s\S]*?<\/details>)<\/div><div class="lightbox"/),
   ASSETS:source.match(/id="image-assets">([\s\S]*?)<\/script>/)?.[1] ?? '{}',
+  SHARED:template('page-shared.css.tpl'),
   HOVER:template('hover-menu.js.tpl')
 };
 const html = template('pm-handoff.html.tpl').replace(/\{\{([A-Z0-9]+)\}\}/g, (_,key:string)=>slots[key]);

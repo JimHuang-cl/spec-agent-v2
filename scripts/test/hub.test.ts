@@ -1,7 +1,7 @@
 // The hub (lib/hub.ts): the committed address, this computer's own setting, and the fast-forward that never discards.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, lstatSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, utimesSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -116,7 +116,9 @@ test('the hub folder is a clone whose library/ and at/ git leaves alone', () => 
   assert.deepEqual(setupHubFolder(folder, work), []);                    // again: nothing to do
 });
 
-test('a push sends every file, ignored ones too, never deletes and never replaces a newer file', () => {
+const rsyncTest = { skip: spawnSync('rsync', ['--version']).error?.message.includes('ENOENT') ? 'requires rsync on PATH' : false };
+
+test('a push sends every file, ignored ones too, never deletes and never replaces a newer file', rsyncTest, () => {
   put(work, 'library/x/one/android/runs/r1/screenshots/a.png', 'png'); put(work, 'library/x/one/android/runs/r1/logs/app.log', 'log');
   put(work, 'library/x/one/android/runs/r1/.session', 's'); put(work, 'library/x/build.apk', 'apk');
   const p = pushOnce({ from: work, to: folder });
@@ -145,7 +147,7 @@ test('a push sends every file, ignored ones too, never deletes and never replace
 
 // ---- 2026-12-17: light and full pushes, one at a time, removed folders, readings, the hub's own node_modules ----------
 const R2 = 'library/x/one/android/runs/r2';
-test('a light push sends the small files and the screenshots\' small copies; the originals follow with a full one', () => {
+test('a light push sends the small files and the screenshots\' small copies; the originals follow with a full one', rsyncTest, () => {
   put(work, `${R2}/results.csv`, 'ID,Result\nTC-001,Pass,\nTC-002,Not run,\n'); put(work, `${R2}/screenshots/a.png`, 'original'); put(work, `${R2}/logs/app.log`, 'log');
   put(work, `${R2}/recordings/a.mp4`, 'video'); put(work, `${R2}/.thumbs/screenshots/a.jpg`, 'small'); put(work, `${R2}/briefs/s.md`, 'rebuilt');
   put(work, 'library/x/one/android/ebugs/b1/drafts.md', 'draft'); put(work, 'library/x/one/android/ebugs/b1/b1_images/1.png', 'ebug image'); put(work, 'library/x/one/android/ebugs/b1/full_logs/l.txt', 'rebuilt');
@@ -166,7 +168,7 @@ test('a light push sends the small files and the screenshots\' small copies; the
   assert.equal(pushOnce({ from: work, to: folder, run: 'library/x/one' }).ok, false);            // not a run folder
 });
 
-test('a second push while one is going is skipped, and a stale lock is taken over', () => {
+test('a second push while one is going is skipped, and a stale lock is taken over', rsyncTest, () => {
   const lock = join(tmp, 'state', 'hub-push.lock');
   writeFileSync(lock, String(process.pid));
   const p = pushOnce({ from: work, to: folder, scope: 'x/one', tier: 'light' });
@@ -176,7 +178,7 @@ test('a second push while one is going is skipped, and a stale lock is taken ove
   assert.equal(pushOnce({ from: work, to: folder, scope: 'x/one', tier: 'light' }).ok, true); assert.ok(!existsSync(lock));
 });
 
-test('a file newer on the hub that differs is named, and kept', () => {
+test('a file newer on the hub that differs is named, and kept', rsyncTest, () => {
   const f = 'library/x/one/requests.md';
   put(work, f, 'mine'); assert.equal(pushOnce({ from: work, to: folder, scope: 'x/one', tier: 'light' }).ok, true);
   writeFileSync(join(folder, f), 'from another computer, later'); utimesSync(join(folder, f), new Date(), new Date(Date.now() + 60_000));
@@ -185,7 +187,7 @@ test('a file newer on the hub that differs is named, and kept', () => {
   assert.equal(readFileSync(join(folder, f), 'utf8'), 'from another computer, later');
 });
 
-test('a run folder its sender removed is moved aside on the hub, unless another computer still has it or files arrived since', () => {
+test('a run folder its sender removed is moved aside on the hub, unless another computer still has it or files arrived since', rsyncTest, () => {
   const gone = 'library/x/one/android/runs/r-stopped', kept = 'library/x/one/android/runs/r-shared';
   put(work, `${gone}/results.csv`, 'a'); put(work, `${kept}/results.csv`, 'b');
   assert.equal(pushOnce({ from: work, to: folder, scope: 'x/one' }).ok, true);
@@ -223,7 +225,7 @@ test('readings from other computers are folded in: the newest per bug, the newes
 test('a push is only asked for a run of this checkout\'s library, and the hub folder keeps its own node_modules', () => {
   assert.equal(kickPush({ run: join(tmp, 'somewhere', 'runs', 'r1') }), false);                   // a test's temporary run
   const mods = join(folder, 'node_modules');
-  rmSync(mods, { recursive: true, force: true }); symlinkSync(join(work, 'scripts'), mods);       // as the first version left it
+  rmSync(mods, { recursive: true, force: true }); symlinkSync(join(work, 'scripts'), mods, process.platform === 'win32' ? 'junction' : 'dir');       // as the first version left it
   const did = setupHubFolder(folder, work);
   assert.ok(did.some(l => /link/.test(l))); assert.ok(!lstatSync(mods).isSymbolicLink()); assert.ok(lstatSync(mods).isDirectory());
   git(folder, 'remote', 'set-url', 'origin', '/old/address.git');
@@ -243,6 +245,12 @@ test('the push key is installed on the hub once, limited to the gate, beside the
   assert.deepEqual(installPushKey(folder, file), []);                                   // never a key without its gate
   writeFileSync(join(folder, 'scripts', 'hub-gate.ts'), '');
   assert.equal(pushKeyInstalled(folder, file), false);
+  if (process.platform === 'win32') {
+    // Backslashes are rejected by the forced command path validator.
+    assert.match(installPushKey(folder, file)[0], /not installed/);
+    assert.equal(readFileSync(file, 'utf8'), 'ssh-ed25519 AAAAsomeone someone@their-mac\n');
+    return;
+  }
   assert.equal(installPushKey(folder, file).length, 1); assert.equal(pushKeyInstalled(folder, file), true);
   const lines = readFileSync(file, 'utf8').trim().split('\n');
   assert.equal(lines[0], 'ssh-ed25519 AAAAsomeone someone@their-mac');
@@ -265,7 +273,8 @@ test('the gate lets a push through and nothing else', async () => {
   ok('rsync --server -g -l -n -o -p -D -r -t -u -z --max-size=4194304 --relative --dirs . spec-agent-v2-hub/');
   ok('rsync --server -g -l -n -o -p -D -r -t --ignore-non-existing -z --relative --dirs --log-format=%i . spec-agent-v2-hub/');
   ok('rsync --server -vulogDtpRze.iLsfxCIvu --max-size=4M . spec-agent-v2-hub/');                                   // rsync 3
-  ok(`rsync --server -logDtpRze.iLsfxCIvu . ${folder}`);
+  if (process.platform === 'win32') no(`rsync --server -logDtpRze.iLsfxCIvu . ${folder}`, /characters/);
+  else ok(`rsync --server -logDtpRze.iLsfxCIvu . ${folder}`);
   no('', /no shell/); no('cat /etc/passwd', /only rsync/); no('rsync --server -a . spec-agent-v2-hub/; id', /characters/);
   no('rsync --server --sender -logDtpre.iLsfxCIvu . spec-agent-v2-hub/library/', /reading/);
   no('rsync --server -logDtpRze.iLsfxCIvu . .ssh/', /only/); no('rsync --server -logDtpRze.iLsfxCIvu . spec-agent-v2-hub/../.ssh/', /only/);
@@ -276,6 +285,6 @@ test('the gate lets a push through and nothing else', async () => {
   no('rsync --daemon --server . spec-agent-v2-hub/', /only rsync/);
   const p = profile(folder);
   assert.match(p, /\(deny file-write\*\)\(allow file-write\* /);
-  for (const d of ['library', 'at', 'pushes', 'state-in']) assert.ok(p.includes(`(subpath "${join(folder, d)}")`));
+  for (const d of ['library', 'at', 'pushes', 'state-in']) assert.ok(p.includes(`(subpath "${join(folder, d).replaceAll("\\", "\\\\")}")`));
   assert.ok(!p.includes(`"${join(folder, 'scripts')}"`));
 });
